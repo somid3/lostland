@@ -1,0 +1,126 @@
+/* ============================================================
+   LanguageSwitcher — grayscale locale popover (FR-17.3, chrome
+   §5.1 / tokens §6). Positioned by its host: absolute at the
+   gallery header's end corner; inline inside the playbar.
+   Logical properties mirror it automatically in RTL (FR-17.7).
+   ============================================================ */
+
+.lang-switch {
+  position: absolute;
+  top: 20px;
+  inset-inline-end: 24px;
+  font-size: 12.5px;
+  z-index: 50;
+}
+
+.lang-switch summary {
+  list-style: none;
+  cursor: pointer;
+  color: var(--ink-500);
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+}
+.lang-switch summary::-webkit-details-marker {
+  display: none;
+}
+.lang-switch summary b {
+  color: var(--ink-900);
+  font-weight: 600;
+}
+.lang-switch summary:hover {
+  color: var(--ink-900);
+}
+
+.lang-switch .lang-menu {
+  position: absolute;
+  inset-inline-end: 0;
+  margin-top: 6px;
+  min-width: 132px;
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: 10px;
+  box-shadow: var(--shadow-2);
+  padding: 6px;
+}
+.lang-switch .lang-menu a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  color: var(--ink-500);
+}
+.lang-switch .lang-menu a:hover {
+  background: var(--paper-100);
+  color: var(--ink-900);
+}
+.lang-switch .lang-menu a[aria-current='true'] {
+  color: var(--ink-900);
+  font-weight: 600;
+}
+
+/* --- v2 (FR-21.8): SEVEN locales stay compact — past the height cap the
+   menu scrolls behind mask fades instead of pushing a 390px header
+   (designer ff-v2-shelf.css, chrome note §4). Item-level dir on the
+   links keeps every script (Latin/Persian/Arabic/Devanagari) aligned
+   natively; no webfont, no new RTL rules. --- */
+.lang-switch .lang-menu--7 {
+  max-height: 236px;
+  overflow-y: auto;
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 10px,
+    #000 calc(100% - 12px),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 10px,
+    #000 calc(100% - 12px),
+    transparent 100%
+  );
+}
+.lang-switch .lang-menu--7 a {
+  justify-content: space-between;
+}
+
+/* small screens: tuck the trigger into the corner beside the calm toggle */
+@media (max-width: 639px) {
+  .lang-switch {
+    top: 14px;
+    inset-inline-end: 14px;
+  }
+}
+
+/* ============================================================
+   Dark "sanctuary" context (Transcendental counter): the whole
+   popover inverts to dark so the language dialog matches the dark
+   field instead of the light app chrome. Scoped to .counter-screen
+   so the light sections are untouched.
+   ============================================================ */
+.counter-screen .lang-switch summary {
+  color: rgba(255, 255, 255, 0.72);
+}
+.counter-screen .lang-switch summary b,
+.counter-screen .lang-switch summary:hover {
+  color: #fff;
+}
+.counter-screen .lang-switch .lang-menu {
+  background: #15161d;
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+}
+.counter-screen .lang-switch .lang-menu a {
+  color: rgba(255, 255, 255, 0.72);
+}
+.counter-screen .lang-switch .lang-menu a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.counter-screen .lang-switch .lang-menu a[aria-current='true'] {
+  color: #fff;
+}

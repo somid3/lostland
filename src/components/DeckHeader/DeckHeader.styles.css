@@ -1,0 +1,66 @@
+/* ============================================================
+   DeckHeader — deck identity block (FR-2.1/2.2), extracted per
+   cleaner M-2. Soft entrance with the table (motion-spec §1:
+   play screen is ONE object — no stagger).
+   ============================================================ */
+
+.deck-head {
+  text-align: center;
+  margin-bottom: 24px;
+  animation: deck-head-in 300ms var(--ease-out) both;
+}
+@keyframes deck-head-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.deck-head .deck-cat {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.deck-head h1 {
+  font-size: 30px;
+  margin-top: 6px;
+}
+.deck-head .deck-desc {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: var(--ink-500);
+}
+.deck-head .deck-meta {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-400);
+}
+.deck-head .deck-meta strong {
+  color: var(--ink-700);
+  font-weight: 600;
+}
+.deck-head .deck-howto {
+  margin: 12px auto 0;
+  max-width: 480px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--ink-500);
+}
+.deck-head .deck-howto b {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink-700);
+}
+
+@media (max-width: 699px) {
+  .deck-head h1 {
+    font-size: 24px;
+  }
+  .deck-head .deck-desc {
+    font-size: 13px;
+  }
+  .deck-head .deck-howto {
+    font-size: 12px;
+  }
+}

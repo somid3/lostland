@@ -1,0 +1,234 @@
+'use client';
+
+/**
+ * TranscendentalCounter — rendering only (the ENTIRE machine lives in
+ * TranscendentalCounter.logic.ts). The v4 devotional counter screen
+ * (FR-42..FR-47, design-spec-v4 §2/§3): top → down — the reverent framing
+ * line, the TARGET slider (default 95, 1–200, with 19/95 quick chips), the
+ * large press-hold COUNT CIRCLE with its SVG dwell ring, the instruction
+ * (or the calm DONE caption), the sacred phrase presented with dignity,
+ * RESET, and a collapsed "More settings" (dwell slider, Z stepper, sound +
+ * haptic toggles). An aria-live region announces commits/milestones/
+ * completion (FR-46.3). Sliders are NATIVE range inputs (keyboard + RTL
+ * for free, FR-43.4) dressed by the styles file.
+ *
+ * Reverence (D9): the phrase is never a score, never comically animated;
+ * completion is a calm acknowledgment — no confetti, no gamification.
+ */
+import { getDictionary } from '@/i18n/get-dictionary';
+import { useTranscendentalCounterLogic } from './TranscendentalCounter.logic';
+import {
+  DWELL_MAX,
+  DWELL_MIN,
+  DWELL_STEP,
+  TARGET_MAX,
+  TARGET_MIN,
+} from './TranscendentalCounter.types';
+import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
+/* part 1: screen + sliders + circle/ring; part 2: cues + phrase +
+   settings + reduced-motion (split for the 500-line master limit) */
+import './TranscendentalCounter.styles.css';
+import './TranscendentalCounter.cues.css';
+
+export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) => {
+  const dict = getDictionary(locale);
+  const logic = useTranscendentalCounterLogic(locale);
+  const { settings } = logic;
+
+  /* circle classes: resting state + optional cue + reduce-motion pin */
+  const circleClass = [
+    'count-circle',
+    `is-${logic.uiState}`,
+    logic.cue ? `cue-${logic.cue}` : '',
+    logic.reduceMotion ? 'is-reduce' : '',
+  ]
+    .filter(Boolean)
+    .join(' ');
+
+  return (
+    <main className="counter-body">
+      {/* the reverent framing line (FR-42.2) */}
+      <p className="counter-frame">{dict.counter.frame}</p>
+
+      {/* TARGET slider — the top control (FR-43.1) + 19/95 quick chips */}
+      <div className="cslider cslider--target">
+        <div className="cslider-head">
+          <label className="cslider-label" htmlFor="tc-target">
+            {dict.counter.targetLabel}
+          </label>
+          <span className="cslider-val" aria-hidden="true">
+            {logic.targetReadout}
+          </span>
+        </div>
+        <div
+          className="cslider-rail"
+          style={{ '--pct01': logic.targetFraction } as React.CSSProperties}
+        >
+          <span className="cslider-fill" aria-hidden="true" />
+          <input
+            id="tc-target"
+            type="range"
+            min={TARGET_MIN}
+            max={TARGET_MAX}
+            step={1}
+            value={settings.target}
+            aria-valuetext={logic.targetReadout}
+            onChange={(e) => logic.setTarget(Number(e.target.value))}
+          />
+        </div>
+      </div>
+
+      {/* THE COUNT CIRCLE — the press-hold target (FR-44). The number is
+          frozen while held; only the dwell ring moves. A real <button>:
+          Space holds, the focus ring proves keyboard reach (D5). */}
+      <div className="count-stage">
+        <button
+          type="button"
+          className={circleClass}
+          aria-label={dict.counter.instr}
+          onPointerDown={logic.onPointerDown}
+          onPointerUp={logic.onPointerUp}
+          onPointerCancel={logic.onPointerCancel}
+          onLostPointerCapture={logic.onLostPointerCapture}
+          onKeyDown={logic.onKeyDown}
+          onKeyUp={logic.onKeyUp}
+          onContextMenu={logic.onContextMenu}
+        >
+          {/* the ding's visual counterpart — bloom ring (FR-46.1) */}
+          <span className="cue-bloom" aria-hidden="true" />
+          {/* the dwell ring: pathLength=100 → offset 100-p (FR-44.3) */}
+          <svg className="dwell-ring" viewBox="0 0 100 100" aria-hidden="true">
+            <circle className="dr-track" cx="50" cy="50" r="46" pathLength={100} />
+            <circle
+              ref={logic.ringRef}
+              className="dr-fill"
+              cx="50"
+              cy="50"
+              r="46"
+              pathLength={100}
+            />
+          </svg>
+          <span className="cc-face">
+            <span className={`cc-num${logic.uiState === 'done' ? ' cc-done-num' : ''}`}>
+              {logic.remainingDisplay}
+            </span>
+            <span className="cc-state">{logic.stateWord}</span>
+          </span>
+        </button>
+      </div>
+
+      {/* under the circle: the DONE caption at zero, else the instruction */}
+      {logic.uiState === 'done' ? (
+        <div className="counter-done">
+          <span className="cd-title">{dict.counter.doneTitle}</span>
+          <span className="cd-said">{logic.doneSaidText}</span>
+        </div>
+      ) : (
+        <p className="instr">{dict.counter.instr}</p>
+      )}
+
+      {/* RESET — back to the target, no sound (FR-44.8) */}
+      <button type="button" className="counter-reset" onClick={logic.reset}>
+        {dict.counter.reset}
+      </button>
+
+      {/* MORE SETTINGS — collapsed by default so the screen stays calm
+          (FR-42.4): dwell slider, Z stepper, sound + haptic toggles */}
+      <details className="counter-more">
+        <summary>{dict.counter.more}</summary>
+        <div className="more-panel">
+          <div className="more-row more-row--slider">
+            <div className="cslider cslider--dwell">
+              <div className="cslider-head">
+                <label className="cslider-label" htmlFor="tc-dwell">
+                  {dict.counter.dwellLabel}
+                </label>
+                <span className="cslider-val" aria-hidden="true">
+                  {logic.dwellReadout}
+                </span>
+              </div>
+              <div
+                className="cslider-rail"
+                style={{ '--pct01': logic.dwellFraction } as React.CSSProperties}
+              >
+                <span className="cslider-fill" aria-hidden="true" />
+                <input
+                  id="tc-dwell"
+                  type="range"
+                  min={DWELL_MIN}
+                  max={DWELL_MAX}
+                  step={DWELL_STEP}
+                  value={settings.dwellSec}
+                  aria-valuetext={logic.dwellReadout}
+                  onChange={(e) => logic.setDwell(Number(e.target.value))}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.chimeLabel}
+              <span className="more-sub">{dict.counter.chimeUnit}</span>
+            </span>
+            <span className="zctl">
+              <button
+                type="button"
+                aria-label={dict.counter.zLess}
+                disabled={settings.zInterval <= 0}
+                onClick={() => logic.stepZ(-1)}
+              >
+                −
+              </button>
+              <span className="zval">{logic.zReadout}</span>
+              <button
+                type="button"
+                aria-label={dict.counter.zMore}
+                disabled={settings.zInterval >= 19}
+                onClick={() => logic.stepZ(1)}
+              >
+                +
+              </button>
+            </span>
+          </div>
+
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.soundLabel}
+              <span className="more-sub">{dict.counter.soundSub}</span>
+            </span>
+            <button
+              type="button"
+              className="toggle"
+              role="switch"
+              aria-checked={settings.soundOn}
+              aria-label={dict.counter.soundLabel}
+              onClick={logic.toggleSound}
+            />
+          </div>
+
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.hapticLabel}
+              <span className="more-sub">{dict.counter.hapticSub}</span>
+            </span>
+            <button
+              type="button"
+              className="toggle"
+              role="switch"
+              aria-checked={settings.hapticOn}
+              aria-label={dict.counter.hapticLabel}
+              onClick={logic.toggleHaptic}
+            />
+          </div>
+        </div>
+      </details>
+
+      {/* aria-live: commit / milestone / completion only — never per frame
+          (FR-46.3). Visually hidden, always in the tree. */}
+      <p className="sr-live" aria-live="polite">
+        {logic.liveMessage}
+      </p>
+    </main>
+  );
+};

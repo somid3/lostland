@@ -1,0 +1,147 @@
+/* ============================================================
+   SectionNav — the slim v4 cross-section bar (FR-41.2/41.3).
+   Lifted from the designer's canonical ff-v4-chrome.css §1. One
+   unobtrusive grayscale bar: wordmark → hub | section links |
+   the seven-locale switcher. Active section = filled ink pill
+   (same language as the v3 collection switch — Jakob's Law).
+   RTL mirrors via logical properties + dir (no new RTL CSS).
+
+   Known seam (cleaner M-7): TranscendentalCounter.styles.css
+   re-colors .section-nav/.snav-mark/.lang-switch on its dark
+   sanctuary field (documented there as "seam: SectionNav").
+   ============================================================ */
+
+.section-nav {
+  position: relative;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--line-200);
+}
+
+.snav-brand {
+  text-decoration: none;
+  flex: none;
+}
+.snav-mark {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  letter-spacing: 0.04em;
+  color: var(--ink-900);
+  white-space: nowrap;
+}
+.snav-brand:hover .snav-mark {
+  color: #000;
+}
+.snav-brand:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* the middle group: links to the sections; active = ink fill + weight.
+   margin-inline auto centers it; the switcher stays at the inline end. */
+.snav-mid {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline: auto;
+}
+.snav-link {
+  text-decoration: none;
+  font: 600 13px var(--font-sans);
+  letter-spacing: 0.01em;
+  color: var(--ink-500);
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap; /* "Feast Fury" never wraps in a narrow bar */
+  transition: color var(--t-fast), background var(--t-fast);
+}
+.snav-link:hover {
+  color: var(--ink-900);
+  background: var(--paper-100);
+}
+.snav-link:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+/* active section = filled ink pill (the v3 collection-switch language) */
+.snav-link.is-active {
+  background: var(--ink-900);
+  color: #fff;
+}
+.snav-link.is-active:hover {
+  background: #000;
+}
+
+.snav-end {
+  flex: none;
+  display: flex;
+  align-items: center;
+}
+/* seam: LanguageSwitcher — its base rule floats it at the shelf corner;
+   inside the nav bar it must ride in-flow (same override the playbar uses) */
+.section-nav .lang-switch {
+  position: relative;
+  top: auto;
+  inset-inline-end: auto;
+}
+
+/* --min: the counter's especially quiet nav (FR-41.3). The wordmark is
+   the single home affordance; the empty middle keeps the switcher at the
+   end; the hairline vanishes so the bar melts into the sanctuary field. */
+.snav-mid--min {
+  flex: 1;
+}
+.section-nav--min {
+  border-bottom-color: transparent;
+}
+
+/* 'fold' placement (GALLERY): only the links row, centered under the
+   tagline inside the existing shelf header — never a second bar. */
+.snav-fold {
+  display: inline-flex;
+  gap: 6px;
+  margin-top: 16px;
+  margin-inline: 0;
+}
+
+@media (max-width: 639px) {
+  .section-nav {
+    gap: 10px;
+    padding: 12px 16px;
+  }
+  .snav-mark {
+    font-size: 17px;
+  }
+  .snav-link {
+    padding: 6px 11px;
+    font-size: 12.5px;
+  }
+  .snav-fold {
+    margin-top: 12px;
+  }
+}
+
+/* ~375px phones: everything tightens one more notch so wordmark + both
+   section links + the switcher share one uncrowded, unclipped bar. */
+@media (max-width: 479px) {
+  .section-nav {
+    gap: 6px;
+    padding: 10px 12px;
+  }
+  .snav-mark {
+    font-size: 15.5px;
+  }
+  .snav-mid {
+    gap: 2px;
+  }
+  .snav-link {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,133 @@
+/**
+ * Feast Fury — persistence adapter for the Transcendental counter
+ * (v4 FR-47, Decision D8). Same discipline as session-storage.ts:
+ * (de)serialization + browser guards ONLY, every access in try/catch
+ * (Safari private mode throws on ACCESS), silent degradation to
+ * in-memory behavior when storage is blocked.
+ *
+ * Two scopes, deliberately different:
+ *   SETTINGS  → localStorage   — target, dwell, Z, sound, haptic survive
+ *               across visits (FR-47.1).
+ *   COUNT     → sessionStorage — the in-progress remaining count survives
+ *               an accidental reload within the tab, but a brand-new visit
+ *               starts fresh at the target (FR-47.2) — a live devotional
+ *               session is protected without carrying a stale half-count
+ *               into a new day.
+ *
+ * All access happens client-side after mount (FR-47.4) — the counter's
+ * server render is a stable default shell, mirroring the FeastBand pattern.
+ * Pure functions, no React.
+ */
+
+/** localStorage key for the persisted settings (FR-47.1). */
+const SETTINGS_KEY = 'ff-transcendental-settings';
+
+/** localStorage key for the in-progress remaining count — persists across app launches (FR-47.2). */
+const COUNT_KEY = 'ff-transcendental-count';
+
+/** The persisted settings shape (all sliders/toggles — FR-43/45.6/46.4). */
+export interface CounterSettings {
+  /** Target repetitions T — default 95, range 1–200 (D6). */
+  target: number;
+  /** Dwell seconds D — default 3.0, range 3–5 step 0.5 (D7). */
+  dwellSec: number;
+  /** Milestone interval Z — default 19, 0 = off, else 1–19 (D2). */
+  zInterval: number;
+  /** Sound on/off (FR-45.6) — never disables the visual cue. */
+  soundOn: boolean;
+  /** Haptic on/off (FR-46.4) — a third channel, never the only one. */
+  hapticOn: boolean;
+}
+
+/** The defaults — also the server-rendered shell values (FR-47.4). */
+export const DEFAULT_SETTINGS: CounterSettings = {
+  target: 95,
+  dwellSec: 3,
+  zInterval: 19,
+  soundOn: true,
+  hapticOn: true,
+};
+
+/** Clamp helpers so a hand-edited/corrupt payload can never wedge the UI. */
+const clamp = (v: number, lo: number, hi: number): number =>
+  Math.min(hi, Math.max(lo, v));
+
+/** True when running in a browser whose given storage is usable. */
+function storageAvailable(kind: 'localStorage' | 'sessionStorage'): boolean {
+  try {
+    return typeof window !== 'undefined' && !!window[kind];
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Load persisted settings, sanitized field-by-field against the defaults —
+ * unknown/invalid values fall back rather than propagate (FR-49.2).
+ */
+export function loadCounterSettings(): CounterSettings {
+  if (!storageAvailable('localStorage')) return { ...DEFAULT_SETTINGS };
+  try {
+    const raw = window.localStorage.getItem(SETTINGS_KEY);
+    if (!raw) return { ...DEFAULT_SETTINGS };
+    const parsed = JSON.parse(raw) as Partial<CounterSettings>;
+    return {
+      target:
+        typeof parsed.target === 'number' && Number.isFinite(parsed.target)
+          ? clamp(Math.round(parsed.target), 1, 200)
+          : DEFAULT_SETTINGS.target,
+      dwellSec:
+        typeof parsed.dwellSec === 'number' && Number.isFinite(parsed.dwellSec)
+          ? clamp(Math.round(parsed.dwellSec * 2) / 2, 3, 5)
+          : DEFAULT_SETTINGS.dwellSec,
+      zInterval:
+        typeof parsed.zInterval === 'number' && Number.isFinite(parsed.zInterval)
+          ? clamp(Math.round(parsed.zInterval), 0, 19)
+          : DEFAULT_SETTINGS.zInterval,
+      soundOn: typeof parsed.soundOn === 'boolean' ? parsed.soundOn : DEFAULT_SETTINGS.soundOn,
+      hapticOn:
+        typeof parsed.hapticOn === 'boolean' ? parsed.hapticOn : DEFAULT_SETTINGS.hapticOn,
+    };
+  } catch {
+    return { ...DEFAULT_SETTINGS }; // corrupted JSON / blocked → defaults
+  }
+}
+
+/** Persist settings across visits (localStorage, FR-47.1). */
+export function saveCounterSettings(settings: CounterSettings): void {
+  if (!storageAvailable('localStorage')) return;
+  try {
+    window.localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+  } catch {
+    /* quota / private mode: settings simply won't survive — acceptable */
+  }
+}
+
+/**
+ * Load the in-progress remaining count, validated against the current
+ * target: null (fresh visit / invalid) → start at T. Stored in localStorage
+ * so it PERSISTS across app launches (e.g. an installed home-screen app).
+ */
+export function loadCounterCount(target: number): number | null {
+  if (!storageAvailable('localStorage')) return null;
+  try {
+    const raw = window.localStorage.getItem(COUNT_KEY);
+    if (raw === null) return null;
+    const n = Number(raw);
+    if (!Number.isFinite(n)) return null;
+    const clamped = clamp(Math.round(n), 0, target);
+    return clamped;
+  } catch {
+    return null;
+  }
+}
+
+/** Persist the remaining count after every commit/reset (localStorage — survives app launches). */
+export function saveCounterCount(remaining: number): void {
+  if (!storageAvailable('localStorage')) return;
+  try {
+    window.localStorage.setItem(COUNT_KEY, String(remaining));
+  } catch {
+    /* private mode: the count lives in memory for this page only */
+  }
+}

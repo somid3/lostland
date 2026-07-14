@@ -1,0 +1,110 @@
+'use client';
+
+/**
+ * LanguageSwitcher logic — same-page locale hrefs + persistence + popover
+ * hygiene (FR-17.2/17.3), scaled to seven locales (FR-21.8).
+ *
+ * Switching stays on the CURRENT page (same deck) by swapping only the
+ * locale segment of the path, and never resets play state — the session
+ * lives in sessionStorage under locale-invariant cardIds (FR-14.5).
+ *
+ * v2: the hook returns fully-derived menu ITEMS (href, lang, dir, current
+ * flag, pre-bound pick handler) so the TSX is a pure map with no inline
+ * arrows (cleaner R-2), and `menuScrolls` arms the `.lang-menu--7` height
+ * cap once the registry reaches seven entries (designer chrome note §4).
+ */
+import { useCallback, useEffect, useMemo, useRef } from 'react';
+import { usePathname } from 'next/navigation';
+import { LOCALE_COOKIE, LOCALES, isLocale } from '@/i18n/config';
+import type { Locale } from '@/i18n/config';
+
+/** At this many entries the popover scrolls instead of growing (§4). */
+const MENU_SCROLL_THRESHOLD = 7;
+
+/** One fully-derived menu entry — the TSX renders it verbatim. */
+export interface LanguageMenuItem {
+  code: Locale;
+  /** Native name (FR-17.3). */
+  label: string;
+  /** Item-level lang+dir so every script renders/aligns natively (§4). */
+  dir: 'ltr' | 'rtl';
+  /** Current page's path under this locale (same deck, same screen). */
+  href: string;
+  isCurrent: boolean;
+  /** Persist cookie + close popover; pre-bound per item (R-2). */
+  onPick: () => void;
+}
+
+export interface LanguageSwitcherLogic {
+  /** All locales in display order, ready to render. */
+  items: LanguageMenuItem[];
+  /** True → apply the `.lang-menu--7` scroll cap (seven locales, FR-21.8). */
+  menuScrolls: boolean;
+  /** <details> ref — closed on outside click / Escape. */
+  detailsRef: React.RefObject<HTMLDetailsElement>;
+}
+
+export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitcherLogic {
+  const pathname = usePathname() ?? '/';
+  const detailsRef = useRef<HTMLDetailsElement>(null);
+
+  /** Current page's path with only the locale segment swapped. */
+  const hrefFor = useCallback(
+    (code: Locale) => {
+      const segments = pathname.split('/');
+      // Path is always /<locale>/… here; replace the locale segment only.
+      if (isLocale(segments[1])) segments[1] = code;
+      else segments.splice(1, 0, code); // defensive: un-prefixed path
+      return segments.join('/') || `/${code}`;
+    },
+    [pathname],
+  );
+
+  /** Persist the choice + close the popover before navigation (FR-17.2). */
+  const onPick = useCallback((code: Locale) => {
+    // Middleware reads this cookie on future visits.
+    document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=31536000;samesite=lax`;
+    if (detailsRef.current) detailsRef.current.open = false;
+  }, []);
+
+  // Derive the full menu once per path/locale change; handlers pre-bound.
+  const items = useMemo<LanguageMenuItem[]>(
+    () =>
+      LOCALES.map((info) => ({
+        code: info.code,
+        label: info.label,
+        dir: info.dir,
+        href: hrefFor(info.code),
+        isCurrent: info.code === currentLocale,
+        onPick: () => onPick(info.code), // bound HERE, not in the TSX (R-2)
+      })),
+    [currentLocale, hrefFor, onPick],
+  );
+
+  // Close the popover on outside pointerdown or Escape (popover etiquette).
+  useEffect(() => {
+    const onPointerDown = (event: PointerEvent) => {
+      const details = detailsRef.current;
+      if (details?.open && !details.contains(event.target as Node)) {
+        details.open = false;
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && detailsRef.current?.open) {
+        detailsRef.current.open = false;
+      }
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, []);
+
+  return {
+    items,
+    menuScrolls: LOCALES.length >= MENU_SCROLL_THRESHOLD,
+    detailsRef,
+  };
+}

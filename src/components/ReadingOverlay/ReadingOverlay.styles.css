@@ -1,0 +1,124 @@
+/* ============================================================
+   ReadingOverlay — full-screen reading mode (FR-15, tokens §4).
+   Scrim .88 deep ink; the card is the only bright object; white
+   focus rings (ink rings would vanish on the scrim).
+   seam: re-types CardFace internals (.face-*) at reading size —
+   the ONE sanctioned place outside CardFace.styles.css.
+   ============================================================ */
+
+.reading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--scrim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: overlay-in var(--t-overlay-in) var(--ease-out) both;
+}
+@keyframes overlay-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* the reading card re-renders CardFace (FR-15.2) — never scales the scene */
+.reading-card {
+  position: relative;
+  width: var(--overlay-card-w);
+  aspect-ratio: 5 / 8;
+  animation: card-rise var(--t-overlay-in) var(--ease-out) both;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  border-radius: var(--radius-card);
+}
+@keyframes card-rise {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* overlay type scale (FR-15.1, tokens §2) — CardFace seam */
+.reading-card .card-face {
+  padding: 8% 7% 13%; /* 13% bottom keeps the score corner clear */
+}
+.reading-card .face-prompt {
+  font-size: clamp(20px, 4.5vw, 30px);
+  line-height: 1.5;
+}
+.reading-card .face-prompt.is-long {
+  font-size: clamp(19px, 3.8vw, 26px);
+}
+html[lang='fa'] .reading-card .face-prompt {
+  line-height: 1.65;
+}
+.reading-card .face-deckmark {
+  top: 4.5%;
+  font-size: 12px;
+  letter-spacing: 2.2px;
+}
+.reading-card .face-score {
+  font-size: 14px;
+  inset-inline-end: 4.5%;
+  bottom: 3.5%;
+}
+.reading-card .face-answer-btn {
+  font-size: 14px;
+  padding: 9px 20px;
+}
+.reading-card .face-answer-text {
+  font-size: clamp(17px, 3vw, 22px);
+}
+.reading-card .face-answer-eyebrow {
+  font-size: 10px;
+}
+
+.reading-caption {
+  margin-top: 18px;
+  font-size: 12.5px;
+  color: var(--on-scrim-65);
+  animation: caption-fade-in 300ms var(--ease-out) both;
+}
+@keyframes caption-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.overlay-close {
+  position: fixed;
+  top: 18px;
+  inset-inline-end: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-90);
+  font: 20px/1 var(--font-sans);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color var(--t-fast),
+    background var(--t-fast);
+}
+.overlay-close:hover {
+  border-color: var(--on-scrim-90);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* focus rings on the dark scrim are WHITE (still grayscale, tokens §4) */
+.reading-overlay :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* body scroll locked while the overlay is open (FR-15.3) */
+body.overlay-open {
+  overflow: hidden;
+}

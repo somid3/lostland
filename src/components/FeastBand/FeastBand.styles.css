@@ -1,0 +1,155 @@
+/* ============================================================
+   FeastBand — "This Feast / Next Feast" featured hero (FR-35),
+   lifted from the designer's canonical ff-v3-shelf.css §3.
+   Grayscale chrome (paper/line/ink tokens only); the compact
+   5:8 covers are the only color. The skeleton variant keeps
+   IDENTICAL dimensions so the client swap never shifts layout
+   (FR-35.3). seam: sizes the .ff-cover it embeds (like DeckTile).
+   ============================================================ */
+
+.feast-band {
+  max-width: 780px;
+  margin: 26px auto 0;
+  padding: 20px 26px 22px;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  background: radial-gradient(120% 100% at 50% 0%, var(--paper-0), var(--paper-100));
+}
+.feast-band-title {
+  text-align: center;
+  font: 600 10.5px var(--font-sans);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ink-400);
+  margin: 0 0 16px;
+}
+.feast-band-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+/* each feature = eyebrow over a horizontal cover+text card that links
+   to the feast deck's play screen */
+.feast-feature {
+  text-align: start;
+}
+.feast-feature .feat-eyebrow {
+  display: block;
+  margin: 0 0 10px;
+  font: 600 11px var(--font-sans);
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--ink-700);
+}
+.feast-feature .feat-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: inherit;
+  padding: 8px;
+  border-radius: 14px;
+  transition: background var(--t-fast);
+}
+@media (hover: hover) and (pointer: fine) {
+  .feast-feature .feat-link:hover {
+    background: var(--paper-50);
+  }
+  .feast-feature .feat-link:hover .feat-name {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+.feast-feature .feat-link:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+
+/* a compact 5:8 cover (no ghost stack — the band is a feature, not the
+   browsing deck). seam: constrains the embedded .ff-cover. */
+.feast-feature .feat-cover {
+  position: relative;
+  flex: none;
+  width: 74px;
+  height: calc(74px * var(--ratio));
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow-2);
+}
+.feast-feature .feat-cover .ff-cover {
+  border-radius: 10px;
+}
+.feast-feature .feat-cover .ff-cover::after {
+  inset: 5px;
+  border-radius: 6px;
+}
+.feast-feature .feat-text {
+  min-width: 0;
+}
+.feast-feature .feat-name {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  line-height: 1.15;
+  color: var(--ink-900);
+}
+.feast-feature .feat-meaning {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-500);
+}
+.feast-feature .feat-count {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 2px 10px;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  background: var(--paper-0);
+  font-size: 11.5px;
+  color: var(--ink-500);
+}
+
+/* the pre-hydration DEFAULT (FR-35.3): identical dimensions; media/text
+   neutralized to quiet gray blocks until the date-correct pair lands. */
+.feast-band.is-skeleton .feat-cover {
+  background: var(--paper-200);
+}
+.feast-band.is-skeleton .feat-cover .ff-cover {
+  visibility: hidden;
+}
+.feast-band.is-skeleton .feat-name,
+.feast-band.is-skeleton .feat-meaning,
+.feast-band.is-skeleton .feat-count {
+  color: transparent;
+  background: var(--paper-100);
+  border-radius: 6px;
+}
+.feast-band.is-skeleton .feat-meaning {
+  margin-top: 8px;
+}
+
+/* mobile: stack the two features; keep the band compact so it still
+   introduces (not buries) the shelf below it */
+@media (max-width: 639px) {
+  .feast-band {
+    margin-top: 18px;
+    margin-inline: 20px;
+    padding: 16px 16px 18px;
+    border-radius: 20px;
+  }
+  .feast-band-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .feast-feature .feat-cover {
+    width: 62px;
+    height: calc(62px * var(--ratio));
+  }
+  .feast-feature .feat-name {
+    font-size: 19px;
+  }
+}

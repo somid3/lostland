@@ -1,0 +1,358 @@
+/* ============================================================
+   TranscendentalCounter — part 1 of 2: the sanctuary screen,
+   sliders, and the count circle + dwell ring (FR-42..44).
+   Part 2 (cues, phrase, settings panel, reduced-motion,
+   responsive) lives in TranscendentalCounter.cues.css — split
+   only to honor the 500-line master limit; same block prefix,
+   imported together by the TSX (this file FIRST).
+   ------------------------------------------------------------
+   The reverent "sanctuary" (FR-42..46).
+   Lifted from the designer's canonical ff-v4-counter.css and
+   adapted for the LIVE app: native range inputs replace the
+   mockup's static rails, and the ding cues get their one-shot
+   keyframes (the mockup pinned representative frames).
+
+   ONLY existing grayscale tokens: the deep field is --ink-900 /
+   --ink-700 rgba; type + rings use the --on-scrim-* whites; #fff
+   is the one bright. ZERO new colors, NO imagery on this screen.
+   All motion is transform/opacity/stroke only (FR-49.3). The
+   reduced-motion variants (§7) are NON-NEGOTIABLE (FR-46.2).
+
+   Known seams (cleaner M-7):
+     seam: SectionNav — the slim bar inverts to white on this dark
+           field (.counter-screen .section-nav / .snav-mark).
+     seam: LanguageSwitcher — summary text inverts likewise; its
+           popover keeps its own paper palette (readable on dark).
+   ============================================================ */
+
+/* --- 1. the screen: a dim calm field (reading-overlay register) --- */
+.counter-screen {
+  min-height: 100vh;
+  background:
+    radial-gradient(130% 95% at 50% 12%, rgba(61, 61, 61, 0.4), rgba(61, 61, 61, 0) 62%),
+    var(--ink-900);
+  color: var(--on-scrim-90);
+}
+/* seam: SectionNav — invert the nav chrome for the dark field */
+.counter-screen .section-nav {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+.counter-screen .snav-mark {
+  color: var(--on-scrim-90);
+}
+.counter-screen .snav-brand:hover .snav-mark {
+  color: #fff;
+}
+/* seam: LanguageSwitcher — trigger text reads on dark */
+.counter-screen .lang-switch summary {
+  color: var(--on-scrim-65);
+}
+.counter-screen .lang-switch summary b {
+  color: var(--on-scrim-90);
+}
+.counter-screen .lang-switch summary:hover {
+  color: #fff;
+}
+.counter-screen :focus-visible {
+  outline-color: #fff;
+}
+
+.counter-body {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 8px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.counter-frame {
+  margin: 18px 0 6px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--on-scrim-65);
+  max-width: 420px;
+}
+
+/* --- 2. sliders (target + dwell) — NATIVE inputs on a styled rail ---
+   The rail/fill are decorative layers; the real <input type=range> rides
+   on top (keyboard + RTL native, FR-43.4). --pct01 (0..1) drives the
+   fill width; logical inset mirrors it in RTL for free. */
+.cslider {
+  width: min(100%, 360px);
+  margin: 22px auto 0;
+}
+.cslider--target {
+  margin-top: 20px;
+}
+.cslider-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+.cslider-label {
+  font: 600 11px var(--font-sans);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--on-scrim-65);
+}
+.cslider-val {
+  font: 600 16px var(--font-sans);
+  color: var(--on-scrim-90);
+  font-variant-numeric: tabular-nums;
+}
+.cslider-rail {
+  position: relative;
+  height: 32px; /* comfortable hit strip (FR-46.5) */
+}
+/* the track (empty part) */
+.cslider-rail::before {
+  content: '';
+  position: absolute;
+  inset-inline: 9px;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  border-radius: 2px;
+  background: var(--on-scrim-40);
+}
+/* the filled part: width from --pct01, thumb-radius corrected */
+.cslider-fill {
+  position: absolute;
+  inset-inline-start: 9px;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  width: calc((100% - 18px) * var(--pct01, 0));
+  border-radius: 2px;
+  background: #fff;
+  pointer-events: none;
+}
+/* the input itself: invisible track, visible white thumb */
+.cslider-rail input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.cslider-rail input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  background: transparent;
+}
+.cslider-rail input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--shadow-2);
+}
+.cslider-rail input[type='range']::-moz-range-track {
+  height: 4px;
+  background: transparent;
+}
+.cslider-rail input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--shadow-2);
+}
+.cslider-rail input[type='range']:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+  border-radius: var(--radius-pill);
+}
+
+/* quick-set chips (19 / 95): selected = filled white (inverted ink fill) */
+.qset {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+.qchip {
+  appearance: none;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-65);
+  border-radius: var(--radius-pill);
+  font: 600 12.5px var(--font-sans);
+  padding: 5px 15px;
+  font-variant-numeric: tabular-nums;
+  transition:
+    color var(--t-fast),
+    border-color var(--t-fast),
+    background var(--t-fast);
+}
+.qchip:hover {
+  color: #fff;
+  border-color: var(--on-scrim-90);
+}
+.qchip.is-on {
+  background: #fff;
+  color: var(--ink-900);
+  border-color: #fff;
+  cursor: default;
+}
+
+/* --- 3. the count circle + dwell ring (FR-44.3) --- */
+.count-stage {
+  position: relative;
+  margin: 30px auto 6px;
+}
+.count-circle {
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+  display: block;
+  width: min(74vw, 300px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  touch-action: none; /* press-hold, never scroll (FR-44.5) */
+  -webkit-user-select: none;
+  user-select: none;
+  transition: transform var(--t-med) var(--ease-out);
+}
+.count-circle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 8px;
+  border-radius: 50%;
+}
+
+/* the lit inner disc — luminous grayscale on the dark field */
+.cc-face {
+  position: absolute;
+  inset: 7%;
+  border-radius: 50%;
+  border: 1px solid var(--on-scrim-40);
+  background: radial-gradient(
+    circle at 50% 38%,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.03) 70%
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition:
+    background var(--t-med) var(--ease-out),
+    border-color var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out),
+    transform var(--t-med) var(--ease-out);
+}
+.cc-num {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(64px, 20vw, 104px);
+  line-height: 1;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.cc-state {
+  margin-top: 12px;
+  min-height: 16px;
+  font: 600 11.5px var(--font-sans);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--on-scrim-65);
+  text-align: center;
+  padding: 0 18px;
+}
+
+/* the dwell ring: SVG stroke, pathLength=100 → offset = 100·(1−p); starts
+   at 12 o'clock, fills clockwise. The rAF loop writes the offset inline
+   (no transition — the loop IS the animation; FR-49.3). */
+.dwell-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  pointer-events: none;
+  overflow: visible;
+}
+.dwell-ring circle {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 2.4;
+}
+.dr-track {
+  stroke: var(--on-scrim-40);
+}
+.dr-fill {
+  stroke: #fff;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100; /* empty at rest; the hook paints progress */
+}
+
+/* HOLDING: the face depresses/darkens to read as pressed; number frozen */
+.count-circle.is-holding .cc-face {
+  background: radial-gradient(
+    circle at 50% 38%,
+    rgba(255, 255, 255, 0.05),
+    rgba(0, 0, 0, 0.12) 72%
+  );
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.45);
+  transform: scale(0.985);
+}
+.count-circle.is-holding .cc-state {
+  color: var(--on-scrim-90);
+}
+
+/* ARMED: settles + brightens with a soft halo — "release now to count" */
+.count-circle.is-armed .cc-face {
+  background: radial-gradient(
+    circle at 50% 38%,
+    rgba(255, 255, 255, 0.22),
+    rgba(255, 255, 255, 0.06) 72%
+  );
+  border-color: rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.35),
+    0 0 34px rgba(255, 255, 255, 0.22);
+}
+.count-circle.is-armed .cc-state {
+  color: #fff;
+}
+
+/* DONE: settled, reverent complete rest; the circle is inert until Reset */
+.count-circle.is-done {
+  cursor: default;
+}
+.count-circle.is-done .cc-face {
+  background: radial-gradient(
+    circle at 50% 40%,
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 255, 255, 0.04) 72%
+  );
+  border-color: rgba(255, 255, 255, 0.55);
+}
+.cc-done-num {
+  color: var(--on-scrim-90);
+}
+
+.instr {
+  margin: 20px auto 0;
+  max-width: 340px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--on-scrim-65);
+}

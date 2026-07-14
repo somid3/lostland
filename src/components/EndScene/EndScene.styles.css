@@ -1,0 +1,95 @@
+/* ============================================================
+   EndScene — FR-2.6 end state at game scale + FR-20.4 recap.
+   Five white card backs fanned low (76×122, 5:8), serif title,
+   the "Tonight's cards" list, one warm button. No confetti,
+   no color — the calm is the brand (Peak–End).
+   ============================================================ */
+
+.end-scene {
+  text-align: center;
+  padding: 30px 0 8px;
+}
+
+.end-fan {
+  position: relative;
+  height: 170px;
+  margin-bottom: 4px;
+}
+.end-fan span {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 76px;   /* 5:8 mini cards (tokens §1) */
+  height: 122px;
+  margin-left: -38px;
+  border-radius: 8px; /* overrides .card-blank's card radius at fan scale */
+  box-shadow: var(--shadow-2);
+  transform-origin: 50% 115%;
+}
+
+.end-title {
+  font-size: 26px;
+  margin-top: 10px;
+}
+.end-copy {
+  margin: 8px auto 0;
+  max-width: 400px;
+  font-size: 14px;
+  color: var(--ink-500);
+}
+
+/* "Tonight's cards": quiet, scrollable past ~8 rows with mask fades */
+.recap {
+  margin: 22px auto 26px;
+  max-width: 440px;
+  text-align: start;
+}
+.recap-title {
+  display: block;
+  text-align: center;
+  font: 600 11px var(--font-sans);
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.recap-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 2px 10px;
+  max-height: 232px;
+  overflow-y: auto;
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 12px,
+    #000 calc(100% - 14px),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 12px,
+    #000 calc(100% - 14px),
+    transparent 100%
+  );
+}
+.recap-list li {
+  display: flex;
+  gap: 10px;
+  padding: 5px 2px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-500);
+}
+.recap-list .n {
+  color: var(--ink-300);
+  min-width: 18px;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 699px) {
+  .recap {
+    max-width: 100%;
+  }
+}

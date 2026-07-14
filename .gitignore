@@ -1,0 +1,17 @@
+# dependencies / build output
+node_modules/
+.next/
+out/
+
+# logs & misc
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+
+# environment — the OpenAI key must NEVER be committed (FR-7.4).
+# Export OPENAI_API_KEY in your shell before running `npm run covers`.
+.env
+.env.*
+
+# unused generated cover videos (manifest is empty — kept locally, not committed/deployed)
+public/videos/

@@ -1,0 +1,355 @@
+/* ============================================================
+   TranscendentalCounter — part 2 of 2: NON-AUDIO ding cues,
+   the DONE caption, the reverent phrase, reset + More settings,
+   REDUCED MOTION (non-negotiable), responsive (FR-45..46).
+   Load AFTER TranscendentalCounter.styles.css (part 1 owns the
+   screen/sliders/circle base these rules refine).
+   ============================================================ */
+
+/* --- 4. NON-AUDIO ding cues (FR-46.1) — fire even when muted ---
+   One-shot keyframes on the bloom ring behind the face; the count label
+   gets a brief emphasis on a milestone. Calm, singular, grayscale. */
+.cue-bloom {
+  position: absolute;
+  inset: 7%;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(1);
+}
+/* MILESTONE: a gentle halo pulse — expands + fades once (~700 ms) */
+.count-circle.cue-milestone .cue-bloom {
+  animation: tc-bloom-milestone 700ms var(--ease-out) both;
+}
+@keyframes tc-bloom-milestone {
+  0% {
+    opacity: 0.55;
+    transform: scale(1);
+    border-color: rgba(255, 255, 255, 0.55);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.32);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+}
+.count-circle.cue-milestone .cc-num {
+  animation: tc-num-emphasis 700ms var(--ease-out) both;
+}
+@keyframes tc-num-emphasis {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.06);
+  }
+}
+.count-circle.cue-milestone .cc-face {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* COMPLETION: distinctly LARGER + a soft wash — reverent resolution,
+   clearly bigger/longer than a milestone. NO confetti, NO celebration. */
+.count-circle.cue-completion .cue-bloom {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0) 70%);
+  box-shadow: 0 0 60px 20px rgba(255, 255, 255, 0.1);
+  animation: tc-bloom-completion 1600ms var(--ease-out) both;
+}
+@keyframes tc-bloom-completion {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.9);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+}
+.count-circle.cue-completion .cc-face {
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.18);
+}
+
+/* the DONE caption (title + "N said") — calm, dignified */
+.counter-done {
+  margin-top: 18px;
+  text-align: center;
+}
+.counter-done .cd-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: #fff;
+}
+.counter-done .cd-said {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--on-scrim-65);
+}
+
+/* --- 5. the reverent phrase (D9) — dignified, NEVER a score --- */
+.counter-phrase {
+  margin: 26px auto 0;
+  text-align: center;
+}
+.cp-translit {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: #fff;
+}
+.cp-arabic {
+  display: block;
+  margin-top: 8px;
+  font-size: 27px;
+  line-height: 1.4;
+  color: var(--on-scrim-90);
+  /* system Arabic stacks (no webfont), matching the app's approach */
+  font-family: 'Geeza Pro', 'Segoe UI', Tahoma, 'Noto Naskh Arabic', serif;
+}
+.cp-gloss {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--on-scrim-65);
+}
+.cp-gloss-k {
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  font-weight: 600;
+  color: var(--on-scrim-40);
+  margin-inline-end: 4px;
+}
+
+/* --- 6. reset + "More settings" disclosure --- */
+.counter-reset {
+  appearance: none;
+  cursor: pointer;
+  margin: 30px auto 0;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-90);
+  border-radius: var(--radius-pill);
+  font: 600 13px var(--font-sans);
+  letter-spacing: 0.02em;
+  padding: 10px 26px;
+  transition:
+    border-color var(--t-fast),
+    background var(--t-fast);
+}
+.counter-reset:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.counter-more {
+  width: min(100%, 400px);
+  margin: 26px auto 0;
+}
+.counter-more > summary {
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  color: var(--on-scrim-65);
+  font: 600 12px var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 10px;
+  border-radius: var(--radius-pill);
+}
+.counter-more > summary::-webkit-details-marker {
+  display: none;
+}
+.counter-more > summary::after {
+  content: ' ⌄';
+}
+.counter-more[open] > summary::after {
+  content: ' ⌃';
+}
+.counter-more > summary:hover {
+  color: #fff;
+}
+.more-panel {
+  margin-top: 10px;
+  padding: 8px 20px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-panel);
+  background: rgba(255, 255, 255, 0.03);
+}
+.more-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+}
+.more-row + .more-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.more-row--slider {
+  display: block; /* the dwell slider spans the full row */
+}
+.more-label {
+  font: 600 12.5px var(--font-sans);
+  color: var(--on-scrim-90);
+}
+.more-sub {
+  display: block;
+  margin-top: 2px;
+  font: 400 11px var(--font-sans);
+  color: var(--on-scrim-40);
+  letter-spacing: 0.02em;
+}
+.more-panel .cslider {
+  width: 100%;
+  margin: 0;
+}
+
+/* Z / milestone stepper (default 19, range Off + 1–19) */
+.zctl {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.zctl button {
+  appearance: none;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-90);
+  font: 600 15px var(--font-sans);
+  line-height: 1;
+}
+.zctl button:hover {
+  border-color: #fff;
+  color: #fff;
+}
+.zctl button[disabled] {
+  color: var(--on-scrim-40);
+  border-color: rgba(255, 255, 255, 0.15);
+  cursor: default;
+}
+.zctl .zval {
+  min-width: 44px;
+  text-align: center;
+  font: 600 14px var(--font-sans);
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+/* toggle switches (sound, haptic): on = filled white, knob at inline-end */
+.toggle {
+  appearance: none;
+  cursor: pointer;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  border-radius: var(--radius-pill);
+  background: var(--on-scrim-40);
+  border: 0;
+  transition: background var(--t-fast);
+  flex: none;
+}
+.toggle::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  inset-inline-start: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: inset-inline-start var(--t-fast) var(--ease-out);
+}
+.toggle[aria-checked='true'] {
+  background: #fff;
+}
+.toggle[aria-checked='true']::after {
+  inset-inline-start: 21px;
+  background: var(--ink-900);
+}
+.toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* the aria-live region — present, announced, never seen (FR-46.3) */
+.sr-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* --- 7. REDUCED MOTION (FR-46.2) — NON-NEGOTIABLE ---
+   Two layers: the app-wide globals.css kill-switch already stops every
+   transition/animation under the OS setting; these rules + the hook's
+   .is-reduce class (matchMedia) make the DISCRETE treatment explicit:
+   no partial ring fill (empty → full at the threshold, the state word
+   does the work), instant count changes, and the bloom cues become brief
+   STATIC border highlights — no pulsing, no breathing. */
+@media (prefers-reduced-motion: reduce) {
+  .count-circle,
+  .cc-face,
+  .cc-num,
+  .cslider-fill,
+  .toggle,
+  .toggle::after {
+    transition: none !important;
+  }
+}
+.count-circle.is-reduce.is-holding .cc-face {
+  border-color: rgba(255, 255, 255, 0.55);
+  border-width: 2px;
+  transform: none;
+}
+.count-circle.is-reduce.is-armed .cc-face {
+  box-shadow: none;
+}
+.count-circle.is-reduce.is-armed .dr-fill {
+  stroke-width: 3.4; /* discrete full ring, a touch thicker */
+}
+.count-circle.is-reduce .cue-bloom {
+  display: none; /* no expanding bloom — the border highlight signals */
+}
+.count-circle.is-reduce .cc-num {
+  animation: none !important;
+  transform: none !important;
+}
+.count-circle.is-reduce.cue-milestone .cc-face {
+  border-color: #fff;
+  border-width: 2.5px;
+}
+.count-circle.is-reduce.cue-completion .cc-face {
+  border-color: #fff;
+  border-width: 3.5px;
+  box-shadow: none;
+}
+
+/* --- 8. responsive: the sanctuary stays centered + calm on ~390 --- */
+@media (max-width: 639px) {
+  .counter-body {
+    padding: 4px 18px 64px;
+  }
+  .count-circle {
+    width: min(78vw, 280px);
+  }
+  .cp-translit {
+    font-size: 23px;
+  }
+  .cp-arabic {
+    font-size: 24px;
+  }
+}

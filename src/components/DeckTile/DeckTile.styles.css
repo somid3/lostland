@@ -1,0 +1,197 @@
+/* ============================================================
+   DeckTile — Living Shelf unit at game scale (FR-11/12), reworked
+   for v3 FR-30: CALM AT REST, ALIVE ON HOVER (designer ff-v3-shelf.css §1).
+
+   BASE (= touch / no-hover default): the full stacked-deck look is
+   ALWAYS present — ghosts settled in the v1 resting fan — but CALM:
+   the perpetual "breathing" idle is gone everywhere (FR-30.2). The
+   cover's ambient motion on touch (Ken Burns / in-viewport video)
+   comes from DeckCover; the ≤6-cap + pause-off-screen still apply.
+
+   DESKTOP (hover-capable, fine pointer): rest = cover ONLY (ghosts
+   hidden + tucked, Ken Burns paused, video hidden). Hover OR keyboard
+   focus (:focus-visible — FR-30.6 parity) reveals the fan, lifts the
+   cover, and wakes its motion. Leaving returns to calm.
+
+   OS REDUCE-MOTION: reveal becomes instant + static; the cover never
+   lifts; globals.css already kills all animation and hides videos.
+
+   seam: this file styles .ff-cover (lift/shadow) and gates DeckCover's
+   .cover-art.kb / .cover-video by tile state (documented M-7 seam —
+   the tile owns WHEN its cover may move; the cover owns HOW).
+   ============================================================ */
+
+.deck-tile {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 8px 6px;
+  border-radius: 16px;
+  --card-w: var(--tile-card-w); /* geometry token (FR-12.2) */
+}
+.deck-tile:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 4px;
+  border-radius: 16px;
+}
+
+/* the 5:8 stack area (FR-12.1) */
+.deck-stack {
+  position: relative;
+  display: block;
+  width: var(--card-w);
+  height: var(--card-h);
+  margin: 0 auto;
+}
+
+/* ghost cards under the cover — base look from .card-blank (globals).
+   NO self-animation anywhere (FR-30.2); they only TRANSITION between
+   the rest and reveal poses. */
+.deck-stack .ghost {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transition:
+    transform var(--t-med) var(--ease-out),
+    opacity var(--t-med) var(--ease-out);
+}
+/* base/touch resting fan — the settled v1 geometry (not the wide hover
+   fan), so a touch deck reads as "stacked", not "lifting" (FR-30.4). */
+.deck-stack .g1 { transform: rotate(-4deg) translate(-12px, 9px); }
+.deck-stack .g2 { transform: rotate(3.2deg) translate(13px, 6px); }
+.deck-stack .g3 { transform: rotate(-1.2deg) translate(-4px, 15px); }
+
+/* seam: DeckTile styles .ff-cover (lift + shadow by tile state) */
+.deck-stack .ff-cover {
+  box-shadow: var(--shadow-2);
+  transition:
+    transform var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out);
+}
+
+/* ------------------------------------------------------------
+   DESKTOP (FR-30.3): calm cover-only rest; hover/focus reveal.
+   Gate = input capability, never viewport width (designer §1.4).
+   ------------------------------------------------------------ */
+@media (hover: hover) and (pointer: fine) {
+  /* CALM REST — the headline change: a still, quiet poster. */
+  .deck-stack .ghost {
+    opacity: 0; /* no stacked shadows at rest */
+  }
+  .deck-stack .g1,
+  .deck-stack .g2,
+  .deck-stack .g3 {
+    transform: translate(0, 0) rotate(0deg) scale(0.985); /* tucked */
+  }
+  .deck-tile .cover-art.kb {
+    animation-play-state: paused; /* no Ken Burns at rest */
+  }
+  .deck-tile .cover-video {
+    display: none; /* no video at rest — also defers its load to hover */
+  }
+
+  /* REVEAL on hover AND on keyboard focus (FR-30.6 parity): the ghost
+     cards fan out wide behind the cover, the cover lifts and wakes. */
+  .deck-tile:hover .deck-stack .ghost,
+  .deck-tile:focus-visible .deck-stack .ghost {
+    opacity: 1;
+  }
+  .deck-tile:hover .g1,
+  .deck-tile:focus-visible .g1 { transform: rotate(-6.5deg) translate(-19px, 10px); }
+  .deck-tile:hover .g2,
+  .deck-tile:focus-visible .g2 { transform: rotate(5.4deg) translate(20px, 7px); }
+  .deck-tile:hover .g3,
+  .deck-tile:focus-visible .g3 { transform: rotate(-2.4deg) translate(-7px, 17px); }
+
+  .deck-tile:hover .ff-cover,
+  .deck-tile:focus-visible .ff-cover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lift);
+  }
+  /* the cover comes alive: Ken Burns resumes, the looping video may
+     mount/play (DeckCover's observer + orchestra still gate playback) */
+  .deck-tile:hover .cover-art.kb,
+  .deck-tile:focus-visible .cover-art.kb {
+    animation-play-state: running;
+  }
+  .deck-tile:hover .cover-video,
+  .deck-tile:focus-visible .cover-video {
+    display: block;
+  }
+  .deck-tile:hover .tile-name,
+  .deck-tile:focus-visible .tile-name {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+}
+
+/* ------------------------------------------------------------
+   TOUCH (FR-30.4): reinforce the always-on deck look for hybrid
+   devices (base already shows it — this makes the intent explicit).
+   ------------------------------------------------------------ */
+@media (hover: none), (pointer: coarse) {
+  .deck-stack .ghost {
+    opacity: 1;
+  }
+}
+
+/* ------------------------------------------------------------
+   OS REDUCE-MOTION (FR-30.5, non-negotiable): a hover/focus may
+   still reveal the STATIC shadows — instantly, with no animated
+   fan-out and no cover lift. globals.css already kills every
+   animation/transition and display:none's .cover-video.
+   ------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .deck-stack .ghost {
+    transition: none !important; /* instant, motion-free reveal */
+  }
+  .deck-tile:hover .ff-cover,
+  .deck-tile:focus-visible .ff-cover {
+    transform: none;
+    box-shadow: var(--shadow-2); /* present, not lifted */
+  }
+}
+
+/* tile text block — order per FR-1.2: eyebrow, name, description, count */
+.tile-cat {
+  display: block;
+  margin-top: 22px;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.tile-name {
+  display: block;
+  margin-top: 5px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--ink-900);
+}
+.tile-desc {
+  display: block;
+  margin: 6px auto 0;
+  max-width: 250px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-500);
+}
+.tile-count {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 3px 12px;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  background: var(--paper-0);
+  font-size: 12px;
+  color: var(--ink-500);
+}
+
+/* mobile shelf: the cover is VERY big (owner O-2) — min(78vw, 330px) */
+@media (max-width: 639px) {
+  .deck-tile {
+    --card-w: min(78vw, 330px);
+  }
+}

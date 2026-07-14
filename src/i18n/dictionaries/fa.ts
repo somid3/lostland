@@ -1,0 +1,167 @@
+/**
+ * Feast Fury — Persian UI dictionary (FR-17.1/17.4, RTL proof locale).
+ * Register: polite plural (شما), warm, never slangy (localization-plan §4.5).
+ * Digits are NOT typed here — templates receive Persian numerals from
+ * Intl.NumberFormat at fill time (FR-17.6). Arrows in back links point
+ * toward inline-start (visually RIGHT in RTL), hence «→». The ‹ › glyphs
+ * are bidi-mirrored by the browser automatically.
+ * No scripture appears in chrome (sacred-content policy untouched here).
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const fa: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'کارتی بردارید؛ گفت‌وگویی آغاز کنید. دسته‌های کارت برای شادتر شدن ضیافت نوزده‌روزه.',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'دسته پیدا نشد — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
+  hub: {
+    welcome: 'دو بخش، یک خانهٔ آرام. از کجا آغاز می‌کنید؟',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'دسته‌های کارت برای گفت‌وگو در ضیافت.',
+    ffEnter: 'باز کردن دسته‌ها',
+    trKicker: 'یاریگر نیایش',
+    trTitle: 'Transcendental',
+    trDesc: 'شمارش ۹۵ ذکر روزانهٔ اسم اعظم، با درنگ.',
+    trEnter: 'باز کردن شمارگر',
+  },
+
+  /* v4 FR-41.2/41.4 — پیمایش میان بخش‌ها. */
+  nav: {
+    home: 'خانه',
+    homeAria: 'خانه — Feast Fury',
+    sectionsAria: 'بخش‌ها',
+  },
+
+  /* v4 FR-42..46 — شمارگر Transcendental (با احترام؛ counter-spec §5). */
+  counter: {
+    frame: 'شمارگری برای ذکر روزانهٔ اسم اعظم.',
+    targetLabel: 'تعداد تکرار',
+    quickAria: 'انتخاب سریع',
+    dwellLabel: 'زمان نگه‌داشتن',
+    dwellValue: '{s} ثانیه',
+    chimeLabel: 'نواختن هر',
+    chimeUnit: 'بار',
+    chimeOff: 'خاموش',
+    zLess: 'کمتر',
+    zMore: 'بیشتر',
+    soundLabel: 'صدا',
+    soundSub: 'نشانهٔ دیداری همیشه فعال می‌ماند',
+    hapticLabel: 'لرزش',
+    hapticSub: 'در دستگاه‌های پشتیبان',
+    reset: 'بازنشانی',
+    more: 'تنظیمات بیشتر',
+    instr: 'فشار دهید و نگه دارید؛ رها کنید تا یک شمرده شود.',
+    holdToCount: 'برای شمردن نگه دارید',
+    holding: 'نگه دارید…',
+    armed: 'برای شمردن رها کنید',
+    doneTitle: 'کامل شد',
+    doneSaid: '{t} گفته شد',
+    glossLabel: 'معنا',
+    gloss: 'خداوند، اَبهیٰ‌ترین است',
+    srCount: '{n} باقی‌مانده',
+    srMile: '{k} گفته شد',
+    srDone: 'کامل شد — {t} گفته شد',
+  },
+
+  gallery: {
+    tagline: 'کارتی بردارید؛ گفت‌وگویی آغاز کنید.',
+    footer: 'ساخته‌شده برای ضیافت نوزده‌روزه · دسته‌ای برگزینید و بازی کنید',
+    gridAria: 'همهٔ دسته‌ها',
+    langLabel: 'زبان',
+    chipsAria: 'پالایش دسته‌ها بر اساس گروه',
+  },
+
+  /* FR-23 — برچسب گروه‌ها: یک منبع برای سرنویس کاشی‌ها و چیپ‌ها. */
+  categories: {
+    all: 'همه',
+    Icebreakers: 'یخ‌شکن',
+    Discussion: 'گفت‌وگو',
+    'Party Games': 'بازی‌های گروهی',
+    Knowledge: 'دانستنی‌ها',
+    Reflection: 'تأمل',
+  },
+
+  /* v3 FR-32/35/36.1 — عناصر مجموعهٔ ضیافت‌ها (محترمانه، بدون نصوص). */
+  feast: {
+    collectionGame: 'دسته‌های بازی',
+    collectionFeasts: 'ضیافت‌های نوزده‌روزه',
+    chooseAria: 'یک مجموعه را انتخاب کنید',
+    word: 'ضیافت',
+    byDate: 'بر اساس تاریخ امروز',
+    thisFeast: 'ضیافت کنونی',
+    nextFeast: 'ضیافت بعدی',
+  },
+
+  play: {
+    backToDecks: '→ همهٔ دسته‌ها',
+    cardCountOne: '۱ کارت',
+    cardCountOther: '{n} کارت',
+    rankedByLabel: 'مرتب‌شده بر اساس',
+    howToPlayLabel: 'شیوهٔ بازی',
+    modeGroupAria: 'حالت بازی',
+    modeRandom: 'برداشت تصادفی',
+    modeSorted: 'مرتب بر اساس {noun}',
+    drawCard: 'برداشتن کارت',
+    drawNext: 'کارت بعدی',
+    drawFinish: 'این آخرین کارت بود — پایان',
+    remainingLine: '{remaining} از {total} کارت باقی مانده',
+    pileAria: 'دستهٔ کارت‌های {deck}؛ {remaining} کارت باقی مانده. کارتی بردارید.',
+    chipLeft: '{remaining} از {total} باقی',
+    drawToBegin: 'برای شروع، کارتی بردارید',
+    deckEmpty: 'دسته خالی است',
+    hintReveal: 'برای دیدن، روی کارت بزنید',
+    hintBack: 'برای برگرداندن، روی کارت بزنید',
+    hintTeach: 'برای بزرگ‌نمایی روی ⤢ بزنید',
+    nudge: 'این آخرین کارت را هم رو کنید!',
+    cardAriaFaceDown: 'کارت {deck}، رو به پایین. برای دیدن، Enter را بزنید.',
+    cardAriaFaceUp: 'کارت {deck}، رو به بالا. برای برگرداندن، Enter را بزنید.',
+    previous: '‹ قبلی',
+    next: 'بعدی ›',
+    finish: 'پایان ›',
+    cardOf: 'کارت {k} از {n}',
+    restoreNote: 'از همان‌جا که بودید ادامه می‌دهیم.',
+  },
+
+  slider: {
+    ariaLabel: 'پرش به کارتی بر اساس {noun}',
+    valueText: 'کارت {k} از {n} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'نمایش پاسخ',
+    answerEyebrow: 'پاسخ',
+    enlargeAria: 'خواندن کارت در اندازهٔ بزرگ',
+    enlargeLabel: 'بزرگش کن',
+    coverAlt: 'جلد دستهٔ {deck}',
+  },
+
+  reading: {
+    dialogAria: 'کارت در اندازهٔ خواندن',
+    closeAria: 'بستن نمای خواندن',
+  },
+
+  end: {
+    title: 'همهٔ کارت‌ها رو شدند!',
+    copy: 'هر {n} کارت روی میز آمد — گفت‌وگو ادامه دارد.',
+    recapTitle: 'کارت‌های امشب',
+    shuffle: 'بُر بزنید و از نو',
+  },
+
+  notFound: {
+    eyebrow: '۴۰۴ · دسته پیدا نشد',
+    title: 'چنین دسته‌ای روی این میز نیست.',
+    copy:
+      'این نشانی به دسته‌ای اشاره می‌کند که در بساط امشب نیست. شاید اشتباه نوشته شده — یا میان ضیافت‌ها گم شده است.',
+    cardPrompt: 'انگار این صفحه از روی میز جایی رفته است.',
+    lostNoun: 'گمشدگی',
+    /* v4: دکمهٔ اصلی اکنون به هاب (خانهٔ برنامه) می‌رود. */
+    backHome: '→ بازگشت به خانه',
+  },
+};

@@ -1,0 +1,126 @@
+/* ============================================================
+   FlipCard — two-faced playing card with 3D flip (FR-3) at v1
+   game scale (FR-12): sized by --card-w/--card-h tokens, never
+   CSS-scaled. This file owns the 3D machinery, per-face chrome,
+   the dealt tilt, and the deal-in entrance (+ its RTL mirror).
+   Face CONTENT comes from CardFace.styles.css (cleaner H-3).
+   Markup: .deal-wrap > .ff-scene > .ff-card > .ff-face ×2
+   ============================================================ */
+
+/* entrance wrapper: keeps deal-in keyframes off .ff-scene so they never
+   fight the persistent dealt-tilt transform below */
+.deal-wrap {
+  width: var(--card-w);
+  margin: 0 auto;
+}
+
+.ff-scene {
+  position: relative;
+  width: var(--card-w);
+  height: var(--card-h);
+  perspective: 1100px;
+}
+/* static ground shadow — the card rotates above it (flip physics, v0 law) */
+.ff-scene::after {
+  content: "";
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: -16px;
+  height: 20px;
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(17, 17, 17, 0.3),
+    rgba(17, 17, 17, 0) 70%
+  );
+  z-index: -1;
+}
+
+/* FR-12.5 device #1: the dealt card rests tilted "as it landed" and
+   straightens (is-straight) in sync with the flip; RTL mirrors the sign */
+.ff-scene.is-dealt {
+  transform: rotate(-3.2deg);
+  transition: transform var(--t-flip) var(--ease-flip);
+}
+.ff-scene.is-dealt.is-straight {
+  transform: rotate(0deg);
+}
+[dir='rtl'] .ff-scene.is-dealt {
+  transform: rotate(3.2deg);
+}
+[dir='rtl'] .ff-scene.is-dealt.is-straight {
+  transform: rotate(0deg);
+}
+
+.ff-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  transition: transform var(--t-flip) var(--ease-flip);
+}
+.ff-card.is-flipped {
+  transform: rotateY(180deg);
+}
+/* hover tease: an 8° turn hints "I can flip" without spoiling content —
+   hover-capable pointers only (FR-19.3 / tester B-4) */
+@media (hover: hover) and (pointer: fine) {
+  .ff-card:not(.is-flipped):hover {
+    transform: rotateY(-8deg);
+  }
+}
+.ff-card:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 4px;
+  border-radius: var(--radius-card);
+}
+
+/* both faces share backface hiding and the riding shadow */
+.ff-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(17, 17, 17, 0.16);
+}
+/* image side — the face-down state the group sees first */
+.ff-face--back {
+  background: var(--paper-0);
+}
+/* content side — rotated mount point; CardFace brings its own paper,
+   border, padding, and typography (FR-3.2) */
+.ff-face--front {
+  transform: rotateY(180deg);
+}
+
+/* dealt-from-the-pile entrance (random draw + sorted jumps), distance
+   re-scaled for 240px cards; mirrored under RTL (FR-17.7) */
+.deal-in {
+  animation: dealIn var(--t-deal) var(--ease-out) both;
+}
+@keyframes dealIn {
+  from {
+    transform: translate(-240px, -8px) rotate(-6deg);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+[dir='rtl'] .deal-in {
+  animation-name: dealInRtl;
+}
+@keyframes dealInRtl {
+  from {
+    transform: translate(240px, -8px) rotate(6deg);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}

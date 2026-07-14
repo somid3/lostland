@@ -1,0 +1,101 @@
+/* ============================================================
+   CategoryChips — grayscale shelf-navigation chips (FR-22).
+   Lifted from the designer's canonical ff-v2-shelf.css. Zero new
+   colors: every state reuses v1 tokens, distinct by fill/weight/
+   border — never hue (FR-6). The row mirrors in RTL via flex +
+   dir; the grid-side filter styles (hide + re-lay) live with the
+   grid owner in GalleryView.styles.css (documented seam there).
+   ============================================================ */
+
+/* Row sits between the tagline and the grid; centered, wraps on desktop,
+   horizontally scrolls on phones (the decks stay the star, FR-22.3). */
+.cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 1120px;
+  margin: 22px auto 0;
+  padding: 0 32px;
+}
+
+/* --- chip anatomy: a real button, pill, label + count (§1.1) --- */
+.cat-chip {
+  appearance: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  color: var(--ink-500);
+  font: 500 13px var(--font-sans);
+  letter-spacing: 0.01em;
+  padding: 8px 15px;
+  white-space: nowrap;
+  transition:
+    background var(--t-fast),
+    color var(--t-fast),
+    border-color var(--t-fast);
+}
+.cat-chip .chip-count {
+  font-size: 11.5px;
+  color: var(--ink-400);
+  font-variant-numeric: tabular-nums;
+}
+
+/* STATE 2 hover — gated for touch, the v1 B-4/FR-19.3 convention. */
+@media (hover: hover) and (pointer: fine) {
+  .cat-chip:hover {
+    background: var(--paper-50);
+    border-color: var(--ink-500);
+    color: var(--ink-900);
+  }
+  .cat-chip:hover .chip-count {
+    color: var(--ink-500);
+  }
+}
+/* STATE 3 focus-visible: the global grayscale ring, offset to the pill. */
+.cat-chip:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 3px;
+}
+/* STATE 4 selected (aria-pressed=true): FILLED ink — the exact "selected"
+   language of the v1 mode-toggle (Jakob's Law). Border stays 1px in every
+   state, so selecting NEVER shifts layout (§1.2). */
+.cat-chip.is-selected {
+  background: var(--ink-900);
+  border-color: var(--ink-900);
+  color: #fff;
+  font-weight: 600;
+}
+.cat-chip.is-selected .chip-count {
+  color: rgba(255, 255, 255, 0.7);
+}
+.cat-chip.is-selected:hover {
+  background: #000; /* stays filled on hover */
+}
+
+/* --- phone: one horizontally-scrollable line; snappy, no scrollbar,
+   doesn't eat the first screen (FR-22.3 / designer §1.4). --- */
+@media (max-width: 639px) {
+  .cat-chips {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 2px 20px 6px;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .cat-chips::-webkit-scrollbar {
+    display: none;
+  }
+  .cat-chip {
+    scroll-snap-align: start;
+    padding: 8px 14px;
+  }
+}

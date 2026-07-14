@@ -1,0 +1,492 @@
+'use client';
+
+/**
+ * TranscendentalCounter logic — the WHOLE state machine, timing, audio,
+ * cue, haptic, and persistence orchestration (counter-spec §2 implemented
+ * exactly; the TSX only renders what this hook returns).
+ *
+ * THE GESTURE (Decision D3 — the owner's intent, verbatim):
+ *   press → the number FREEZES and a ring fills over the dwell time D →
+ *   only a deliberate release AFTER the ring is full counts exactly ONE.
+ *   Releasing early counts nothing. Aborts (pointercancel, tab hidden,
+ *   window blur, Escape) count nothing, from any state. One hold = at
+ *   most one count; no auto-repeat. The ONLY counting transition is
+ *   ARMED --PRESS_END--> COMMIT.
+ *
+ * TIMING (§2.4): the hold is measured on the monotonic clock
+ * (performance.now), never frame counts. A setTimeout is the
+ * authoritative ARM trigger (re-validated against the clock on fire); a
+ * requestAnimationFrame loop paints the dwell ring from the SAME elapsed
+ * value by mutating stroke-dashoffset via ref — zero re-renders per
+ * frame, transform/paint only (FR-49.3). Every timer/rAF is cleared on
+ * leaving the hold and on unmount.
+ *
+ * REDUCED MOTION (FR-46.2): under prefers-reduced-motion the ring is
+ * DISCRETE — empty while holding, full at ARMED (no partial-fill
+ * animation; the state word carries the threshold) — and the ding cues
+ * become brief static highlights (the CSS side of the contract).
+ *
+ * PERSISTENCE (FR-47): settings → localStorage; the in-progress count →
+ * sessionStorage; both touched only after mount (static-export-safe —
+ * the server render is the stable default shell, the FeastBand pattern).
+ */
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { ensureAudio, playCompletion, playMilestone } from '@/lib/chime';
+import {
+  DEFAULT_SETTINGS,
+  loadCounterCount,
+  loadCounterSettings,
+  saveCounterCount,
+  saveCounterSettings,
+} from '@/lib/counter-storage';
+import type { CounterSettings } from '@/lib/counter-storage';
+import { fillTemplate, formatNumber } from '@/i18n/format';
+import { getDictionary } from '@/i18n/get-dictionary';
+import type { Locale } from '@/i18n/config';
+import {
+  DWELL_MAX,
+  DWELL_MIN,
+  QUICK_TARGETS,
+  TARGET_MAX,
+  TARGET_MIN,
+  Z_MAX,
+  Z_MIN,
+} from './TranscendentalCounter.types';
+import type {
+  CounterUiState,
+  CueKind,
+  TranscendentalCounterLogic,
+} from './TranscendentalCounter.types';
+
+/** Ignore a press that lands < 50 ms after a release (spec §2.4). */
+const PRESS_DEBOUNCE_MS = 50;
+/** Sentinel "pointer id" for the Space-bar hold (Decision D5). */
+const KEYBOARD_POINTER = -9;
+/** Cue visibility windows (ms): calm, singular — never a celebration. */
+const CUE_MS_MILESTONE = 750;
+const CUE_MS_COMPLETION = 1700;
+const CUE_MS_REDUCED = 500;
+
+const clamp = (v: number, lo: number, hi: number): number =>
+  Math.min(hi, Math.max(lo, v));
+
+/* The hook's return contract (TranscendentalCounterLogic) lives in
+   TranscendentalCounter.types.ts, fully documented field-by-field. */
+
+export function useTranscendentalCounterLogic(
+  locale: Locale,
+): TranscendentalCounterLogic {
+  const dict = getDictionary(locale);
+
+  /* ---- React state (renders) ---- */
+  const [settings, setSettings] = useState<CounterSettings>(DEFAULT_SETTINGS);
+  const [remaining, setRemaining] = useState<number>(DEFAULT_SETTINGS.target);
+  const [hold, setHold] = useState<'idle' | 'holding' | 'armed'>('idle');
+  const [cue, setCue] = useState<CueKind>('');
+  const [reduceMotion, setReduceMotion] = useState(false);
+  const [liveMessage, setLiveMessage] = useState('');
+
+  /* ---- machine internals (refs: no re-renders, no stale closures) ---- */
+  const holdRef = useRef<'idle' | 'holding' | 'armed'>('idle');
+  const remainingRef = useRef(remaining);
+  const settingsRef = useRef(settings);
+  const reduceRef = useRef(false);
+  const t0Ref = useRef(0); // performance.now() at PRESS_START
+  const activePointerRef = useRef<number | null>(null);
+  const lastReleaseRef = useRef(0);
+  const armTimerRef = useRef<number | null>(null);
+  const rafRef = useRef<number | null>(null);
+  const cueTimerRef = useRef<number | null>(null);
+  const ringRef = useRef<SVGCircleElement>(null);
+
+  /* keep mirrors in sync (listeners read refs, never stale state) */
+  useEffect(() => {
+    remainingRef.current = remaining;
+  }, [remaining]);
+  useEffect(() => {
+    settingsRef.current = settings;
+  }, [settings]);
+  useEffect(() => {
+    reduceRef.current = reduceMotion;
+  }, [reduceMotion]);
+
+  /** Paint the dwell ring at progress p (0..1) — pathLength=100 mapping. */
+  const paintRing = useCallback((p: number) => {
+    const el = ringRef.current;
+    if (el) el.style.strokeDashoffset = String(100 * (1 - clamp(p, 0, 1)));
+  }, []);
+
+  /** Stop the arm timer + the ring rAF loop (no dangling timers, FR-49.3). */
+  const clearHoldTimers = useCallback(() => {
+    if (armTimerRef.current !== null) {
+      window.clearTimeout(armTimerRef.current);
+      armTimerRef.current = null;
+    }
+    if (rafRef.current !== null) {
+      window.cancelAnimationFrame(rafRef.current);
+      rafRef.current = null;
+    }
+  }, []);
+
+  /** Gentle haptic (FR-46.4) — gated by the setting; never the only cue. */
+  const vibrate = useCallback((pattern: number | number[]) => {
+    if (!settingsRef.current.hapticOn) return;
+    try {
+      if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+        navigator.vibrate(pattern);
+      }
+    } catch {
+      /* unsupported — the visual + aria channels carry it */
+    }
+  }, []);
+
+  /** Show a ding's visual counterpart (fires even when muted, FR-46.1). */
+  const fireCue = useCallback((kind: Exclude<CueKind, ''>) => {
+    if (cueTimerRef.current !== null) window.clearTimeout(cueTimerRef.current);
+    setCue(kind);
+    const ms = reduceRef.current
+      ? CUE_MS_REDUCED // brief static highlight under reduced motion
+      : kind === 'completion'
+        ? CUE_MS_COMPLETION
+        : CUE_MS_MILESTONE;
+    cueTimerRef.current = window.setTimeout(() => {
+      cueTimerRef.current = null;
+      setCue('');
+    }, ms);
+  }, []);
+
+  /* ------------------------------------------------------------------ */
+  /* The state machine (counter-spec §2.3 transition table)              */
+  /* ------------------------------------------------------------------ */
+
+  /** IDLE --PRESS_START--> HOLDING (guards: N>0, single pointer, debounce). */
+  const pressStart = useCallback(
+    (pointerId: number) => {
+      const now = performance.now();
+      if (activePointerRef.current !== null) return; // one active pointer only
+      if (remainingRef.current <= 0) return; // DONE is inert (FR-44.7)
+      if (now - lastReleaseRef.current < PRESS_DEBOUNCE_MS) return; // §2.4
+      ensureAudio(); // resume AudioContext on the user gesture (FR-45.5)
+      activePointerRef.current = pointerId;
+      t0Ref.current = now;
+      holdRef.current = 'holding';
+      setHold('holding'); // the number itself is FROZEN — only the ring moves
+      const dwellMs = settingsRef.current.dwellSec * 1000;
+
+      // Authoritative ARM trigger — setTimeout, re-validated on the clock.
+      const arm = () => {
+        armTimerRef.current = null;
+        if (holdRef.current !== 'holding') return; // hold already ended
+        const elapsed = performance.now() - t0Ref.current;
+        if (elapsed >= dwellMs) {
+          holdRef.current = 'armed';
+          setHold('armed'); // ring full; "ready" cue; still NO count (§2.3)
+          paintRing(1);
+          vibrate(15); // the quiet "the hold is ready" tick (FR-46.4)
+        } else {
+          // fired a hair early — re-arm for the remainder
+          armTimerRef.current = window.setTimeout(arm, dwellMs - elapsed);
+        }
+      };
+      armTimerRef.current = window.setTimeout(arm, dwellMs);
+
+      // Ring painting: rAF from the SAME clock. Skipped under reduced
+      // motion — the ring stays empty and jumps to full at ARMED (§4.2).
+      if (!reduceRef.current) {
+        const tick = () => {
+          if (holdRef.current !== 'holding') return; // armed/ended → stop
+          paintRing((performance.now() - t0Ref.current) / dwellMs);
+          rafRef.current = window.requestAnimationFrame(tick);
+        };
+        rafRef.current = window.requestAnimationFrame(tick);
+      }
+    },
+    [paintRing, vibrate],
+  );
+
+  /** The COMMIT action — the one and only place a count registers (D3). */
+  const commit = useCallback(() => {
+    const t = settingsRef.current.target;
+    const z = settingsRef.current.zInterval;
+    const next = Math.max(0, remainingRef.current - 1); // floor 0 (FR-44.7)
+    remainingRef.current = next;
+    setRemaining(next);
+    saveCounterCount(next); // survive an accidental reload (FR-47.2)
+
+    const completed = t - next;
+    if (next === 0) {
+      // Completion ALWAYS wins at zero (§2.5) — even though 95 % 19 === 0.
+      if (settingsRef.current.soundOn) playCompletion();
+      fireCue('completion');
+      vibrate([30, 60, 30]);
+      setLiveMessage(fillTemplate(locale, dict.counter.srDone, { t }));
+    } else if (z > 0 && completed % z === 0) {
+      if (settingsRef.current.soundOn) playMilestone();
+      fireCue('milestone');
+      vibrate(20);
+      // milestone + the new remaining count, both announced (§4.3)
+      setLiveMessage(
+        `${fillTemplate(locale, dict.counter.srMile, { k: completed })} — ${fillTemplate(
+          locale,
+          dict.counter.srCount,
+          { n: next },
+        )}`,
+      );
+    } else {
+      setLiveMessage(fillTemplate(locale, dict.counter.srCount, { n: next }));
+    }
+  }, [dict, fireCue, locale, vibrate]);
+
+  /** HOLDING/ARMED --PRESS_END--> IDLE|DONE (counts iff armed — D3). */
+  const pressEnd = useCallback(
+    (pointerId: number) => {
+      if (activePointerRef.current !== pointerId) return; // not our pointer
+      activePointerRef.current = null;
+      lastReleaseRef.current = performance.now();
+      const wasArmed = holdRef.current === 'armed';
+      holdRef.current = 'idle';
+      clearHoldTimers();
+      paintRing(0); // ring empties either way
+      setHold('idle');
+      if (wasArmed) commit(); // deliberate release after the full dwell = ONE
+      /* early release (HOLDING): counts NOTHING — never an error tone */
+    },
+    [clearHoldTimers, commit, paintRing],
+  );
+
+  /** ABORT (pointercancel / blur / tab hidden / Escape): never counts. */
+  const abort = useCallback(() => {
+    if (activePointerRef.current === null) return; // nothing in flight
+    activePointerRef.current = null;
+    holdRef.current = 'idle';
+    clearHoldTimers();
+    paintRing(0);
+    setHold('idle'); // accuracy over convenience (FR-44.6)
+  }, [clearHoldTimers, paintRing]);
+
+  /* ---- mount: storage + reduce-motion + global abort listeners ---- */
+  useEffect(() => {
+    // Rehydrate settings (localStorage) + in-progress count (session) —
+    // client-only, after mount: the server shell showed the defaults.
+    const loaded = loadCounterSettings();
+    setSettings(loaded);
+    settingsRef.current = loaded;
+    const savedCount = loadCounterCount(loaded.target);
+    const n = savedCount ?? loaded.target;
+    setRemaining(n);
+    remainingRef.current = n;
+
+    // OS reduce-motion — the matchMedia side of the CSS kill-switch.
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setReduceMotion(mq.matches);
+    reduceRef.current = mq.matches;
+    const onMq = (e: MediaQueryListEvent) => setReduceMotion(e.matches);
+    mq.addEventListener?.('change', onMq);
+
+    // System interruptions abort the hold with no count (FR-44.6).
+    const onBlur = () => abort();
+    const onVisibility = () => {
+      if (document.hidden) abort();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') abort();
+    };
+    window.addEventListener('blur', onBlur);
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('keydown', onKey);
+
+    return () => {
+      mq.removeEventListener?.('change', onMq);
+      window.removeEventListener('blur', onBlur);
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('keydown', onKey);
+      // no timers left running after unmount (FR-49.3)
+      clearHoldTimers();
+      if (cueTimerRef.current !== null) window.clearTimeout(cueTimerRef.current);
+    };
+  }, [abort, clearHoldTimers]);
+
+  /* ---- input handlers (FR-44.4/44.5 — Pointer Events + Space) ---- */
+
+  const onPointerDown = useCallback(
+    (e: React.PointerEvent<HTMLButtonElement>) => {
+      if (!e.isPrimary) return; // ignore additional simultaneous touches
+      if (e.pointerType === 'mouse' && e.button !== 0) return; // primary only
+      e.preventDefault(); // no scroll/selection/synthetic click (FR-44.5)
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId); // drift-forgiving
+      } catch {
+        /* capture unsupported — the hold still works */
+      }
+      pressStart(e.pointerId);
+    },
+    [pressStart],
+  );
+
+  const onPointerUp = useCallback(
+    (e: React.PointerEvent<HTMLButtonElement>) => {
+      e.preventDefault();
+      pressEnd(e.pointerId); // the deliberate release
+    },
+    [pressEnd],
+  );
+
+  const onPointerCancel = useCallback(() => abort(), [abort]);
+
+  /** Losing capture mid-hold (system stole the pointer) is an ABORT. */
+  const onLostPointerCapture = useCallback(
+    (e: React.PointerEvent<HTMLButtonElement>) => {
+      if (activePointerRef.current === e.pointerId) abort();
+    },
+    [abort],
+  );
+
+  const onKeyDown = useCallback(
+    (e: React.KeyboardEvent<HTMLButtonElement>) => {
+      if (e.code === 'Space') {
+        e.preventDefault(); // Space must never scroll the page (FR-44.4)
+        if (!e.repeat) pressStart(KEYBOARD_POINTER); // auto-repeat ignored
+      } else if (e.code === 'Enter') {
+        // Enter is deliberately RESERVED (spec §2.6): a full tap-equivalent
+        // would allow an accidental instant count — Space is the hold key.
+        e.preventDefault();
+      }
+    },
+    [pressStart],
+  );
+
+  const onKeyUp = useCallback(
+    (e: React.KeyboardEvent<HTMLButtonElement>) => {
+      if (e.code === 'Space') {
+        e.preventDefault(); // suppress the button's synthetic click
+        pressEnd(KEYBOARD_POINTER);
+      }
+    },
+    [pressEnd],
+  );
+
+  /** A long-press must never pop the OS context menu (FR-44.5). */
+  const onContextMenu = useCallback((e: React.MouseEvent) => {
+    e.preventDefault();
+  }, []);
+
+  /* ---- settings actions (FR-43) ---- */
+
+  /** Persist a settings patch (localStorage — FR-47.1). */
+  const applySettings = useCallback((patch: Partial<CounterSettings>) => {
+    setSettings((prev) => {
+      const next = { ...prev, ...patch };
+      settingsRef.current = next;
+      saveCounterSettings(next);
+      return next;
+    });
+  }, []);
+
+  /** TARGET_CHANGE: N := T, back to IDLE, no sound (FR-43.2, §2.3). */
+  const setTarget = useCallback(
+    (t: number) => {
+      abort(); // a live hold is safely cancelled — never counts
+      const clamped = clamp(Math.round(t), TARGET_MIN, TARGET_MAX);
+      applySettings({ target: clamped });
+      remainingRef.current = clamped;
+      setRemaining(clamped);
+      saveCounterCount(clamped);
+      setCue('');
+      setLiveMessage('');
+    },
+    [abort, applySettings],
+  );
+
+  /** Dwell change does NOT reset the count (FR-43.3). */
+  const setDwell = useCallback(
+    (s: number) => {
+      const stepped = clamp(Math.round(s * 2) / 2, DWELL_MIN, DWELL_MAX);
+      applySettings({ dwellSec: stepped });
+    },
+    [applySettings],
+  );
+
+  /** Z stepper: 0 = off, else 1–19 (Decision D2). */
+  const stepZ = useCallback(
+    (delta: number) => {
+      applySettings({
+        zInterval: clamp(settingsRef.current.zInterval + delta, Z_MIN, Z_MAX),
+      });
+    },
+    [applySettings],
+  );
+
+  const toggleSound = useCallback(
+    () => applySettings({ soundOn: !settingsRef.current.soundOn }),
+    [applySettings],
+  );
+  const toggleHaptic = useCallback(
+    () => applySettings({ hapticOn: !settingsRef.current.hapticOn }),
+    [applySettings],
+  );
+
+  /** RESET: N := T, ring empty, IDLE, NO sound (FR-44.8). */
+  const reset = useCallback(() => {
+    abort();
+    const t = settingsRef.current.target;
+    remainingRef.current = t;
+    setRemaining(t);
+    saveCounterCount(t);
+    setCue('');
+    setLiveMessage('');
+  }, [abort]);
+
+  /* ---- derived view state ---- */
+  const uiState: CounterUiState = remaining === 0 ? 'done' : hold;
+  const stateWord =
+    uiState === 'idle'
+      ? dict.counter.holdToCount
+      : uiState === 'holding'
+        ? dict.counter.holding
+        : uiState === 'armed'
+          ? dict.counter.armed
+          : ''; // DONE: the caption block below the circle takes over
+
+  return {
+    uiState,
+    remaining,
+    remainingDisplay: formatNumber(locale, remaining),
+    settings,
+    targetReadout: formatNumber(locale, settings.target),
+    dwellReadout: fillTemplate(locale, dict.counter.dwellValue, {
+      s: settings.dwellSec,
+    }),
+    zReadout:
+      settings.zInterval === 0
+        ? dict.counter.chimeOff
+        : formatNumber(locale, settings.zInterval),
+    quickChips: QUICK_TARGETS.map((value) => ({
+      value,
+      label: formatNumber(locale, value),
+      isOn: settings.target === value,
+    })),
+    stateWord,
+    doneSaidText: fillTemplate(locale, dict.counter.doneSaid, {
+      t: settings.target,
+    }),
+    targetFraction: (settings.target - TARGET_MIN) / (TARGET_MAX - TARGET_MIN),
+    dwellFraction: (settings.dwellSec - DWELL_MIN) / (DWELL_MAX - DWELL_MIN),
+    cue,
+    reduceMotion,
+    liveMessage,
+    ringRef,
+    onPointerDown,
+    onPointerUp,
+    onPointerCancel,
+    onLostPointerCapture,
+    onKeyDown,
+    onKeyUp,
+    onContextMenu,
+    setTarget,
+    setDwell,
+    stepZ,
+    toggleSound,
+    toggleHaptic,
+    reset,
+  };
+}

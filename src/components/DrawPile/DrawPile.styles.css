@@ -1,0 +1,179 @@
+/* ============================================================
+   DrawPile — face-down deck + remaining counter + depletion
+   meter (FR-2.3/2.5) at game scale, plus the v1 count badge
+   (FR-12.5) and the mobile pile chip (FR-12.4). v3 (FR-30.2):
+   the pile rests CALM — no idle breathing anywhere. seam:
+   styles .ff-cover (shadow + hover nudge). Chip/pile visibility
+   per breakpoint is owned by PlayScreen.styles.css (.stage-flex).
+   ============================================================ */
+
+.pile-zone {
+  text-align: center;
+}
+
+.pile {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  width: var(--card-w);
+  height: var(--card-h);
+  margin: 0 auto;
+}
+.pile .ghost {
+  position: absolute;
+  inset: 0;
+}
+/* thinning quartile edges, re-proportioned for 240px (tokens §1) */
+.pile .p1 { transform: translate(4px, 4px) rotate(0.8deg); }
+.pile .p2 { transform: translate(-4px, 9px) rotate(-1.1deg); }
+.pile .p3 { transform: translate(7px, 12px) rotate(1.6deg); }
+
+/* v3 (FR-30.2): the idle pile "breathing" is REMOVED — calm is the
+   permanent default everywhere (the v2 calm toggle used to silence this;
+   now it simply doesn't exist). The static p1/p2/p3 offsets above keep
+   the physical stacked-pile look; gesture feedback (hover nudge, deal)
+   is untouched. */
+
+/* seam: DrawPile styles .ff-cover (shadow + hover nudge) */
+.pile .ff-cover {
+  box-shadow: var(--shadow-2);
+  transition: transform var(--t-fast) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .pile:hover .ff-cover {
+    transform: translateY(-4px);
+  }
+}
+.pile:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 4px;
+  border-radius: var(--radius-card);
+}
+
+/* remaining-count badge PRINTED on the pile (FR-12.5 device #2);
+   inline-end pin mirrors in RTL automatically */
+.pile-badge {
+  position: absolute;
+  top: -11px;
+  inset-inline-end: -11px;
+  z-index: 6;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  box-shadow: var(--shadow-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 600 12.5px var(--font-sans);
+  color: var(--ink-700);
+  font-variant-numeric: tabular-nums;
+}
+
+/* all drawn: the pile becomes a labeled dashed outline */
+.pile-empty {
+  width: var(--card-w);
+  height: var(--card-h);
+  margin: 0 auto;
+  border: 2px dashed var(--line-300);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-300);
+  font-size: 12px;
+}
+
+/* "X of N cards remaining" (FR-2.5) + depletion meter (M-7c rename) */
+.pile-count {
+  margin: 16px 0 0;
+  font-size: 12px;
+  color: var(--ink-500);
+}
+.pile-meter {
+  width: var(--card-w);
+  height: 3px;
+  margin: 8px auto 0;
+  background: var(--line-200);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.pile-meter span {
+  display: block;
+  height: 100%;
+  background: var(--ink-700);
+  transition: width var(--t-med) var(--ease-out);
+}
+
+/* --- mobile pile chip (FR-12.4, tokens §6): a mini deck pushed to the
+   table's edge; still a draw button. Shown only mid-loop under 700px
+   (visibility rules in PlayScreen.styles.css). --- */
+.pile-chip {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  display: none; /* PlayScreen swaps pile ↔ chip per breakpoint/state */
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: none;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+.pile-chip:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 3px;
+}
+.pile-chip .mini-stack {
+  position: relative;
+  width: 44px;
+  height: 70px;
+  display: block;
+}
+.pile-chip .mini-stack .ghost {
+  position: absolute;
+  inset: 0;
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: 6px;
+}
+.pile-chip .mini-stack .m1 { transform: translate(2px, 2px) rotate(1.2deg); }
+.pile-chip .mini-stack .m2 { transform: translate(-2px, 4px) rotate(-1.4deg); }
+/* seam: mini cover reuses .ff-cover at chip scale */
+.pile-chip .mini-stack .ff-cover {
+  border-radius: 6px;
+}
+.pile-chip .mini-stack .ff-cover::after {
+  inset: 3px;
+  border-width: 1px;
+  border-radius: 4px;
+}
+.pile-chip .chip-text {
+  text-align: start;
+}
+.pile-chip .chip-count {
+  display: block;
+  font: 600 12.5px var(--font-sans);
+  color: var(--ink-700);
+  font-variant-numeric: tabular-nums;
+}
+.pile-chip .chip-meter {
+  display: block;
+  width: 84px;
+  height: 3px;
+  margin-top: 5px;
+  background: var(--line-200);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.pile-chip .chip-meter span {
+  display: block;
+  height: 100%;
+  background: var(--ink-700);
+}

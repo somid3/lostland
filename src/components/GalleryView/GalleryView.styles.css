@@ -1,0 +1,139 @@
+/* ============================================================
+   GalleryView — Living Shelf layout (FR-12.3, v3 FR-30/32).
+   3 cols ≥1024 (max-width 1120, gutters 32×72) · 2 cols 640–1023
+   · 1 col <640. v3: the one-shot entrance ceremony is REMOVED
+   (FR-30.2 — calm is the default; the shelf is simply there), and
+   the grid is doubled: two [data-collection] sections, exactly one
+   visible (CollectionSwitch toggles `hidden`, FR-32.3/32.6).
+   ============================================================ */
+
+.site-header {
+  text-align: center;
+  padding: 60px 24px 16px;
+  position: relative; /* hosts the language switcher (end corner) */
+}
+.wordmark-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.wordmark-row .rule {
+  flex: 1;
+  max-width: 130px;
+  height: 1px;
+  background: var(--line-300);
+}
+.wordmark {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  color: var(--ink-900);
+  white-space: nowrap;
+}
+/* v4 (FR-41.2): the wordmark is now a link home to the hub — visually
+   identical at rest, quiet hover, the app's one focus ring on keyboard. */
+.wordmark-link {
+  text-decoration: none;
+}
+.wordmark-link:hover .wordmark {
+  color: #000;
+}
+.tagline {
+  margin: 12px 0 0;
+  font-size: 15px;
+  color: var(--ink-500);
+}
+
+/* grid grows with the game-scale tiles (FR-12.3) */
+.deck-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 32px;
+  row-gap: 72px;
+  max-width: 1120px;
+  margin: 44px auto 0;
+  padding: 0 32px 48px;
+}
+/* the hidden collection must actually hide — display:grid above would
+   otherwise beat the UA [hidden] rule (same trick as .deck-tile[hidden]) */
+.deck-grid[hidden] {
+  display: none;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 28px 24px 56px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-400);
+}
+
+/* --- v2 category filter (FR-22.2/22.5) — grid-owner side ---
+   seam: targets .deck-tile (DeckTile's block) for hide + re-lay; the
+   chip row itself lives in CategoryChips.styles.css. The author rule
+   is REQUIRED because .deck-tile { display:block } would beat the UA's
+   [hidden] rule. Survivors re-run a restaggered rise over the VISIBLE
+   set via --fi (set by CategoryChips.logic). This is direct feedback
+   to a chip tap — it stays in v3 — but it is killed under the OS
+   reduce-motion setting (the ONLY motion switch now, FR-30.7). */
+.deck-tile[hidden] {
+  display: none;
+}
+.deck-grid.is-filtering .deck-tile:not([hidden]) {
+  animation: gallery-tile-refilter var(--t-rise) var(--ease-out) both;
+  animation-delay: calc(min(var(--fi, 0), 11) * var(--stagger));
+}
+@keyframes gallery-tile-refilter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .deck-grid.is-filtering .deck-tile:not([hidden]) {
+    animation: none !important; /* re-lay appears instantly (FR-30.5) */
+  }
+}
+
+/* chip row present: pull the grid up so the row reads as header chrome */
+.has-chips .deck-grid {
+  margin-top: 30px;
+}
+
+/* responsive collapse (FR-12.3) */
+@media (max-width: 1023px) {
+  .deck-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 64px;
+  }
+}
+@media (max-width: 639px) {
+  .site-header {
+    padding: 48px 20px 6px;
+  }
+  .wordmark {
+    font-size: 32px;
+  }
+  .tagline {
+    font-size: 14px;
+  }
+  /* 1 col; the 44px row gap leaves ~170px of the NEXT deck's stack
+     peeking above the fold at 390×844 — the scroll invitation */
+  .deck-grid {
+    grid-template-columns: 1fr;
+    row-gap: 44px;
+    margin-top: 30px;
+  }
+  /* chip row present on phones: keep the decks the star (FR-22.3) */
+  .has-chips .deck-grid {
+    margin-top: 18px;
+  }
+}

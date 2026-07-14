@@ -1,0 +1,216 @@
+/* ============================================================
+   Feast Fury v1 — global grayscale design system.
+   GROWN from v0 globals.css per the designer's canonical
+   ff-v1-core.css (:root copied as-is, design-tokens-v1.md).
+   FR-6: the UI is grayscale ONLY; color enters exclusively via
+   deck imagery — which in v1 also MOVES (video / Ken Burns,
+   FR-11). RTL locales flip automatically via logical properties
+   (FR-17.7); component CSS uses inset-inline-* where it matters.
+
+   CSS NAMING CONTRACT (cleaner M-7): every class defined in a
+   ComponentName.styles.css starts with that component's prefix
+   or its documented block name; another component's classes may
+   be targeted only where marked  /* seam: ... * /.
+   Known seams: DeckTile & DrawPile style .ff-cover (lift/shadow);
+   ReadingOverlay re-types .card-face internals at reading size.
+   ============================================================ */
+
+:root {
+  /* --- paper (backgrounds, light to lighter) --- */
+  --paper-0:   #ffffff;  /* card faces, pills, elevated surfaces */
+  --paper-50:  #fafafa;  /* page background */
+  --paper-100: #f1f1f1;  /* table panel / recessed areas */
+  --paper-200: #e9e9e9;  /* panel gradient end */
+  /* --- lines (borders) --- */
+  --line-200:  #e5e5e5;
+  --line-300:  #d4d4d4;
+  /* --- ink (text) --- */
+  --ink-900: #111111;
+  --ink-700: #3d3d3d;
+  --ink-500: #666666;
+  --ink-400: #8f8f8f;
+  --ink-300: #b3b3b3;
+  /* --- shadows (always neutral rgba of #111, never colored) --- */
+  --shadow-1: 0 1px 2px rgba(17, 17, 17, 0.08);
+  --shadow-2: 0 4px 10px rgba(17, 17, 17, 0.14);
+  --shadow-3: 0 10px 24px rgba(17, 17, 17, 0.18);
+  --shadow-lift: 0 18px 36px rgba(17, 17, 17, 0.22);
+  /* --- radii --- */
+  --radius-card: 12px;
+  --radius-panel: 24px;
+  --radius-pill: 999px;
+  /* --- type (system stacks only — no webfonts) --- */
+  --font-serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+
+  /* --- v1 GEOMETRY (FR-12): canonical ratio 5:8 = w × 1.6 --- */
+  --ratio: 1.6;                          /* height = width × 1.6 */
+  --card-w: 240px;                       /* contextual; overridden per screen */
+  --card-h: calc(var(--card-w) * var(--ratio));
+  --tile-card-w: 220px;                  /* gallery cover, ≥640px (FR-12.2) */
+  --table-card-w: 240px;                 /* play pile + table card, ≥700px */
+  --overlay-card-w: min(88vw, 460px, calc(86vh * 0.625)); /* reading mode */
+
+  /* --- motion (FR-11; full choreography in motion-spec.md) --- */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-flip: cubic-bezier(0.4, 0.1, 0.2, 1);
+  --ease-drift: cubic-bezier(0.37, 0, 0.63, 1); /* sine-like idle drift */
+  --t-fast: 150ms;
+  --t-med: 220ms;
+  --t-deal: 350ms;
+  --t-flip: 400ms;
+  --t-rise: 280ms;      /* gallery tile entrance (FR-11.1) */
+  --stagger: 40ms;      /* per-tile entrance delay (capped ×14) */
+  --t-crossfade: 700ms; /* poster → video fade-in (FR-11.3) */
+  --t-kb: 28s;          /* Ken Burns period, alternate (20–40s window) */
+  --t-breathe: 9s;      /* ghost-stack / pile breathing period */
+  --t-overlay-in: 280ms;
+  --t-overlay-out: 200ms;
+  --t-answer: 240ms;    /* two-tap answer unfold (FR-16.1) */
+  --t-tip: 120ms;       /* slider tooltip + thumb growth */
+
+  /* --- reading-mode scrim (FR-15.5): deep ink, 85–92% window --- */
+  --scrim: rgba(17, 17, 17, 0.88);
+  --on-scrim-90: rgba(255, 255, 255, 0.9);
+  --on-scrim-65: rgba(255, 255, 255, 0.65);
+  --on-scrim-40: rgba(255, 255, 255, 0.4);
+
+  /* --- slider anatomy (FR-13, tokens §5) --- */
+  --slider-w: 300px;
+  --slider-track-h: 4px;
+  --slider-thumb: 18px;  /* grows 20 hover / 22 drag; hit strip 32px */
+}
+
+/* ---------------- base ---------------- */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  background: var(--paper-50);
+  color: var(--ink-900);
+  font: 15px/1.5 var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  margin: 0;
+}
+
+/* single global focus treatment (FR-10.3) — grayscale ring, never removed */
+:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Persian AND Arabic: system stacks + Tahoma fallback render Arabic script
+   cleanly on every platform without webfonts (FR-17.7 / FR-21.4 —
+   localization-plan-v2 §7: Arabic reuses Persian's type groundwork; adding
+   `ar` to this existing rule is a selector, not new RTL CSS). Devanagari
+   (hi) renders in the default stacks and needs nothing here. */
+html[lang='fa'] body,
+html[lang='ar'] body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma,
+    Arial, sans-serif;
+}
+
+/* one blank white card — base for tile ghosts, pile edges, end-scene fan
+   (cleaner M-4 utility; transforms/sizes stay with each component) */
+.card-blank {
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-1);
+}
+
+/* ---------------- buttons (shared control language, v0 verbatim) ------- */
+.btn {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none; /* anchors styled as buttons */
+  font-family: inherit;
+  border-radius: var(--radius-pill);
+  transition:
+    transform var(--t-fast) var(--ease-out),
+    box-shadow var(--t-fast) var(--ease-out),
+    background var(--t-fast),
+    color var(--t-fast),
+    border-color var(--t-fast);
+}
+.btn-primary {
+  background: var(--ink-900);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 13px 30px;
+  box-shadow: var(--shadow-2);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-3);
+  background: #000;
+}
+.btn-primary:active {
+  transform: none;
+  box-shadow: var(--shadow-1);
+}
+.btn-ghost {
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-700);
+  font-size: 13px;
+  padding: 10px 20px;
+}
+.btn-ghost:hover {
+  border-color: var(--ink-500);
+  color: var(--ink-900);
+}
+.btn-ghost[disabled] {
+  color: var(--ink-300);
+  border-color: var(--line-200);
+  cursor: default;
+}
+.btn-ghost[disabled]:hover {
+  border-color: var(--line-200);
+  color: var(--ink-300);
+}
+
+/* ---------------- reduced motion (FR-11.6) ----------------
+   ONE global kill switch (motion-spec §8): no entrance, no idle
+   breathing, no Ken Burns, instant flip — and cover videos are
+   removed entirely (posters only; they are never autoplayed
+   because DeckCover.logic also checks this media query). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .cover-video {
+    display: none !important;
+  }
+}
+
+/* ---------------- v3: calm is the DEFAULT (FR-30) ----------------
+   The v2 "Calm the shelf" toggle and its body.is-calm kill-switch are
+   DELETED (FR-30.1). Its quiet state is now baked in as the permanent
+   rest: no entrance ceremony, no idle breathing, no desktop-rest
+   Ken Burns/video (see GalleryView/DeckTile/DrawPile styles). Motion
+   returns only where the owner asked — hover/keyboard-focus reveal on
+   desktop, ambient in-viewport covers on touch — and the OS
+   reduced-motion switch above remains the one true kill switch. */

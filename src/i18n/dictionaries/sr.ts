@@ -1,0 +1,166 @@
+/**
+ * Feast Fury — Serbian UI dictionary (FR-21.2, FR-21.5).
+ * SCRIPT: Latin (sr-Latn) per localization-plan-v2 §2 — a documented,
+ * reversible decision (Cyrillic is a trivial content swap, same keys).
+ * Register: polite "vi", warm, never slangy. Digits are NOT typed here —
+ * templates receive numerals from Intl.NumberFormat('sr') at fill time
+ * (Western digits). No scripture is quoted in chrome (§4 N/A).
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const sr: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'Izvucite kartu. Pokrenite razgovor. Špilovi kartica koji Gozbu devetnaestog dana čine zabavnijom.',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'Špil nije pronađen — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
+  hub: {
+    welcome: 'Dve sobe, jedan tih dom. Izaberi odakle početi.',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'Špilovi za razgovor na gozbi.',
+    ffEnter: 'Otvori špilove',
+    trKicker: 'Molitveni pomoćnik',
+    trTitle: 'Transcendental',
+    trDesc: 'Broji dnevnih devedeset pet, bez žurbe.',
+    trEnter: 'Otvori brojač',
+  },
+
+  /* v4 FR-41.2/41.4 — navigacija između odeljaka. */
+  nav: {
+    home: 'Početna',
+    homeAria: 'Početna — Feast Fury',
+    sectionsAria: 'Odeljci',
+  },
+
+  /* v4 FR-42..46 — brojač Transcendental (s poštovanjem). */
+  counter: {
+    frame: 'Brojač za svakodnevno Najveće Ime.',
+    targetLabel: 'Ponavljanja',
+    quickAria: 'Brzi izbor',
+    dwellLabel: 'Vreme držanja',
+    dwellValue: '{s} s',
+    chimeLabel: 'Zvuk na svakih',
+    chimeUnit: 'ponavljanja',
+    chimeOff: 'Isključeno',
+    zLess: 'Manje',
+    zMore: 'Više',
+    soundLabel: 'Zvuk',
+    soundSub: 'Nikad ne isključuje vizuelni znak',
+    hapticLabel: 'Vibracija',
+    hapticSub: 'Gde je podržano',
+    reset: 'Poništi',
+    more: 'Više podešavanja',
+    instr: 'Pritisni i drži, pa pusti da se broji jedan.',
+    holdToCount: 'Drži da brojiš',
+    holding: 'Drži…',
+    armed: 'Pusti da se broji',
+    doneTitle: 'Završeno',
+    doneSaid: '{t} izgovoreno',
+    glossLabel: 'značenje',
+    gloss: 'Bog je Najslavniji',
+    srCount: 'Preostalo {n}',
+    srMile: '{k} izgovoreno',
+    srDone: 'Završeno — {t} izgovoreno',
+  },
+
+  gallery: {
+    tagline: 'Izvucite kartu. Pokrenite razgovor.',
+    footer: 'NAPRAVLJENO ZA GOZBU DEVETNAESTOG DANA · IZABERITE ŠPIL I IGRAJTE',
+    gridAria: 'Svi špilovi',
+    langLabel: 'Jezik',
+    chipsAria: 'Filtriraj špilove po kategoriji',
+  },
+
+  /* FR-23 — oznake kategorija: jedan izvor za pločice i čipove. */
+  categories: {
+    all: 'Sve',
+    Icebreakers: 'Upoznavanje',
+    Discussion: 'Razgovor',
+    'Party Games': 'Društvene igre',
+    Knowledge: 'Znanje',
+    Reflection: 'Refleksija',
+  },
+
+  /* v3 FR-32/35/36.1 — oznake kolekcije gozbi (s poštovanjem, bez citata). */
+  feast: {
+    collectionGame: 'Špilovi za igru',
+    collectionFeasts: 'Devetnaestodnevne gozbe',
+    chooseAria: 'Izaberi kolekciju',
+    word: 'Gozba',
+    byDate: 'Prema današnjem datumu',
+    thisFeast: 'Ova gozba',
+    nextFeast: 'Sledeća gozba',
+  },
+
+  play: {
+    backToDecks: '← Svi špilovi',
+    cardCountOne: '1 karta',
+    cardCountOther: '{n} karata',
+    rankedByLabel: 'poređane po',
+    howToPlayLabel: 'Kako se igra',
+    modeGroupAria: 'Način igre',
+    modeRandom: 'Nasumično',
+    modeSorted: 'Po: {noun}',
+    drawCard: 'Izvuci kartu',
+    drawNext: 'Sledeća karta',
+    drawFinish: 'To je bila poslednja karta — završi',
+    remainingLine: 'Preostalo {remaining} od {total} karata',
+    pileAria: 'Špil karata {deck}, preostalo {remaining}. Izvucite kartu.',
+    chipLeft: 'Preostalo {remaining} od {total}',
+    drawToBegin: 'Izvucite kartu da počnete',
+    deckEmpty: 'špil je prazan',
+    hintReveal: 'Dodirnite kartu da je otkrijete',
+    hintBack: 'Dodirnite kartu da je vratite',
+    hintTeach: 'Dodirnite ⤢ za uvećanje pred svima',
+    nudge: 'Ne zaboravite da otkrijete i ovu poslednju!',
+    cardAriaFaceDown: 'Karta špila {deck}, licem nadole. Pritisnite Enter da je otkrijete.',
+    cardAriaFaceUp: 'Karta špila {deck}, licem nagore. Pritisnite Enter da je vratite.',
+    previous: '‹ Prethodna',
+    next: 'Sledeća ›',
+    finish: 'Završi ›',
+    cardOf: 'Karta {k} od {n}',
+    restoreNote: 'Nastavljamo tamo gde ste stali.',
+  },
+
+  slider: {
+    ariaLabel: 'Skoči na kartu po: {noun}',
+    valueText: 'Karta {k} od {n} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'Prikaži odgovor',
+    answerEyebrow: 'Odgovor',
+    enlargeAria: 'Pročitaj ovu kartu u punoj veličini',
+    enlargeLabel: 'Uvećaj',
+    coverAlt: 'Korice špila {deck}',
+  },
+
+  reading: {
+    dialogAria: 'Karta u veličini za čitanje',
+    closeAria: 'Zatvori prikaz za čitanje',
+  },
+
+  end: {
+    title: 'To su bile sve karte!',
+    copy: 'Svih {n} karata stiglo je na sto — neka se razgovor nastavi.',
+    recapTitle: 'Večerašnje karte',
+    shuffle: 'Promešaj i počni ispočetka',
+  },
+
+  notFound: {
+    eyebrow: '404 · špil nije pronađen',
+    title: 'Takvog špila nema na ovom stolu.',
+    copy:
+      'Adresa pokazuje na špil kog nema u večerašnjoj gomili. Možda je pogrešno ukucana — ili je odlutao između Gozbi.',
+    cardPrompt: 'Izgleda da je ova stranica odlutala sa stola.',
+    lostNoun: 'Izgubljenost',
+    /* v4: glavno dugme sada vodi na hab (početnu aplikacije). */
+    backHome: '← Nazad na početnu',
+  },
+};

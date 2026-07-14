@@ -1,0 +1,13 @@
+/* ============================================================
+   PlayControls — the indicator's own look. (Row layout + the
+   phone sticky bar belong to PlayScreen.styles.css, which owns
+   .stage-controls; buttons use the global .btn language.)
+   ============================================================ */
+
+.step-indicator {
+  font-size: 13px;
+  color: var(--ink-500);
+  min-width: 100px;
+  text-align: center;
+  font-variant-numeric: tabular-nums; /* steady width while scrubbing */
+}

@@ -1,0 +1,34 @@
+/**
+ * Route "/[locale]/feast-fury" — Deck Gallery, the Living Shelf (FR-1,
+ * FR-11, FR-12, v3 FR-32/35; RELOCATED verbatim from /[locale] by the v4
+ * restructure, FR-40.1 — behavior unchanged, only the address moved).
+ * Server component: reads the locale-resolved repository and renders the
+ * gallery with BOTH collections — the 20 game decks and the 19
+ * Nineteen-Day-Feast decks (FR-32.1) — plus the feast items the client-side
+ * This/Next band resolves against (FR-35). Card counts are always derived
+ * from seed data (FR-1.4).
+ */
+import { GalleryView } from '@/components/GalleryView';
+import { getCardCount, listDecksByCollection } from '@/lib/repository';
+import { isLocale } from '@/i18n/config';
+import type { Locale } from '@/i18n/config';
+import type { Deck } from '@/lib/types';
+
+interface GalleryPageProps {
+  params: { locale: string };
+}
+
+/** Attach the live card count to each deck (FR-1.4). */
+const withCount = (deck: Deck) => ({ deck, cardCount: getCardCount(deck.deckId) });
+
+export default function GalleryPage({ params }: GalleryPageProps) {
+  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+
+  // Curated sortOrder per collection (future DynamoDB GSI1 queries,
+  // FR-1.6/FR-32.1), already localized with per-field English fallback
+  // (FR-17.4). Feast order 21–39 ≡ feastMonth 1–19 (FR-32.2).
+  const gameItems = listDecksByCollection('game', locale).map(withCount);
+  const feastItems = listDecksByCollection('feast', locale).map(withCount);
+
+  return <GalleryView gameItems={gameItems} feastItems={feastItems} locale={locale} />;
+}

@@ -1,0 +1,42 @@
+/* ============================================================
+   InstallHint — a quiet footer with "add to home screen" steps.
+   Light by default (hub / gallery / play); dark variant on the
+   Transcendental counter route. Grayscale chrome, like the rest.
+   ============================================================ */
+.install-hint {
+  margin-top: 56px;
+  padding: 20px 16px calc(22px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--line-300, rgba(0, 0, 0, 0.12));
+  text-align: center;
+  color: var(--ink-500, #5a5a5a);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.install-hint .ih-lead {
+  margin: 0 0 3px;
+  font-weight: 600;
+  color: var(--ink-900, #141414);
+}
+.install-hint .ih-step {
+  margin: 0;
+}
+.install-hint .ih-note {
+  margin: 5px 0 0;
+  opacity: 0.72;
+}
+
+/* dark "sanctuary" (counter route) */
+.install-hint--dark {
+  border-top-color: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.62);
+}
+.install-hint--dark .ih-lead {
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-hint {
+    /* nothing animates here, but keep the contract explicit */
+    transition: none;
+  }
+}

@@ -1,0 +1,169 @@
+/**
+ * Feast Fury — Arabic UI dictionary (FR-21.2, second RTL locale).
+ * Register: warm Modern Standard Arabic, polite and region-neutral.
+ * Digits are NOT typed here — templates receive Eastern Arabic numerals
+ * (١٢٣) from Intl.NumberFormat('ar') at fill time (FR-17.6/21.4). Arrows in
+ * back links point toward inline-start (visually RIGHT in RTL), hence «→»,
+ * exactly as the Persian dictionary proved. The ‹ › glyphs are
+ * bidi-mirrored by the browser automatically. Layout mirrors via the v1
+ * logical-property layer — this file needs NO direction markup (FR-21.4).
+ * No scripture appears in chrome (sacred-content policy untouched here).
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const ar: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'اسحب بطاقة. أشعل حوارًا. مجموعات من بطاقات الأسئلة تجعل ضيافة التسعة عشر يومًا أكثر بهجة.',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'المجموعة غير موجودة — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
+  hub: {
+    welcome: 'غرفتان، وبيتٌ هادئ واحد. اختر من أين تبدأ.',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'مجموعات بطاقات لإثراء الحوار في الضيافة.',
+    ffEnter: 'افتح المجموعات',
+    trKicker: 'عونٌ للذكر',
+    trTitle: 'Transcendental',
+    trDesc: 'عُدَّ الخمس والتسعين يوميًّا، على مهلٍ وتأمّل.',
+    trEnter: 'افتح العدّاد',
+  },
+
+  /* v4 FR-41.2/41.4 — التنقّل بين الأقسام. */
+  nav: {
+    home: 'الرئيسية',
+    homeAria: 'الرئيسية — Feast Fury',
+    sectionsAria: 'الأقسام',
+  },
+
+  /* v4 FR-42..46 — عدّاد Transcendental (بكل توقير؛ counter-spec §5). */
+  counter: {
+    frame: 'عدّادٌ للذكر اليومي بالاسم الأعظم.',
+    targetLabel: 'عدد التكرارات',
+    quickAria: 'ضبط سريع',
+    dwellLabel: 'مدة الضغط',
+    dwellValue: '{s} ثانية',
+    chimeLabel: 'رنّة كل',
+    chimeUnit: 'مرّات',
+    chimeOff: 'إيقاف',
+    zLess: 'أقل',
+    zMore: 'أكثر',
+    soundLabel: 'الصوت',
+    soundSub: 'لا يُعطّل الإشارة المرئية أبدًا',
+    hapticLabel: 'الاهتزاز',
+    hapticSub: 'حيثما يتوفر',
+    reset: 'إعادة',
+    more: 'إعدادات إضافية',
+    instr: 'اضغط مع الاستمرار، ثم ارفع إصبعك ليُحتسب واحد.',
+    holdToCount: 'اضغط باستمرار للعدّ',
+    holding: 'استمرّ في الضغط…',
+    armed: 'ارفع للعدّ',
+    doneTitle: 'اكتمل',
+    doneSaid: '{t} قيلت',
+    glossLabel: 'المعنى',
+    gloss: 'الله هو الأبهى',
+    srCount: '{n} متبقٍّ',
+    srMile: '{k} قيلت',
+    srDone: 'اكتمل — {t} قيلت',
+  },
+
+  gallery: {
+    tagline: 'اسحب بطاقة. أشعل حوارًا.',
+    footer: 'صُنع لضيافة التسعة عشر يومًا · اختر مجموعة والعب',
+    gridAria: 'كل المجموعات',
+    langLabel: 'اللغة',
+    chipsAria: 'تصفية المجموعات حسب الفئة',
+  },
+
+  /* FR-23 — تسميات الفئات: مصدر واحد لسطر الفئة وللأزرار معًا. */
+  categories: {
+    all: 'الكل',
+    Icebreakers: 'كاسرات الجمود',
+    Discussion: 'نقاش',
+    'Party Games': 'ألعاب جماعية',
+    Knowledge: 'معرفة',
+    Reflection: 'تأمل',
+  },
+
+  /* v3 FR-32/35/36.1 — عناصر مجموعة الضيافات (بأسلوب موقّر، دون نصوص). */
+  feast: {
+    collectionGame: 'مجموعات اللعب',
+    collectionFeasts: 'ضيافات التسعة عشر يوماً',
+    chooseAria: 'اختر مجموعة',
+    word: 'ضيافة',
+    byDate: 'حسب تاريخ اليوم',
+    thisFeast: 'الضيافة الحالية',
+    nextFeast: 'الضيافة القادمة',
+  },
+
+  play: {
+    backToDecks: '→ كل المجموعات',
+    cardCountOne: 'بطاقة واحدة',
+    cardCountOther: '{n} بطاقة',
+    rankedByLabel: 'مرتبة حسب',
+    howToPlayLabel: 'طريقة اللعب',
+    modeGroupAria: 'نمط اللعب',
+    modeRandom: 'سحب عشوائي',
+    modeSorted: 'مرتبة حسب {noun}',
+    drawCard: 'اسحب بطاقة',
+    drawNext: 'البطاقة التالية',
+    drawFinish: 'كانت هذه آخر بطاقة — إنهاء',
+    remainingLine: 'بقيت {remaining} من {total} بطاقة',
+    pileAria: 'مجموعة بطاقات {deck}؛ بقيت {remaining}. اسحب بطاقة.',
+    chipLeft: 'بقي {remaining} من {total}',
+    drawToBegin: 'اسحب بطاقة للبدء',
+    deckEmpty: 'المجموعة فارغة',
+    hintReveal: 'انقر البطاقة لكشفها',
+    hintBack: 'انقر البطاقة لقلبها من جديد',
+    hintTeach: 'اضغط ⤢ للتكبير أمام الجميع',
+    nudge: 'لا تنسَ كشف هذه الأخيرة!',
+    cardAriaFaceDown: 'بطاقة {deck}، وجهها للأسفل. اضغط Enter لكشفها.',
+    cardAriaFaceUp: 'بطاقة {deck}، وجهها للأعلى. اضغط Enter لقلبها من جديد.',
+    previous: '‹ السابقة',
+    next: 'التالية ›',
+    finish: 'إنهاء ›',
+    cardOf: 'البطاقة {k} من {n}',
+    restoreNote: 'نكمل من حيث توقفت.',
+  },
+
+  slider: {
+    ariaLabel: 'الانتقال إلى بطاقة حسب {noun}',
+    valueText: 'البطاقة {k} من {n} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'أظهر الإجابة',
+    answerEyebrow: 'الإجابة',
+    enlargeAria: 'اقرأ هذه البطاقة بالحجم الكامل',
+    enlargeLabel: 'كبّرها',
+    coverAlt: 'غلاف مجموعة {deck}',
+  },
+
+  reading: {
+    dialogAria: 'البطاقة بحجم القراءة',
+    closeAria: 'إغلاق عرض القراءة',
+  },
+
+  end: {
+    title: 'انكشفت كل البطاقات!',
+    copy: 'كل البطاقات الـ{n} وصلت إلى الطاولة — وليستمر الحوار.',
+    recapTitle: 'بطاقات هذه الليلة',
+    shuffle: 'اخلط وابدأ من جديد',
+  },
+
+  notFound: {
+    eyebrow: '404 · المجموعة غير موجودة',
+    title: 'لا مجموعة كهذه على هذه الطاولة.',
+    copy:
+      'يشير هذا العنوان إلى مجموعة ليست في رزمة الليلة. ربما كُتب خطأً — أو تاهت بين الضيافات.',
+    cardPrompt: 'يبدو أن هذه الصفحة غادرت الطاولة.',
+    lostNoun: 'ضياع',
+    /* v4: الزر الرئيسي يقود الآن إلى الواجهة (بيت التطبيق). */
+    backHome: '→ العودة إلى الرئيسية',
+  },
+};

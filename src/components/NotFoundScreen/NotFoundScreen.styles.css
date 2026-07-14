@@ -1,0 +1,55 @@
+/* ============================================================
+   NotFoundScreen — FR-10.1 dead-end, kept warm. The joke card
+   is the shared CardFace inside a game-scale 5:8 frame.
+   ============================================================ */
+
+.nf {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 72px 24px 80px;
+  text-align: center;
+}
+
+/* hosts the language switcher at the top end corner */
+.nf-bar {
+  position: absolute;
+  top: 0;
+  inset-inline: 0;
+  height: 48px;
+}
+
+.nf-eyebrow {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.nf h1 {
+  font-size: 30px;
+}
+.nf-copy {
+  margin: 12px auto 30px;
+  max-width: 420px;
+  font-size: 14.5px;
+  color: var(--ink-500);
+}
+
+/* game-scale joke card (FR-12 sizes apply everywhere, incl. 404) */
+.nf-frame {
+  position: relative;
+  width: var(--table-card-w);
+  height: calc(var(--table-card-w) * var(--ratio));
+  margin: 0 auto 34px;
+}
+.nf-frame .card-face {
+  box-shadow: var(--shadow-2);
+}
+
+@media (max-width: 699px) {
+  .nf-frame {
+    width: min(76vw, 320px);
+    height: calc(min(76vw, 320px) * var(--ratio));
+  }
+}

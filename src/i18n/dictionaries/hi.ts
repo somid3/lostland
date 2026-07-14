@@ -1,0 +1,166 @@
+/**
+ * Feast Fury — Hindi UI dictionary (FR-21.2).
+ * Register: polite आप forms, warm, never slangy (localization-plan §4.5).
+ * Digits are NOT typed here — templates receive numerals from
+ * Intl.NumberFormat('hi') at fill time (FR-17.6; Hindi commonly uses
+ * Western digits — the plan's documented default). Devanagari renders in
+ * the system font stacks (no webfont). No scripture in chrome (§4 N/A).
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const hi: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'एक कार्ड खींचिए। बातचीत जगाइए। कार्डों के ऐसे डेक जो उन्नीस-दिवसीय दावत को और मज़ेदार बनाते हैं।',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'डेक नहीं मिला — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
+  hub: {
+    welcome: 'दो कक्ष, एक शांत घर। तय करें कहाँ से शुरू करें।',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'भोज में बातचीत जगाने के लिए कार्ड डेक।',
+    ffEnter: 'डेक खोलें',
+    trKicker: 'एक भक्ति-सहायक',
+    trTitle: 'Transcendental',
+    trDesc: 'दैनिक पचानवे को ठहरकर गिनें।',
+    trEnter: 'गणक खोलें',
+  },
+
+  /* v4 FR-41.2/41.4 — खंडों के बीच नेविगेशन। */
+  nav: {
+    home: 'होम',
+    homeAria: 'होम — Feast Fury',
+    sectionsAria: 'खंड',
+  },
+
+  /* v4 FR-42..46 — Transcendental गणक (श्रद्धापूर्ण; counter-spec §5)। */
+  counter: {
+    frame: 'दैनिक महानतम नाम के लिए गणक।',
+    targetLabel: 'पुनरावृत्तियाँ',
+    quickAria: 'त्वरित चयन',
+    dwellLabel: 'होल्ड समय',
+    dwellValue: '{s} सेकंड',
+    chimeLabel: 'हर बार ध्वनि',
+    chimeUnit: 'बार',
+    chimeOff: 'बंद',
+    zLess: 'कम',
+    zMore: 'अधिक',
+    soundLabel: 'ध्वनि',
+    soundSub: 'दृश्य संकेत हमेशा सक्रिय रहता है',
+    hapticLabel: 'कंपन',
+    hapticSub: 'जहाँ उपलब्ध हो',
+    reset: 'रीसेट',
+    more: 'और सेटिंग्स',
+    instr: 'दबाकर रखें, छोड़ें — एक गिना जाएगा।',
+    holdToCount: 'गिनने के लिए दबाए रखें',
+    holding: 'दबाए रखें…',
+    armed: 'गिनने के लिए छोड़ें',
+    doneTitle: 'पूर्ण',
+    doneSaid: '{t} बार कहा गया',
+    glossLabel: 'अर्थ',
+    gloss: 'ईश्वर सर्वाधिक महिमावान है',
+    srCount: '{n} शेष',
+    srMile: '{k} बार कहा गया',
+    srDone: 'पूर्ण — {t} बार कहा गया',
+  },
+
+  gallery: {
+    tagline: 'एक कार्ड खींचिए। बातचीत जगाइए।',
+    footer: 'उन्नीस-दिवसीय दावत के लिए बना · एक डेक चुनिए और खेलिए',
+    gridAria: 'सभी डेक',
+    langLabel: 'भाषा',
+    chipsAria: 'श्रेणी के अनुसार डेक छाँटें',
+  },
+
+  /* FR-23 — श्रेणी लेबल: कार्ड-पट्टी और चिप्स दोनों का एक ही स्रोत। */
+  categories: {
+    all: 'सभी',
+    Icebreakers: 'आइसब्रेकर',
+    Discussion: 'चर्चा',
+    'Party Games': 'पार्टी खेल',
+    Knowledge: 'ज्ञान',
+    Reflection: 'चिंतन',
+  },
+
+  /* v3 FR-32/35/36.1 — भोज संग्रह के लेबल (श्रद्धापूर्ण, बिना पाठ)। */
+  feast: {
+    collectionGame: 'खेल डेक',
+    collectionFeasts: 'उन्नीस-दिवसीय भोज',
+    chooseAria: 'एक संग्रह चुनें',
+    word: 'भोज',
+    byDate: 'आज की तिथि के अनुसार',
+    thisFeast: 'यह भोज',
+    nextFeast: 'अगला भोज',
+  },
+
+  play: {
+    backToDecks: '← सभी डेक',
+    cardCountOne: '1 कार्ड',
+    cardCountOther: '{n} कार्ड',
+    rankedByLabel: 'क्रमानुसार',
+    howToPlayLabel: 'कैसे खेलें',
+    modeGroupAria: 'खेल का ढंग',
+    modeRandom: 'बेतरतीब',
+    modeSorted: '{noun} के क्रम में',
+    drawCard: 'कार्ड खींचिए',
+    drawNext: 'अगला कार्ड',
+    drawFinish: 'यह आख़िरी कार्ड था — समाप्त करें',
+    remainingLine: '{total} में से {remaining} कार्ड बाकी',
+    pileAria: '{deck} के कार्डों का डेक, {remaining} बाकी। एक कार्ड खींचिए।',
+    chipLeft: '{total} में से {remaining} बाकी',
+    drawToBegin: 'शुरू करने के लिए कार्ड खींचिए',
+    deckEmpty: 'डेक खाली है',
+    hintReveal: 'देखने के लिए कार्ड पर टैप कीजिए',
+    hintBack: 'वापस पलटने के लिए कार्ड पर टैप कीजिए',
+    hintTeach: 'कमरे के लिए बड़ा करने हेतु ⤢ दबाइए',
+    nudge: 'यह आख़िरी कार्ड खोलना न भूलें!',
+    cardAriaFaceDown: '{deck} का कार्ड, मुँह नीचे। देखने के लिए Enter दबाइए।',
+    cardAriaFaceUp: '{deck} का कार्ड, मुँह ऊपर। वापस पलटने के लिए Enter दबाइए।',
+    previous: '‹ पिछला',
+    next: 'अगला ›',
+    finish: 'समाप्त ›',
+    cardOf: '{n} में से कार्ड {k}',
+    restoreNote: 'वहीं से आगे बढ़ रहे हैं जहाँ आप थे।',
+  },
+
+  slider: {
+    ariaLabel: '{noun} के आधार पर किसी कार्ड पर जाइए',
+    valueText: '{n} में से कार्ड {k} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'उत्तर देखें',
+    answerEyebrow: 'उत्तर',
+    enlargeAria: 'इस कार्ड को पूर्ण आकार में पढ़ें',
+    enlargeLabel: 'बड़ा करें',
+    coverAlt: '{deck} डेक का आवरण',
+  },
+
+  reading: {
+    dialogAria: 'पढ़ने के आकार में कार्ड',
+    closeAria: 'पठन दृश्य बंद करें',
+  },
+
+  end: {
+    title: 'सारे कार्ड आ गए!',
+    copy: 'सभी {n} कार्ड मेज़ पर आ चुके — बातचीत चलती रहे।',
+    recapTitle: 'आज रात के कार्ड',
+    shuffle: 'फेंटिए और फिर से शुरू कीजिए',
+  },
+
+  notFound: {
+    eyebrow: '404 · डेक नहीं मिला',
+    title: 'इस मेज़ पर ऐसा कोई डेक नहीं।',
+    copy:
+      'यह पता ऐसे डेक की ओर इशारा करता है जो आज की गड्डी में नहीं है। शायद ग़लत लिखा गया — या दावतों के बीच कहीं भटक गया।',
+    cardPrompt: 'लगता है यह पन्ना मेज़ से कहीं चला गया है।',
+    lostNoun: 'गुमशुदगी',
+    /* v4: मुख्य बटन अब हब (ऐप का होम) पर ले जाता है। */
+    backHome: '← होम पर लौटें',
+  },
+};

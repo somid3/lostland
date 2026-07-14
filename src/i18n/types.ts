@@ -1,0 +1,252 @@
+/**
+ * Feast Fury — UI dictionary shape (FR-17.4, localization-plan.md §3.1).
+ *
+ * Every user-visible chrome string lives here — buttons, hints, counters,
+ * aria labels, templates. Card/deck CONTENT is not chrome and lives in
+ * src/data/i18n/<locale>/ instead (FR-17.8).
+ *
+ * Templates use {placeholder} tokens filled by i18n/format.ts; numeric
+ * values are rendered with the locale's numerals via Intl.NumberFormat
+ * (FR-17.6 — fa shows ۱۶, ar shows ١٦, not 16).
+ *
+ * v2 additions: `categories` (FR-23 — one source of truth for the tile
+ * eyebrow AND the FR-22 chips), `gallery.chipsAria` (FR-22.3),
+ * `card.enlargeLabel` + `play.hintTeach` (FR-25 reading-mode
+ * discoverability). v3 (FR-30.1/FR-36.1): the `calm` block is REMOVED with
+ * the toggle, and `feast` (collection switch + This/Next band + eyebrow)
+ * is added. v4 (FR-48.1): `hub`, `nav`, and `counter` blocks join for the
+ * section hub, the cross-section navigation, and the Transcendental
+ * devotional counter. The interface makes every locale's coverage a
+ * COMPILE-TIME guarantee; the validator re-checks content.
+ *
+ * REVERENCE NOTE (FR-48.2 / counter-spec §5): the sacred phrase
+ * "Alláh-u-Abhá" is a proper Name — INVARIANT in every locale, so it is
+ * deliberately NOT a dictionary key (it lives as a constant beside the
+ * counter). Only its meaning GLOSS localizes (counter.gloss).
+ */
+
+export interface Dictionary {
+  /** <title>/description metadata per screen. */
+  meta: {
+    title: string;
+    description: string;
+    /** "{deck} — Feast Fury" */
+    deckTitle: string;
+    notFoundTitle: string;
+    /** v4 — browser title of the counter page ("Transcendental — …"). */
+    transcendentalTitle: string;
+  };
+
+  /**
+   * v4 (FR-41.1) — the section hub at /[locale]: a welcome line + two
+   * entry cards. The two section NAMES ("Feast Fury", "Transcendental")
+   * are stable coined names across all locales on purpose (designer flag
+   * 1 — like the wordmark, disambiguated by the localized kicker/desc).
+   */
+  hub: {
+    /** The short welcome line under the wordmark. */
+    welcome: string;
+    /** Feast Fury card: name (invariant), 5–10 word description, CTA. */
+    ffTitle: string;
+    ffDesc: string;
+    ffEnter: string;
+    /** Transcendental card: kicker ("A devotional aid"), name, desc, CTA. */
+    trKicker: string;
+    trTitle: string;
+    trDesc: string;
+    trEnter: string;
+  };
+
+  /** v4 (FR-41.2/41.4) — cross-section navigation labels. */
+  nav: {
+    /** The "Home" (hub) link label. */
+    home: string;
+    /** aria-label of the wordmark → hub affordance ("Home — Feast Fury"). */
+    homeAria: string;
+    /** aria-label of the section-links group ("Sections"). */
+    sectionsAria: string;
+  };
+
+  /**
+   * v4 (FR-42..FR-46) — the Transcendental counter chrome. Templates use
+   * {n} = remaining, {k} = completed at a milestone, {t} = the target,
+   * {s} = the dwell-seconds readout. All screen-reader strings are terse
+   * and reverent (counter-spec §4.3).
+   */
+  counter: {
+    /** The reverent framing line ("A counter for the daily Greatest Name."). */
+    frame: string;
+    /** Target slider label ("Repetitions") + quick-set group aria. */
+    targetLabel: string;
+    quickAria: string;
+    /** Dwell slider label + its "{s} s" value readout template. */
+    dwellLabel: string;
+    dwellValue: string;
+    /** Z / milestone stepper: label, unit word, the "off" word, ± arias. */
+    chimeLabel: string;
+    chimeUnit: string;
+    chimeOff: string;
+    zLess: string;
+    zMore: string;
+    /** Sound + haptic toggles (labels + small clarifying sublines). */
+    soundLabel: string;
+    soundSub: string;
+    hapticLabel: string;
+    hapticSub: string;
+    /** Reset control + the "More settings" disclosure summary. */
+    reset: string;
+    more: string;
+    /** The visible press-hold instruction (also the control's aria-label). */
+    instr: string;
+    /** State words under the count: IDLE / HOLDING / ARMED (FR-44.3). */
+    holdToCount: string;
+    holding: string;
+    armed: string;
+    /** DONE state: title ("Complete") + "{t} said" subline. */
+    doneTitle: string;
+    doneSaid: string;
+    /** The quiet meaning gloss of the sacred phrase (label + text). */
+    glossLabel: string;
+    gloss: string;
+    /** aria-live announcements: "{n} remaining" / "{k} said" / done. */
+    srCount: string;
+    srMile: string;
+    srDone: string;
+  };
+
+  gallery: {
+    tagline: string;
+    footer: string;
+    /** aria-label of the deck grid. */
+    gridAria: string;
+    /** aria-label of the language switcher trigger. */
+    langLabel: string;
+    /** aria-label of the category-chip row (FR-22.3). */
+    chipsAria: string;
+  };
+
+  /**
+   * FR-23 — the five category labels + the "All" chip. Keys are the
+   * locale-INVARIANT category values from deck data (lib/types.ts
+   * DeckCategory); only these display labels translate. One source of
+   * truth feeds the DeckTile eyebrow AND the CategoryChips row.
+   */
+  categories: {
+    all: string;
+    Icebreakers: string;
+    Discussion: string;
+    'Party Games': string;
+    Knowledge: string;
+    Reflection: string;
+  };
+
+  /**
+   * v3 (FR-32/FR-35/FR-36.1) — feast-collection chrome: the two collection
+   * labels + switch aria, the "Feast" eyebrow word for feast tiles, and the
+   * "This Feast / Next Feast" band labels. All reverent, zero scripture.
+   * (The v2 `calm` block is GONE — the toggle was removed per FR-30.1; the
+   * OS reduce-motion setting is the only motion switch now.)
+   */
+  feast: {
+    /** Collection-switch segment: the 20 game decks ("Game Decks"). */
+    collectionGame: string;
+    /** Collection-switch segment: the feasts ("Nineteen-Day Feasts"). */
+    collectionFeasts: string;
+    /** aria-label of the collection switch group ("Choose a collection"). */
+    chooseAria: string;
+    /** Eyebrow word on feast tiles, e.g. "Feast" → "Feast 6". */
+    word: string;
+    /** Small title over the This/Next band ("By today's date"). */
+    byDate: string;
+    /** Eyebrow of the current feast feature ("This Feast"). */
+    thisFeast: string;
+    /** Eyebrow of the upcoming feast feature ("Next Feast"). */
+    nextFeast: string;
+  };
+
+  play: {
+    /** Back link incl. its direction-correct arrow character. */
+    backToDecks: string;
+    /** "1 card" (count === 1). */
+    cardCountOne: string;
+    /** "{n} cards" (any other count). */
+    cardCountOther: string;
+    /** "ranked by" — precedes the bolded score noun in the meta line. */
+    rankedByLabel: string;
+    howToPlayLabel: string;
+    modeGroupAria: string;
+    modeRandom: string;
+    /** "Sorted by {noun}" */
+    modeSorted: string;
+    drawCard: string;
+    drawNext: string;
+    drawFinish: string;
+    /** "{remaining} of {total} cards remaining" */
+    remainingLine: string;
+    /** aria: "Deck of {deck} cards, {remaining} remaining. Draw a card." */
+    pileAria: string;
+    /** Mobile pile chip: "{remaining} of {total} left" */
+    chipLeft: string;
+    drawToBegin: string;
+    deckEmpty: string;
+    hintReveal: string;
+    hintBack: string;
+    /** FR-25.2 device (b): one-time first-flip teach line ("Tap ⤢ …"). */
+    hintTeach: string;
+    /** FR-14.6 unread-last-card nudge. */
+    nudge: string;
+    /** "{deck} card, face down. …" */
+    cardAriaFaceDown: string;
+    cardAriaFaceUp: string;
+    previous: string;
+    next: string;
+    finish: string;
+    /** "Card {k} of {n}" */
+    cardOf: string;
+    /** FR-14.4 restore notice — exact designer copy, localized. */
+    restoreNote: string;
+  };
+
+  slider: {
+    /** aria-label: "Jump to a card by {noun}" */
+    ariaLabel: string;
+    /** aria-valuetext: "Card {k} of {n} — {noun} {s}" (FR-13.6) */
+    valueText: string;
+  };
+
+  card: {
+    /** Score corner template "{noun}: {n}" (FR-17.6). */
+    scoreCorner: string;
+    showAnswer: string;
+    answerEyebrow: string;
+    /** aria-label of the Enlarge control (FR-15.1). */
+    enlargeAria: string;
+    /** FR-25.2 device (a): the first-flip pill label ("Make it big"). */
+    enlargeLabel: string;
+    /** "{deck} deck cover" — poster/gradient alt text. */
+    coverAlt: string;
+  };
+
+  reading: {
+    dialogAria: string;
+    closeAria: string;
+  };
+
+  end: {
+    title: string;
+    /** "All {n} cards have hit the table — …" */
+    copy: string;
+    recapTitle: string;
+    shuffle: string;
+  };
+
+  notFound: {
+    eyebrow: string;
+    title: string;
+    copy: string;
+    cardPrompt: string;
+    /** Score noun of the 404 joke card ("Lost: 10"). */
+    lostNoun: string;
+    backHome: string;
+  };
+}

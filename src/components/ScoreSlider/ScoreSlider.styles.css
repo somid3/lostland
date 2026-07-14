@@ -1,0 +1,123 @@
+/* ============================================================
+   ScoreSlider — sorted-mode scrubber anatomy (FR-13, tokens §5).
+   32px hit strip (Fitts), 4px gradient track (the v0 ramp kept),
+   2×5px ticks at score-proportional positions, 18→20→22px thumb
+   (the v0 score dot grown into a control), drag tooltip.
+   Positions use inset-inline-start → automatic RTL mirror; the
+   track gradient flips explicitly under [dir=rtl] (FR-17.7).
+   ============================================================ */
+
+.slider-zone {
+  margin: 26px auto 0;
+  width: min(100%, var(--slider-w));
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+
+.ff-slider {
+  position: relative;
+  height: 32px;             /* full-height hit strip (Fitts's Law) */
+  cursor: pointer;
+  touch-action: none;       /* the drag owns vertical gestures here */
+}
+
+.ff-slider .track {
+  position: absolute;
+  top: 14px;
+  left: 0;
+  right: 0;
+  height: var(--slider-track-h);
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--line-200), var(--ink-500));
+}
+[dir='rtl'] .ff-slider .track {
+  background: linear-gradient(270deg, var(--line-200), var(--ink-500));
+}
+
+/* one tick per card — snap targets made faintly visible */
+.ff-slider .tick {
+  position: absolute;
+  top: 21px;
+  width: 2px;
+  height: 5px;
+  margin-inline-start: -1px;
+  background: var(--line-300);
+}
+
+/* thumb = the current card's score dot, grown to a grabbable control */
+.ff-slider .thumb {
+  position: absolute;
+  top: 16px;
+  width: var(--slider-thumb);
+  height: var(--slider-thumb);
+  transform: translate(-50%, -50%);
+  background: var(--paper-0);
+  border: 2px solid var(--ink-900);
+  border-radius: 50%;
+  box-shadow: var(--shadow-1);
+  transition:
+    inset-inline-start 160ms var(--ease-out),
+    width var(--t-tip),
+    height var(--t-tip),
+    box-shadow var(--t-tip);
+}
+[dir='rtl'] .ff-slider .thumb {
+  transform: translate(50%, -50%);
+}
+@media (hover: hover) and (pointer: fine) {
+  .ff-slider:hover .thumb {
+    width: 20px;
+    height: 20px;
+  }
+}
+.ff-slider.is-dragging {
+  cursor: grabbing;
+}
+/* drag = live tracking: no position transition, grown thumb (motion §5) */
+.ff-slider.is-dragging .thumb {
+  width: 22px;
+  height: 22px;
+  box-shadow: var(--shadow-2);
+  transition:
+    width var(--t-tip),
+    height var(--t-tip);
+}
+.ff-slider:focus-visible {
+  outline: none; /* the ring moves onto the thumb (clearer affordance) */
+}
+.ff-slider:focus-visible .thumb {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 3px;
+}
+
+/* drag tooltip: the intensity you're choosing ("Spiciness: 7") */
+.ff-slider .slider-tip {
+  position: absolute;
+  bottom: 28px;
+  transform: translateX(-50%);
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  padding: 3px 11px;
+  font: 11px var(--font-sans);
+  color: var(--ink-700);
+  box-shadow: var(--shadow-1);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity var(--t-tip);
+  pointer-events: none;
+}
+[dir='rtl'] .ff-slider .slider-tip {
+  transform: translateX(50%);
+}
+.ff-slider.is-dragging .slider-tip {
+  opacity: 1;
+}

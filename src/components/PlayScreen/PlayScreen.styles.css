@@ -1,0 +1,322 @@
+/* ============================================================
+   PlayScreen — the Game Table layout owner (FR-12/13/14/15).
+   Lifted verbatim from the designer's canonical ff-v1-core.css +
+   ff-v1-screens.css (the normative style source). This file owns
+   the screen skeleton that other play components delegate to it:
+     • wrapper + playbar + back link
+     • the table panel (single soft entrance, FR-11.1)
+     • .stage-flex row/column layout across breakpoints
+     • .slot-zone / .slot-empty (the ONE active card, FR-2.8)
+     • .card-attach + .enlarge-btn (reading-mode trigger, FR-15.1)
+     • .flip-hint (+ FR-14.6 nudge) invitation microcopy
+     • .restore-note (FR-14.4) — absolute → zero layout shift
+     • .stage-controls row + the phone sticky action bar (FR-12.4),
+       which also swaps the full pile ↔ the mobile pile chip
+   Card geometry comes from the --card-w/--card-h tokens (FR-12.2);
+   DrawPile/PlayControls own their own internals (documented seams).
+   RTL is automatic via logical properties (FR-17.7).
+   ============================================================ */
+
+/* --- wrapper + playbar (back link on inline-start, switcher end) --- */
+.play-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 24px 84px;
+  --card-w: var(--table-card-w); /* play table geometry (FR-12.2) */
+}
+.playbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  position: relative;
+}
+/* the switcher sits inline in the playbar (not floated like the gallery) */
+.playbar .lang-switch {
+  position: relative;
+  top: auto;
+  inset-inline-end: auto;
+}
+/* v4 (FR-41.2): the inline-end group — a quiet Home (hub) affordance
+   beside the switcher; minimal so the table keeps breathing. */
+.playbar-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.playbar-home {
+  font: 600 12.5px var(--font-sans);
+  color: var(--ink-500);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+  transition: color var(--t-fast), background var(--t-fast);
+}
+.playbar-home:hover {
+  color: var(--ink-900);
+  background: var(--paper-100);
+}
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--ink-500);
+  text-decoration: none;
+  padding: 6px 10px 6px 0;
+}
+.back-link:hover {
+  color: var(--ink-900);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* --- the table itself. v3 (FR-30.2): the entrance ceremony is REMOVED —
+   calm is the permanent default (the v2 calm toggle used to silence the
+   table-in rise; now the panel is simply there). Gesture feedback (deal,
+   flip, answer unfold) is untouched. --- */
+.table-panel {
+  position: relative;
+  background: radial-gradient(
+    120% 100% at 50% 0%,
+    var(--paper-100),
+    var(--paper-200)
+  );
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  padding: 52px 56px 46px;
+  min-height: 520px;
+}
+
+/* pile (inline-start) beside the active card; big gap reads as a table */
+.stage-flex {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 72px;
+}
+
+/* restore notice (FR-14.4): absolutely placed at the panel top so it
+   NEVER shifts the layout; CSS fades it at 4s, logic drops it after. */
+.restore-note {
+  position: absolute;
+  top: 16px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--ink-400);
+  animation: note-out 400ms var(--ease-out) 4s both;
+}
+@keyframes note-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* --- the slot: exactly one active card, ever (FR-2.8) --- */
+.slot-zone {
+  text-align: center;
+  position: relative;
+}
+.slot-empty {
+  width: var(--card-w);
+  height: var(--card-h);
+  border: 2px dashed var(--line-300);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  color: var(--ink-300);
+  font-size: 12px;
+}
+
+/* --- Enlarge affordance (FR-15.1): a quiet clip on the card's top
+   inline-end corner — a SIBLING of the card scene, never nested in
+   the flip button (the flip tap is never overloaded). Fades in 250ms
+   after the flip settles; only interactive while the card is flipped
+   (PlayScreen also gates aria-hidden/tabIndex). --- */
+.card-attach {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+.enlarge-btn {
+  pointer-events: auto;
+  position: absolute;
+  top: -13px;
+  inset-inline-end: -13px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--line-300);
+  box-shadow: var(--shadow-2);
+  color: var(--ink-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity 200ms var(--ease-out) 250ms,
+    transform 200ms var(--ease-out) 250ms,
+    border-color var(--t-fast),
+    color var(--t-fast);
+}
+.slot-zone.is-flipped .enlarge-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+.enlarge-btn:hover {
+  border-color: var(--ink-500);
+  color: var(--ink-900);
+}
+.enlarge-btn svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+/* --- v2 FR-25 device (a): higher-contrast, slightly larger control
+   (designer ff-v2-reading.css). Was a 38px hairline with an ink-700
+   glyph — easy to miss; now a 40px SOLID paper button with an ink-700
+   ring + ink-900 glyph that reads as a button at a glance. Still a
+   sibling of the card scene, never nested in the flip button. --- */
+.enlarge-btn--v2 {
+  width: 40px;
+  height: 40px;
+  background: var(--paper-0);
+  border: 1.5px solid var(--ink-700);
+  color: var(--ink-900);
+  box-shadow: var(--shadow-2);
+}
+.enlarge-btn--v2:hover {
+  border-color: var(--ink-900);
+  background: var(--paper-50);
+}
+.enlarge-btn--v2 svg {
+  width: 17px;
+  height: 17px;
+}
+.enlarge-btn--v2 .enlarge-label {
+  display: none;
+}
+
+/* FR-25 device (b): on the FIRST flip of a session the control expands
+   into a labeled pill "⤢ Make it big". It is end-anchored (the existing
+   inset-inline-end), so it grows INTO the card's top edge and never
+   off-screen; mirrors in RTL automatically. Once "seen" (logic drops
+   .is-first) it collapses back to the 40px icon — teach once, then get
+   out of the way. */
+.enlarge-btn--v2.is-first {
+  width: auto;
+  height: 40px;
+  padding: 0 15px 0 13px;
+  gap: 8px;
+  border-radius: var(--radius-pill);
+}
+.enlarge-btn--v2.is-first .enlarge-label {
+  display: inline;
+  font: 600 12.5px var(--font-sans);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+/* the one-time teaching line replaces the flip-back hint — same quiet
+   register as the unread-card nudge; no modal, shown once per session */
+.flip-hint.is-teach {
+  color: var(--ink-700);
+  font-weight: 600;
+}
+
+/* --- invitation microcopy + FR-14.6 unread-last-card nudge --- */
+.flip-hint {
+  font-size: 12px;
+  color: var(--ink-400);
+  text-align: center;
+  margin: 16px 0 0;
+}
+.flip-hint.is-nudge {
+  color: var(--ink-700);
+  font-weight: 600;
+}
+
+/* --- controls row under the table (PlayControls owns .step-indicator;
+   DrawPile owns the chip internals; this owns the ROW + sticky bar) --- */
+.stage-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+  min-height: 48px;
+}
+
+/* ============ RESPONSIVE ============ */
+
+/* Desktop/tablet default: full pile visible, no chip. */
+.pile-chip {
+  display: none;
+}
+
+@media (max-width: 699px) {
+  /* GAME TABLE, phone: no-scroll loop layout (FR-12.4). The active
+     card sits ABOVE the pile; once a card is dealt the full pile
+     collapses to a corner chip; actions live in a sticky bottom bar
+     so the primary action is always on screen without scrolling. */
+  .play-wrap {
+    padding: 16px 16px 120px;
+    --card-w: min(76vw, 320px);
+  }
+  .table-panel {
+    padding: 30px 18px 26px;
+    min-height: 0;
+  }
+  .stage-flex {
+    flex-direction: column-reverse; /* card above pile */
+    align-items: center;
+    gap: 26px;
+  }
+  /* pre-draw: only the pile, shown full-size and centered */
+  .stage-flex.pre-draw {
+    flex-direction: column;
+  }
+  /* mid-loop (a card is on the table): hide the big pile, show the chip */
+  .stage-flex.has-active .pile-zone {
+    display: none;
+  }
+  .stage-flex.has-active .pile-chip {
+    display: flex;
+  }
+
+  /* sticky action bar: keeps Draw/Next at the thumb's home row */
+  .stage-controls {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    margin: 0;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    background: rgba(250, 250, 250, 0.92);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line-200);
+  }
+}
+
+/* ---------------- reduced motion (FR-11.6) ----------------
+   The global kill switch in globals.css already stops animation +
+   transition everywhere; these explicit resets document intent for
+   this screen's entrance, restore note, and Enlarge reveal. */
+@media (prefers-reduced-motion: reduce) {
+  .table-panel,
+  .restore-note {
+    animation: none !important;
+  }
+  .enlarge-btn {
+    transition: none !important;
+  }
+}

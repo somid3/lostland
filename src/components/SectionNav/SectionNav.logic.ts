@@ -1,0 +1,40 @@
+/**
+ * SectionNav logic — pure, server-safe helpers (no React state; the nav
+ * is static chrome and the active section arrives as a prop, so this
+ * component never needs 'use client' itself — only the LanguageSwitcher
+ * child is a client island).
+ *
+ * v4 FR-41.2: the two section links (Feast Fury / Transcendental) with the
+ * current one marked active, built from the central route helpers so the
+ * nav can never drift from the real route tree (FR-40.2).
+ */
+import { feastFuryHref, transcendentalHref } from '@/lib/routes';
+import type { Locale } from '@/i18n/config';
+import type { Dictionary } from '@/i18n/types';
+import type { SectionId, SectionLink } from './SectionNav.types';
+
+/**
+ * The section links in display order. The hub itself is not listed here —
+ * the wordmark is the hub affordance (design-spec-v4 §1.2); on the hub
+ * neither pill is active (mockup hub-v4).
+ */
+export function sectionLinks(
+  locale: Locale,
+  active: SectionId,
+  dict: Dictionary,
+): SectionLink[] {
+  return [
+    {
+      id: 'feast-fury',
+      label: dict.hub.ffTitle,
+      href: feastFuryHref(locale),
+      isActive: active === 'feast-fury',
+    },
+    {
+      id: 'transcendental',
+      label: dict.hub.trTitle,
+      href: transcendentalHref(locale),
+      isActive: active === 'transcendental',
+    },
+  ];
+}

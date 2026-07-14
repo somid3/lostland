@@ -1,0 +1,138 @@
+/* ============================================================
+   DeckCover — layered media box (FR-11.3/11.4 fallback chain).
+   Layers bottom→top: gradient (inline) → img.cover-art (poster,
+   Ken Burns idle) → video.cover-video (fades in when live) →
+   ::after printed inner frame. Box is always --card-w × --card-h
+   (5:8, FR-12); media crop via object-fit: cover (FR-12.7).
+   ============================================================ */
+
+.ff-cover {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  transform: translateZ(0); /* keep media clipped to the radius while animating */
+}
+
+/* printed inner frame, like a real card back — always the top layer */
+.ff-cover::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  border-radius: 8px;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.ff-cover .cover-art,
+.ff-cover .cover-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Ken Burns idle (FR-11.4): scale 1 → 1.08 slow pan, 28s, alternate.
+   Four origin variants cycle by sortOrder so neighbors never sync. */
+.kb {
+  animation: kb-a var(--t-kb) var(--ease-drift) infinite alternate;
+  will-change: transform; /* the ONLY will-change in the app (motion §9.2) */
+}
+.kb.kb-b { animation-name: kb-b; }
+.kb.kb-c { animation-name: kb-c; }
+.kb.kb-d { animation-name: kb-d; }
+/* poster rests once its video is live (compositor relief, motion §4.3) */
+.kb.kb-paused { animation-play-state: paused; }
+@keyframes kb-a {
+  from { transform: scale(1) translate(0, 0); }
+  to   { transform: scale(1.08) translate(-1.6%, 1.2%); }
+}
+@keyframes kb-b {
+  from { transform: scale(1.08) translate(1.4%, -1%); }
+  to   { transform: scale(1) translate(0, 0); }
+}
+@keyframes kb-c {
+  from { transform: scale(1) translate(0, 0); }
+  to   { transform: scale(1.08) translate(1.6%, -1.4%); }
+}
+@keyframes kb-d {
+  from { transform: scale(1.06) translate(-1.2%, -1.2%); }
+  to   { transform: scale(1) translate(0, 0); }
+}
+
+/* video layer: invisible until actually playing; 700ms crossfade over the
+   still-moving poster — "the painting wakes up", never a cut (motion §4) */
+.ff-cover .cover-video {
+  opacity: 0;
+  z-index: 2;
+  transition: opacity var(--t-crossfade) var(--ease-out);
+}
+.ff-cover .cover-video.is-live {
+  opacity: 1;
+}
+
+/* v3 feast cover (FR-32.5): the reverent abstract motif — soft white
+   line-marks centered over the attribute gradient; the motif fills the
+   width and keeps the 100:104 drawing box centered vertically. No text
+   is ever drawn on the art (content rule 10). */
+.ff-cover--feast .feast-motif {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 74%;
+  height: auto;
+  z-index: 2;
+  opacity: 0.95;
+}
+
+/* gradient-fallback typography — only visible when a deck has NO art;
+   percent-positioned so it scales with the 5:8 box (tokens §7) */
+.cover-brand {
+  position: absolute;
+  top: 5%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 3;
+  font: 600 9px var(--font-sans);
+  letter-spacing: 2.6px;
+  color: rgba(255, 255, 255, 0.85);
+}
+.cover-medallion {
+  position: absolute;
+  top: 39%;
+  left: 50%;
+  width: 21%;
+  aspect-ratio: 1;
+  z-index: 3;
+  transform: translateX(-50%) rotate(45deg);
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cover-medallion i {
+  transform: rotate(-45deg);
+  font-style: normal;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: #fff;
+}
+.cover-name {
+  position: absolute;
+  bottom: 7%;
+  left: 8%;
+  right: 8%;
+  text-align: center;
+  z-index: 3;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.25;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}

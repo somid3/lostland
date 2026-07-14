@@ -1,0 +1,38 @@
+/**
+ * Hub logic — pure, server-safe helpers (the hub is a fully static page,
+ * FR-41.6: no runtime data, no client state).
+ *
+ * Builds the two entry-card view models from the dictionary + the central
+ * route helpers, so the hub can never drift from the real route tree.
+ */
+import { feastFuryHref, transcendentalHref } from '@/lib/routes';
+import type { Locale } from '@/i18n/config';
+import type { Dictionary } from '@/i18n/types';
+import type { HubCard } from './Hub.types';
+
+/**
+ * The two rooms, in display order: Feast Fury (the deck experience),
+ * then Transcendental (the devotional counter). The counter card carries
+ * the disambiguating kicker ("A devotional aid") so the coined name never
+ * reads as the trademarked program (design-spec-v4 §1.1 / D1).
+ */
+export function hubCards(locale: Locale, dict: Dictionary): HubCard[] {
+  return [
+    {
+      id: 'feast-fury',
+      kicker: null,
+      title: dict.hub.ffTitle,
+      description: dict.hub.ffDesc,
+      enter: dict.hub.ffEnter,
+      href: feastFuryHref(locale),
+    },
+    {
+      id: 'transcendental',
+      kicker: dict.hub.trKicker,
+      title: dict.hub.trTitle,
+      description: dict.hub.trDesc,
+      enter: dict.hub.trEnter,
+      href: transcendentalHref(locale),
+    },
+  ];
+}

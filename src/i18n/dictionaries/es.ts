@@ -1,0 +1,164 @@
+/**
+ * Feast Fury — Spanish UI dictionary (FR-17.1/17.4).
+ * Register: warm, invitational, region-neutral (ustedes-friendly "tú" for
+ * the intimate card voice, per localization-plan.md §4.5). No scripture is
+ * quoted in chrome, so the sacred-content policy does not apply here.
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const es: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'Saca una carta. Enciende la conversación. Mazos de cartas que hacen más divertida la Fiesta de Diecinueve Días.',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'Mazo no encontrado — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — el hub de secciones (nombres de sección invariantes). */
+  hub: {
+    welcome: 'Dos salas, un hogar tranquilo. Elige por dónde empezar.',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'Barajas para animar la conversación en la Fiesta.',
+    ffEnter: 'Abrir las barajas',
+    trKicker: 'Una ayuda devocional',
+    trTitle: 'Transcendental',
+    trDesc: 'Cuenta los noventa y cinco diarios, sin prisa.',
+    trEnter: 'Abrir el contador',
+  },
+
+  /* v4 FR-41.2/41.4 — navegación entre secciones. */
+  nav: {
+    home: 'Inicio',
+    homeAria: 'Inicio — Feast Fury',
+    sectionsAria: 'Secciones',
+  },
+
+  /* v4 FR-42..46 — el contador Transcendental (reverente). */
+  counter: {
+    frame: 'Un contador para el Más Grande Nombre diario.',
+    targetLabel: 'Repeticiones',
+    quickAria: 'Ajuste rápido',
+    dwellLabel: 'Tiempo de espera',
+    dwellValue: '{s} s',
+    chimeLabel: 'Sonar cada',
+    chimeUnit: 'repeticiones',
+    chimeOff: 'Apagado',
+    zLess: 'Menos',
+    zMore: 'Más',
+    soundLabel: 'Sonido',
+    soundSub: 'Nunca desactiva la señal visual',
+    hapticLabel: 'Vibración',
+    hapticSub: 'Donde el dispositivo lo permita',
+    reset: 'Reiniciar',
+    more: 'Más opciones',
+    instr: 'Mantén pulsado y suelta para contar uno.',
+    holdToCount: 'Mantén para contar',
+    holding: 'Mantén…',
+    armed: 'Suelta para contar',
+    doneTitle: 'Completo',
+    doneSaid: '{t} recitadas',
+    glossLabel: 'significado',
+    gloss: 'Dios es el Más Glorioso',
+    srCount: 'Quedan {n}',
+    srMile: '{k} recitadas',
+    srDone: 'Completo — {t} recitadas',
+  },
+
+  gallery: {
+    tagline: 'Saca una carta. Enciende la conversación.',
+    footer: 'HECHO PARA LA FIESTA DE DIECINUEVE DÍAS · ELIGE UN MAZO Y A JUGAR',
+    gridAria: 'Todos los mazos',
+    langLabel: 'Idioma',
+    chipsAria: 'Filtrar mazos por categoría',
+  },
+
+  /* FR-23 — etiquetas de categoría: una sola fuente para fichas y chips. */
+  categories: {
+    all: 'Todos',
+    Icebreakers: 'Rompehielos',
+    Discussion: 'Conversación',
+    'Party Games': 'Juegos',
+    Knowledge: 'Conocimiento',
+    Reflection: 'Reflexión',
+  },
+
+  /* v3 FR-32/35/36.1 — chrome de la colección de Fiestas (reverente). */
+  feast: {
+    collectionGame: 'Mazos de juego',
+    collectionFeasts: 'Fiestas de Diecinueve Días',
+    chooseAria: 'Elige una colección',
+    word: 'Fiesta',
+    byDate: 'Según la fecha de hoy',
+    thisFeast: 'Esta Fiesta',
+    nextFeast: 'Próxima Fiesta',
+  },
+
+  play: {
+    backToDecks: '← Todos los mazos',
+    cardCountOne: '1 carta',
+    cardCountOther: '{n} cartas',
+    rankedByLabel: 'ordenadas por',
+    howToPlayLabel: 'Cómo se juega',
+    modeGroupAria: 'Modo de juego',
+    modeRandom: 'Al azar',
+    modeSorted: 'Por {noun}',
+    drawCard: 'Sacar carta',
+    drawNext: 'Sacar otra carta',
+    drawFinish: 'Era la última carta — terminar',
+    remainingLine: 'Quedan {remaining} de {total} cartas',
+    pileAria: 'Mazo de cartas de {deck}, quedan {remaining}. Saca una carta.',
+    chipLeft: 'Quedan {remaining} de {total}',
+    drawToBegin: 'Saca una carta para empezar',
+    deckEmpty: 'mazo vacío',
+    hintReveal: 'Toca la carta para revelarla',
+    hintBack: 'Toca la carta para voltearla',
+    hintTeach: 'Toca ⤢ para verla en grande',
+    nudge: '¡No olvides revelar esta última!',
+    cardAriaFaceDown: 'Carta de {deck}, boca abajo. Pulsa Enter para revelarla.',
+    cardAriaFaceUp: 'Carta de {deck}, boca arriba. Pulsa Enter para voltearla.',
+    previous: '‹ Anterior',
+    next: 'Siguiente ›',
+    finish: 'Terminar ›',
+    cardOf: 'Carta {k} de {n}',
+    restoreNote: 'Retomamos donde lo dejaste.',
+  },
+
+  slider: {
+    ariaLabel: 'Salta a una carta por {noun}',
+    valueText: 'Carta {k} de {n} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'Ver respuesta',
+    answerEyebrow: 'Respuesta',
+    enlargeAria: 'Leer esta carta en grande',
+    enlargeLabel: 'Verla en grande',
+    coverAlt: 'Portada del mazo {deck}',
+  },
+
+  reading: {
+    dialogAria: 'Carta en tamaño de lectura',
+    closeAria: 'Cerrar la vista de lectura',
+  },
+
+  end: {
+    title: '¡Esa fue la última carta!',
+    copy: 'Las {n} cartas pasaron por la mesa — que la conversación siga.',
+    recapTitle: 'Las cartas de esta noche',
+    shuffle: 'Barajar y empezar de nuevo',
+  },
+
+  notFound: {
+    eyebrow: '404 · mazo no encontrado',
+    title: 'No hay tal mazo en esta mesa.',
+    copy:
+      'La dirección apunta a un mazo que no está en la pila de esta noche. Quizá se escribió mal — o se extravió entre Fiestas.',
+    cardPrompt: 'Esta página parece haberse alejado de la mesa.',
+    lostNoun: 'Extravío',
+    /* v4: el botón principal ahora lleva al hub (inicio de la app). */
+    backHome: '← Volver al inicio',
+  },
+};

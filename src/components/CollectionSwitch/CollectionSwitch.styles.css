@@ -1,0 +1,73 @@
+/* ============================================================
+   CollectionSwitch — the top-level collection control (FR-32.3),
+   lifted from the designer's canonical ff-v3-shelf.css §2. Zero
+   new colors: selected = filled ink (the chips / mode-toggle
+   language); rest = paper + ink-500; hover darkens. The 1px
+   inline-start divider means selecting NEVER shifts layout. RTL
+   mirrors via logical properties (FR-21.4 — no new RTL CSS).
+   ============================================================ */
+
+.collection-switch-wrap {
+  text-align: center;
+}
+.collection-switch {
+  display: inline-flex;
+  margin: 20px auto 0;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  background: var(--paper-0);
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+.collection-seg {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  font: 600 13.5px var(--font-sans);
+  letter-spacing: 0.01em;
+  color: var(--ink-500);
+  padding: 11px 26px;
+  white-space: nowrap;
+  transition:
+    background var(--t-fast),
+    color var(--t-fast);
+}
+.collection-seg + .collection-seg {
+  border-inline-start: 1px solid var(--line-300);
+}
+@media (hover: hover) and (pointer: fine) {
+  .collection-seg:not([aria-pressed='true']):hover {
+    color: var(--ink-900);
+    background: var(--paper-50);
+  }
+}
+.collection-seg:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+/* selected = filled ink (same language as the chips + mode-toggle) */
+.collection-seg[aria-pressed='true'] {
+  background: var(--ink-900);
+  color: #fff;
+  cursor: default;
+}
+
+/* seam: when the Feast collection is active the five gameplay chips do
+   not apply (feast decks carry no gameplay categories) — hide the row
+   (FR-32.3/32.6). The body class is set by CollectionSwitch.logic. */
+body.collection-feast .cat-chips {
+  display: none;
+}
+
+/* phones: slightly tighter segments so both labels fit at 375px */
+@media (max-width: 639px) {
+  .collection-switch {
+    margin-top: 16px;
+  }
+  .collection-seg {
+    padding: 10px 16px;
+    font-size: 12.5px;
+  }
+}

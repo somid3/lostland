@@ -1,0 +1,167 @@
+/**
+ * Feast Fury — English UI dictionary (source language, FR-17.1).
+ * Copy is verbatim v0 chrome plus the v1 strings specced by the designer
+ * (interaction-spec-v1.md §2/§4) and strategist (designer-brief §5).
+ * v4 adds the hub / nav / counter blocks (FR-48.1, design-spec-v4 §5 —
+ * DESIGNER-SUGGESTED copy, flagged for the Customer's reverence pass).
+ */
+import type { Dictionary } from '@/i18n/types';
+
+export const en: Dictionary = {
+  meta: {
+    title: 'Feast Fury',
+    description:
+      'Draw a card. Spark a conversation. Decks of prompt cards that make the Nineteen Day Feast more fun.',
+    deckTitle: '{deck} — Feast Fury',
+    notFoundTitle: 'Deck not found — Feast Fury',
+    transcendentalTitle: 'Transcendental — Feast Fury',
+  },
+
+  /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
+     in every locale (designer flag 1); only kicker/desc/CTA localize. */
+  hub: {
+    welcome: 'Two rooms, one quiet home. Choose where to begin.',
+    ffTitle: 'Feast Fury',
+    ffDesc: 'Card decks to spark conversation at the Feast.',
+    ffEnter: 'Open the decks',
+    trKicker: 'A devotional aid',
+    trTitle: 'Transcendental',
+    trDesc: 'Count the daily ninety-five, at a dwelling pace.',
+    trEnter: 'Open the counter',
+  },
+
+  /* v4 FR-41.2/41.4 — cross-section navigation. */
+  nav: {
+    home: 'Home',
+    homeAria: 'Home — Feast Fury',
+    sectionsAria: 'Sections',
+  },
+
+  /* v4 FR-42..46 — the Transcendental counter (reverent; see counter-spec). */
+  counter: {
+    frame: 'A counter for the daily ninety-five Alláh-u-Abhás',
+    targetLabel: 'Repetitions',
+    quickAria: 'Quick set',
+    dwellLabel: 'Hold time',
+    dwellValue: '{s} s',
+    chimeLabel: 'Chime every',
+    chimeUnit: 'reps',
+    chimeOff: 'Off',
+    zLess: 'Fewer',
+    zMore: 'More',
+    soundLabel: 'Sound',
+    soundSub: 'Never disables the visual cue',
+    hapticLabel: 'Vibration',
+    hapticSub: 'Where supported',
+    reset: 'Reset',
+    more: 'More settings',
+    instr: 'Press and hold, then release to count one.',
+    holdToCount: 'Hold to count',
+    holding: 'Hold…',
+    armed: 'Release to count',
+    doneTitle: 'Complete',
+    doneSaid: '{t} said',
+    glossLabel: 'meaning',
+    gloss: 'God is the Most Glorious',
+    srCount: '{n} remaining',
+    srMile: '{k} said',
+    srDone: 'Complete — {t} said',
+  },
+
+  gallery: {
+    tagline: 'Draw a card. Spark a conversation.',
+    footer: 'MADE FOR THE NINETEEN DAY FEAST · PICK A DECK AND PLAY',
+    gridAria: 'All decks',
+    langLabel: 'Language',
+    chipsAria: 'Filter decks by category',
+  },
+
+  /* FR-23 — category labels: one source for tile eyebrows AND chips. */
+  categories: {
+    all: 'All',
+    Icebreakers: 'Icebreakers',
+    Discussion: 'Discussion',
+    'Party Games': 'Party Games',
+    Knowledge: 'Knowledge',
+    Reflection: 'Reflection',
+  },
+
+  /* v3 FR-32/35/36.1 — feast-collection chrome (designer ff-v3-data.js §3;
+     reverent, no scripture; flagged for the Customer's warmth pass). */
+  feast: {
+    collectionGame: 'Game Decks',
+    collectionFeasts: 'Nineteen-Day Feasts',
+    chooseAria: 'Choose a collection',
+    word: 'Feast',
+    byDate: "By today's date",
+    thisFeast: 'This Feast',
+    nextFeast: 'Next Feast',
+  },
+
+  play: {
+    backToDecks: '← All decks',
+    cardCountOne: '1 card',
+    cardCountOther: '{n} cards',
+    rankedByLabel: 'ranked by',
+    howToPlayLabel: 'How to play',
+    modeGroupAria: 'Play mode',
+    modeRandom: 'Random draw',
+    modeSorted: 'Sorted by {noun}',
+    drawCard: 'Draw card',
+    drawNext: 'Draw next card',
+    drawFinish: 'That was the last card — finish',
+    remainingLine: '{remaining} of {total} cards remaining',
+    pileAria: 'Deck of {deck} cards, {remaining} remaining. Draw a card.',
+    chipLeft: '{remaining} of {total} left',
+    drawToBegin: 'Draw to begin',
+    deckEmpty: 'deck empty',
+    hintReveal: 'Tap the card to reveal',
+    hintBack: 'Tap the card to flip it back',
+    hintTeach: 'Tap ⤢ to enlarge for the room',
+    nudge: 'Don’t forget to reveal this one!',
+    cardAriaFaceDown: '{deck} card, face down. Press Enter to reveal it.',
+    cardAriaFaceUp: '{deck} card, face up. Press Enter to flip it back.',
+    previous: '‹ Previous',
+    next: 'Next ›',
+    finish: 'Finish ›',
+    cardOf: 'Card {k} of {n}',
+    restoreNote: 'Picking up where you left off.',
+  },
+
+  slider: {
+    ariaLabel: 'Jump to a card by {noun}',
+    valueText: 'Card {k} of {n} — {noun} {s}',
+  },
+
+  card: {
+    scoreCorner: '{noun}: {n}',
+    showAnswer: 'Show answer',
+    answerEyebrow: 'Answer',
+    enlargeAria: 'Read this card at full size',
+    enlargeLabel: 'Make it big',
+    coverAlt: '{deck} deck cover',
+  },
+
+  reading: {
+    dialogAria: 'Card at reading size',
+    closeAria: 'Close reading view',
+  },
+
+  end: {
+    title: 'That’s every card!',
+    copy: 'All {n} cards have hit the table — may the conversation carry on.',
+    recapTitle: 'Tonight’s cards',
+    shuffle: 'Shuffle & start over',
+  },
+
+  notFound: {
+    eyebrow: '404 · deck not found',
+    title: 'No such deck on this table.',
+    copy:
+      'The address points at a deck that isn’t in tonight’s stack. It may have been mistyped — or it wandered off between Feasts.',
+    cardPrompt: 'This page seems to have wandered off the table.',
+    lostNoun: 'Lost',
+    /* v4: the primary button now leads to the section HUB (app home). */
+    backHome: '← Back home',
+  },
+};
