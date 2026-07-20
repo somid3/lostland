@@ -26,7 +26,7 @@ interface TranscendentalPageProps {
   params: { locale: string };
 }
 
-/** Localized browser title, e.g. "Transcendental — Feast Fury". */
+/** Localized browser title, e.g. "Transcendental — Feast Cards". */
 export function generateMetadata({ params }: TranscendentalPageProps): Metadata {
   const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
   return { title: getDictionary(locale).meta.transcendentalTitle };

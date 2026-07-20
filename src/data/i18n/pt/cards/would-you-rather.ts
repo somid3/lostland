@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Would You Rather (FR-21.2).
+ * Feast Cards — Portuguese prompts for Would You Rather (FR-21.2).
  * Icebreakers; two options, one choice, friendly debate.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

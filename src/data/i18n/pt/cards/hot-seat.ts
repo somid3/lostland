@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Hot Seat (FR-21.2).
+ * Feast Cards — Portuguese prompts for Hot Seat (FR-21.2).
  * Discussion deck; personal questions that turn up the heat — but stay kind.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

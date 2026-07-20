@@ -2,7 +2,7 @@
   "name": "feast-fury",
   "version": "0.1.0",
   "private": true,
-  "description": "Feast Fury — decks of prompt cards that make the Baha'i 19 Day Feast more fun. v0 prototype.",
+  "description": "Feast Cards — decks of prompt cards that make the Baha'i 19 Day Feast more fun. v0 prototype.",
   "scripts": {
     "dev": "NODE_ENV=development next dev",
     "build": "next build",

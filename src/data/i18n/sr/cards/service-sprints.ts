@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Service Sprints (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Service Sprints (FR-21.2/21.5).
  * Reflection deck; small acts of service to try this month.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

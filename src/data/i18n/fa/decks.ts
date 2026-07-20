@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian deck metadata (FR-17.4, localization-plan.md §3.2/§5).
+ * Feast Cards — Persian deck metadata (FR-17.4, localization-plan.md §3.2/§5).
  *
  * name / description / scoreNoun / howToPlay for all 20 decks, RTL locale.
  * Register: polite plural (شما), warm, never slangy (localization-plan §4.5).

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Gratitude Garden (FR-21.2).
+ * Feast Cards — Hindi prompts for Gratitude Garden (FR-21.2).
  * Reflection deck; prompts to notice and share daily blessings.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Nineteen Days (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Nineteen Days (FR-21.2/21.5).
  * Badí' calendar trivia; the "(Answer: …)" marker is kept literally
  * (FR-16.4). Facts stay identical; Bahá'í terms use the Latin forms
  * conventional in Serbian Bahá'í materials (Nav-Ruz, Ajami-Ha / Ayyám-i-Há).

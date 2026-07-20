@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Service Sprints (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Service Sprints (FR-21.2). RTL locale.
  * Reflection deck; small acts of service to try this month.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

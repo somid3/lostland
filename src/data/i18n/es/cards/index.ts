@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish card-prompt registry (FR-17.4/17.8).
+ * Feast Cards — Spanish card-prompt registry (FR-17.4/17.8).
  *
  * One file per deck (deckId → { cardId → translated prompt }), keeping the
  * literal "(Answer: …)" machine marker on trivia cards (FR-16.4) — only the

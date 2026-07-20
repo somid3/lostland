@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese UI dictionary (FR-21.2).
+ * Feast Cards — Portuguese UI dictionary (FR-21.2).
  * Register: warm, invitational, region-neutral (reads naturally in Brazil
  * and Portugal; "você" for the intimate card voice). Digits are NOT typed
  * here — templates receive numerals from Intl.NumberFormat at fill time
@@ -10,18 +10,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const pt: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'Tire uma carta. Acenda a conversa. Baralhos de cartas que tornam a Festa de Dezenove Dias mais divertida.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'Baralho não encontrado — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'Baralho não encontrado — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — o hub de seções (nomes de seção invariantes). */
   hub: {
     welcome: 'Duas salas, um lar tranquilo. Escolha por onde começar.',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'Baralhos para animar a conversa na Festa.',
     ffEnter: 'Abrir os baralhos',
     trKicker: 'Um auxílio devocional',
@@ -33,7 +33,7 @@ export const pt: Dictionary = {
   /* v4 FR-41.2/41.4 — navegação entre seções. */
   nav: {
     home: 'Início',
-    homeAria: 'Início — Feast Fury',
+    homeAria: 'Início — Feast Cards',
     sectionsAria: 'Seções',
   },
 

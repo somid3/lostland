@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Quote Quest (FR-21.2, FR-21.6).
+ * Feast Cards — Portuguese prompts for Quote Quest (FR-21.2, FR-21.6).
  * Sacred quotations follow localization-plan-v2 §4: NEVER machine-invent
  * scripture. No Portuguese rendering was confidently known verbatim, so ALL
  * 15 quotations stay in English inside a Portuguese frame (the honest choice

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — data repository (FR-8). v1 revision (cleaner H-2/M-5 + FR-17.8).
+ * Feast Cards — data repository (FR-8). v1 revision (cleaner H-2/M-5 + FR-17.8).
  *
  * The ONLY data source of the app. Seeds the in-memory table once per server
  * process from src/data and exposes exactly the DynamoDB-ready access

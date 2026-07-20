@@ -3,7 +3,7 @@
  *
  * v3's gallery moved verbatim to /[locale]/feast-fury (FR-40.1); the bare
  * locale root is now a calm, purely static landing with the slim
- * cross-section nav and two entry cards — Feast Fury (the deck experience)
+ * cross-section nav and two entry cards — Feast Cards (the deck experience)
  * and Transcendental (the devotional counter). No runtime data, no client
  * state (FR-41.6) — trivially static-export-safe. Locales are pre-rendered
  * by the [locale] layout's generateStaticParams (7 pages).

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian UI dictionary (FR-21.2, FR-21.5).
+ * Feast Cards — Serbian UI dictionary (FR-21.2, FR-21.5).
  * SCRIPT: Latin (sr-Latn) per localization-plan-v2 §2 — a documented,
  * reversible decision (Cyrillic is a trivial content swap, same keys).
  * Register: polite "vi", warm, never slangy. Digits are NOT typed here —
@@ -10,18 +10,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const sr: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'Izvucite kartu. Pokrenite razgovor. Špilovi kartica koji Gozbu devetnaestog dana čine zabavnijom.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'Špil nije pronađen — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'Špil nije pronađen — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
   hub: {
     welcome: 'Dve sobe, jedan tih dom. Izaberi odakle početi.',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'Špilovi za razgovor na gozbi.',
     ffEnter: 'Otvori špilove',
     trKicker: 'Molitveni pomoćnik',
@@ -33,7 +33,7 @@ export const sr: Dictionary = {
   /* v4 FR-41.2/41.4 — navigacija između odeljaka. */
   nav: {
     home: 'Početna',
-    homeAria: 'Početna — Feast Fury',
+    homeAria: 'Početna — Feast Cards',
     sectionsAria: 'Odeljci',
   },
 

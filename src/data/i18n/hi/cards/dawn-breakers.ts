@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Dawn-Breakers (FR-21.2).
+ * Feast Cards — Hindi prompts for Dawn-Breakers (FR-21.2).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4) and only
  * question + answer text are localized. Facts stay identical; natural Hindi
  * exonyms are used (शीराज़, तबरेज़, हाइफ़ा). Names use standard Devanagari

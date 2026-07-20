@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Gregorian → Bahá'í feast mapping (v3, FR-34).
+ * Feast Cards — Gregorian → Bahá'í feast mapping (v3, FR-34).
  *
  * Plain ESM on purpose (not .ts): the SAME module is imported by the Next.js
  * app (tsconfig `allowJs` + bundler resolution) AND executed directly by the

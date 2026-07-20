@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish prompts for Dawn-Breakers (FR-17.4).
+ * Feast Cards — Spanish prompts for Dawn-Breakers (FR-17.4).
  * Trivia answers stay factually identical; only the form is localized
  * (localization-plan §4). Proper names keep their accented transliteration.
  * The "(Answer: …)" marker is kept literally (FR-16.4). cardId keys are

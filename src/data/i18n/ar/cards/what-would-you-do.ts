@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for What Would You Do? (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for What Would You Do? (FR-21.2). RTL locale.
  * Discussion deck; hypothetical dilemmas, warm and family-friendly.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

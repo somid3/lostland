@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Virtue Charades (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Virtue Charades (FR-21.2/21.5).
  * Party game; act out virtues while friends guess. Virtue names use the
  * conventional Serbian renderings from Bahá'í children's materials.
  * cardId keys are locale-invariant; a missing card falls back to English.

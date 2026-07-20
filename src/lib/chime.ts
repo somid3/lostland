@@ -1,5 +1,5 @@
 /**
- * Feast Fury — synthesized Web Audio chimes for the Transcendental counter
+ * Feast Cards — synthesized Web Audio chimes for the Transcendental counter
  * (v4 FR-45, counter-spec §3, Decision D4).
  *
  * BOTH "heavenly dings" are synthesized in the browser — no audio files are

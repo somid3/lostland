@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian (Farsi) prompts for Kids' Corner (FR-17.4).
+ * Feast Cards — Persian (Farsi) prompts for Kids' Corner (FR-17.4).
  * RTL locale; polite register (playful but polite). cardId keys are
  * locale-invariant; a missing card falls back to English.
  */

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Exile Trails (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Exile Trails (FR-21.2). RTL locale.
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4) and only
  * question + answer text are localized. Facts stay identical; Arabic exonyms
  * used (بغداد، الآستانة/القسطنطينية، أدرنة، عكّاء). Eastern Arabic digits in

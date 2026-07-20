@@ -1,5 +1,5 @@
 /**
- * Feast Fury — sessionStorage adapter for PlaySession (cleaner H-1; FR-14).
+ * Feast Cards — sessionStorage adapter for PlaySession (cleaner H-1; FR-14).
  * Adopted verbatim from v0/nextjs-cleaner/refactored-examples.
  *
  * Deliberately dumb: (de)serialization + browser guards ONLY. Validation of

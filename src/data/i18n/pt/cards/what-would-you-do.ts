@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for What Would You Do? (FR-21.2).
+ * Feast Cards — Portuguese prompts for What Would You Do? (FR-21.2).
  * Discussion deck; hypothetical dilemmas, warm and family-friendly.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

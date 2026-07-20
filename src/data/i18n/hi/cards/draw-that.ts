@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Draw That! (FR-21.2).
+ * Feast Cards — Hindi prompts for Draw That! (FR-21.2).
  * Party game; sketch the clue while your team guesses.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

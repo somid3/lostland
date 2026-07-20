@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Welcome Circle (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Welcome Circle (FR-21.2). RTL locale.
  * Icebreakers; warm, invitational Modern Standard Arabic (content rules 1–5).
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

@@ -1,4 +1,4 @@
-# Feast Fury v1 — Developer implementation notes
+# Feast Cards v1 — Developer implementation notes
 
 Author: Developer (v1, continuation) | Date: 2026-07-07
 App root: this folder (`v1/developer/`). Next.js 14.2.35 · React 18 · TypeScript · npm.

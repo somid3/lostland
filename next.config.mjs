@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Next.js configuration.
+ * Feast Cards — Next.js configuration.
  * Kept minimal on purpose: no runtime services, no image CDN — deck covers are
  * static PNGs under /public/images/decks (FR-7.3) with CSS-gradient fallbacks.
  */

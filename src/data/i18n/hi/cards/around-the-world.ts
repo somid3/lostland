@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Around the World (FR-21.2).
+ * Feast Cards — Hindi prompts for Around the World (FR-21.2).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4). Facts
  * stay identical; natural Hindi exonyms are used (नई दिल्ली, सिडनी,
  * फ़्रैंकफ़र्ट, पनामा सिटी, सैंटियागो).

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — unit test for the Gregorian → Bahá'í feast resolver (FR-34.4).
+ * Feast Cards — unit test for the Gregorian → Bahá'í feast resolver (FR-34.4).
  *
  * Runs the REAL production module (src/lib/bahai-calendar.mjs — the very file
  * the app bundles), asserting the five strategist anchors from

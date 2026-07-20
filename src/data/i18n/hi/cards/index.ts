@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi card-prompt registry (FR-21.2).
+ * Feast Cards — Hindi card-prompt registry (FR-21.2).
  *
  * One file per deck (deckId → { cardId → translated prompt }), keeping the
  * literal "(Answer: …)" machine marker on trivia cards (FR-16.4) — only the

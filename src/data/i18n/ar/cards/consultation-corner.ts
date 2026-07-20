@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Consultation Corner (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Consultation Corner (FR-21.2). RTL locale.
  * Discussion deck; big questions for thoughtful group conversation.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

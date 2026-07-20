@@ -2,7 +2,7 @@
  * Hub — rendering only (view models in Hub.logic.ts).
  * The v4 section landing at /[locale] (FR-41.1, design-spec-v4 §1.1):
  * a calm, uncrowded home on the light paper palette. One short localized
- * welcome line, then TWO large entry cards — Feast Fury (hints a small
+ * welcome line, then TWO large entry cards — Feast Cards (hints a small
  * stacked-deck edge, echoing the shelf tile) and Transcendental (hints a
  * single quiet ring + one settled dot, previewing the counter circle,
  * with the disambiguating kicker above the name).

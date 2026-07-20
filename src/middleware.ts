@@ -1,5 +1,5 @@
 /**
- * Feast Fury — locale routing middleware (FR-17.2).
+ * Feast Cards — locale routing middleware (FR-17.2).
  *
  * Every page lives under /[locale]/…; this middleware:
  *   1. Leaves locale-prefixed requests alone (and refreshes the ff-locale

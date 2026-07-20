@@ -1,5 +1,5 @@
 /**
- * Feast Fury — app icon generator (FR-19.2, tester B-1 / customer FR-C8).
+ * Feast Cards — app icon generator (FR-19.2, tester B-1 / customer FR-C8).
  *
  * Renders src/app/icon.png: a 256×256 GRAYSCALE "card back" that Next.js
  * serves as the favicon/app icon, killing v0's only console error (a 404 on

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Memory Lane (FR-21.2).
+ * Feast Cards — Hindi prompts for Memory Lane (FR-21.2).
  * Reflection deck; relive favorite moments from community life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Around the World (FR-21.2).
+ * Feast Cards — Portuguese prompts for Around the World (FR-21.2).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4). Facts
  * stay identical; natural Portuguese exonyms are used (Nova Délhi, Sydney,
  * Frankfurt, Cidade do Panamá, Santiago).

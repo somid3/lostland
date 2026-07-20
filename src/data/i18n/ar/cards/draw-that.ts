@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Draw That! (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Draw That! (FR-21.2). RTL locale.
  * Party game; sketch the clue while your team guesses.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

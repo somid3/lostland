@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Dawn-Breakers (FR-21.2).
+ * Feast Cards — Portuguese prompts for Dawn-Breakers (FR-21.2).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4) and only
  * question + answer text are localized. Facts stay identical; natural
  * Portuguese exonyms are used (Xiraz→Shiraz kept, Tabriz, Haifa). Names use

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — play-session state machine (client-side only, FR-8.3).
+ * Feast Cards — play-session state machine (client-side only, FR-8.3).
  * Adopted from the cleaner's refactored example (audit H-1) and extended
  * for v1's recap. Design goals:
  *

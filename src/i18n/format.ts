@@ -1,5 +1,5 @@
 /**
- * Feast Fury — locale-aware formatting helpers (FR-17.6).
+ * Feast Cards — locale-aware formatting helpers (FR-17.6).
  *
  * All counter strings, the "ScoreNoun: N" corner, and "Card K of N" are
  * locale TEMPLATES, never string concatenation. Numbers are rendered with

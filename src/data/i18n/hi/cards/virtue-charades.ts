@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Virtue Charades (FR-21.2).
+ * Feast Cards — Hindi prompts for Virtue Charades (FR-21.2).
  * Party game; act out virtues while friends guess. Virtue names use the
  * conventional Hindi renderings from Bahá'í children's-class materials.
  * cardId keys are locale-invariant; a missing card falls back to English.

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Story Harvest (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Story Harvest (FR-21.2/21.5).
  * Discussion deck; share memories and stories from your life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

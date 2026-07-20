@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Quote Quest (FR-21.2, FR-21.5/21.6).
+ * Feast Cards — Serbian (Latin) prompts for Quote Quest (FR-21.2, FR-21.5/21.6).
  * Sacred quotations follow localization-plan-v2 §4: NEVER machine-invent
  * scripture. No Serbian rendering was confidently known verbatim, so ALL 15
  * quotations stay in English inside a Serbian frame (the honest choice the

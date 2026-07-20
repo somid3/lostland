@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Virtue Charades (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Virtue Charades (FR-21.2). RTL locale.
  * Party game; act out virtues while friends guess. Virtue names use the
  * conventional Arabic renderings from Bahá'í children's materials.
  * cardId keys are locale-invariant; a missing card falls back to English.

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Service Sprints (FR-21.2).
+ * Feast Cards — Portuguese prompts for Service Sprints (FR-21.2).
  * Reflection deck; small acts of service to try this month.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

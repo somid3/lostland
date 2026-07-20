@@ -1,5 +1,5 @@
 /**
- * Feast Fury v4 — press-hold interaction proof (developer self-test).
+ * Feast Cards v4 — press-hold interaction proof (developer self-test).
  *
  * The screenshot-api /flow has no separate mouse-down/up steps (its click
  * is atomic), so this script drives the REAL dwell gesture with Playwright

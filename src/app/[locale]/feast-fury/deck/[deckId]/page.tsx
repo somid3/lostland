@@ -26,7 +26,7 @@ export function generateStaticParams(): { locale: string; deckId: string }[] {
   );
 }
 
-/** Per-deck, per-locale browser title, e.g. "Hot Seat — Feast Fury". */
+/** Per-deck, per-locale browser title, e.g. "Hot Seat — Feast Cards". */
 export function generateMetadata({ params }: DeckPageProps): Metadata {
   const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
   const dict = getDictionary(locale);

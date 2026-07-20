@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Consultation Corner (FR-21.2).
+ * Feast Cards — Hindi prompts for Consultation Corner (FR-21.2).
  * Discussion deck; big questions for thoughtful group conversation.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Quote Quest (FR-21.2, FR-21.6). RTL locale.
+ * Feast Cards — Arabic prompts for Quote Quest (FR-21.2, FR-21.6). RTL locale.
  * Sacred quotations follow localization-plan-v2 §4: NEVER machine-invent
  * scripture, and for Arabic use an ORIGINAL text only when certain it is
  * verbatim. No original/official Arabic rendering was confidently known

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — locale registry (FR-17.1/17.2, localization-plan.md §2).
+ * Feast Cards — locale registry (FR-17.1/17.2, localization-plan.md §2).
  *
  * v2 (FR-21.1) completes the owner's six-language list: pt, hi, ar and sr
  * join en/es/fa. Each was added exactly as this file promised — one entry

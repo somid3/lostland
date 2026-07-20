@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish prompts for Around the World (FR-17.4).
+ * Feast Cards — Spanish prompts for Around the World (FR-17.4).
  * Trivia answers stay factually identical; only the form is localized
  * (localization-plan §4). Place names use natural Spanish exonyms where
  * standard. The "(Answer: …)" marker is kept literally (FR-16.4). cardId

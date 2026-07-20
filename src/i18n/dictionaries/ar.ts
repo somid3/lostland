@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic UI dictionary (FR-21.2, second RTL locale).
+ * Feast Cards — Arabic UI dictionary (FR-21.2, second RTL locale).
  * Register: warm Modern Standard Arabic, polite and region-neutral.
  * Digits are NOT typed here — templates receive Eastern Arabic numerals
  * (١٢٣) from Intl.NumberFormat('ar') at fill time (FR-17.6/21.4). Arrows in
@@ -13,18 +13,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const ar: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'اسحب بطاقة. أشعل حوارًا. مجموعات من بطاقات الأسئلة تجعل ضيافة التسعة عشر يومًا أكثر بهجة.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'المجموعة غير موجودة — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'المجموعة غير موجودة — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
   hub: {
     welcome: 'غرفتان، وبيتٌ هادئ واحد. اختر من أين تبدأ.',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'مجموعات بطاقات لإثراء الحوار في الضيافة.',
     ffEnter: 'افتح المجموعات',
     trKicker: 'عونٌ للذكر',
@@ -36,7 +36,7 @@ export const ar: Dictionary = {
   /* v4 FR-41.2/41.4 — التنقّل بين الأقسام. */
   nav: {
     home: 'الرئيسية',
-    homeAria: 'الرئيسية — Feast Fury',
+    homeAria: 'الرئيسية — Feast Cards',
     sectionsAria: 'الأقسام',
   },
 

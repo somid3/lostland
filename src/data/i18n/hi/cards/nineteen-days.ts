@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Nineteen Days (FR-21.2).
+ * Feast Cards — Hindi prompts for Nineteen Days (FR-21.2).
  * Badí' calendar trivia; the "(Answer: …)" marker is kept literally
  * (FR-16.4). Facts stay identical; Bahá'í terms use the Devanagari forms
  * conventional in Hindi Bahá'í materials (नौरोज़, अय्याम-ए-हा, बदी).

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — root layout, locale-scoped (FR-17.2/17.7).
+ * Feast Cards — root layout, locale-scoped (FR-17.2/17.7).
  *
  * ALL routes live under /[locale]/…, so this IS the app's root layout (the
  * official Next.js i18n-routing shape): it owns <html lang dir> per locale —
@@ -41,7 +41,7 @@ export function generateMetadata({ params }: LocaleLayoutProps): Metadata {
     title: dict.meta.title,
     description: dict.meta.description,
     manifest: '/manifest.webmanifest',
-    appleWebApp: { capable: true, title: 'Feast Fury', statusBarStyle: 'black-translucent' },
+    appleWebApp: { capable: true, title: 'Feast Cards', statusBarStyle: 'black-translucent' },
     icons: { apple: '/pwa-icon.png' },
   };
 }

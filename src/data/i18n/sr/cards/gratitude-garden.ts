@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Gratitude Garden (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Gratitude Garden (FR-21.2/21.5).
  * Reflection deck; prompts to notice and share daily blessings.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

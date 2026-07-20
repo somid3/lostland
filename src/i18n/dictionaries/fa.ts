@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian UI dictionary (FR-17.1/17.4, RTL proof locale).
+ * Feast Cards — Persian UI dictionary (FR-17.1/17.4, RTL proof locale).
  * Register: polite plural (شما), warm, never slangy (localization-plan §4.5).
  * Digits are NOT typed here — templates receive Persian numerals from
  * Intl.NumberFormat at fill time (FR-17.6). Arrows in back links point
@@ -11,18 +11,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const fa: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'کارتی بردارید؛ گفت‌وگویی آغاز کنید. دسته‌های کارت برای شادتر شدن ضیافت نوزده‌روزه.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'دسته پیدا نشد — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'دسته پیدا نشد — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
   hub: {
     welcome: 'دو بخش، یک خانهٔ آرام. از کجا آغاز می‌کنید؟',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'دسته‌های کارت برای گفت‌وگو در ضیافت.',
     ffEnter: 'باز کردن دسته‌ها',
     trKicker: 'یاریگر نیایش',
@@ -34,7 +34,7 @@ export const fa: Dictionary = {
   /* v4 FR-41.2/41.4 — پیمایش میان بخش‌ها. */
   nav: {
     home: 'خانه',
-    homeAria: 'خانه — Feast Fury',
+    homeAria: 'خانه — Feast Cards',
     sectionsAria: 'بخش‌ها',
   },
 

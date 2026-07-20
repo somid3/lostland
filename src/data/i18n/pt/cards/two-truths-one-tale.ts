@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Two Truths, One Tale (FR-21.2).
+ * Feast Cards — Portuguese prompts for Two Truths, One Tale (FR-21.2).
  * Party game; spot the invented story among true ones.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

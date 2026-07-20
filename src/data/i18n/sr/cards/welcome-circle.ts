@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Welcome Circle (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Welcome Circle (FR-21.2/21.5).
  * Icebreakers; warm, polite "vi" register, all ages (content rules 1–5).
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

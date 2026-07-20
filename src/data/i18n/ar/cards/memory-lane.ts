@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Memory Lane (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Memory Lane (FR-21.2). RTL locale.
  * Reflection deck; relive favorite moments from community life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

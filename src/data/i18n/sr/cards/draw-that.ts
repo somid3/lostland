@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Draw That! (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Draw That! (FR-21.2/21.5).
  * Party game; sketch the clue while your team guesses.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

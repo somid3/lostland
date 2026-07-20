@@ -1,5 +1,5 @@
 /**
- * Feast Fury — the 19 Nineteen-Day-Feast decks (v3, FR-32 / FR-33).
+ * Feast Cards — the 19 Nineteen-Day-Feast decks (v3, FR-32 / FR-33).
  *
  * Names (transliterations WITH diacritics) and English meanings are VERBATIM
  * from the strategist's authoritative calendar note

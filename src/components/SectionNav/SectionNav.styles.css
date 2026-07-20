@@ -58,7 +58,7 @@
   color: var(--ink-500);
   padding: 7px 14px;
   border-radius: var(--radius-pill);
-  white-space: nowrap; /* "Feast Fury" never wraps in a narrow bar */
+  white-space: nowrap; /* "Feast Cards" never wraps in a narrow bar */
   transition: color var(--t-fast), background var(--t-fast);
 }
 .snav-link:hover {

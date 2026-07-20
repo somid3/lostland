@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Around the World (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Around the World (FR-21.2). RTL locale.
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4). Facts
  * stay identical; Arabic exonyms used (نيودلهي، سيدني، فرانكفورت، سانتياغو،
  * مدينة بنما). Eastern Arabic digits in authored text.

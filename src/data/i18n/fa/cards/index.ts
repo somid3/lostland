@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian card-prompt registry (FR-17.4/17.8, RTL locale).
+ * Feast Cards — Persian card-prompt registry (FR-17.4/17.8, RTL locale).
  *
  * One file per deck (deckId → { cardId → translated prompt }), keeping the
  * literal "(Answer: …)" machine marker on trivia cards (FR-16.4) — only the

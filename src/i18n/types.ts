@@ -1,5 +1,5 @@
 /**
- * Feast Fury — UI dictionary shape (FR-17.4, localization-plan.md §3.1).
+ * Feast Cards — UI dictionary shape (FR-17.4, localization-plan.md §3.1).
  *
  * Every user-visible chrome string lives here — buttons, hints, counters,
  * aria labels, templates. Card/deck CONTENT is not chrome and lives in
@@ -30,7 +30,7 @@ export interface Dictionary {
   meta: {
     title: string;
     description: string;
-    /** "{deck} — Feast Fury" */
+    /** "{deck} — Feast Cards" */
     deckTitle: string;
     notFoundTitle: string;
     /** v4 — browser title of the counter page ("Transcendental — …"). */
@@ -39,14 +39,14 @@ export interface Dictionary {
 
   /**
    * v4 (FR-41.1) — the section hub at /[locale]: a welcome line + two
-   * entry cards. The two section NAMES ("Feast Fury", "Transcendental")
+   * entry cards. The two section NAMES ("Feast Cards", "Transcendental")
    * are stable coined names across all locales on purpose (designer flag
    * 1 — like the wordmark, disambiguated by the localized kicker/desc).
    */
   hub: {
     /** The short welcome line under the wordmark. */
     welcome: string;
-    /** Feast Fury card: name (invariant), 5–10 word description, CTA. */
+    /** Feast Cards card: name (invariant), 5–10 word description, CTA. */
     ffTitle: string;
     ffDesc: string;
     ffEnter: string;
@@ -61,7 +61,7 @@ export interface Dictionary {
   nav: {
     /** The "Home" (hub) link label. */
     home: string;
-    /** aria-label of the wordmark → hub affordance ("Home — Feast Fury"). */
+    /** aria-label of the wordmark → hub affordance ("Home — Feast Cards"). */
     homeAria: string;
     /** aria-label of the section-links group ("Sections"). */
     sectionsAria: string;

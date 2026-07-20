@@ -1,5 +1,5 @@
 /**
- * Feast Fury — reverent abstract cover motifs for the feast decks (v3,
+ * Feast Cards — reverent abstract cover motifs for the feast decks (v3,
  * FR-32.5 / content rule 10 — HARD).
  *
  * SVG inner markup (paths/circles only), lifted VERBATIM from the designer's

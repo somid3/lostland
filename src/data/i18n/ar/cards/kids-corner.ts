@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Kids' Corner (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Kids' Corner (FR-21.2). RTL locale.
  * Icebreakers for young friends; playful, giggly, all ages.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Kids' Corner (FR-21.2).
+ * Feast Cards — Portuguese prompts for Kids' Corner (FR-21.2).
  * Icebreakers for young friends; playful, giggly, all ages.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

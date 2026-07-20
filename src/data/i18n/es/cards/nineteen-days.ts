@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish prompts for Nineteen Days (FR-17.4).
+ * Feast Cards — Spanish prompts for Nineteen Days (FR-17.4).
  * Trivia answers stay factually identical; only the form is localized
  * (localization-plan §4). Badí' calendar terms keep their original
  * transliteration (Ayyám-i-Há, Naw-Rúz, Badí', Bahá, váhid). The

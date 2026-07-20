@@ -1,4 +1,4 @@
-# Feast Fury v4 — Developer implementation notes (v3 → v4 diff)
+# Feast Cards v4 — Developer implementation notes (v3 → v4 diff)
 
 Author: Developer (v4) | Date: 2026-07-13
 App root: this folder (`v4/developer/`). Next.js 14.2.35 · React 18 · TS · npm.
@@ -221,7 +221,7 @@ is flagged for the Customer's reverence + warmth pass (designer flag 2).
   updated in all seven (it now leads to the hub). es/pt/hi/sr counter
   strings extend the designer's table; fa/ar are the designer's
   DESIGNER-SUGGESTED strings verbatim — all flagged for the Customer pass.
-- Section names "Feast Fury" / "Transcendental" are stable coined names in
+- Section names "Feast Cards" / "Transcendental" are stable coined names in
   every locale (designer flag 1), disambiguated by the localized kicker.
 - `validate-i18n.mjs`: CHROME_KEYS extended with 14 v4 keys across all
   seven dictionaries; **no existing check weakened**. Exit 0.

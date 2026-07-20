@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian (Farsi) prompts for Two Truths, One Tale (FR-17.4).
+ * Feast Cards — Persian (Farsi) prompts for Two Truths, One Tale (FR-17.4).
  * RTL locale; polite register. cardId keys are locale-invariant;
  * a missing card falls back to English.
  */

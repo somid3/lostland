@@ -1,7 +1,7 @@
 /** Props for CardFace — the grayscale content face of a card (FR-3.2/3.5). */
 
 export interface CardFaceProps {
-  /** Small-caps strip at the top (deck name; "Feast Fury" on the 404 card). */
+  /** Small-caps strip at the top (deck name; "Feast Cards" on the 404 card). */
   title: string;
   /** Main text of the face (a card's QUESTION, or the 404 joke line). */
   prompt: string;

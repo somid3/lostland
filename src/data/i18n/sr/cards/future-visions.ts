@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Future Visions (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Future Visions (FR-21.2/21.5).
  * Discussion deck; imagine tomorrow and dream out loud together.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

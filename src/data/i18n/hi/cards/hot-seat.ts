@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Hot Seat (FR-21.2).
+ * Feast Cards — Hindi prompts for Hot Seat (FR-21.2).
  * Discussion deck; personal questions that turn up the heat — kindly.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

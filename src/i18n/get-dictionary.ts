@@ -1,5 +1,5 @@
 /**
- * Feast Fury — dictionary resolver (FR-17.4).
+ * Feast Cards — dictionary resolver (FR-17.4).
  *
  * Synchronous on purpose: seven dictionaries totalling a few KB are cheaper
  * bundled than code-split, and client components (FlipCard, slider, chips…)

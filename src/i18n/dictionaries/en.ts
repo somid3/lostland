@@ -1,5 +1,5 @@
 /**
- * Feast Fury — English UI dictionary (source language, FR-17.1).
+ * Feast Cards — English UI dictionary (source language, FR-17.1).
  * Copy is verbatim v0 chrome plus the v1 strings specced by the designer
  * (interaction-spec-v1.md §2/§4) and strategist (designer-brief §5).
  * v4 adds the hub / nav / counter blocks (FR-48.1, design-spec-v4 §5 —
@@ -9,19 +9,19 @@ import type { Dictionary } from '@/i18n/types';
 
 export const en: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'Draw a card. Spark a conversation. Decks of prompt cards that make the Nineteen Day Feast more fun.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'Deck not found — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'Deck not found — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
      in every locale (designer flag 1); only kicker/desc/CTA localize. */
   hub: {
     welcome: 'Two rooms, one quiet home. Choose where to begin.',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'Card decks to spark conversation at the Feast.',
     ffEnter: 'Open the decks',
     trKicker: 'A devotional aid',
@@ -33,7 +33,7 @@ export const en: Dictionary = {
   /* v4 FR-41.2/41.4 — cross-section navigation. */
   nav: {
     home: 'Home',
-    homeAria: 'Home — Feast Fury',
+    homeAria: 'Home — Feast Cards',
     sectionsAria: 'Sections',
   },
 

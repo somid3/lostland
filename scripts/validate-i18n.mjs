@@ -1,5 +1,5 @@
 /**
- * Feast Fury — i18n completeness validator (FR-17.9 → FR-21.7 → v3 FR-36.3).
+ * Feast Cards — i18n completeness validator (FR-17.9 → FR-21.7 → v3 FR-36.3).
  *
  * A build-time / CI check (NOT run at runtime): asserts locale coverage,
  * flags prompt-length overruns and placeholder text, verifies trivia

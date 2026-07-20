@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian (Farsi) prompts for Quote Quest (FR-17.4).
+ * Feast Cards — Persian (Farsi) prompts for Quote Quest (FR-17.4).
  * Sacred quotations follow localization-plan §4: confidently-known original
  * Persian text only, otherwise the quote stays in English inside a Persian
  * frame. The "(Answer: …)" marker is kept literally (FR-16.4); only answer

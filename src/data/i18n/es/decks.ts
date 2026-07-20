@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish deck metadata (FR-17.4, localization-plan.md §3.2/§5).
+ * Feast Cards — Spanish deck metadata (FR-17.4, localization-plan.md §3.2/§5).
  *
  * name / description / scoreNoun / howToPlay for all 20 decks. Descriptions
  * stay one short line (5–10-word rule in spirit). Score nouns are the

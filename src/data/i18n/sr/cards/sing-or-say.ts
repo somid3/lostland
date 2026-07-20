@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Sing or Say (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Sing or Say (FR-21.2/21.5).
  * Party game; songs, prayers, and favorite uplifting verses. No scripture
  * is quoted on these cards, so the sacred-content policy (§4) is N/A here.
  * cardId keys are locale-invariant; a missing card falls back to English.

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic deck metadata (FR-21.2, localization-plan-v2 §3/§5).
+ * Feast Cards — Arabic deck metadata (FR-21.2, localization-plan-v2 §3/§5).
  *
  * name / description / scoreNoun / howToPlay for all 20 decks. RTL locale —
  * layout mirrors via the v1 logical-property groundwork (FR-21.4); nothing

@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * InstallHint — a small footer telling the user how to save Feast Fury to
+ * InstallHint — a small footer telling the user how to save Feast Cards to
  * their home screen (iOS Safari / Android / other). Hidden once the app is
  * already installed (standalone). Copy is English for now (not yet localized).
  */

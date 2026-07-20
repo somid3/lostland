@@ -11,7 +11,7 @@ import type { Dictionary } from '@/i18n/types';
 import type { HubCard } from './Hub.types';
 
 /**
- * The two rooms, in display order: Feast Fury (the deck experience),
+ * The two rooms, in display order: Feast Cards (the deck experience),
  * then Transcendental (the devotional counter). The counter card carries
  * the disambiguating kicker ("A devotional aid") so the coined name never
  * reads as the trademarked program (design-spec-v4 §1.1 / D1).

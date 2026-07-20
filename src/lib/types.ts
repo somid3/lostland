@@ -1,5 +1,5 @@
 /**
- * Feast Fury — core entity types (FR-8). v1 revision (cleaner H-2 + FR-17.8).
+ * Feast Cards — core entity types (FR-8). v1 revision (cleaner H-2 + FR-17.8).
  *
  * These shapes map 1:1 onto the planned DynamoDB single-table design:
  *   Deck item        : PK "DECK#<deckId>", SK "META"

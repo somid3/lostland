@@ -1,5 +1,5 @@
 /**
- * Feast Fury — card content parsing (cleaner H-2; powers two-tap trivia,
+ * Feast Cards — card content parsing (cleaner H-2; powers two-tap trivia,
  * FR-16). Adopted verbatim from v0/nextjs-cleaner/refactored-examples.
  *
  * FR-5.4 keeps trivia answers embedded in the authored prompt text

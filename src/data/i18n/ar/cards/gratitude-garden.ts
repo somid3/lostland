@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Gratitude Garden (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Gratitude Garden (FR-21.2). RTL locale.
  * Reflection deck; prompts to notice and share daily blessings.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

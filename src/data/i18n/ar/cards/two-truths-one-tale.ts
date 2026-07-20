@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Two Truths, One Tale (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Two Truths, One Tale (FR-21.2). RTL locale.
  * Party game; spot the invented story among true ones.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

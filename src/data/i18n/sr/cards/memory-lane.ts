@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Memory Lane (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Memory Lane (FR-21.2/21.5).
  * Reflection deck; relive favorite moments from community life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

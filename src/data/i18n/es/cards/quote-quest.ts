@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish prompts for Quote Quest (FR-17.4).
+ * Feast Cards — Spanish prompts for Quote Quest (FR-17.4).
  * Sacred quotations follow localization-plan §4: official Spanish text only
  * when known verbatim, otherwise the quote stays in English inside a Spanish
  * frame. The "(Answer: …)" marker is kept literally (FR-16.4); only the

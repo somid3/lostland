@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) card-prompt registry (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) card-prompt registry (FR-21.2/21.5).
  *
  * One file per deck (deckId → { cardId → translated prompt }), keeping the
  * literal "(Answer: …)" machine marker on trivia cards (FR-16.4) — only the

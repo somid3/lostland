@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Story Harvest (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Story Harvest (FR-21.2). RTL locale.
  * Discussion deck; share memories and stories from your life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

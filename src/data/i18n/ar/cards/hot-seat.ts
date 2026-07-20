@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Hot Seat (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Hot Seat (FR-21.2). RTL locale.
  * Discussion deck; personal questions that turn up the heat — kindly.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

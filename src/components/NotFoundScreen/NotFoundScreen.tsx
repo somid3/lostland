@@ -37,7 +37,7 @@ export const NotFoundScreen = ({ locale }: NotFoundScreenProps) => {
       {/* the joke card: the SHARED face, real anatomy (cleaner H-3) */}
       <div className="nf-frame">
         <CardFace
-          title="Feast Fury"
+          title="Feast Cards"
           prompt={dict.notFound.cardPrompt}
           scoreText={formatScoreCorner(locale, dict, dict.notFound.lostNoun, LOST_SCORE)}
         />

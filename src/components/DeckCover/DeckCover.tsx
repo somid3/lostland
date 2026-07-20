@@ -71,7 +71,7 @@ export const DeckCover = (props: DeckCoverProps) => {
         /* Gradient fallback keeps its printed-card-back trimmings (FR-7.5). */
         <>
           <span className="cover-brand" aria-hidden="true">
-            FEAST FURY
+            FEAST CARDS
           </span>
           <span className="cover-medallion" aria-hidden="true">
             <i>{deck.medallion}</i>

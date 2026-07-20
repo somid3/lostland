@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish UI dictionary (FR-17.1/17.4).
+ * Feast Cards — Spanish UI dictionary (FR-17.1/17.4).
  * Register: warm, invitational, region-neutral (ustedes-friendly "tú" for
  * the intimate card voice, per localization-plan.md §4.5). No scripture is
  * quoted in chrome, so the sacred-content policy does not apply here.
@@ -8,18 +8,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const es: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'Saca una carta. Enciende la conversación. Mazos de cartas que hacen más divertida la Fiesta de Diecinueve Días.',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'Mazo no encontrado — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'Mazo no encontrado — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — el hub de secciones (nombres de sección invariantes). */
   hub: {
     welcome: 'Dos salas, un hogar tranquilo. Elige por dónde empezar.',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'Barajas para animar la conversación en la Fiesta.',
     ffEnter: 'Abrir las barajas',
     trKicker: 'Una ayuda devocional',
@@ -31,7 +31,7 @@ export const es: Dictionary = {
   /* v4 FR-41.2/41.4 — navegación entre secciones. */
   nav: {
     home: 'Inicio',
-    homeAria: 'Inicio — Feast Fury',
+    homeAria: 'Inicio — Feast Cards',
     sectionsAria: 'Secciones',
   },
 

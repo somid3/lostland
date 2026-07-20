@@ -1,5 +1,5 @@
 /**
- * Feast Fury — translation-pack registry (FR-17.8, localization-plan.md §2).
+ * Feast Cards — translation-pack registry (FR-17.8, localization-plan.md §2).
  *
  * The repository seeds these overlays on top of the English base entities
  * (repository.ts). Adding a locale is: create src/data/i18n/<code>/decks.ts

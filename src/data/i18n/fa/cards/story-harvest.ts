@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian (Farsi) prompts for Story Harvest (FR-17.4).
+ * Feast Cards — Persian (Farsi) prompts for Story Harvest (FR-17.4).
  * RTL locale; polite plural register. cardId keys are locale-invariant;
  * a missing card falls back to English.
  */

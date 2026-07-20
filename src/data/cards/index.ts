@@ -1,5 +1,5 @@
 /**
- * Feast Fury — card seed registry (FR-9.4; v3 adds the 19 feast decks,
+ * Feast Cards — card seed registry (FR-9.4; v3 adds the 19 feast decks,
  * FR-32.2/FR-33.2 — registered exactly like the 20 game decks, so the
  * repository seeds and queries them with zero changes).
  *

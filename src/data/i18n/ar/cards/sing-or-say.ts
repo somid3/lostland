@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Sing or Say (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Sing or Say (FR-21.2). RTL locale.
  * Party game; songs, prayers, and favorite uplifting verses. No scripture
  * is quoted on these cards, so the sacred-content policy (§4) is N/A here.
  * cardId keys are locale-invariant; a missing card falls back to English.

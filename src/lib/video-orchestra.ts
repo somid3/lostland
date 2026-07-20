@@ -1,5 +1,5 @@
 /**
- * Feast Fury — cover-video concurrency manager (FR-20.3).
+ * Feast Cards — cover-video concurrency manager (FR-20.3).
  *
  * At most SIX cover videos play at once; when a seventh asks to start, the
  * playing video FARTHEST from the viewport center is evicted (motion-spec

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — centralized route builders (v4 FR-40.2, architecture-routing §3).
+ * Feast Cards — centralized route builders (v4 FR-40.2, architecture-routing §3).
  *
  * v4 restructures the app into sections: the hub lives at /[locale], the whole
  * deck experience moved under /[locale]/feast-fury, and the new devotional
@@ -17,7 +17,7 @@ export function hubHref(locale: Locale): string {
   return `/${locale}`;
 }
 
-/** The Feast Fury deck gallery (the v3 landing, relocated — FR-40.1). */
+/** The Feast Cards deck gallery (the v3 landing, relocated — FR-40.1). */
 export function feastFuryHref(locale: Locale): string {
   return `/${locale}/feast-fury`;
 }

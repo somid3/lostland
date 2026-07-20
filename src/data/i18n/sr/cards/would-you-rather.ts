@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Would You Rather (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Would You Rather (FR-21.2/21.5).
  * Icebreakers; two options, one choice, friendly debate.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

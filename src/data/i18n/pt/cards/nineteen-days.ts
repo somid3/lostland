@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Nineteen Days (FR-21.2).
+ * Feast Cards — Portuguese prompts for Nineteen Days (FR-21.2).
  * Badí' calendar trivia; the "(Answer: …)" marker is kept literally
  * (FR-16.4). Facts stay identical; Bahá'í terms use the accented forms
  * conventional in Portuguese Bahá'í literature (Naw-Rúz, Ayyám-i-Há).

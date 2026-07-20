@@ -4,7 +4,7 @@
  * component never needs 'use client' itself — only the LanguageSwitcher
  * child is a client island).
  *
- * v4 FR-41.2: the two section links (Feast Fury / Transcendental) with the
+ * v4 FR-41.2: the two section links (Feast Cards / Transcendental) with the
  * current one marked active, built from the central route helpers so the
  * nav can never drift from the real route tree (FR-40.2).
  */

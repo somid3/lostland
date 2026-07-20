@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for What Would You Do? (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for What Would You Do? (FR-21.2/21.5).
  * Discussion deck; hypothetical dilemmas, warm and family-friendly.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

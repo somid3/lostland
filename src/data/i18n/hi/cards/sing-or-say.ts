@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Sing or Say (FR-21.2).
+ * Feast Cards — Hindi prompts for Sing or Say (FR-21.2).
  * Party game; songs, prayers, and favorite uplifting verses. No scripture
  * is quoted on these cards, so the sacred-content policy (§4) is N/A here.
  * cardId keys are locale-invariant; a missing card falls back to English.

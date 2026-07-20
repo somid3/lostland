@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese deck metadata (FR-21.2, localization-plan-v2 §3/§5).
+ * Feast Cards — Portuguese deck metadata (FR-21.2, localization-plan-v2 §3/§5).
  *
  * name / description / scoreNoun / howToPlay for all 20 decks. Descriptions
  * stay one short line (5–10-word rule in spirit). Score nouns are playful

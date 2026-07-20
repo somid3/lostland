@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Persian (Farsi) prompts for Dawn-Breakers (FR-17.4).
+ * Feast Cards — Persian (Farsi) prompts for Dawn-Breakers (FR-17.4).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4) and only
  * question + answer text are localized. Facts stay identical; only the form
  * is translated. cardId keys are locale-invariant. RTL locale.

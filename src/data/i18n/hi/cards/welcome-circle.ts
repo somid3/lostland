@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi prompts for Welcome Circle (FR-21.2).
+ * Feast Cards — Hindi prompts for Welcome Circle (FR-21.2).
  * Icebreakers; warm, polite आप register, all ages (content rules 1–5).
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

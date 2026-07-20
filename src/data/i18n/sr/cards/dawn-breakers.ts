@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Dawn-Breakers (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Dawn-Breakers (FR-21.2/21.5).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4) and only
  * question + answer text are localized. Facts stay identical; natural
  * Serbian exonyms are used (Širaz, Tabriz, Hajfa). Names keep accented

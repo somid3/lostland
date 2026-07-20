@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Consultation Corner (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Consultation Corner (FR-21.2/21.5).
  * Discussion deck; big questions for thoughtful group conversation.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

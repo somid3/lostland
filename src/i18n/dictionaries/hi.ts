@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi UI dictionary (FR-21.2).
+ * Feast Cards — Hindi UI dictionary (FR-21.2).
  * Register: polite आप forms, warm, never slangy (localization-plan §4.5).
  * Digits are NOT typed here — templates receive numerals from
  * Intl.NumberFormat('hi') at fill time (FR-17.6; Hindi commonly uses
@@ -10,18 +10,18 @@ import type { Dictionary } from '@/i18n/types';
 
 export const hi: Dictionary = {
   meta: {
-    title: 'Feast Fury',
+    title: 'Feast Cards',
     description:
       'एक कार्ड खींचिए। बातचीत जगाइए। कार्डों के ऐसे डेक जो उन्नीस-दिवसीय दावत को और मज़ेदार बनाते हैं।',
-    deckTitle: '{deck} — Feast Fury',
-    notFoundTitle: 'डेक नहीं मिला — Feast Fury',
-    transcendentalTitle: 'Transcendental — Feast Fury',
+    deckTitle: '{deck} — Feast Cards',
+    notFoundTitle: 'डेक नहीं मिला — Feast Cards',
+    transcendentalTitle: 'Transcendental — Feast Cards',
   },
 
   /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
   hub: {
     welcome: 'दो कक्ष, एक शांत घर। तय करें कहाँ से शुरू करें।',
-    ffTitle: 'Feast Fury',
+    ffTitle: 'Feast Cards',
     ffDesc: 'भोज में बातचीत जगाने के लिए कार्ड डेक।',
     ffEnter: 'डेक खोलें',
     trKicker: 'एक भक्ति-सहायक',
@@ -33,7 +33,7 @@ export const hi: Dictionary = {
   /* v4 FR-41.2/41.4 — खंडों के बीच नेविगेशन। */
   nav: {
     home: 'होम',
-    homeAria: 'होम — Feast Fury',
+    homeAria: 'होम — Feast Cards',
     sectionsAria: 'खंड',
   },
 

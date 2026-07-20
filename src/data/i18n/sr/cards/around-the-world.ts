@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Around the World (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Around the World (FR-21.2/21.5).
  * Trivia deck; the "(Answer: …)" marker is kept literally (FR-16.4). Facts
  * stay identical; natural Serbian exonyms are used (Nju Delhi, Sidnej,
  * Frankfurt, Panama Siti, Santjago).

@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Nineteen Days (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Nineteen Days (FR-21.2). RTL locale.
  * Badí' calendar trivia; the "(Answer: …)" marker is kept literally
  * (FR-16.4). Facts stay identical; Bahá'í terms use the customary Arabic
  * forms (النوروز، أيام الهاء، التقويم البديع). Eastern Arabic digits.

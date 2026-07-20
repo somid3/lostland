@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Story Harvest (FR-21.2).
+ * Feast Cards — Portuguese prompts for Story Harvest (FR-21.2).
  * Discussion deck; share memories and stories from your life.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

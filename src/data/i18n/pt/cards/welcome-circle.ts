@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Portuguese prompts for Welcome Circle (FR-21.2).
+ * Feast Cards — Portuguese prompts for Welcome Circle (FR-21.2).
  * Icebreakers; warm, invitational, all ages (content rules 1–5).
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

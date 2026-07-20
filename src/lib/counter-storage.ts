@@ -1,5 +1,5 @@
 /**
- * Feast Fury — persistence adapter for the Transcendental counter
+ * Feast Cards — persistence adapter for the Transcendental counter
  * (v4 FR-47, Decision D8). Same discipline as session-storage.ts:
  * (de)serialization + browser guards ONLY, every access in try/catch
  * (Safari private mode throws on ACCESS), silent degradation to

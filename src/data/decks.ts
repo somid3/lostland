@@ -1,5 +1,5 @@
 /**
- * Feast Fury — the deck catalog (FR-5.1 + v3 FR-32).
+ * Feast Cards — the deck catalog (FR-5.1 + v3 FR-32).
  *
  * GAME decks: ids, names, descriptions, score nouns, categories, howToPlay
  * lines and the curated order are VERBATIM from v0/strategist/deck-catalog.md

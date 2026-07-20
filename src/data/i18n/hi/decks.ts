@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Hindi deck metadata (FR-21.2, localization-plan-v2 §3/§5).
+ * Feast Cards — Hindi deck metadata (FR-21.2, localization-plan-v2 §3/§5).
  *
  * name / description / scoreNoun / howToPlay for all 20 decks, in Devanagari.
  * Score nouns are the playful renderings per localization-plan-v2 §5

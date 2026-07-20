@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Spanish prompts for Gratitude Garden (FR-17.4).
+ * Feast Cards — Spanish prompts for Gratitude Garden (FR-17.4).
  * cardId keys are locale-invariant; a missing card falls back to English.
  */
 import type { DeckCardTranslations } from '@/lib/types';

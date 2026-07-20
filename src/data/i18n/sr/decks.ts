@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian deck metadata (FR-21.2, FR-21.5).
+ * Feast Cards — Serbian deck metadata (FR-21.2, FR-21.5).
  *
  * SCRIPT DECISION (localization-plan-v2 §2): Serbian ships in LATIN script
  * (sr-Latn) — widely read across the diaspora, reversible; Cyrillic is a

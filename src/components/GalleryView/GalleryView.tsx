@@ -17,7 +17,7 @@
  * v4 (FR-40.1/41.2): the gallery MOVED verbatim to /[locale]/feast-fury;
  * the cross-section nav FOLDS INTO this existing header (never a second
  * bar — design-spec-v4 §1.2 placement 1): the wordmark links home to the
- * hub, the section links sit under the tagline with Feast Fury active,
+ * hub, the section links sit under the tagline with Feast Cards active,
  * and the switcher stays at its corner. Nothing else changed.
  */
 import Link from 'next/link';
@@ -44,7 +44,7 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
           {/* the wordmark is the brand — it does not translate; v4 it
               doubles as the home→hub affordance (FR-41.2) */}
           <Link className="wordmark-link" href={hubHref(locale)} aria-label={dict.nav.homeAria}>
-            <h1 className="wordmark">Feast Fury</h1>
+            <h1 className="wordmark">Feast Cards</h1>
           </Link>
           <span className="rule" aria-hidden="true" />
         </div>

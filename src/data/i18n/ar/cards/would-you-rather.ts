@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Arabic prompts for Would You Rather (FR-21.2). RTL locale.
+ * Feast Cards — Arabic prompts for Would You Rather (FR-21.2). RTL locale.
  * Icebreakers; two options, one choice, friendly debate.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

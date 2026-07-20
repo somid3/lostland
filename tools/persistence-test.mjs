@@ -1,5 +1,5 @@
 /**
- * Feast Fury v4 — persistence proof (FR-47) + More-settings capture.
+ * Feast Cards v4 — persistence proof (FR-47) + More-settings capture.
  *
  *   P1  one full hold → 94, then RELOAD (same tab) → count restored (94)
  *       — the sessionStorage in-progress count (FR-47.2).

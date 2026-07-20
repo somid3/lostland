@@ -1,5 +1,5 @@
 /**
- * Feast Fury — translation-pack shapes (FR-17.8, localization-plan.md §2).
+ * Feast Cards — translation-pack shapes (FR-17.8, localization-plan.md §2).
  *
  * A locale is "installed" purely by existing in TRANSLATION_PACKS (index.ts)
  * with a pack of this shape — no code changes needed to add pt/sr/ar/hi in

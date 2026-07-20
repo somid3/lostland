@@ -1,9 +1,9 @@
-# Feast Fury — v4
+# Feast Cards — v4
 
 Decks of prompt cards that make the Bahá'í Nineteen Day Feast more fun —
 now **two rooms under one quiet home**:
 
-- **`/[locale]`** — the HUB: two entry cards (Feast Fury / Transcendental)
+- **`/[locale]`** — the HUB: two entry cards (Feast Cards / Transcendental)
   with a slim cross-section nav + the seven-locale switcher.
 - **`/[locale]/feast-fury`** — the ENTIRE v3 deck experience, relocated
   verbatim (gallery, 20 game decks + 19 Nineteen-Day-Feast decks, the

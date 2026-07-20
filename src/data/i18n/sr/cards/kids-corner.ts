@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Kids' Corner (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Kids' Corner (FR-21.2/21.5).
  * Icebreakers for young friends; playful, giggly, all ages.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */

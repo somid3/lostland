@@ -1,5 +1,5 @@
 /**
- * Feast Fury — Serbian (Latin) prompts for Two Truths, One Tale (FR-21.2/21.5).
+ * Feast Cards — Serbian (Latin) prompts for Two Truths, One Tale (FR-21.2/21.5).
  * Party game; spot the invented story among true ones.
  * cardId keys are locale-invariant; a missing card falls back to English.
  */
