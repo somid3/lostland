@@ -39,8 +39,8 @@ export const SACRED_PHRASE = {
 /** Slider bounds (Decisions D6/D7) — one place, used by TSX + logic. */
 export const TARGET_MIN = 1;
 export const TARGET_MAX = 200;
-export const DWELL_MIN = 3;
-export const DWELL_MAX = 5;
+export const DWELL_MIN = 1;
+export const DWELL_MAX = 10;
 export const DWELL_STEP = 0.5;
 /** Z bounds (Decision D2): 0 = off, else 1–19. */
 export const Z_MIN = 0;

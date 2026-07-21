@@ -78,7 +78,7 @@ export function loadCounterSettings(): CounterSettings {
           : DEFAULT_SETTINGS.target,
       dwellSec:
         typeof parsed.dwellSec === 'number' && Number.isFinite(parsed.dwellSec)
-          ? clamp(Math.round(parsed.dwellSec * 2) / 2, 3, 5)
+          ? clamp(Math.round(parsed.dwellSec * 2) / 2, 1, 10)
           : DEFAULT_SETTINGS.dwellSec,
       zInterval:
         typeof parsed.zInterval === 'number' && Number.isFinite(parsed.zInterval)
