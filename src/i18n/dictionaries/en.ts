@@ -9,12 +9,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const en: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'Draw a card. Spark a conversation. Decks of prompt cards that make the Nineteen Day Feast more fun.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Deck not found — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
@@ -33,7 +33,7 @@ export const en: Dictionary = {
   /* v4 FR-41.2/41.4 — cross-section navigation. */
   nav: {
     home: 'Home',
-    homeAria: 'Home — Feast Cards',
+    homeAria: 'Home — Lostland',
     sectionsAria: 'Sections',
   },
 

@@ -8,8 +8,8 @@ import type { MetadataRoute } from 'next';
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Feast Cards',
-    short_name: 'Feast Cards',
+    name: 'Lostland',
+    short_name: 'Lostland',
     description: 'Card decks for gatherings, plus a devotional counter.',
     start_url: '/',
     scope: '/',

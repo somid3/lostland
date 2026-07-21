@@ -13,12 +13,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const ar: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'اسحب بطاقة. أشعل حوارًا. مجموعات من بطاقات الأسئلة تجعل ضيافة التسعة عشر يومًا أكثر بهجة.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'المجموعة غير موجودة — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
@@ -36,7 +36,7 @@ export const ar: Dictionary = {
   /* v4 FR-41.2/41.4 — التنقّل بين الأقسام. */
   nav: {
     home: 'الرئيسية',
-    homeAria: 'الرئيسية — Feast Cards',
+    homeAria: 'الرئيسية — Lostland',
     sectionsAria: 'الأقسام',
   },
 

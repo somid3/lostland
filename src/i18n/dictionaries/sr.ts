@@ -10,12 +10,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const sr: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'Izvucite kartu. Pokrenite razgovor. Špilovi kartica koji Gozbu devetnaestog dana čine zabavnijom.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Špil nije pronađen — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
@@ -33,7 +33,7 @@ export const sr: Dictionary = {
   /* v4 FR-41.2/41.4 — navigacija između odeljaka. */
   nav: {
     home: 'Početna',
-    homeAria: 'Početna — Feast Cards',
+    homeAria: 'Početna — Lostland',
     sectionsAria: 'Odeljci',
   },
 

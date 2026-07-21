@@ -28,6 +28,9 @@
 /* --- 1. the screen: a dim calm field (reading-overlay register) --- */
 .counter-screen {
   min-height: 100vh;
+  /* flow-root: contain descendant margins (e.g. the practice-history bottom
+     margin) so the dark field reaches the footer with no white body gap */
+  display: flow-root;
   background:
     radial-gradient(130% 95% at 50% 12%, rgba(61, 61, 61, 0.4), rgba(61, 61, 61, 0) 62%),
     var(--ink-900);

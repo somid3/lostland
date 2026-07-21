@@ -1,11 +1,12 @@
 /* ============================================================
-   InstallHint — a quiet footer with "add to home screen" steps.
-   Light by default (hub / gallery / play); dark variant on the
-   Transcendental counter route. Grayscale chrome, like the rest.
+   InstallHint — an interactive "add to home screen" footer.
+   A sliding iOS/Android toggle; the chosen device's steps rise
+   in one-by-one. Light by default (hub / gallery / play), dark
+   variant on the Transcendental counter route. Grayscale chrome.
    ============================================================ */
 .install-hint {
   margin-top: 56px;
-  padding: 20px 16px calc(22px + env(safe-area-inset-bottom, 0px));
+  padding: 22px 16px calc(24px + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--line-300, rgba(0, 0, 0, 0.12));
   text-align: center;
   color: var(--ink-500, #5a5a5a);
@@ -13,30 +14,167 @@
   line-height: 1.55;
 }
 .install-hint .ih-lead {
-  margin: 0 0 3px;
+  margin: 0 0 12px;
   font-weight: 600;
   color: var(--ink-900, #141414);
 }
-.install-hint .ih-step {
-  margin: 0;
+
+/* ---- segmented device toggle with a sliding thumb ---- */
+.ih-seg {
+  --seg-w: 122px;
+  position: relative;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.06);
 }
-.install-hint .ih-note {
-  margin: 5px 0 0;
+.ih-seg-thumb {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: var(--seg-w);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+  transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.ih-seg-thumb--ios {
+  transform: translateX(0);
+}
+.ih-seg-thumb--android {
+  transform: translateX(var(--seg-w));
+}
+.ih-seg-btn {
+  position: relative;
+  z-index: 1;
+  width: var(--seg-w);
+  padding: 7px 0;
+  border: 0;
+  background: none;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-500, #6a6a6a);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.ih-seg-btn.is-active {
+  color: var(--ink-900, #141414);
+}
+
+/* ---- the numbered steps ---- */
+.ih-steps {
+  list-style: none;
+  margin: 16px auto 0;
+  padding: 0;
+  max-width: 306px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ih-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  opacity: 0;
+  animation: ih-rise 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+@keyframes ih-rise {
+  from {
+    opacity: 0;
+    transform: translateY(7px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ih-badge {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 999px;
+  background: var(--ink-900, #141414);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.ih-text {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-600, #4a4a4a);
+}
+.ih-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.06);
+  font-weight: 600;
+  color: var(--ink-900, #141414);
+  white-space: nowrap;
+}
+.ih-ic {
+  width: 13px;
+  height: 13px;
+}
+
+.ih-note {
+  margin: 16px 0 0;
   opacity: 0.72;
 }
 
-/* dark "sanctuary" (counter route) */
+/* ---- dark "sanctuary" variant (counter route) ---- */
 .install-hint--dark {
-  border-top-color: rgba(255, 255, 255, 0.12);
+  /* the footer is mounted outside the min-height:100vh counter field, so on
+     the dark route give it its own dark background (and drop the top margin)
+     — otherwise the white text lands on the light body and can't be read */
+  margin-top: 0;
+  background: var(--ink-900, #141414);
+  border-top-color: #000; /* was a faint white hairline — blend into the dark field */
   color: rgba(255, 255, 255, 0.62);
 }
 .install-hint--dark .ih-lead {
   color: #fff;
 }
+.install-hint--dark .ih-seg {
+  background: rgba(255, 255, 255, 0.1);
+}
+.install-hint--dark .ih-seg-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: none;
+}
+.install-hint--dark .ih-seg-btn {
+  color: rgba(255, 255, 255, 0.6);
+}
+.install-hint--dark .ih-seg-btn.is-active {
+  color: #fff;
+}
+.install-hint--dark .ih-badge {
+  background: #fff;
+  color: #111;
+}
+.install-hint--dark .ih-text {
+  color: rgba(255, 255, 255, 0.75);
+}
+.install-hint--dark .ih-chip {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  .install-hint {
-    /* nothing animates here, but keep the contract explicit */
+  .ih-step {
+    animation: none;
+    opacity: 1;
+  }
+  .ih-seg-thumb {
     transition: none;
   }
 }

@@ -8,12 +8,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const es: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'Saca una carta. Enciende la conversación. Mazos de cartas que hacen más divertida la Fiesta de Diecinueve Días.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Mazo no encontrado — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — el hub de secciones (nombres de sección invariantes). */
@@ -31,7 +31,7 @@ export const es: Dictionary = {
   /* v4 FR-41.2/41.4 — navegación entre secciones. */
   nav: {
     home: 'Inicio',
-    homeAria: 'Inicio — Feast Cards',
+    homeAria: 'Inicio — Lostland',
     sectionsAria: 'Secciones',
   },
 

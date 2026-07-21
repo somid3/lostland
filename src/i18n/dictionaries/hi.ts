@@ -10,12 +10,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const hi: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'एक कार्ड खींचिए। बातचीत जगाइए। कार्डों के ऐसे डेक जो उन्नीस-दिवसीय दावत को और मज़ेदार बनाते हैं।',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'डेक नहीं मिला — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
@@ -33,7 +33,7 @@ export const hi: Dictionary = {
   /* v4 FR-41.2/41.4 — खंडों के बीच नेविगेशन। */
   nav: {
     home: 'होम',
-    homeAria: 'होम — Feast Cards',
+    homeAria: 'होम — Lostland',
     sectionsAria: 'खंड',
   },
 

@@ -16,6 +16,7 @@
  * composes the shell — a deliberate, commented seam.
  */
 import type { Metadata } from 'next';
+import { PracticeHistory } from '@/components/PracticeHistory';
 import { SectionNav } from '@/components/SectionNav';
 import { TranscendentalCounter } from '@/components/TranscendentalCounter';
 import { isLocale } from '@/i18n/config';
@@ -41,6 +42,8 @@ export default function TranscendentalPage({ params }: TranscendentalPageProps) 
           TranscendentalCounter.styles.css §1) */}
       <SectionNav locale={locale} active="transcendental" variant="min" />
       <TranscendentalCounter locale={locale} />
+      {/* daily practice history — compact calendar under the circle */}
+      <PracticeHistory locale={locale} />
     </div>
   );
 }

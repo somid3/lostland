@@ -1,20 +1,20 @@
 'use client';
 
 /**
- * InstallHint logic — detect the platform (for the right "Add to Home Screen"
- * wording), whether we're already installed (standalone → hide the hint), and
- * whether we're on the dark counter route (→ dark footer). All browser reads
- * happen after mount so the static-exported server shell never mismatches.
+ * InstallHint logic — pick the default device tab from the user agent (they can
+ * switch it), detect whether we're already installed (standalone → hide the
+ * hint), and whether we're on the dark counter route (→ dark footer). All
+ * browser reads happen after mount so the server shell never mismatches.
  */
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import type { InstallHintLogic, InstallPlatform } from './InstallHint.types';
+import type { InstallHintLogic, InstallOs } from './InstallHint.types';
 
 export function useInstallHintLogic(): InstallHintLogic {
   const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
-  const [platform, setPlatform] = useState<InstallPlatform>('other');
   const [standalone, setStandalone] = useState(false);
+  const [os, setOs] = useState<InstallOs>('ios');
 
   useEffect(() => {
     const ua = navigator.userAgent || '';
@@ -23,7 +23,8 @@ export function useInstallHintLogic(): InstallHintLogic {
       // iPadOS 13+ reports as "MacIntel" — tell it apart by touch support
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const isAndroid = /android/i.test(ua);
-    setPlatform(isIOS ? 'ios' : isAndroid ? 'android' : 'other');
+    // Default the tab to the user's device; fall back to iOS on desktop.
+    setOs(isAndroid && !isIOS ? 'android' : 'ios');
 
     const nav = window.navigator as Navigator & { standalone?: boolean };
     const standaloneMq =
@@ -36,8 +37,9 @@ export function useInstallHintLogic(): InstallHintLogic {
 
   return {
     mounted,
-    platform,
     standalone,
+    os,
+    selectOs: setOs,
     dark: (pathname ?? '').includes('/transcendental'),
   };
 }

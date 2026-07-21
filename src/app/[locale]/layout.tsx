@@ -41,7 +41,7 @@ export function generateMetadata({ params }: LocaleLayoutProps): Metadata {
     title: dict.meta.title,
     description: dict.meta.description,
     manifest: '/manifest.webmanifest',
-    appleWebApp: { capable: true, title: 'Feast Cards', statusBarStyle: 'black-translucent' },
+    appleWebApp: { capable: true, title: 'Lostland', statusBarStyle: 'black-translucent' },
     icons: { apple: '/pwa-icon.png' },
   };
 }

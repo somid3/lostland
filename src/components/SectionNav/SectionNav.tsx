@@ -59,8 +59,8 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
     <header className={`section-nav${variant === 'min' ? ' section-nav--min' : ''}`}>
       {/* the wordmark doubles as the "home / hub" affordance (FR-41.2) */}
       <Link className="snav-brand" href={hubHref(locale)} aria-label={dict.nav.homeAria}>
-        {/* the wordmark is the brand — it does not translate */}
-        <span className="snav-mark">Feast Cards</span>
+        {/* the wordmark is the site brand — it does not translate */}
+        <span className="snav-mark">Lostland</span>
       </Link>
 
       {/* 'min' keeps the middle empty so the bar stays whisper-quiet */}

@@ -11,12 +11,12 @@ import type { Dictionary } from '@/i18n/types';
 
 export const fa: Dictionary = {
   meta: {
-    title: 'Feast Cards',
+    title: 'Lostland',
     description:
       'کارتی بردارید؛ گفت‌وگویی آغاز کنید. دسته‌های کارت برای شادتر شدن ضیافت نوزده‌روزه.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'دسته پیدا نشد — Feast Cards',
-    transcendentalTitle: 'Transcendental — Feast Cards',
+    transcendentalTitle: 'Transcendental — Lostland',
   },
 
   /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
@@ -34,7 +34,7 @@ export const fa: Dictionary = {
   /* v4 FR-41.2/41.4 — پیمایش میان بخش‌ها. */
   nav: {
     home: 'خانه',
-    homeAria: 'خانه — Feast Cards',
+    homeAria: 'خانه — Lostland',
     sectionsAria: 'بخش‌ها',
   },
 

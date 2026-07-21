@@ -40,6 +40,7 @@ import {
   saveCounterSettings,
 } from '@/lib/counter-storage';
 import type { CounterSettings } from '@/lib/counter-storage';
+import { recordProgress } from '@/lib/meditation-history';
 import { fillTemplate, formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
@@ -98,6 +99,8 @@ export function useTranscendentalCounterLogic(
   const rafRef = useRef<number | null>(null);
   const cueTimerRef = useRef<number | null>(null);
   const ringRef = useRef<SVGCircleElement>(null);
+  // First-recitation time of the current run → daily duration (practice history).
+  const runStartRef = useRef<number | null>(null);
 
   /* keep mirrors in sync (listeners read refs, never stale state) */
   useEffect(() => {
@@ -208,12 +211,32 @@ export function useTranscendentalCounterLogic(
   const commit = useCallback(() => {
     const t = settingsRef.current.target;
     const z = settingsRef.current.zInterval;
+    // First recitation of a fresh run → start the daily duration clock.
+    if (remainingRef.current === t) runStartRef.current = Date.now();
     const next = Math.max(0, remainingRef.current - 1); // floor 0 (FR-44.7)
     remainingRef.current = next;
     setRemaining(next);
     saveCounterCount(next); // survive an accidental reload (FR-47.2)
 
     const completed = t - next;
+
+    // Daily practice history (localStorage): reps only grow; the total time is
+    // recorded ONLY on a completion whose run start we captured (a run resumed
+    // across sessions has no single duration). Unfinished days keep reps but
+    // never a time — the calendar shows them in a distinct colour instead.
+    recordProgress({
+      target: t,
+      reps: completed,
+      completed: next === 0,
+      durationMs:
+        next === 0 && runStartRef.current != null
+          ? Date.now() - runStartRef.current
+          : undefined,
+    });
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('ff:practice-updated'));
+    }
+
     if (next === 0) {
       // Completion ALWAYS wins at zero (§2.5) — even though 95 % 19 === 0.
       if (settingsRef.current.soundOn) playCompletion();
