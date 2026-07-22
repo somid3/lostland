@@ -69,7 +69,7 @@
   align-items: center;
 }
 .counter-frame {
-  margin: 18px 0 6px;
+  margin: 26px 0 0; /* now sits below the dial + instruction */
   text-align: center;
   font-size: 14px;
   line-height: 1.5;
@@ -212,14 +212,15 @@
 /* --- 3. the count circle + dwell ring (FR-44.3) --- */
 .count-stage {
   position: relative;
-  margin: 30px auto 6px;
+  /* Nest-style: the dial leads the screen, right under the nav */
+  margin: 12px auto 6px;
 }
 .count-circle {
   appearance: none;
   -webkit-tap-highlight-color: transparent;
   position: relative;
   display: block;
-  width: min(74vw, 300px);
+  width: min(88vw, 480px); /* Nest-dial scale: nearly full width on phones */
   aspect-ratio: 1;
   border-radius: 50%;
   border: 0;
@@ -262,7 +263,7 @@
 .cc-num {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(64px, 20vw, 104px);
+  font-size: clamp(84px, 32vw, 168px); /* thermostat-large (Nest reference) */
   line-height: 1;
   color: #fff;
   font-variant-numeric: tabular-nums;

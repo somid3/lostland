@@ -45,6 +45,21 @@ export const DWELL_STEP = 0.5;
 /** Z bounds (Decision D2): 0 = off, else 1–19. */
 export const Z_MIN = 0;
 export const Z_MAX = 19;
+
+/** Ambient soundtrack display names (invariant, like deck names) —
+    track N plays /soundtracks/track-NN.mp3 (10-minute seamless loops). */
+export const SOUNDTRACK_NAMES = [
+  'Stillness',
+  'Deep Earth',
+  'Ocean Air',
+  'Temple',
+  'Dawn',
+  'Night Sky',
+  'Cavern',
+  'Garden',
+  'Ember',
+  'Horizon',
+] as const;
 /** The two quick-set chips (D6): a Váḥid and the daily ninety-five. */
 export const QUICK_TARGETS = [19, 95] as const;
 
@@ -103,4 +118,6 @@ export interface TranscendentalCounterLogic {
   stepZ: (delta: number) => void;
   toggleSound: () => void;
   toggleHaptic: () => void;
+  toggleTick: () => void;
+  setSoundtrack: (n: number) => void;
 }

@@ -29,7 +29,7 @@ const COUNT_KEY = 'ff-transcendental-count';
 export interface CounterSettings {
   /** Target repetitions T — default 95, range 1–200 (D6). */
   target: number;
-  /** Dwell seconds D — default 3.0, range 3–5 step 0.5 (D7). */
+  /** Dwell seconds D — default 3.0, range 1–10 step 0.5 (D7, widened). */
   dwellSec: number;
   /** Milestone interval Z — default 19, 0 = off, else 1–19 (D2). */
   zInterval: number;
@@ -37,6 +37,10 @@ export interface CounterSettings {
   soundOn: boolean;
   /** Haptic on/off (FR-46.4) — a third channel, never the only one. */
   hapticOn: boolean;
+  /** Per-count tick (secondary sound) — plays on every ordinary count. */
+  tickOn: boolean;
+  /** Ambient soundtrack: 0 = off, 1–10 = /soundtracks/track-NN.mp3 (looped). */
+  soundtrack: number;
 }
 
 /** The defaults — also the server-rendered shell values (FR-47.4). */
@@ -46,6 +50,8 @@ export const DEFAULT_SETTINGS: CounterSettings = {
   zInterval: 19,
   soundOn: true,
   hapticOn: true,
+  tickOn: true,
+  soundtrack: 0,
 };
 
 /** Clamp helpers so a hand-edited/corrupt payload can never wedge the UI. */
@@ -87,6 +93,11 @@ export function loadCounterSettings(): CounterSettings {
       soundOn: typeof parsed.soundOn === 'boolean' ? parsed.soundOn : DEFAULT_SETTINGS.soundOn,
       hapticOn:
         typeof parsed.hapticOn === 'boolean' ? parsed.hapticOn : DEFAULT_SETTINGS.hapticOn,
+      tickOn: typeof parsed.tickOn === 'boolean' ? parsed.tickOn : DEFAULT_SETTINGS.tickOn,
+      soundtrack:
+        typeof parsed.soundtrack === 'number' && Number.isFinite(parsed.soundtrack)
+          ? clamp(Math.round(parsed.soundtrack), 0, 10)
+          : DEFAULT_SETTINGS.soundtrack,
     };
   } catch {
     return { ...DEFAULT_SETTINGS }; // corrupted JSON / blocked → defaults

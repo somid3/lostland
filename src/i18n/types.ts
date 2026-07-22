@@ -93,6 +93,13 @@ export interface Dictionary {
     soundSub: string;
     hapticLabel: string;
     hapticSub: string;
+    /** Per-count tick toggle (secondary sound on every count). */
+    tickLabel: string;
+    tickSub: string;
+    /** Ambient soundtrack picker (Off + ten looped tracks; names invariant). */
+    trackLabel: string;
+    trackSub: string;
+    trackOff: string;
     /** Reset control + the "More settings" disclosure summary. */
     reset: string;
     more: string;

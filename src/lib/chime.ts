@@ -124,6 +124,23 @@ export function playMilestone(): void {
 }
 
 /**
+ * The optional per-count tick (secondary sound): ONE very short, quiet,
+ * lower blip on every ordinary count — clearly softer and shorter than the
+ * milestone bell so the every-Z ding stays the "event". Toggleable in
+ * More settings (tickOn) and gated by the master sound switch.
+ */
+export function playTick(): void {
+  try {
+    ensureAudio();
+    if (!ctx) return;
+    // a quick, low, quiet tap: sub-fifth root, tiny gain, ~140 ms tail
+    strikeBell(ctx.currentTime, ROOT_HZ * 0.5, PEAK_GAIN * 0.4, 0.14);
+  } catch {
+    /* silent no-op — the count itself is the feedback */
+  }
+}
+
+/**
  * The completion chime (FR-45.3): a distinct, resolving ascending arpeggio —
  * root → fifth → octave, ~150 ms apart, longer ~2.2 s decay. Clearly
  * different in motion, note count, and length from the milestone bell.

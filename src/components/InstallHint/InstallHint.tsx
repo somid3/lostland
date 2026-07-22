@@ -106,6 +106,11 @@ export const InstallHint = () => {
       </ol>
 
       <p className="ih-note">Your progress and settings are saved on this device.</p>
+
+      {/* Lostland wordmark — transparent PNG; black by default, inverts to
+          white on the dark counter route (one image works on both fields) */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className="ih-wordmark" src="/lostland-wordmark.png" alt="Lostland" width={100} height={22} />
     </footer>
   );
 };

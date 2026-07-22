@@ -21,6 +21,7 @@ import {
   DWELL_MAX,
   DWELL_MIN,
   DWELL_STEP,
+  SOUNDTRACK_NAMES,
   TARGET_MAX,
   TARGET_MIN,
 } from './TranscendentalCounter.types';
@@ -47,39 +48,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
 
   return (
     <main className="counter-body">
-      {/* the reverent framing line (FR-42.2) */}
-      <p className="counter-frame">{dict.counter.frame}</p>
-
-      {/* TARGET slider — the top control (FR-43.1) + 19/95 quick chips */}
-      <div className="cslider cslider--target">
-        <div className="cslider-head">
-          <label className="cslider-label" htmlFor="tc-target">
-            {dict.counter.targetLabel}
-          </label>
-          <span className="cslider-val" aria-hidden="true">
-            {logic.targetReadout}
-          </span>
-        </div>
-        <div
-          className="cslider-rail"
-          style={{ '--pct01': logic.targetFraction } as React.CSSProperties}
-        >
-          <span className="cslider-fill" aria-hidden="true" />
-          <input
-            id="tc-target"
-            type="range"
-            min={TARGET_MIN}
-            max={TARGET_MAX}
-            step={1}
-            value={settings.target}
-            aria-valuetext={logic.targetReadout}
-            onChange={(e) => logic.setTarget(Number(e.target.value))}
-          />
-        </div>
-      </div>
-
-      {/* THE COUNT CIRCLE — the press-hold target (FR-44). The number is
-          frozen while held; only the dwell ring moves. A real <button>:
+      {/* THE COUNT CIRCLE — Nest-style: the huge dial IS the top of the
+          screen (owner request, thermostat reference). The number is frozen
+          while held; only the dwell ring moves. A real <button>:
           Space holds, the focus ring proves keyboard reach (D5). */}
       <div className="count-stage">
         <button
@@ -117,7 +88,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         </button>
       </div>
 
-      {/* under the circle: the DONE caption at zero, else the instruction */}
+      {/* under the dial: the DONE caption at zero, else the instruction */}
       {logic.uiState === 'done' ? (
         <div className="counter-done">
           <span className="cd-title">{dict.counter.doneTitle}</span>
@@ -126,6 +97,37 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       ) : (
         <p className="instr">{dict.counter.instr}</p>
       )}
+
+      {/* the reverent framing line (FR-42.2) — now below the dial */}
+      <p className="counter-frame">{dict.counter.frame}</p>
+
+      {/* TARGET slider (FR-43.1) — a control row under the dial, Nest-style */}
+      <div className="cslider cslider--target">
+        <div className="cslider-head">
+          <label className="cslider-label" htmlFor="tc-target">
+            {dict.counter.targetLabel}
+          </label>
+          <span className="cslider-val" aria-hidden="true">
+            {logic.targetReadout}
+          </span>
+        </div>
+        <div
+          className="cslider-rail"
+          style={{ '--pct01': logic.targetFraction } as React.CSSProperties}
+        >
+          <span className="cslider-fill" aria-hidden="true" />
+          <input
+            id="tc-target"
+            type="range"
+            min={TARGET_MIN}
+            max={TARGET_MAX}
+            step={1}
+            value={settings.target}
+            aria-valuetext={logic.targetReadout}
+            onChange={(e) => logic.setTarget(Number(e.target.value))}
+          />
+        </div>
+      </div>
 
       {/* MORE SETTINGS — collapsed by default so the screen stays calm
           (FR-42.4): dwell slider, Z stepper, sound + haptic toggles */}
@@ -215,6 +217,44 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
               aria-label={dict.counter.hapticLabel}
               onClick={logic.toggleHaptic}
             />
+          </div>
+
+          {/* the optional per-count tick (secondary sound) */}
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.tickLabel}
+              <span className="more-sub">{dict.counter.tickSub}</span>
+            </span>
+            <button
+              type="button"
+              className="toggle"
+              role="switch"
+              aria-checked={settings.tickOn}
+              aria-label={dict.counter.tickLabel}
+              onClick={logic.toggleTick}
+            />
+          </div>
+
+          {/* the ambient soundtrack: Off + ten seamless 10-minute loops,
+              persisted in localStorage with the rest of the settings */}
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.trackLabel}
+              <span className="more-sub">{dict.counter.trackSub}</span>
+            </span>
+            <select
+              className="track-select"
+              value={settings.soundtrack}
+              aria-label={dict.counter.trackLabel}
+              onChange={(e) => logic.setSoundtrack(Number(e.target.value))}
+            >
+              <option value={0}>{dict.counter.trackOff}</option>
+              {SOUNDTRACK_NAMES.map((name, i) => (
+                <option key={name} value={i + 1}>
+                  {name}
+                </option>
+              ))}
+            </select>
           </div>
         </div>
       </details>

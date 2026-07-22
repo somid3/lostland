@@ -280,6 +280,31 @@
    no partial ring fill (empty → full at the threshold, the state word
    does the work), instant count changes, and the bloom cues become brief
    STATIC border highlights — no pulsing, no breathing. */
+/* --- ambient soundtrack picker (More settings row) --- */
+.track-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-90);
+  border-radius: 10px;
+  font: 600 12.5px var(--font-sans);
+  padding: 8px 30px 8px 12px;
+  cursor: pointer;
+  /* a small chevron so it reads as a picker on the dark field */
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ffffff' stroke-opacity='.7' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+.track-select:hover {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+.track-select option {
+  /* native popup: give it readable colors on every platform */
+  background: #17171b;
+  color: #fff;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .count-circle,
   .cc-face,
@@ -323,9 +348,7 @@
   .counter-body {
     padding: 4px 18px 64px;
   }
-  .count-circle {
-    width: min(78vw, 280px);
-  }
+  /* (the dial keeps its Nest-scale base width — no mobile cap; owner request) */
   .cp-translit {
     font-size: 23px;
   }

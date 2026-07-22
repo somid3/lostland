@@ -31,7 +31,7 @@
  * the server render is the stable default shell, the FeastBand pattern).
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ensureAudio, playCompletion, playMilestone } from '@/lib/chime';
+import { ensureAudio, playCompletion, playMilestone, playTick } from '@/lib/chime';
 import {
   DEFAULT_SETTINGS,
   loadCounterCount,
@@ -101,6 +101,8 @@ export function useTranscendentalCounterLogic(
   const ringRef = useRef<SVGCircleElement>(null);
   // First-recitation time of the current run → daily duration (practice history).
   const runStartRef = useRef<number | null>(null);
+  // The looping ambient soundtrack element (never in the DOM; logic-owned).
+  const trackRef = useRef<HTMLAudioElement | null>(null);
 
   /* keep mirrors in sync (listeners read refs, never stale state) */
   useEffect(() => {
@@ -170,6 +172,9 @@ export function useTranscendentalCounterLogic(
       if (remainingRef.current <= 0) return; // DONE is inert (FR-44.7)
       if (now - lastReleaseRef.current < PRESS_DEBOUNCE_MS) return; // §2.4
       ensureAudio(); // resume AudioContext on the user gesture (FR-45.5)
+      // gesture-safe soundtrack start (autoplay may have blocked it on load)
+      const tr = trackRef.current;
+      if (tr && tr.paused) void tr.play().catch(() => undefined);
       activePointerRef.current = pointerId;
       t0Ref.current = now;
       holdRef.current = 'holding';
@@ -256,6 +261,9 @@ export function useTranscendentalCounterLogic(
         )}`,
       );
     } else {
+      // the optional secondary sound: a soft tick on every ordinary count
+      // (milestone/completion counts already ring their own chime)
+      if (settingsRef.current.soundOn && settingsRef.current.tickOn) playTick();
       setLiveMessage(fillTemplate(locale, dict.counter.srCount, { n: next }));
     }
   }, [dict, fireCue, locale, vibrate]);
@@ -447,6 +455,36 @@ export function useTranscendentalCounterLogic(
     () => applySettings({ hapticOn: !settingsRef.current.hapticOn }),
     [applySettings],
   );
+  const toggleTick = useCallback(
+    () => applySettings({ tickOn: !settingsRef.current.tickOn }),
+    [applySettings],
+  );
+  /** SOUNDTRACK_CHANGE: 0 = off, 1–10 = the looped ambient track (FR-45.6-adjacent). */
+  const setSoundtrack = useCallback(
+    (n: number) => applySettings({ soundtrack: clamp(Math.round(n), 0, 10) }),
+    [applySettings],
+  );
+
+  /* ---- the ambient soundtrack element: created on selection, looped,
+     replaced on change, paused on unmount. play() can be autoplay-blocked
+     before any gesture — pressStart retries on the next hold. ---- */
+  useEffect(() => {
+    const n = settings.soundtrack;
+    if (!n) {
+      trackRef.current = null;
+      return;
+    }
+    const audio = new Audio(`/soundtracks/track-${String(n).padStart(2, '0')}.mp3`);
+    audio.loop = true; // seamless: the tracks are exactly periodic end-to-start
+    audio.volume = 0.45;
+    audio.preload = 'auto';
+    trackRef.current = audio;
+    void audio.play().catch(() => undefined);
+    return () => {
+      audio.pause();
+      audio.src = '';
+    };
+  }, [settings.soundtrack]);
 
   /* ---- derived view state ---- */
   const uiState: CounterUiState = remaining === 0 ? 'done' : hold;
@@ -499,5 +537,7 @@ export function useTranscendentalCounterLogic(
     stepZ,
     toggleSound,
     toggleHaptic,
+    toggleTick,
+    setSoundtrack,
   };
 }
