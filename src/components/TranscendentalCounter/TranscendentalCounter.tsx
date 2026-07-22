@@ -127,11 +127,6 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <p className="instr">{dict.counter.instr}</p>
       )}
 
-      {/* RESET — back to the target, no sound (FR-44.8) */}
-      <button type="button" className="counter-reset" onClick={logic.reset}>
-        {dict.counter.reset}
-      </button>
-
       {/* MORE SETTINGS — collapsed by default so the screen stays calm
           (FR-42.4): dwell slider, Z stepper, sound + haptic toggles */}
       <details className="counter-more">

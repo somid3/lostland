@@ -128,27 +128,7 @@
   margin-inline-end: 4px;
 }
 
-/* --- 6. reset + "More settings" disclosure --- */
-.counter-reset {
-  appearance: none;
-  cursor: pointer;
-  margin: 30px auto 0;
-  background: transparent;
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-90);
-  border-radius: var(--radius-pill);
-  font: 600 13px var(--font-sans);
-  letter-spacing: 0.02em;
-  padding: 10px 26px;
-  transition:
-    border-color var(--t-fast),
-    background var(--t-fast);
-}
-.counter-reset:hover {
-  border-color: #fff;
-  background: rgba(255, 255, 255, 0.06);
-}
-
+/* --- 6. "More settings" disclosure --- */
 .counter-more {
   width: min(100%, 400px);
   margin: 26px auto 0;

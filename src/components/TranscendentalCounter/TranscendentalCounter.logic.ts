@@ -448,17 +448,6 @@ export function useTranscendentalCounterLogic(
     [applySettings],
   );
 
-  /** RESET: N := T, ring empty, IDLE, NO sound (FR-44.8). */
-  const reset = useCallback(() => {
-    abort();
-    const t = settingsRef.current.target;
-    remainingRef.current = t;
-    setRemaining(t);
-    saveCounterCount(t);
-    setCue('');
-    setLiveMessage('');
-  }, [abort]);
-
   /* ---- derived view state ---- */
   const uiState: CounterUiState = remaining === 0 ? 'done' : hold;
   const stateWord =
@@ -510,6 +499,5 @@ export function useTranscendentalCounterLogic(
     stepZ,
     toggleSound,
     toggleHaptic,
-    reset,
   };
 }

@@ -97,11 +97,10 @@ export interface TranscendentalCounterLogic {
   onKeyDown: (e: React.KeyboardEvent<HTMLButtonElement>) => void;
   onKeyUp: (e: React.KeyboardEvent<HTMLButtonElement>) => void;
   onContextMenu: (e: React.MouseEvent) => void;
-  /** Settings actions (FR-43, FR-45.6, FR-46.4) + reset (FR-44.8). */
+  /** Settings actions (FR-43, FR-45.6, FR-46.4). */
   setTarget: (t: number) => void;
   setDwell: (s: number) => void;
   stepZ: (delta: number) => void;
   toggleSound: () => void;
   toggleHaptic: () => void;
-  reset: () => void;
 }
