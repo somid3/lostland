@@ -39,7 +39,7 @@ export interface CounterSettings {
   hapticOn: boolean;
   /** Per-count tick (secondary sound) — plays on every ordinary count. */
   tickOn: boolean;
-  /** Ambient soundtrack: 0 = off, 1–10 = /soundtracks/track-NN.mp3 (looped). */
+  /** Ambient soundtrack: 0 = off, 1–6 = /soundtracks/track-NN.mp3 (looped). */
   soundtrack: number;
 }
 
@@ -80,7 +80,7 @@ export function loadCounterSettings(): CounterSettings {
     return {
       target:
         typeof parsed.target === 'number' && Number.isFinite(parsed.target)
-          ? clamp(Math.round(parsed.target), 1, 200)
+          ? clamp(Math.round(parsed.target), 20, 200)
           : DEFAULT_SETTINGS.target,
       dwellSec:
         typeof parsed.dwellSec === 'number' && Number.isFinite(parsed.dwellSec)
@@ -96,7 +96,7 @@ export function loadCounterSettings(): CounterSettings {
       tickOn: typeof parsed.tickOn === 'boolean' ? parsed.tickOn : DEFAULT_SETTINGS.tickOn,
       soundtrack:
         typeof parsed.soundtrack === 'number' && Number.isFinite(parsed.soundtrack)
-          ? clamp(Math.round(parsed.soundtrack), 0, 10)
+          ? clamp(Math.round(parsed.soundtrack), 0, 6)
           : DEFAULT_SETTINGS.soundtrack,
     };
   } catch {

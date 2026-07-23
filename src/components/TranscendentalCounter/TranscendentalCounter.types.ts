@@ -37,7 +37,7 @@ export const SACRED_PHRASE = {
 } as const;
 
 /** Slider bounds (Decisions D6/D7) — one place, used by TSX + logic. */
-export const TARGET_MIN = 1;
+export const TARGET_MIN = 20;
 export const TARGET_MAX = 200;
 export const DWELL_MIN = 1;
 export const DWELL_MAX = 10;
@@ -46,19 +46,15 @@ export const DWELL_STEP = 0.5;
 export const Z_MIN = 0;
 export const Z_MAX = 19;
 
-/** Ambient soundtrack display names (invariant, like deck names) —
-    track N plays /soundtracks/track-NN.mp3 (10-minute seamless loops). */
+/** Ambient soundtrack display names (invariant) — track N plays
+    /soundtracks/track-NN.mp3 (5-minute seamless nature-recording loops). */
 export const SOUNDTRACK_NAMES = [
-  'Stillness',
-  'Deep Earth',
-  'Ocean Air',
-  'Temple',
-  'Dawn',
-  'Night Sky',
-  'Cavern',
-  'Garden',
-  'Ember',
-  'Horizon',
+  'Ocean Coast',
+  'Wind & Water',
+  'Water Stream',
+  'Forest Ambiance',
+  'Frog Pond',
+  'Morning Calm',
 ] as const;
 /** The two quick-set chips (D6): a Váḥid and the daily ninety-five. */
 export const QUICK_TARGETS = [19, 95] as const;

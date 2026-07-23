@@ -86,7 +86,9 @@
   margin: 22px auto 0;
 }
 .cslider--target {
-  margin-top: 20px;
+  /* ~70% of the former width (owner request), still centered under the dial */
+  margin: 20px auto 0;
+  width: min(70%, 252px);
 }
 .cslider-head {
   display: flex;

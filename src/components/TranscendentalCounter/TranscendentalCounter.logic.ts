@@ -475,7 +475,7 @@ export function useTranscendentalCounterLogic(
   );
   /** SOUNDTRACK_CHANGE: 0 = off, 1–10 = the looped ambient track (FR-45.6-adjacent). */
   const setSoundtrack = useCallback(
-    (n: number) => applySettings({ soundtrack: clamp(Math.round(n), 0, 10) }),
+    (n: number) => applySettings({ soundtrack: clamp(Math.round(n), 0, 6) }),
     [applySettings],
   );
 
