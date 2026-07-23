@@ -28,6 +28,13 @@ export interface DayRecord {
   completed: boolean;
   /** Time from first to last recitation, ms — present ONLY when completed. */
   durationMs?: number;
+  /**
+   * Seconds between consecutive counts, in order (0.1 s resolution) — the
+   * per-repetition pace. The first count of a run/session has no gap. The
+   * calendar's day detail graphs these so the user can see themselves
+   * speeding up or slowing down across the sitting.
+   */
+  gaps?: number[];
 }
 
 export type History = Record<string, DayRecord>;
@@ -92,6 +99,8 @@ export function recordProgress(input: {
   reps: number;
   completed: boolean;
   durationMs?: number;
+  /** Seconds since the previous count (omit for the first count of a run). */
+  gapSec?: number;
 }): void {
   if (!available()) return;
   const key = dayKey();
@@ -99,6 +108,11 @@ export function recordProgress(input: {
   const rec: DayRecord = h[key] ?? { date: key, target: input.target, reps: 0, completed: false };
   rec.target = input.target;
   rec.reps = Math.max(rec.reps, Math.max(0, input.reps));
+  if (input.gapSec != null && input.gapSec > 0) {
+    const gaps = rec.gaps ?? [];
+    gaps.push(Math.round(input.gapSec * 10) / 10);
+    rec.gaps = gaps.slice(-1000); // safety cap; a day never nears this
+  }
   if (input.completed && !rec.completed) {
     rec.completed = true;
     if (input.durationMs != null && input.durationMs >= 0) rec.durationMs = input.durationMs;

@@ -98,6 +98,11 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <p className="instr">{dict.counter.instr}</p>
       )}
 
+      {/* RESTART — small ghost pill: remaining back to the chosen target */}
+      <button type="button" className="counter-restart" onClick={logic.reset}>
+        {dict.counter.reset}
+      </button>
+
       {/* the reverent framing line (FR-42.2) — now below the dial */}
       <p className="counter-frame">{dict.counter.frame}</p>
 

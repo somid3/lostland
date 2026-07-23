@@ -58,7 +58,7 @@ export const hi: Dictionary = {
     trackLabel: 'पार्श्व संगीत',
     trackSub: 'अभ्यास के दौरान शांत लूप',
     trackOff: 'बंद',
-    reset: 'रीसेट',
+    reset: 'फिर से शुरू',
     more: 'और सेटिंग्स',
     instr: 'दबाकर रखें, छोड़ें — एक गिना जाएगा।',
     holdToCount: 'गिनने के लिए दबाए रखें',

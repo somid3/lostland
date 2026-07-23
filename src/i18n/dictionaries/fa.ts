@@ -59,7 +59,7 @@ export const fa: Dictionary = {
     trackLabel: 'موسیقی پس‌زمینه',
     trackSub: 'حلقه‌ای آرام هنگام ذکر',
     trackOff: 'خاموش',
-    reset: 'بازنشانی',
+    reset: 'شروع دوباره',
     more: 'تنظیمات بیشتر',
     instr: 'فشار دهید و نگه دارید؛ رها کنید تا یک شمرده شود.',
     holdToCount: 'برای شمردن نگه دارید',

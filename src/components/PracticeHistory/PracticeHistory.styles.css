@@ -126,6 +126,25 @@
   color: rgba(255, 255, 255, 0.45);
 }
 
+/* per-count pace graph (day detail): gold bars, one per repetition */
+.phist-pace {
+  margin-top: 10px;
+}
+.phist-pace-svg {
+  display: block;
+  width: 100%;
+  height: 64px;
+}
+.phist-pace-bar {
+  fill: rgba(214, 178, 120, 0.85);
+}
+.phist-pace-cap {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 10.5px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
 .phist-legend {
   display: flex;
   align-items: center;

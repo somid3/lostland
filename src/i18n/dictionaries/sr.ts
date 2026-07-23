@@ -58,7 +58,7 @@ export const sr: Dictionary = {
     trackLabel: 'Muzička podloga',
     trackSub: 'Smirena petlja tokom prakse',
     trackOff: 'Isključeno',
-    reset: 'Poništi',
+    reset: 'Ponovo počni',
     more: 'Više podešavanja',
     instr: 'Pritisni i drži, pa pusti da se broji jedan.',
     holdToCount: 'Drži da brojiš',

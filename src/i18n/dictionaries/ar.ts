@@ -61,7 +61,7 @@ export const ar: Dictionary = {
     trackLabel: 'موسيقى خلفية',
     trackSub: 'حلقة هادئة أثناء الذكر',
     trackOff: 'إيقاف',
-    reset: 'إعادة',
+    reset: 'إعادة البدء',
     more: 'إعدادات إضافية',
     instr: 'اضغط مع الاستمرار، ثم ارفع إصبعك ليُحتسب واحد.',
     holdToCount: 'اضغط باستمرار للعدّ',

@@ -19,6 +19,48 @@ function formatDuration(ms: number): string {
   return m > 0 ? `${m}m ${s}s` : `${s}s`;
 }
 
+/**
+ * PaceGraph — one bar per count: how many seconds that repetition took
+ * (the gap since the previous count). Read left→right to see yourself
+ * speeding up or slowing down across the sitting.
+ */
+const PaceGraph = ({ gaps }: { gaps: number[] }) => {
+  const W = 300;
+  const H = 64;
+  const max = Math.max(...gaps);
+  const avg = gaps.reduce((a, b) => a + b, 0) / gaps.length;
+  const bw = W / gaps.length;
+  return (
+    <div className="phist-pace">
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        className="phist-pace-svg"
+        role="img"
+        aria-label="Seconds per count"
+        preserveAspectRatio="none"
+      >
+        {gaps.map((g, i) => {
+          const h = Math.max(1.5, (g / max) * (H - 3));
+          return (
+            <rect
+              key={i}
+              x={i * bw + bw * 0.18}
+              y={H - h}
+              width={Math.max(0.75, bw * 0.64)}
+              height={h}
+              rx={0.8}
+              className="phist-pace-bar"
+            />
+          );
+        })}
+      </svg>
+      <p className="phist-pace-cap">
+        seconds per count · avg {avg.toFixed(1)}s · max {max.toFixed(1)}s
+      </p>
+    </div>
+  );
+};
+
 export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
   const l = usePracticeHistoryLogic(locale);
   if (!l.mounted) return null;
@@ -100,6 +142,11 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
           <span className="phist-empty">Tap a day. Your daily practice is saved on this device.</span>
         )}
       </p>
+
+      {/* per-count pace graph for the selected day (needs ≥ 2 samples) */}
+      {l.selected?.record?.gaps && l.selected.record.gaps.length >= 2 && (
+        <PaceGraph gaps={l.selected.record.gaps} />
+      )}
 
       <p className="phist-legend" aria-hidden="true">
         <span className="lg lg-done" /> completed

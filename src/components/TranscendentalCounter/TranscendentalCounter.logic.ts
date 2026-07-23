@@ -101,6 +101,9 @@ export function useTranscendentalCounterLogic(
   const ringRef = useRef<SVGCircleElement>(null);
   // First-recitation time of the current run → daily duration (practice history).
   const runStartRef = useRef<number | null>(null);
+  // Time of the PREVIOUS count → per-repetition gap seconds (pace history).
+  // Memory-only: after a reload the next count simply starts a fresh gap chain.
+  const lastCommitRef = useRef<number | null>(null);
   // The looping ambient soundtrack element (never in the DOM; logic-owned).
   const trackRef = useRef<HTMLAudioElement | null>(null);
 
@@ -216,8 +219,17 @@ export function useTranscendentalCounterLogic(
   const commit = useCallback(() => {
     const t = settingsRef.current.target;
     const z = settingsRef.current.zInterval;
-    // First recitation of a fresh run → start the daily duration clock.
-    if (remainingRef.current === t) runStartRef.current = Date.now();
+    const now = Date.now();
+    // First recitation of a fresh run → start the daily duration clock
+    // (and the pace chain: the first count has no "since last" gap).
+    if (remainingRef.current === t) {
+      runStartRef.current = now;
+      lastCommitRef.current = null;
+    }
+    // Seconds since the previous count — the per-repetition pace sample.
+    const gapSec =
+      lastCommitRef.current != null ? (now - lastCommitRef.current) / 1000 : undefined;
+    lastCommitRef.current = now;
     const next = Math.max(0, remainingRef.current - 1); // floor 0 (FR-44.7)
     remainingRef.current = next;
     setRemaining(next);
@@ -234,9 +246,9 @@ export function useTranscendentalCounterLogic(
       reps: completed,
       completed: next === 0,
       durationMs:
-        next === 0 && runStartRef.current != null
-          ? Date.now() - runStartRef.current
-          : undefined,
+        next === 0 && runStartRef.current != null ? now - runStartRef.current : undefined,
+      // ignore absurd gaps (left mid-run for an hour+) — they aren't "pace"
+      gapSec: gapSec != null && gapSec <= 3600 ? gapSec : undefined,
     });
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('ff:practice-updated'));
@@ -422,6 +434,8 @@ export function useTranscendentalCounterLogic(
       remainingRef.current = clamped;
       setRemaining(clamped);
       saveCounterCount(clamped);
+      runStartRef.current = null;
+      lastCommitRef.current = null; // a new target = a fresh run + pace chain
       setCue('');
       setLiveMessage('');
     },
@@ -486,6 +500,19 @@ export function useTranscendentalCounterLogic(
     };
   }, [settings.soundtrack]);
 
+  /** RESTART: N := T, ring empty, IDLE, NO sound — begins a fresh run. */
+  const reset = useCallback(() => {
+    abort();
+    const t = settingsRef.current.target;
+    remainingRef.current = t;
+    setRemaining(t);
+    saveCounterCount(t);
+    runStartRef.current = null;
+    lastCommitRef.current = null;
+    setCue('');
+    setLiveMessage('');
+  }, [abort]);
+
   /* ---- derived view state ---- */
   const uiState: CounterUiState = remaining === 0 ? 'done' : hold;
   const stateWord =
@@ -539,5 +566,6 @@ export function useTranscendentalCounterLogic(
     toggleHaptic,
     toggleTick,
     setSoundtrack,
+    reset,
   };
 }

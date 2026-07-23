@@ -128,6 +128,28 @@
   margin-inline-end: 4px;
 }
 
+/* --- 6a. the small RESTART ghost pill (under the instruction) --- */
+.counter-restart {
+  appearance: none;
+  cursor: pointer;
+  display: block;
+  margin: 14px auto 0;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-65);
+  border-radius: var(--radius-pill);
+  font: 600 11.5px var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 6px 16px;
+  transition:
+    border-color var(--t-fast),
+    color var(--t-fast);
+}
+.counter-restart:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
 /* --- 6. "More settings" disclosure --- */
 .counter-more {
   width: min(100%, 400px);

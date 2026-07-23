@@ -58,7 +58,7 @@ export const en: Dictionary = {
     trackLabel: 'Soundtrack',
     trackSub: 'A calm loop while you practice',
     trackOff: 'Off',
-    reset: 'Reset',
+    reset: 'Restart',
     more: 'More settings',
     instr: 'Press and hold, then release to count one.',
     holdToCount: 'Hold to count',
