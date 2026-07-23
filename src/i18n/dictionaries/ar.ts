@@ -47,6 +47,7 @@ export const ar: Dictionary = {
     quickAria: 'ضبط سريع',
     dwellLabel: 'مدة الضغط',
     dwellValue: '{s} ثانية',
+    dwellTap: 'انقر',
     chimeLabel: 'رنّة كل',
     chimeUnit: 'مرّات',
     chimeOff: 'إيقاف',

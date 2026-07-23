@@ -44,6 +44,7 @@ export const pt: Dictionary = {
     quickAria: 'Ajuste rápido',
     dwellLabel: 'Tempo de espera',
     dwellValue: '{s} s',
+    dwellTap: 'Toque',
     chimeLabel: 'Tocar a cada',
     chimeUnit: 'repetições',
     chimeOff: 'Desligado',

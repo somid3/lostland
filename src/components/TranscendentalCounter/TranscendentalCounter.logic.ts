@@ -184,6 +184,16 @@ export function useTranscendentalCounterLogic(
       setHold('holding'); // the number itself is FROZEN — only the ring moves
       const dwellMs = settingsRef.current.dwellSec * 1000;
 
+      // Tap-to-count (dwell 0): arm immediately so even the fastest tap counts
+      // (a release then commits exactly one). No dwell ring wait.
+      if (dwellMs <= 0) {
+        holdRef.current = 'armed';
+        setHold('armed');
+        paintRing(1);
+        vibrate(15);
+        return;
+      }
+
       // Authoritative ARM trigger — setTimeout, re-validated on the clock.
       const arm = () => {
         armTimerRef.current = null;
@@ -530,9 +540,10 @@ export function useTranscendentalCounterLogic(
     remainingDisplay: formatNumber(locale, remaining),
     settings,
     targetReadout: formatNumber(locale, settings.target),
-    dwellReadout: fillTemplate(locale, dict.counter.dwellValue, {
-      s: settings.dwellSec,
-    }),
+    dwellReadout:
+      settings.dwellSec === 0
+        ? dict.counter.dwellTap
+        : fillTemplate(locale, dict.counter.dwellValue, { s: settings.dwellSec }),
     zReadout:
       settings.zInterval === 0
         ? dict.counter.chimeOff

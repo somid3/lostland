@@ -29,7 +29,7 @@ const COUNT_KEY = 'ff-transcendental-count';
 export interface CounterSettings {
   /** Target repetitions T — default 95, range 1–200 (D6). */
   target: number;
-  /** Dwell seconds D — default 3.0, range 1–10 step 0.5 (D7, widened). */
+  /** Dwell seconds D — default 3.0, range 0–10 step 0.5 (0 = tap-to-count). */
   dwellSec: number;
   /** Milestone interval Z — default 19, 0 = off, else 1–19 (D2). */
   zInterval: number;
@@ -84,7 +84,7 @@ export function loadCounterSettings(): CounterSettings {
           : DEFAULT_SETTINGS.target,
       dwellSec:
         typeof parsed.dwellSec === 'number' && Number.isFinite(parsed.dwellSec)
-          ? clamp(Math.round(parsed.dwellSec * 2) / 2, 1, 10)
+          ? clamp(Math.round(parsed.dwellSec * 2) / 2, 0, 10)
           : DEFAULT_SETTINGS.dwellSec,
       zInterval:
         typeof parsed.zInterval === 'number' && Number.isFinite(parsed.zInterval)

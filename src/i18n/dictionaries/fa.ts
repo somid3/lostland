@@ -45,6 +45,7 @@ export const fa: Dictionary = {
     quickAria: 'انتخاب سریع',
     dwellLabel: 'زمان نگه‌داشتن',
     dwellValue: '{s} ثانیه',
+    dwellTap: 'ضربه',
     chimeLabel: 'نواختن هر',
     chimeUnit: 'بار',
     chimeOff: 'خاموش',

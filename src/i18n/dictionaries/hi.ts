@@ -44,6 +44,7 @@ export const hi: Dictionary = {
     quickAria: 'त्वरित चयन',
     dwellLabel: 'होल्ड समय',
     dwellValue: '{s} सेकंड',
+    dwellTap: 'टैप',
     chimeLabel: 'हर बार ध्वनि',
     chimeUnit: 'बार',
     chimeOff: 'बंद',

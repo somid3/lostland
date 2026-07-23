@@ -44,6 +44,7 @@ export const sr: Dictionary = {
     quickAria: 'Brzi izbor',
     dwellLabel: 'Vreme držanja',
     dwellValue: '{s} s',
+    dwellTap: 'Dodir',
     chimeLabel: 'Zvuk na svakih',
     chimeUnit: 'ponavljanja',
     chimeOff: 'Isključeno',

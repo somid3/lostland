@@ -44,6 +44,7 @@ export const en: Dictionary = {
     quickAria: 'Quick set',
     dwellLabel: 'Hold time',
     dwellValue: '{s} s',
+    dwellTap: 'Tap',
     chimeLabel: 'Chime every',
     chimeUnit: 'reps',
     chimeOff: 'Off',

@@ -82,6 +82,8 @@ export interface Dictionary {
     /** Dwell slider label + its "{s} s" value readout template. */
     dwellLabel: string;
     dwellValue: string;
+    /** Dwell readout when the slider is at 0 (tap to count, no hold). */
+    dwellTap: string;
     /** Z / milestone stepper: label, unit word, the "off" word, ± arias. */
     chimeLabel: string;
     chimeUnit: string;
