@@ -102,6 +102,9 @@ export interface Dictionary {
     trackLabel: string;
     trackSub: string;
     trackOff: string;
+    trackVolLabel: string;
+    pacerLabel: string;
+    pacerSub: string;
     /** Reset control + the "More settings" disclosure summary. */
     reset: string;
     more: string;

@@ -302,6 +302,36 @@
    no partial ring fill (empty → full at the threshold, the state word
    does the work), instant count changes, and the bloom cues become brief
    STATIC border highlights — no pulsing, no breathing. */
+/* --- breathing pacer: a slow halo behind the dial face (opt-in) --- */
+.breath {
+  position: absolute;
+  inset: 6%;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 0 55px 12px rgba(255, 255, 255, 0.14);
+}
+.count-circle.is-pacing .breath {
+  animation: tc-breath 11s ease-in-out infinite;
+}
+@keyframes tc-breath {
+  0%,
+  100% {
+    opacity: 0.12;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.05);
+  }
+}
+/* reduced motion: no pulse — a faint steady halo instead */
+.count-circle.is-reduce.is-pacing .breath {
+  animation: none;
+  opacity: 0.22;
+  transform: scale(1);
+}
+
 /* --- ambient soundtrack picker (More settings row) --- */
 .track-select {
   appearance: none;

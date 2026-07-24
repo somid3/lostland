@@ -163,6 +163,31 @@ export function useTranscendentalCounterLogic(
     }, ms);
   }, []);
 
+  /** Fade an audio element's volume to `to` over `ms`. The timer id lives on
+      the element itself, so an outgoing and an incoming track fade
+      independently (no shared-timer cross-cancel). */
+  const fadeAudio = useCallback(
+    (audio: HTMLAudioElement, to: number, ms: number, onDone?: () => void) => {
+      const a = audio as HTMLAudioElement & { _fade?: number };
+      if (a._fade) {
+        clearInterval(a._fade);
+        a._fade = undefined;
+      }
+      const from = a.volume;
+      const start = performance.now();
+      a._fade = window.setInterval(() => {
+        const p = Math.min(1, (performance.now() - start) / ms);
+        a.volume = Math.max(0, Math.min(1, from + (to - from) * p));
+        if (p >= 1) {
+          if (a._fade) clearInterval(a._fade);
+          a._fade = undefined;
+          onDone?.();
+        }
+      }, 40);
+    },
+    [],
+  );
+
   /* ------------------------------------------------------------------ */
   /* The state machine (counter-spec §2.3 transition table)              */
   /* ------------------------------------------------------------------ */
@@ -177,7 +202,12 @@ export function useTranscendentalCounterLogic(
       ensureAudio(); // resume AudioContext on the user gesture (FR-45.5)
       // gesture-safe soundtrack start (autoplay may have blocked it on load)
       const tr = trackRef.current;
-      if (tr && tr.paused) void tr.play().catch(() => undefined);
+      if (tr && tr.paused) {
+        void tr
+          .play()
+          .then(() => fadeAudio(tr, settingsRef.current.soundtrackVol, 1200))
+          .catch(() => undefined);
+      }
       activePointerRef.current = pointerId;
       t0Ref.current = now;
       holdRef.current = 'holding';
@@ -222,7 +252,7 @@ export function useTranscendentalCounterLogic(
         rafRef.current = window.requestAnimationFrame(tick);
       }
     },
-    [paintRing, vibrate],
+    [fadeAudio, paintRing, vibrate],
   );
 
   /** The COMMIT action — the one and only place a count registers (D3). */
@@ -483,9 +513,17 @@ export function useTranscendentalCounterLogic(
     () => applySettings({ tickOn: !settingsRef.current.tickOn }),
     [applySettings],
   );
-  /** SOUNDTRACK_CHANGE: 0 = off, 1–10 = the looped ambient track (FR-45.6-adjacent). */
+  /** SOUNDTRACK_CHANGE: 0 = off, 1–6 = the looped ambient track. */
   const setSoundtrack = useCallback(
     (n: number) => applySettings({ soundtrack: clamp(Math.round(n), 0, 6) }),
+    [applySettings],
+  );
+  const setSoundtrackVol = useCallback(
+    (v: number) => applySettings({ soundtrackVol: clamp(v, 0, 1) }),
+    [applySettings],
+  );
+  const togglePacer = useCallback(
+    () => applySettings({ pacerOn: !settingsRef.current.pacerOn }),
     [applySettings],
   );
 
@@ -494,21 +532,67 @@ export function useTranscendentalCounterLogic(
      before any gesture — pressStart retries on the next hold. ---- */
   useEffect(() => {
     const n = settings.soundtrack;
-    if (!n) {
-      trackRef.current = null;
-      return;
-    }
+    if (!n) return; // Off — the previous effect's cleanup already faded it out
     const audio = new Audio(`/soundtracks/track-${String(n).padStart(2, '0')}.mp3`);
     audio.loop = true; // seamless: the tracks are exactly periodic end-to-start
-    audio.volume = 0.45;
     audio.preload = 'auto';
+    audio.volume = 0; // fade in from silence (no abrupt start)
     trackRef.current = audio;
-    void audio.play().catch(() => undefined);
+    void audio
+      .play()
+      .then(() => fadeAudio(audio, settingsRef.current.soundtrackVol, 1800))
+      .catch(() => undefined); // autoplay-blocked → pressStart retries the fade-in
     return () => {
-      audio.pause();
-      audio.src = '';
+      trackRef.current = null;
+      fadeAudio(audio, 0, 600, () => {
+        audio.pause();
+        audio.src = '';
+      });
     };
-  }, [settings.soundtrack]);
+  }, [settings.soundtrack, fadeAudio]);
+
+  /* live soundtrack volume while dragging the slider (cancel any in-flight fade) */
+  useEffect(() => {
+    const a = trackRef.current as (HTMLAudioElement & { _fade?: number }) | null;
+    if (a) {
+      if (a._fade) {
+        clearInterval(a._fade);
+        a._fade = undefined;
+      }
+      a.volume = settings.soundtrackVol;
+    }
+  }, [settings.soundtrackVol]);
+
+  /* keep the screen awake while the counter is open; re-acquire on return
+     (wake locks drop when the tab is hidden). Silent no-op where unsupported. */
+  useEffect(() => {
+    const nav = navigator as Navigator & {
+      wakeLock?: { request: (t: 'screen') => Promise<{ release: () => Promise<void> }> };
+    };
+    let sentinel: { release: () => Promise<void> } | null = null;
+    const acquire = async () => {
+      try {
+        if (nav.wakeLock && document.visibilityState === 'visible') {
+          sentinel = await nav.wakeLock.request('screen');
+        }
+      } catch {
+        /* denied / unsupported → the screen may dim, but nothing breaks */
+      }
+    };
+    const onVis = () => {
+      if (document.visibilityState === 'visible') void acquire();
+    };
+    void acquire();
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      document.removeEventListener('visibilitychange', onVis);
+      try {
+        void sentinel?.release();
+      } catch {
+        /* already released */
+      }
+    };
+  }, []);
 
   /** RESTART: N := T, ring empty, IDLE, NO sound — begins a fresh run. */
   const reset = useCallback(() => {
@@ -577,6 +661,8 @@ export function useTranscendentalCounterLogic(
     toggleHaptic,
     toggleTick,
     setSoundtrack,
+    setSoundtrackVol,
+    togglePacer,
     reset,
   };
 }

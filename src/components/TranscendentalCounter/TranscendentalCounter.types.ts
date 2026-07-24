@@ -116,6 +116,8 @@ export interface TranscendentalCounterLogic {
   toggleHaptic: () => void;
   toggleTick: () => void;
   setSoundtrack: (n: number) => void;
+  setSoundtrackVol: (v: number) => void;
+  togglePacer: () => void;
   /** Restart: remaining back to the chosen target (small ghost button). */
   reset: () => void;
 }

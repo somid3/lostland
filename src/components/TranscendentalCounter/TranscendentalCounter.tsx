@@ -42,6 +42,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
     `is-${logic.uiState}`,
     logic.cue ? `cue-${logic.cue}` : '',
     logic.reduceMotion ? 'is-reduce' : '',
+    settings.pacerOn && logic.uiState !== 'done' ? 'is-pacing' : '',
   ]
     .filter(Boolean)
     .join(' ');
@@ -65,6 +66,8 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
           onKeyUp={logic.onKeyUp}
           onContextMenu={logic.onContextMenu}
         >
+          {/* breathing-pacer glow (opt-in) — a slow halo behind the face */}
+          <span className="breath" aria-hidden="true" />
           {/* the ding's visual counterpart — bloom ring (FR-46.1) */}
           <span className="cue-bloom" aria-hidden="true" />
           {/* the dwell ring: pathLength=100 → offset 100-p (FR-44.3) */}
@@ -260,6 +263,51 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
                 </option>
               ))}
             </select>
+          </div>
+
+          {/* soundtrack volume — only when a track is playing */}
+          {settings.soundtrack !== 0 && (
+            <div className="more-row more-row--slider">
+              <div className="cslider cslider--vol">
+                <div className="cslider-head">
+                  <label className="cslider-label" htmlFor="tc-vol">
+                    {dict.counter.trackVolLabel}
+                  </label>
+                </div>
+                <div
+                  className="cslider-rail"
+                  style={{ '--pct01': settings.soundtrackVol } as React.CSSProperties}
+                >
+                  <span className="cslider-fill" aria-hidden="true" />
+                  <input
+                    id="tc-vol"
+                    type="range"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={settings.soundtrackVol}
+                    aria-label={dict.counter.trackVolLabel}
+                    onChange={(e) => logic.setSoundtrackVol(Number(e.target.value))}
+                  />
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* breathing pacer toggle */}
+          <div className="more-row">
+            <span className="more-label">
+              {dict.counter.pacerLabel}
+              <span className="more-sub">{dict.counter.pacerSub}</span>
+            </span>
+            <button
+              type="button"
+              className="toggle"
+              role="switch"
+              aria-checked={settings.pacerOn}
+              aria-label={dict.counter.pacerLabel}
+              onClick={logic.togglePacer}
+            />
           </div>
         </div>
       </details>
