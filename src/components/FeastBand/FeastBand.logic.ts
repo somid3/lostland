@@ -72,7 +72,7 @@ export function useFeastBandLogic(props: FeastBandProps): FeastBandLogic {
   }
 
   // v4 (FR-40.2): hrefs come from the shared lib/routes builder — the
-  // play screen moved under /[locale]/feast-fury/deck/[deckId].
+  // play screen moved under /[locale]/feast-cards/deck/[deckId].
   const features: FeastFeatureView[] | null = pair
     ? [
         {

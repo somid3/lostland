@@ -2,7 +2,7 @@
  * Feast Cards — centralized route builders (v4 FR-40.2, architecture-routing §3).
  *
  * v4 restructures the app into sections: the hub lives at /[locale], the whole
- * deck experience moved under /[locale]/feast-fury, and the new devotional
+ * deck experience moved under /[locale]/feast-cards, and the new devotional
  * counter lives at /[locale]/transcendental. EVERY internal link is built
  * here so a future move touches exactly one file (the v3 lesson: deckHref
  * lived in DeckTile.logic and FeastBand inlined the same string twice).
@@ -18,13 +18,13 @@ export function hubHref(locale: Locale): string {
 }
 
 /** The Feast Cards deck gallery (the v3 landing, relocated — FR-40.1). */
-export function feastFuryHref(locale: Locale): string {
-  return `/${locale}/feast-fury`;
+export function feastCardsHref(locale: Locale): string {
+  return `/${locale}/feast-cards`;
 }
 
-/** A deck's play screen, now nested under the feast-fury section. */
+/** A deck's play screen, now nested under the feast-cards section. */
 export function deckHref(locale: Locale, deckId: string): string {
-  return `/${locale}/feast-fury/deck/${deckId}`;
+  return `/${locale}/feast-cards/deck/${deckId}`;
 }
 
 /** The Transcendental devotional counter (FR-42.1). */

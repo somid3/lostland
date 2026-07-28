@@ -49,6 +49,12 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
 
   return (
     <main className="counter-body">
+      {/* phones held landscape: keep the practice portrait (iOS offers no
+          orientation-lock API for web apps; Android locks via manifest/JS) */}
+      <div className="rotate-veil" aria-hidden="true">
+        <span className="rv-icon">⟲</span>
+        <span>Please rotate your phone</span>
+      </div>
       {/* THE COUNT CIRCLE — Nest-style: the huge dial IS the top of the
           screen (owner request, thermostat reference). The number is frozen
           while held; only the dwell ring moves. A real <button>:
@@ -101,10 +107,35 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <p className="instr">{dict.counter.instr}</p>
       )}
 
-      {/* RESTART — small ghost pill: remaining back to the chosen target */}
-      <button type="button" className="counter-restart" onClick={logic.reset}>
-        {dict.counter.reset}
-      </button>
+      {/* small actions under the dial: Restart + mic Listen mode */}
+      <div className="counter-actions">
+        <button type="button" className="counter-restart" onClick={logic.reset}>
+          {dict.counter.reset}
+        </button>
+        {/* LISTEN — on-device utterance counting; each spoken repetition
+            commits one count (same path as a hold: gaps/history/chimes) */}
+        <button
+          type="button"
+          className={`counter-mic${logic.micOn ? ' is-on' : ''}`}
+          aria-pressed={logic.micOn}
+          onClick={logic.toggleMic}
+        >
+          <span className="mic-dot" aria-hidden="true" />
+          {logic.micOn ? dict.counter.micStop : dict.counter.micStart}
+        </button>
+        {/* (i) — the on-device privacy note for the microphone */}
+        <button
+          type="button"
+          className={`mic-info-btn${logic.micInfoOpen ? ' is-open' : ''}`}
+          aria-expanded={logic.micInfoOpen}
+          aria-label={dict.counter.micInfo}
+          onClick={logic.toggleMicInfo}
+        >
+          i
+        </button>
+      </div>
+      {logic.micInfoOpen && <p className="mic-privacy">{dict.counter.micInfo}</p>}
+      {logic.micErr && <p className="mic-err">{dict.counter.micErr}</p>}
 
       {/* the reverent framing line (FR-42.2) — now below the dial */}
       <p className="counter-frame">{dict.counter.frame}</p>
@@ -265,8 +296,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             </select>
           </div>
 
-          {/* soundtrack volume — only when a track is playing */}
-          {settings.soundtrack !== 0 && (
+          {/* soundtrack volume — desktop only (iOS ignores programmatic
+              volume; on phones the hardware buttons control it) */}
+          {logic.showVolumeSlider && (
             <div className="more-row more-row--slider">
               <div className="cslider cslider--vol">
                 <div className="cslider-head">

@@ -32,11 +32,11 @@ export const Hub = ({ locale }: HubProps) => {
         {cards.map((card) => (
           <Link
             key={card.id}
-            className={`hub-card hub-card--${card.id === 'feast-fury' ? 'deck' : 'ring'}`}
+            className={`hub-card hub-card--${card.id === 'feast-cards' ? 'deck' : 'ring'}`}
             href={card.href}
           >
             {/* abstract grayscale art — decorative only (aria-hidden) */}
-            {card.id === 'feast-fury' ? (
+            {card.id === 'feast-cards' ? (
               <span className="hub-art hub-art--deck" aria-hidden="true">
                 <span className="hcd hcd-3" />
                 <span className="hcd hcd-2" />

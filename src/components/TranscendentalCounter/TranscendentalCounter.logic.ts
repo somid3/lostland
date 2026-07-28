@@ -41,6 +41,8 @@ import {
 } from '@/lib/counter-storage';
 import type { CounterSettings } from '@/lib/counter-storage';
 import { recordProgress } from '@/lib/meditation-history';
+import { startVoiceCounter } from '@/lib/voice-counter';
+import type { VoiceCounterHandle } from '@/lib/voice-counter';
 import { fillTemplate, formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
@@ -86,6 +88,10 @@ export function useTranscendentalCounterLogic(
   const [cue, setCue] = useState<CueKind>('');
   const [reduceMotion, setReduceMotion] = useState(false);
   const [liveMessage, setLiveMessage] = useState('');
+  const [isMobile, setIsMobile] = useState(false);
+  const [micOn, setMicOn] = useState(false);
+  const [micErr, setMicErr] = useState(false);
+  const [micInfoOpen, setMicInfoOpen] = useState(false);
 
   /* ---- machine internals (refs: no re-renders, no stale closures) ---- */
   const holdRef = useRef<'idle' | 'holding' | 'armed'>('idle');
@@ -106,6 +112,8 @@ export function useTranscendentalCounterLogic(
   const lastCommitRef = useRef<number | null>(null);
   // The looping ambient soundtrack element (never in the DOM; logic-owned).
   const trackRef = useRef<HTMLAudioElement | null>(null);
+  // Live microphone utterance counter (Listen mode) — logic-owned handle.
+  const voiceRef = useRef<VoiceCounterHandle | null>(null);
 
   /* keep mirrors in sync (listeners read refs, never stale state) */
   useEffect(() => {
@@ -563,6 +571,36 @@ export function useTranscendentalCounterLogic(
     }
   }, [settings.soundtrackVol]);
 
+  /* mobile detection (after mount): iOS ignores programmatic media volume, so
+     the volume slider is hidden there (and on Android per owner request). */
+  useEffect(() => {
+    const ua = navigator.userAgent || '';
+    const ios =
+      /iphone|ipad|ipod/i.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    setIsMobile(ios || /android/i.test(ua));
+  }, []);
+
+  /* portrait lock where the platform allows it (Android standalone/fullscreen);
+     iOS exposes no lock API — the CSS landscape veil covers those devices. */
+  useEffect(() => {
+    const orient = screen.orientation as
+      | (ScreenOrientation & { lock?: (o: string) => Promise<void>; unlock?: () => void })
+      | undefined;
+    try {
+      void orient?.lock?.('portrait').catch(() => undefined);
+    } catch {
+      /* unsupported — fine */
+    }
+    return () => {
+      try {
+        orient?.unlock?.();
+      } catch {
+        /* noop */
+      }
+    };
+  }, []);
+
   /* keep the screen awake while the counter is open; re-acquire on return
      (wake locks drop when the tab is hidden). Silent no-op where unsupported. */
   useEffect(() => {
@@ -591,6 +629,51 @@ export function useTranscendentalCounterLogic(
       } catch {
         /* already released */
       }
+    };
+  }, []);
+
+  /** Stop Listen mode and release the microphone. */
+  const stopMic = useCallback(() => {
+    voiceRef.current?.stop();
+    voiceRef.current = null;
+    setMicOn(false);
+  }, []);
+
+  /** LISTEN MODE: each detected spoken repetition routes through the SAME
+      commit() as a hold — so gap seconds, history, chimes, and the pace
+      graph all record identically. Auto-stops on completion. */
+  const toggleMic = useCallback(async () => {
+    if (voiceRef.current) {
+      stopMic();
+      return;
+    }
+    setMicErr(false);
+    ensureAudio(); // the button tap is our gesture: unlock chimes too
+    try {
+      const handle = await startVoiceCounter({
+        onUtterance: () => {
+          if (activePointerRef.current !== null) return; // a manual hold owns this count
+          if (remainingRef.current <= 0) return; // done — inert
+          commit();
+          if (remainingRef.current <= 0) stopMic(); // completion → release the mic
+        },
+      });
+      voiceRef.current = handle;
+      setMicOn(true);
+    } catch {
+      setMicErr(true); // denied / no device / insecure context
+      setMicOn(false);
+    }
+  }, [commit, stopMic]);
+
+  /** The (i) privacy note beside the mic button (plain UI disclosure). */
+  const toggleMicInfo = useCallback(() => setMicInfoOpen((v) => !v), []);
+
+  /* release the microphone if the user leaves the screen */
+  useEffect(() => {
+    return () => {
+      voiceRef.current?.stop();
+      voiceRef.current = null;
     };
   }, []);
 
@@ -664,5 +747,13 @@ export function useTranscendentalCounterLogic(
     setSoundtrackVol,
     togglePacer,
     reset,
+    // volume is user-hardware-controlled on iOS (programmatic volume is a
+    // no-op there), so the slider only shows on desktop with a track playing
+    showVolumeSlider: settings.soundtrack !== 0 && !isMobile,
+    micOn,
+    micErr,
+    toggleMic,
+    micInfoOpen,
+    toggleMicInfo,
   };
 }

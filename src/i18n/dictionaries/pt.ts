@@ -62,6 +62,11 @@ export const pt: Dictionary = {
     trackVolLabel: 'Volume da trilha',
     pacerLabel: 'Guia de respiração',
     pacerSub: 'Um brilho lento para guiar a respiração',
+    micStart: 'Contar com o microfone',
+    micStop: 'Parar o microfone',
+    micErr: 'Microfone indisponível',
+    micInfo:
+      'O áudio nunca sai do dispositivo. Toda a análise é feita no telefone e descartada quando a meditação termina.',
     reset: 'Reiniciar',
     more: 'Mais opções',
     instr: 'Pressione e segure; solte para contar um.',

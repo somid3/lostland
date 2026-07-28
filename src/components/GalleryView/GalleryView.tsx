@@ -14,7 +14,7 @@
  * navigation chrome, never game state (FR-22.6/FR-32.6). v3 removed the
  * one-shot entrance ceremony: the shelf simply IS there, calm (FR-30.2).
  *
- * v4 (FR-40.1/41.2): the gallery MOVED verbatim to /[locale]/feast-fury;
+ * v4 (FR-40.1/41.2): the gallery MOVED verbatim to /[locale]/feast-cards;
  * the cross-section nav FOLDS INTO this existing header (never a second
  * bar — design-spec-v4 §1.2 placement 1): the wordmark links home to the
  * hub, the section links sit under the tagline with Feast Cards active,
@@ -25,7 +25,6 @@ import { CategoryChips } from '@/components/CategoryChips';
 import { CollectionSwitch } from '@/components/CollectionSwitch';
 import { DeckTile } from '@/components/DeckTile';
 import { FeastBand } from '@/components/FeastBand';
-import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { SectionNav } from '@/components/SectionNav';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { hubHref } from '@/lib/routes';
@@ -38,20 +37,21 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
 
   return (
     <div className="gallery has-chips">
+      {/* the STANDARD cross-section bar (same on both sub-apps): Lostland
+          wordmark → hub, section links, and the locale switcher */}
+      <SectionNav locale={locale} active="feast-cards" variant="full" />
+
       <header className="site-header">
         <div className="wordmark-row">
           <span className="rule" aria-hidden="true" />
-          {/* the wordmark is the brand — it does not translate; v4 it
-              doubles as the home→hub affordance (FR-41.2) */}
+          {/* the section wordmark — it does not translate; it also links
+              home to the hub (FR-41.2) */}
           <Link className="wordmark-link" href={hubHref(locale)} aria-label={dict.nav.homeAria}>
             <h1 className="wordmark">Feast Cards</h1>
           </Link>
           <span className="rule" aria-hidden="true" />
         </div>
         <p className="tagline">{dict.gallery.tagline}</p>
-        {/* v4: the cross-section links fold in here — no second bar */}
-        <SectionNav locale={locale} active="feast-fury" variant="fold" />
-        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} />
       </header>
 
       {/* FR-35: the date-aware hero — current + next Feast, computed live
@@ -106,7 +106,8 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
         </section>
       </main>
 
-      <footer className="site-footer">{dict.gallery.footer}</footer>
+      {/* the STANDARD footer is global (InstallHint in the layout): install
+          steps + the Lostland wordmark — identical on both sub-apps */}
     </div>
   );
 };

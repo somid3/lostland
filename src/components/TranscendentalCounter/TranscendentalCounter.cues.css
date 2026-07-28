@@ -128,12 +128,113 @@
   margin-inline-end: 4px;
 }
 
-/* --- 6a. the small RESTART ghost pill (under the instruction) --- */
+/* --- 6a. small actions row under the instruction: Restart + Listen --- */
+.counter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+.counter-mic {
+  appearance: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-65);
+  border-radius: var(--radius-pill);
+  font: 600 11.5px var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  transition:
+    border-color var(--t-fast),
+    color var(--t-fast);
+}
+.counter-mic:hover {
+  border-color: #fff;
+  color: #fff;
+}
+.counter-mic .mic-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--on-scrim-40);
+}
+/* live: brighter pill + a calm pulsing dot */
+.counter-mic.is-on {
+  border-color: rgba(226, 170, 98, 0.85);
+  color: #fff;
+}
+.counter-mic.is-on .mic-dot {
+  background: rgba(226, 170, 98, 0.95);
+  animation: tc-mic-pulse 1.8s ease-in-out infinite;
+}
+@keyframes tc-mic-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+/* the (i) privacy toggle + its note */
+.mic-info-btn {
+  appearance: none;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--on-scrim-40);
+  background: transparent;
+  color: var(--on-scrim-65);
+  font: italic 600 12px var(--font-serif);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color var(--t-fast),
+    color var(--t-fast);
+}
+.mic-info-btn:hover,
+.mic-info-btn.is-open {
+  border-color: #fff;
+  color: #fff;
+}
+.mic-privacy {
+  margin: 10px auto 0;
+  max-width: 340px;
+  text-align: center;
+  font: 500 11.5px/1.55 var(--font-sans);
+  color: var(--on-scrim-65);
+  padding: 0 18px;
+}
+
+.mic-err {
+  margin: 8px 0 0;
+  text-align: center;
+  font: 500 11.5px var(--font-sans);
+  color: rgba(255, 180, 140, 0.8);
+}
+@media (prefers-reduced-motion: reduce) {
+  .counter-mic.is-on .mic-dot {
+    animation: none;
+    opacity: 1;
+  }
+}
+
 .counter-restart {
   appearance: none;
   cursor: pointer;
   display: block;
-  margin: 14px auto 0;
+  margin: 0;
   background: transparent;
   border: 1px solid var(--on-scrim-40);
   color: var(--on-scrim-65);

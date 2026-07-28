@@ -62,6 +62,11 @@ export const sr: Dictionary = {
     trackVolLabel: 'Jačina zvuka',
     pacerLabel: 'Vodič disanja',
     pacerSub: 'Sporo svetlucanje za ritam daha',
+    micStart: 'Brojanje mikrofonom',
+    micStop: 'Zaustavi mikrofon',
+    micErr: 'Mikrofon nije dostupan',
+    micInfo:
+      'Zvuk nikada ne napušta uređaj. Sva analiza brojanja obavlja se na telefonu i briše se po završetku meditacije.',
     reset: 'Ponovo počni',
     more: 'Više podešavanja',
     instr: 'Pritisni i drži, pa pusti da se broji jedan.',

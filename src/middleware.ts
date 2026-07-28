@@ -9,7 +9,7 @@
  *      stored cookie → Accept-Language match → en.
  *   3. v4 (FR-40.3): 308-redirects OLD deck-play URLs onto the relocated
  *      tree — /[locale]/deck/[id] and /deck/[id] both land on
- *      /[locale]/feast-fury/deck/[id] — so no pre-v4 bookmark dies.
+ *      /[locale]/feast-cards/deck/[id] — so no pre-v4 bookmark dies.
  *
  * Unknown locale prefixes (e.g. /de/...) are treated as plain paths, get a
  * locale prepended, and land in the [locale] catch-all → localized 404
@@ -47,15 +47,18 @@ function detectLocale(request: NextRequest): Locale {
 
 /**
  * v4 BACK-COMPAT (FR-40.3, architecture-routing §4, hosting mode A):
- * the deck play screen moved under /[locale]/feast-fury/deck/[deckId].
+ * the deck play screen moved under /[locale]/feast-cards/deck/[deckId].
  * Old bookmarks — locale-prefixed "/en/deck/hot-seat" AND the v0-era
  * "/deck/hot-seat" — must not 404. This maps the LOCALE-RELATIVE part of
  * a path onto the new tree; '' means "already correct, nothing to remap".
  */
 function remapLegacyPath(rest: string): string {
-  // "deck/<anything>" (old play path) → "feast-fury/deck/<anything>"
+  // "deck/<anything>" (old play path) → "feast-cards/deck/<anything>"
   const legacyDeck = rest.match(/^deck\/(.+)$/);
-  if (legacyDeck) return `feast-fury/deck/${legacyDeck[1]}`;
+  if (legacyDeck) return `feast-cards/deck/${legacyDeck[1]}`;
+  // "feast-fury[/…]" (the pre-rename section slug) → "feast-cards[/…]"
+  const legacyFury = rest.match(/^feast-fury(\/.*)?$/);
+  if (legacyFury) return `feast-cards${legacyFury[1] ?? ''}`;
   return '';
 }
 
@@ -84,7 +87,7 @@ export function middleware(request: NextRequest) {
 
   // No locale in the URL: redirect to the detected locale, keeping the
   // path — remapping v0-era "/deck/…" onto the nested tree in the SAME
-  // hop (FR-40.3), so "/deck/hot-seat" → "/en/feast-fury/deck/hot-seat".
+  // hop (FR-40.3), so "/deck/hot-seat" → "/en/feast-cards/deck/hot-seat".
   const locale = detectLocale(request);
   const url = request.nextUrl.clone();
   const bare = pathname === '/' ? '' : pathname;

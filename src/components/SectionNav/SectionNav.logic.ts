@@ -8,7 +8,7 @@
  * current one marked active, built from the central route helpers so the
  * nav can never drift from the real route tree (FR-40.2).
  */
-import { feastFuryHref, transcendentalHref } from '@/lib/routes';
+import { feastCardsHref, transcendentalHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 import type { SectionId, SectionLink } from './SectionNav.types';
@@ -25,10 +25,10 @@ export function sectionLinks(
 ): SectionLink[] {
   return [
     {
-      id: 'feast-fury',
+      id: 'feast-cards',
       label: dict.hub.ffTitle,
-      href: feastFuryHref(locale),
-      isActive: active === 'feast-fury',
+      href: feastCardsHref(locale),
+      isActive: active === 'feast-cards',
     },
     {
       id: 'transcendental',

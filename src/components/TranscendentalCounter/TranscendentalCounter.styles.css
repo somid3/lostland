@@ -46,6 +46,21 @@
 .counter-screen .snav-brand:hover .snav-mark {
   color: #fff;
 }
+/* seam: the standard bar's section links invert for the dark field */
+.counter-screen .snav-link {
+  color: var(--on-scrim-65);
+}
+.counter-screen .snav-link:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+.counter-screen .snav-link.is-active {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink-900);
+}
+.counter-screen .snav-link.is-active:hover {
+  background: #fff;
+}
 /* seam: LanguageSwitcher — trigger text reads on dark */
 .counter-screen .lang-switch summary {
   color: var(--on-scrim-65);
@@ -212,6 +227,32 @@
 }
 
 /* --- 3. the count circle + dwell ring (FR-44.3) --- */
+/* landscape veil: touch phones held sideways get a calm "rotate back" screen
+   instead of a broken landscape layout (iOS cannot lock orientation) */
+.rotate-veil {
+  display: none;
+}
+@media screen and (orientation: landscape) and (max-height: 520px) and (pointer: coarse) {
+  .rotate-veil {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--ink-900, #141414);
+    color: rgba(255, 255, 255, 0.85);
+    font: 600 14px var(--font-sans);
+    letter-spacing: 0.02em;
+  }
+  .rotate-veil .rv-icon {
+    font-size: 30px;
+    opacity: 0.8;
+  }
+}
+
 .count-stage {
   position: relative;
   /* Nest-style: the dial leads the screen, right under the nav */

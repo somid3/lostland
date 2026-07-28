@@ -118,6 +118,15 @@ export interface TranscendentalCounterLogic {
   setSoundtrack: (n: number) => void;
   setSoundtrackVol: (v: number) => void;
   togglePacer: () => void;
+  /** Volume slider visibility: a track is on AND not a mobile device. */
+  showVolumeSlider: boolean;
+  /** Listen mode: mic-based auto-counting (utterance detection, on-device). */
+  micOn: boolean;
+  micErr: boolean;
+  toggleMic: () => void;
+  /** The (i) privacy note beside the mic button. */
+  micInfoOpen: boolean;
+  toggleMicInfo: () => void;
   /** Restart: remaining back to the chosen target (small ghost button). */
   reset: () => void;
 }

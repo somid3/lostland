@@ -62,6 +62,11 @@ export const en: Dictionary = {
     trackVolLabel: 'Soundtrack volume',
     pacerLabel: 'Breathing guide',
     pacerSub: 'A slow glow to pace your breath',
+    micStart: 'Track with microphone',
+    micStop: 'Stop microphone tracking',
+    micErr: 'Microphone unavailable',
+    micInfo:
+      'Audio is never sent outside the device. All analysis for counting is done on the phone and discarded when the meditation ends.',
     reset: 'Restart',
     more: 'More settings',
     instr: 'Press and hold, then release to count one.',

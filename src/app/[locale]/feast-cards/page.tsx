@@ -1,5 +1,5 @@
 /**
- * Route "/[locale]/feast-fury" — Deck Gallery, the Living Shelf (FR-1,
+ * Route "/[locale]/feast-cards" — Deck Gallery, the Living Shelf (FR-1,
  * FR-11, FR-12, v3 FR-32/35; RELOCATED verbatim from /[locale] by the v4
  * restructure, FR-40.1 — behavior unchanged, only the address moved).
  * Server component: reads the locale-resolved repository and renders the

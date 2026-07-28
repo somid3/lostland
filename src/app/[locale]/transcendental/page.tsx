@@ -40,7 +40,8 @@ export default function TranscendentalPage({ params }: TranscendentalPageProps) 
     <div className="counter-screen">
       {/* seam: SectionNav inverts to white on this dark field (see
           TranscendentalCounter.styles.css §1) */}
-      <SectionNav locale={locale} active="transcendental" variant="min" />
+      {/* the STANDARD cross-section bar (same on both sub-apps) */}
+      <SectionNav locale={locale} active="transcendental" variant="full" />
       <TranscendentalCounter locale={locale} />
       {/* daily practice history — compact calendar under the circle */}
       <PracticeHistory locale={locale} />

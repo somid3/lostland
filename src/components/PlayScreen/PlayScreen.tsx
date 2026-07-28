@@ -16,7 +16,7 @@
  * flip. The reading overlay itself is unchanged (FR-15).
  *
  * v4 (FR-40.2/41.2): the back link now returns to the relocated gallery
- * (/[locale]/feast-fury) and a quiet Home affordance beside the switcher
+ * (/[locale]/feast-cards) and a quiet Home affordance beside the switcher
  * reaches the hub — the minimal top-corner treatment (design-spec-v4
  * §1.2 placement 2) so the table keeps breathing.
  */
@@ -31,7 +31,7 @@ import { PlayControls } from '@/components/PlayControls';
 import { ReadingOverlay } from '@/components/ReadingOverlay';
 import { ScoreSlider } from '@/components/ScoreSlider';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { feastFuryHref, hubHref } from '@/lib/routes';
+import { feastCardsHref, hubHref } from '@/lib/routes';
 import { usePlayScreenLogic } from './PlayScreen.logic';
 import type { PlayScreenProps } from './PlayScreen.types';
 import './PlayScreen.styles.css';
@@ -44,8 +44,8 @@ export const PlayScreen = (props: PlayScreenProps) => {
   return (
     <div className="play-wrap">
       <nav className="playbar">
-        {/* back to the gallery it came from — now under /feast-fury */}
-        <Link className="back-link" href={feastFuryHref(locale)}>
+        {/* back to the gallery it came from — now under /feast-cards */}
+        <Link className="back-link" href={feastCardsHref(locale)}>
           {dict.play.backToDecks}
         </Link>
         <span className="playbar-end">

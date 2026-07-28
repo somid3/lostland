@@ -1,7 +1,7 @@
 /**
  * Route "/[locale]" — the v4 SECTION HUB (FR-41.1, architecture-routing §1).
  *
- * v3's gallery moved verbatim to /[locale]/feast-fury (FR-40.1); the bare
+ * v3's gallery moved verbatim to /[locale]/feast-cards (FR-40.1); the bare
  * locale root is now a calm, purely static landing with the slim
  * cross-section nav and two entry cards — Feast Cards (the deck experience)
  * and Transcendental (the devotional counter). No runtime data, no client

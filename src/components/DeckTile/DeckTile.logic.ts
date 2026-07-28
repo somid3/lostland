@@ -18,7 +18,7 @@ import { deckHref as sharedDeckHref } from '@/lib/routes';
 /**
  * Locale-prefixed route to a deck's play screen (FR-1.5, FR-17.2).
  * v4 (FR-40.2): delegates to the CENTRAL lib/routes builder — play now
- * lives under /[locale]/feast-fury/deck/[deckId]. Re-exported here so the
+ * lives under /[locale]/feast-cards/deck/[deckId]. Re-exported here so the
  * tile keeps its established import surface.
  */
 export function deckHref(locale: Locale, deckId: string): string {

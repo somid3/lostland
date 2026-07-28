@@ -105,6 +105,12 @@ export interface Dictionary {
     trackVolLabel: string;
     pacerLabel: string;
     pacerSub: string;
+    /** Microphone auto-count: start / stop labels + unavailable notice. */
+    micStart: string;
+    micStop: string;
+    micErr: string;
+    /** The (i) privacy note: on-device analysis, nothing leaves the phone. */
+    micInfo: string;
     /** Reset control + the "More settings" disclosure summary. */
     reset: string;
     more: string;

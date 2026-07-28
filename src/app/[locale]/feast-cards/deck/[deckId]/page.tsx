@@ -1,5 +1,5 @@
 /**
- * Route "/[locale]/feast-fury/deck/[deckId]" — the Game Table (FR-2/3/4,
+ * Route "/[locale]/feast-cards/deck/[deckId]" — the Game Table (FR-2/3/4,
  * FR-12/13/14; RELOCATED verbatim from /[locale]/deck/[deckId] by the v4
  * restructure, FR-40.1 — the middleware 308s old bookmarks here, FR-40.3).
  * Server component: loads the locale-resolved deck + cards from the
