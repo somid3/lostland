@@ -35,6 +35,21 @@ export interface DayRecord {
    * speeding up or slowing down across the sitting.
    */
   gaps?: number[];
+  /**
+   * Seconds spent SAYING each repetition, in order (0.1 s resolution).
+   *   mic mode — the voiced span of the utterance.
+   *   tap mode — the configured hold time (the "say the word" window).
+   */
+  speech?: number[];
+  /**
+   * Seconds PAUSED before each repetition, in order (0.1 s resolution).
+   *   mic mode — the silence since the previous utterance ended.
+   *   tap mode — any hold beyond the configured time, plus the gap since
+   *   the previous release (the breathing space between repetitions).
+   */
+  pauses?: number[];
+  /** The day's written journal note (audio clips live in IndexedDB). */
+  journal?: string;
 }
 
 export type History = Record<string, DayRecord>;
@@ -87,6 +102,23 @@ export function recordsForMonth(year: number, month: number): History {
   return out;
 }
 
+/** Read the written journal note for a day (''-safe). */
+export function loadJournalText(dateKey: string): string {
+  return loadHistory()[dateKey]?.journal ?? '';
+}
+
+/** Save (or clear) the written journal note for a day. */
+export function saveJournalText(dateKey: string, text: string): void {
+  if (!available()) return;
+  const h = loadHistory();
+  const rec: DayRecord =
+    h[dateKey] ?? { date: dateKey, target: 0, reps: 0, completed: false };
+  if (text.trim()) rec.journal = text.slice(0, 8000);
+  else delete rec.journal;
+  h[dateKey] = rec;
+  saveHistory(h);
+}
+
 /**
  * Merge today's progress after every count commit.
  *   reps       = target - remaining (only ever grows for the day)
@@ -101,6 +133,10 @@ export function recordProgress(input: {
   durationMs?: number;
   /** Seconds since the previous count (omit for the first count of a run). */
   gapSec?: number;
+  /** Seconds spent saying this repetition. */
+  speechSec?: number;
+  /** Seconds paused before this repetition. */
+  pauseSec?: number;
 }): void {
   if (!available()) return;
   const key = dayKey();
@@ -112,6 +148,16 @@ export function recordProgress(input: {
     const gaps = rec.gaps ?? [];
     gaps.push(Math.round(input.gapSec * 10) / 10);
     rec.gaps = gaps.slice(-1000); // safety cap; a day never nears this
+  }
+  if (input.speechSec != null && input.speechSec >= 0) {
+    const s = rec.speech ?? [];
+    s.push(Math.round(input.speechSec * 10) / 10);
+    rec.speech = s.slice(-1000);
+  }
+  if (input.pauseSec != null && input.pauseSec >= 0) {
+    const p = rec.pauses ?? [];
+    p.push(Math.round(input.pauseSec * 10) / 10);
+    rec.pauses = p.slice(-1000);
   }
   if (input.completed && !rec.completed) {
     rec.completed = true;

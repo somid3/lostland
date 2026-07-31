@@ -128,15 +128,27 @@
 
 /* per-count pace graph (day detail): gold bars, one per repetition */
 .phist-pace {
-  margin-top: 10px;
+  margin-top: 12px;
+}
+.phist-pace-title {
+  margin: 0 0 4px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
 }
 .phist-pace-svg {
   display: block;
   width: 100%;
-  height: 64px;
+  height: 54px;
 }
-.phist-pace-bar {
-  fill: rgba(214, 178, 120, 0.85);
+.phist-pace-bar.is-speech {
+  fill: rgba(214, 178, 120, 0.85); /* gold — time spent saying it */
+}
+.phist-pace-bar.is-pause {
+  fill: rgba(255, 255, 255, 0.38); /* quiet grey — the breathing space */
 }
 .phist-pace-cap {
   margin: 6px 0 0;
@@ -176,4 +188,31 @@
   .phist-cell {
     transition: none;
   }
+}
+
+/* Match the Session Notes card: same border, radius, and surface, and the
+   same small uppercase title treatment (owner request). */
+.phist {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px;
+  max-width: 400px;
+  margin: 26px auto calc(28px + env(safe-area-inset-bottom, 0px));
+}
+.phist-past {
+  margin: 0 0 12px;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* the calendar sits outside .counter-body, so subtract that page gutter to
+   line its edges up exactly with the controls and journal cards */
+.phist {
+  width: min(calc(100% - 36px), 400px);
+  max-width: none;
 }

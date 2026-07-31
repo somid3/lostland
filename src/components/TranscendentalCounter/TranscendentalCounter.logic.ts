@@ -40,7 +40,8 @@ import {
   saveCounterSettings,
 } from '@/lib/counter-storage';
 import type { CounterSettings } from '@/lib/counter-storage';
-import { recordProgress } from '@/lib/meditation-history';
+import { dayKey, loadJournalText, recordProgress, saveJournalText } from '@/lib/meditation-history';
+import { deleteJournalClip, loadJournalClip, saveJournalClip } from '@/lib/journal-store';
 import { startVoiceCounter } from '@/lib/voice-counter';
 import type { VoiceCounterHandle } from '@/lib/voice-counter';
 import { fillTemplate, formatNumber } from '@/i18n/format';
@@ -92,6 +93,9 @@ export function useTranscendentalCounterLogic(
   const [micOn, setMicOn] = useState(false);
   const [micErr, setMicErr] = useState(false);
   const [micInfoOpen, setMicInfoOpen] = useState(false);
+  const [journalText, setJournalText] = useState('');
+  const [journalClipUrl, setJournalClipUrl] = useState<string | null>(null);
+  const [journalRecording, setJournalRecording] = useState(false);
 
   /* ---- machine internals (refs: no re-renders, no stale closures) ---- */
   const holdRef = useRef<'idle' | 'holding' | 'armed'>('idle');
@@ -114,6 +118,18 @@ export function useTranscendentalCounterLogic(
   const trackRef = useRef<HTMLAudioElement | null>(null);
   // Live microphone utterance counter (Listen mode) — logic-owned handle.
   const voiceRef = useRef<VoiceCounterHandle | null>(null);
+  /**
+   * Timing for the NEXT commit — how long the repetition was said, plus the
+   * pause that preceded it. Tap mode fills this on release; Listen mode fills
+   * it from the detector. commit() consumes and clears it.
+   */
+  const pendingTimingRef = useRef<{
+    speechSec: number;
+    extraSec: number;
+    gapBeforeSec: number;
+  } | null>(null);
+  // The journal's separate, explicit recorder (never the counting mic).
+  const recRef = useRef<MediaRecorder | null>(null);
 
   /* keep mirrors in sync (listeners read refs, never stale state) */
   useEffect(() => {
@@ -277,7 +293,20 @@ export function useTranscendentalCounterLogic(
     // Seconds since the previous count — the per-repetition pace sample.
     const gapSec =
       lastCommitRef.current != null ? (now - lastCommitRef.current) / 1000 : undefined;
+    const isFirstOfRun = lastCommitRef.current == null;
     lastCommitRef.current = now;
+
+    /* Split the pace into SAYING vs PAUSING (both input modes):
+         tap  — speech = the configured hold window; pause = any hold beyond
+                it plus the gap since the previous release.
+         mic  — speech = the voiced span; pause = the silence before it.
+       The first repetition of a run has no preceding pause. */
+    const timing = pendingTimingRef.current;
+    pendingTimingRef.current = null;
+    const speechSec = timing ? timing.speechSec : undefined;
+    const pauseSec = timing
+      ? timing.extraSec + (isFirstOfRun ? 0 : timing.gapBeforeSec)
+      : undefined;
     const next = Math.max(0, remainingRef.current - 1); // floor 0 (FR-44.7)
     remainingRef.current = next;
     setRemaining(next);
@@ -297,6 +326,8 @@ export function useTranscendentalCounterLogic(
         next === 0 && runStartRef.current != null ? now - runStartRef.current : undefined,
       // ignore absurd gaps (left mid-run for an hour+) — they aren't "pace"
       gapSec: gapSec != null && gapSec <= 3600 ? gapSec : undefined,
+      speechSec: speechSec != null && speechSec <= 3600 ? speechSec : undefined,
+      pauseSec: pauseSec != null && pauseSec <= 3600 ? pauseSec : undefined,
     });
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('ff:practice-updated'));
@@ -333,8 +364,23 @@ export function useTranscendentalCounterLogic(
     (pointerId: number) => {
       if (activePointerRef.current !== pointerId) return; // not our pointer
       activePointerRef.current = null;
-      lastReleaseRef.current = performance.now();
+      const releaseAt = performance.now();
+      const prevRelease = lastReleaseRef.current; // BEFORE we overwrite it
+      lastReleaseRef.current = releaseAt;
       const wasArmed = holdRef.current === 'armed';
+      if (wasArmed) {
+        // TAP TIMING: the configured hold window IS the "saying it" time;
+        // anything held beyond it counts as pause, as does the quiet gap
+        // since the previous release (the breathing space).
+        const heldSec = (releaseAt - t0Ref.current) / 1000;
+        const dwell = settingsRef.current.dwellSec;
+        const speechSec = dwell > 0 ? Math.min(dwell, heldSec) : heldSec;
+        pendingTimingRef.current = {
+          speechSec,
+          extraSec: Math.max(0, heldSec - speechSec),
+          gapBeforeSec: prevRelease > 0 ? Math.max(0, (t0Ref.current - prevRelease) / 1000) : 0,
+        };
+      }
       holdRef.current = 'idle';
       clearHoldTimers();
       paintRing(0); // ring empties either way
@@ -530,8 +576,13 @@ export function useTranscendentalCounterLogic(
     (v: number) => applySettings({ soundtrackVol: clamp(v, 0, 1) }),
     [applySettings],
   );
-  const togglePacer = useCallback(
-    () => applySettings({ pacerOn: !settingsRef.current.pacerOn }),
+  /** Mic sensitivity: applies live to a running Listen session. */
+  const setMicSensitivity = useCallback(
+    (v: number) => {
+      const s = clamp(v, 0, 1);
+      applySettings({ micSensitivity: s });
+      voiceRef.current?.setSensitivity(s);
+    },
     [applySettings],
   );
 
@@ -651,9 +702,16 @@ export function useTranscendentalCounterLogic(
     ensureAudio(); // the button tap is our gesture: unlock chimes too
     try {
       const handle = await startVoiceCounter({
-        onUtterance: () => {
+        sensitivity: settingsRef.current.micSensitivity,
+        onUtterance: (u) => {
           if (activePointerRef.current !== null) return; // a manual hold owns this count
           if (remainingRef.current <= 0) return; // done — inert
+          // LISTEN TIMING: spoken span vs the silence that preceded it
+          pendingTimingRef.current = {
+            speechSec: u.speechSec,
+            extraSec: 0,
+            gapBeforeSec: u.silenceSec,
+          };
           commit();
           if (remainingRef.current <= 0) stopMic(); // completion → release the mic
         },
@@ -674,6 +732,81 @@ export function useTranscendentalCounterLogic(
     return () => {
       voiceRef.current?.stop();
       voiceRef.current = null;
+    };
+  }, []);
+
+  /* ---- the post-session journal (text + an explicitly recorded clip) ---- */
+
+  /** Load today's saved note + clip once, after mount. */
+  useEffect(() => {
+    const key = dayKey();
+    setJournalText(loadJournalText(key));
+    let revoked = false;
+    let url: string | null = null;
+    void loadJournalClip(key).then((blob) => {
+      if (!blob || revoked) return;
+      url = URL.createObjectURL(blob);
+      setJournalClipUrl(url);
+    });
+    return () => {
+      revoked = true;
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, []);
+
+  /** Type into the journal — saved to today's record as you go. */
+  const updateJournal = useCallback((text: string) => {
+    setJournalText(text);
+    saveJournalText(dayKey(), text);
+  }, []);
+
+  /** Start/stop the journal recording (a separate, deliberate capture). */
+  const toggleJournalRecording = useCallback(async () => {
+    const rec = recRef.current;
+    if (rec && rec.state === 'recording') {
+      rec.stop();
+      return;
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const mr = new MediaRecorder(stream);
+      const chunks: BlobPart[] = [];
+      mr.ondataavailable = (e) => {
+        if (e.data.size) chunks.push(e.data);
+      };
+      mr.onstop = () => {
+        stream.getTracks().forEach((t) => t.stop()); // release the mic at once
+        recRef.current = null;
+        setJournalRecording(false);
+        const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
+        void saveJournalClip(dayKey(), blob);
+        setJournalClipUrl((prev) => {
+          if (prev) URL.revokeObjectURL(prev);
+          return URL.createObjectURL(blob);
+        });
+      };
+      recRef.current = mr;
+      mr.start();
+      setJournalRecording(true);
+    } catch {
+      setJournalRecording(false); // denied / unsupported → stay quiet
+    }
+  }, []);
+
+  /** Discard today's journal clip. */
+  const deleteJournalRecording = useCallback(() => {
+    void deleteJournalClip(dayKey());
+    setJournalClipUrl((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return null;
+    });
+  }, []);
+
+  /* stop any journal recording if the user leaves the screen */
+  useEffect(() => {
+    return () => {
+      const mr = recRef.current;
+      if (mr && mr.state === 'recording') mr.stop();
     };
   }, []);
 
@@ -745,7 +878,6 @@ export function useTranscendentalCounterLogic(
     toggleTick,
     setSoundtrack,
     setSoundtrackVol,
-    togglePacer,
     reset,
     // volume is user-hardware-controlled on iOS (programmatic volume is a
     // no-op there), so the slider only shows on desktop with a track playing
@@ -755,5 +887,12 @@ export function useTranscendentalCounterLogic(
     toggleMic,
     micInfoOpen,
     toggleMicInfo,
+    setMicSensitivity,
+    journalText,
+    journalClipUrl,
+    journalRecording,
+    updateJournal,
+    toggleJournalRecording,
+    deleteJournalRecording,
   };
 }

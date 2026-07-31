@@ -103,14 +103,26 @@ export interface Dictionary {
     trackSub: string;
     trackOff: string;
     trackVolLabel: string;
-    pacerLabel: string;
-    pacerSub: string;
     /** Microphone auto-count: start / stop labels + unavailable notice. */
     micStart: string;
     micStop: string;
     micErr: string;
     /** The (i) privacy note: on-device analysis, nothing leaves the phone. */
     micInfo: string;
+    /** "More settings" group legends. */
+    secCounting: string;
+    secSound: string;
+    secMic: string;
+    /** Mic sensitivity slider: label + its two endpoints. */
+    micSensLabel: string;
+    micSensQuiet: string;
+    micSensLoud: string;
+    /** Post-session journal: title, prompt, and the recorder controls. */
+    journalTitle: string;
+    journalPlaceholder: string;
+    journalRecord: string;
+    journalStop: string;
+    journalDelete: string;
     /** Reset control + the "More settings" disclosure summary. */
     reset: string;
     more: string;

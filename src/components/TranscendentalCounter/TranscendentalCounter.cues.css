@@ -403,36 +403,6 @@
    no partial ring fill (empty → full at the threshold, the state word
    does the work), instant count changes, and the bloom cues become brief
    STATIC border highlights — no pulsing, no breathing. */
-/* --- breathing pacer: a slow halo behind the dial face (opt-in) --- */
-.breath {
-  position: absolute;
-  inset: 6%;
-  border-radius: 50%;
-  pointer-events: none;
-  opacity: 0;
-  box-shadow: 0 0 55px 12px rgba(255, 255, 255, 0.14);
-}
-.count-circle.is-pacing .breath {
-  animation: tc-breath 11s ease-in-out infinite;
-}
-@keyframes tc-breath {
-  0%,
-  100% {
-    opacity: 0.12;
-    transform: scale(0.92);
-  }
-  50% {
-    opacity: 0.5;
-    transform: scale(1.05);
-  }
-}
-/* reduced motion: no pulse — a faint steady halo instead */
-.count-circle.is-reduce.is-pacing .breath {
-  animation: none;
-  opacity: 0.22;
-  transform: scale(1);
-}
-
 /* --- ambient soundtrack picker (More settings row) --- */
 .track-select {
   appearance: none;
@@ -508,4 +478,154 @@
   .cp-arabic {
     font-size: 24px;
   }
+}
+
+/* ============================================================
+   Settings groups — each feature fenced in its own quiet card
+   so the panel reads as sections, not one long list.
+   ============================================================ */
+.more-group {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  margin: 0 0 12px;
+  padding: 4px 14px 10px;
+  min-width: 0; /* fieldset default would blow out the flex layout */
+}
+.more-group > legend {
+  padding: 0 6px;
+  font: 600 10px var(--font-sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-scrim-65);
+}
+
+/* the mic-sensitivity slider's two endpoint labels */
+.cslider-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2px;
+  font: 500 10px var(--font-sans);
+  letter-spacing: 0.04em;
+  color: var(--on-scrim-40);
+}
+
+/* ============================================================
+   Journal — the post-session note (text + an optional voice memo
+   the user explicitly records; never the counting microphone).
+   ============================================================ */
+.journal {
+  width: min(100%, 400px);
+  margin: 26px auto 0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 14px;
+}
+.jr-title {
+  margin: 0 0 10px;
+  text-align: center;
+  font: 600 10px var(--font-sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-scrim-65);
+}
+.jr-text {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9px;
+  color: var(--on-scrim-90);
+  font: 400 13px/1.55 var(--font-sans);
+  padding: 10px 12px;
+}
+.jr-text::placeholder {
+  color: var(--on-scrim-40);
+}
+.jr-text:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 1px;
+}
+.jr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.jr-rec,
+.jr-del {
+  appearance: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-65);
+  border-radius: var(--radius-pill);
+  font: 600 11.5px var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  transition:
+    border-color var(--t-fast),
+    color var(--t-fast);
+}
+.jr-rec:hover,
+.jr-del:hover {
+  border-color: #fff;
+  color: #fff;
+}
+.jr-rec .jr-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--on-scrim-40);
+}
+.jr-rec.is-rec {
+  border-color: rgba(226, 120, 98, 0.9);
+  color: #fff;
+}
+.jr-rec.is-rec .jr-dot {
+  background: rgba(226, 120, 98, 0.95);
+  animation: tc-mic-pulse 1.6s ease-in-out infinite;
+}
+.jr-audio {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .jr-rec.is-rec .jr-dot {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+   The three stacked cards under the dial — controls, journal,
+   and the Past calendar — share ONE surface treatment so the
+   screen reads as distinct, equal sections (owner request).
+   ============================================================ */
+.counter-controls {
+  width: min(100%, 400px);
+  margin: 22px auto 0;
+  padding: 6px 14px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+}
+/* inside the card the disclosure needs no second frame of its own */
+.counter-controls .counter-more {
+  margin-top: 8px;
+}
+.counter-controls .more-panel {
+  border: 0;
+  background: transparent;
+  padding: 6px 0 0;
+}
+
+/* the journal shares the exact surface of the other two cards */
+.journal {
+  background: rgba(255, 255, 255, 0.03);
 }

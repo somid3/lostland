@@ -19,28 +19,45 @@ function formatDuration(ms: number): string {
   return m > 0 ? `${m}m ${s}s` : `${s}s`;
 }
 
+/** Seconds → a compact "4m 12s" (or "38s") total. */
+function formatTotal(sec: number): string {
+  const s = Math.round(sec);
+  const m = Math.floor(s / 60);
+  return m > 0 ? `${m}m ${s % 60}s` : `${s}s`;
+}
+
 /**
- * PaceGraph — one bar per count: how many seconds that repetition took
- * (the gap since the previous count). Read left→right to see yourself
- * speeding up or slowing down across the sitting.
+ * PaceGraph — one bar per repetition. Two of these are stacked in the day
+ * detail: how long each repetition took to SAY, and how long the PAUSE
+ * before it was. Read left→right to watch the sitting settle (or hurry).
  */
-const PaceGraph = ({ gaps }: { gaps: number[] }) => {
+const PaceGraph = ({
+  values,
+  title,
+  variant,
+}: {
+  values: number[];
+  title: string;
+  variant: 'speech' | 'pause';
+}) => {
   const W = 300;
-  const H = 64;
-  const max = Math.max(...gaps);
-  const avg = gaps.reduce((a, b) => a + b, 0) / gaps.length;
-  const bw = W / gaps.length;
+  const H = 54;
+  const max = Math.max(...values);
+  const total = values.reduce((a, b) => a + b, 0);
+  const avg = total / values.length;
+  const bw = W / values.length;
   return (
     <div className="phist-pace">
+      <p className="phist-pace-title">{title}</p>
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="phist-pace-svg"
         role="img"
-        aria-label="Seconds per count"
+        aria-label={title}
         preserveAspectRatio="none"
       >
-        {gaps.map((g, i) => {
-          const h = Math.max(1.5, (g / max) * (H - 3));
+        {values.map((v, i) => {
+          const h = Math.max(1.5, (v / max) * (H - 3));
           return (
             <rect
               key={i}
@@ -49,13 +66,13 @@ const PaceGraph = ({ gaps }: { gaps: number[] }) => {
               width={Math.max(0.75, bw * 0.64)}
               height={h}
               rx={0.8}
-              className="phist-pace-bar"
+              className={`phist-pace-bar is-${variant}`}
             />
           );
         })}
       </svg>
       <p className="phist-pace-cap">
-        seconds per count · avg {avg.toFixed(1)}s · max {max.toFixed(1)}s
+        total {formatTotal(total)} · avg {avg.toFixed(1)}s · max {max.toFixed(1)}s
       </p>
     </div>
   );
@@ -143,10 +160,31 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
         )}
       </p>
 
-      {/* per-count pace graph for the selected day (needs ≥ 2 samples) */}
-      {l.selected?.record?.gaps && l.selected.record.gaps.length >= 2 && (
-        <PaceGraph gaps={l.selected.record.gaps} />
+      {/* the selected day's pace: saying it, then the pauses between */}
+      {l.selected?.record?.speech && l.selected.record.speech.length >= 2 && (
+        <PaceGraph
+          values={l.selected.record.speech}
+          title="Time saying each repetition"
+          variant="speech"
+        />
       )}
+      {l.selected?.record?.pauses && l.selected.record.pauses.length >= 2 && (
+        <PaceGraph
+          values={l.selected.record.pauses}
+          title="Pause between repetitions"
+          variant="pause"
+        />
+      )}
+      {/* days recorded before the split still show the combined pace */}
+      {!l.selected?.record?.speech &&
+        l.selected?.record?.gaps &&
+        l.selected.record.gaps.length >= 2 && (
+          <PaceGraph
+            values={l.selected.record.gaps}
+            title="Seconds per count"
+            variant="speech"
+          />
+        )}
 
       <p className="phist-legend" aria-hidden="true">
         <span className="lg lg-done" /> completed

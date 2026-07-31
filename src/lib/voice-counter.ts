@@ -20,13 +20,18 @@
 export interface VoiceCounterHandle {
   /** Stop listening: ends the loop, releases the microphone, closes audio. */
   stop: () => void;
+  /** Live sensitivity update (0 = out-loud only, 1 = whisper). */
+  setSensitivity: (s: number) => void;
+}
+
+/** One detected repetition: how long it was spoken, and the silence before it. */
+export interface Utterance {
+  speechSec: number;
+  /** Silence since the previous utterance ended (0 for the first). */
+  silenceSec: number;
 }
 
 const TICK_MS = 50;
-const ENTER_FLOOR_MULT = 2.6;
-const ENTER_FLOOR_ADD = 0.012;
-const EXIT_FLOOR_MULT = 1.5;
-const EXIT_FLOOR_ADD = 0.006;
 const END_SILENCE_MS = 650;
 const MIN_UTTER_MS = 220;
 const MAX_UTTER_MS = 8000;
@@ -37,7 +42,9 @@ const REFRACTORY_MS = 900;
  * exists — the caller shows its "unavailable" state and stays off.
  */
 export async function startVoiceCounter(opts: {
-  onUtterance: () => void;
+  onUtterance: (u: Utterance) => void;
+  /** 0 = only a clear out-loud voice, 1 = picks up a whisper. */
+  sensitivity?: number;
 }): Promise<VoiceCounterHandle> {
   const stream = await navigator.mediaDevices.getUserMedia({
     audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
@@ -62,6 +69,18 @@ export async function startVoiceCounter(opts: {
   let speechStart = 0;
   let lastAbove = 0;
   let lastCount = 0;
+  let lastUtterEnd = 0; // end of the previous utterance → silence between reps
+
+  // Sensitivity → thresholds. High sensitivity sits just above the room's
+  // noise floor (a whisper counts); low sensitivity demands a clear voice.
+  let sens = Math.min(1, Math.max(0, opts.sensitivity ?? 0.5));
+  let enterMult = 0;
+  let enterAdd = 0;
+  const applySens = () => {
+    enterMult = 4.2 - 2.4 * sens; // 4.2 (strict) … 1.8 (permissive)
+    enterAdd = 0.03 - 0.026 * sens; // 0.030 … 0.004 RMS above the floor
+  };
+  applySens();
 
   const timer = window.setInterval(() => {
     analyser.getFloatTimeDomainData(buf);
@@ -69,8 +88,8 @@ export async function startVoiceCounter(opts: {
     for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
     const rms = Math.sqrt(sum / buf.length);
     const now = performance.now();
-    const enter = Math.max(floor * ENTER_FLOOR_MULT, floor + ENTER_FLOOR_ADD);
-    const exit = Math.max(floor * EXIT_FLOOR_MULT, floor + EXIT_FLOOR_ADD);
+    const enter = Math.max(floor * enterMult, floor + enterAdd);
+    const exit = Math.max(floor * (enterMult * 0.6), floor + enterAdd * 0.5);
 
     if (!speaking) {
       if (rms > enter) {
@@ -91,13 +110,22 @@ export async function startVoiceCounter(opts: {
           now - lastCount > REFRACTORY_MS
         ) {
           lastCount = now;
-          opts.onUtterance();
+          // silence BEFORE this repetition = quiet since the last one ended
+          const silenceMs = lastUtterEnd > 0 ? Math.max(0, speechStart - lastUtterEnd) : 0;
+          lastUtterEnd = lastAbove;
+          opts.onUtterance({ speechSec: voicedMs / 1000, silenceSec: silenceMs / 1000 });
+        } else {
+          lastUtterEnd = lastAbove; // ignored blip — still resets the silence clock
         }
       }
     }
   }, TICK_MS);
 
   return {
+    setSensitivity: (s: number) => {
+      sens = Math.min(1, Math.max(0, s));
+      applySens();
+    },
     stop: () => {
       clearInterval(timer);
       try {

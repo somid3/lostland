@@ -43,8 +43,11 @@ export interface CounterSettings {
   soundtrack: number;
   /** Ambient soundtrack volume, 0–1 (default 0.45). */
   soundtrackVol: number;
-  /** Breathing pacer: a slow expand/contract glow on the dial (default off). */
-  pacerOn: boolean;
+  /**
+   * Microphone sensitivity, 0–1 (default 0.5). 1 = picks up a whisper;
+   * 0 = only a clear, out-loud voice (better in a noisy room).
+   */
+  micSensitivity: number;
 }
 
 /** The defaults — also the server-rendered shell values (FR-47.4). */
@@ -57,7 +60,7 @@ export const DEFAULT_SETTINGS: CounterSettings = {
   tickOn: true,
   soundtrack: 0,
   soundtrackVol: 0.45,
-  pacerOn: false,
+  micSensitivity: 0.5,
 };
 
 /** Clamp helpers so a hand-edited/corrupt payload can never wedge the UI. */
@@ -108,7 +111,10 @@ export function loadCounterSettings(): CounterSettings {
         typeof parsed.soundtrackVol === 'number' && Number.isFinite(parsed.soundtrackVol)
           ? clamp(parsed.soundtrackVol, 0, 1)
           : DEFAULT_SETTINGS.soundtrackVol,
-      pacerOn: typeof parsed.pacerOn === 'boolean' ? parsed.pacerOn : DEFAULT_SETTINGS.pacerOn,
+      micSensitivity:
+        typeof parsed.micSensitivity === 'number' && Number.isFinite(parsed.micSensitivity)
+          ? clamp(parsed.micSensitivity, 0, 1)
+          : DEFAULT_SETTINGS.micSensitivity,
     };
   } catch {
     return { ...DEFAULT_SETTINGS }; // corrupted JSON / blocked → defaults

@@ -42,7 +42,6 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
     `is-${logic.uiState}`,
     logic.cue ? `cue-${logic.cue}` : '',
     logic.reduceMotion ? 'is-reduce' : '',
-    settings.pacerOn && logic.uiState !== 'done' ? 'is-pacing' : '',
   ]
     .filter(Boolean)
     .join(' ');
@@ -72,8 +71,6 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
           onKeyUp={logic.onKeyUp}
           onContextMenu={logic.onContextMenu}
         >
-          {/* breathing-pacer glow (opt-in) — a slow halo behind the face */}
-          <span className="breath" aria-hidden="true" />
           {/* the ding's visual counterpart — bloom ring (FR-46.1) */}
           <span className="cue-bloom" aria-hidden="true" />
           {/* the dwell ring: pathLength=100 → offset 100-p (FR-44.3) */}
@@ -140,6 +137,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the reverent framing line (FR-42.2) — now below the dial */}
       <p className="counter-frame">{dict.counter.frame}</p>
 
+      {/* the CONTROLS card: repetitions + settings, fenced off from the
+          journal and the calendar below it */}
+      <div className="counter-controls">
       {/* TARGET slider (FR-43.1) — a control row under the dial, Nest-style */}
       <div className="cslider cslider--target">
         <div className="cslider-head">
@@ -173,6 +173,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       <details className="counter-more">
         <summary>{dict.counter.more}</summary>
         <div className="more-panel">
+          {/* ── Counting ── */}
+          <fieldset className="more-group">
+            <legend>{dict.counter.secCounting}</legend>
           <div className="more-row more-row--slider">
             <div className="cslider cslider--dwell">
               <div className="cslider-head">
@@ -202,6 +205,11 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             </div>
           </div>
 
+          </fieldset>
+
+          {/* ── Sound ── */}
+          <fieldset className="more-group">
+            <legend>{dict.counter.secSound}</legend>
           <div className="more-row">
             <span className="more-label">
               {dict.counter.chimeLabel}
@@ -240,21 +248,6 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
               aria-checked={settings.soundOn}
               aria-label={dict.counter.soundLabel}
               onClick={logic.toggleSound}
-            />
-          </div>
-
-          <div className="more-row">
-            <span className="more-label">
-              {dict.counter.hapticLabel}
-              <span className="more-sub">{dict.counter.hapticSub}</span>
-            </span>
-            <button
-              type="button"
-              className="toggle"
-              role="switch"
-              aria-checked={settings.hapticOn}
-              aria-label={dict.counter.hapticLabel}
-              onClick={logic.toggleHaptic}
             />
           </div>
 
@@ -326,23 +319,94 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             </div>
           )}
 
-          {/* breathing pacer toggle */}
-          <div className="more-row">
-            <span className="more-label">
-              {dict.counter.pacerLabel}
-              <span className="more-sub">{dict.counter.pacerSub}</span>
-            </span>
-            <button
-              type="button"
-              className="toggle"
-              role="switch"
-              aria-checked={settings.pacerOn}
-              aria-label={dict.counter.pacerLabel}
-              onClick={logic.togglePacer}
-            />
-          </div>
+            <div className="more-row">
+              <span className="more-label">
+                {dict.counter.hapticLabel}
+                <span className="more-sub">{dict.counter.hapticSub}</span>
+              </span>
+              <button
+                type="button"
+                className="toggle"
+                role="switch"
+                aria-checked={settings.hapticOn}
+                aria-label={dict.counter.hapticLabel}
+                onClick={logic.toggleHaptic}
+              />
+            </div>
+          </fieldset>
+
+          {/* ── Microphone ── */}
+          <fieldset className="more-group">
+            <legend>{dict.counter.secMic}</legend>
+            <div className="more-row more-row--slider">
+              <div className="cslider cslider--sens">
+                <div className="cslider-head">
+                  <label className="cslider-label" htmlFor="tc-sens">
+                    {dict.counter.micSensLabel}
+                  </label>
+                </div>
+                <div
+                  className="cslider-rail"
+                  style={{ '--pct01': settings.micSensitivity } as React.CSSProperties}
+                >
+                  <span className="cslider-fill" aria-hidden="true" />
+                  <input
+                    id="tc-sens"
+                    type="range"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={settings.micSensitivity}
+                    aria-label={dict.counter.micSensLabel}
+                    onChange={(e) => logic.setMicSensitivity(Number(e.target.value))}
+                  />
+                </div>
+                {/* which end is which: out loud ← → whisper */}
+                <div className="cslider-ends" aria-hidden="true">
+                  <span>{dict.counter.micSensLoud}</span>
+                  <span>{dict.counter.micSensQuiet}</span>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
         </div>
       </details>
+      </div>
+
+      {/* JOURNAL — after the sitting completes: a written note and, only if
+          the user presses Record, a voice memo (separate from counting) */}
+      {logic.uiState === 'done' && (
+        <section className="journal" aria-label={dict.counter.journalTitle}>
+          <h2 className="jr-title">{dict.counter.journalTitle}</h2>
+          <textarea
+            className="jr-text"
+            rows={4}
+            value={logic.journalText}
+            placeholder={dict.counter.journalPlaceholder}
+            onChange={(e) => logic.updateJournal(e.target.value)}
+          />
+          <div className="jr-actions">
+            <button
+              type="button"
+              className={`jr-rec${logic.journalRecording ? ' is-rec' : ''}`}
+              onClick={logic.toggleJournalRecording}
+            >
+              <span className="jr-dot" aria-hidden="true" />
+              {logic.journalRecording ? dict.counter.journalStop : dict.counter.journalRecord}
+            </button>
+            {logic.journalClipUrl && (
+              <button type="button" className="jr-del" onClick={logic.deleteJournalRecording}>
+                {dict.counter.journalDelete}
+              </button>
+            )}
+          </div>
+          {logic.journalClipUrl && (
+            /* eslint-disable-next-line jsx-a11y/media-has-caption */
+            <audio className="jr-audio" controls src={logic.journalClipUrl} />
+          )}
+        </section>
+      )}
 
       {/* aria-live: commit / milestone / completion only — never per frame
           (FR-46.3). Visually hidden, always in the tree. */}

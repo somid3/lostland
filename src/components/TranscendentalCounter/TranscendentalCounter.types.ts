@@ -117,7 +117,6 @@ export interface TranscendentalCounterLogic {
   toggleTick: () => void;
   setSoundtrack: (n: number) => void;
   setSoundtrackVol: (v: number) => void;
-  togglePacer: () => void;
   /** Volume slider visibility: a track is on AND not a mobile device. */
   showVolumeSlider: boolean;
   /** Listen mode: mic-based auto-counting (utterance detection, on-device). */
@@ -127,6 +126,15 @@ export interface TranscendentalCounterLogic {
   /** The (i) privacy note beside the mic button. */
   micInfoOpen: boolean;
   toggleMicInfo: () => void;
+  /** Mic sensitivity 0–1 (whisper ↔ out loud), live while listening. */
+  setMicSensitivity: (v: number) => void;
+  /** Post-session journal: written note + an explicitly recorded clip. */
+  journalText: string;
+  journalClipUrl: string | null;
+  journalRecording: boolean;
+  updateJournal: (text: string) => void;
+  toggleJournalRecording: () => void;
+  deleteJournalRecording: () => void;
   /** Restart: remaining back to the chosen target (small ghost button). */
   reset: () => void;
 }
