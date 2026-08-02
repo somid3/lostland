@@ -6,13 +6,16 @@
  * in-memory behavior when storage is blocked.
  *
  * Two scopes, deliberately different:
- *   SETTINGS  → localStorage   — target, dwell, Z, sound, haptic survive
+ *   SETTINGS  → localStorage — target, dwell, Z, sound, haptic survive
  *               across visits (FR-47.1).
- *   COUNT     → sessionStorage — the in-progress remaining count survives
- *               an accidental reload within the tab, but a brand-new visit
- *               starts fresh at the target (FR-47.2) — a live devotional
- *               session is protected without carrying a stale half-count
- *               into a new day.
+ *   COUNT     → localStorage, DAY-STAMPED — the in-progress remaining count
+ *               survives reloads and app relaunches (an installed
+ *               home-screen app relaunches constantly), but it belongs to
+ *               the LOCAL calendar day it was saved on: loading it on a
+ *               later day returns null, so a new day always starts fresh
+ *               at the target (FR-47.2). Yesterday's partial progress is
+ *               already in the practice history — it was recorded on every
+ *               count — so nothing is lost by letting the dial reset.
  *
  * All access happens client-side after mount (FR-47.4) — the counter's
  * server render is a stable default shell, mirroring the FeastBand pattern.
@@ -22,7 +25,8 @@
 /** localStorage key for the persisted settings (FR-47.1). */
 const SETTINGS_KEY = 'ff-transcendental-settings';
 
-/** localStorage key for the in-progress remaining count — persists across app launches (FR-47.2). */
+/** localStorage key for the in-progress remaining count — persists across
+    app launches, day-stamped so it never leaks into a new day (FR-47.2). */
 const COUNT_KEY = 'ff-transcendental-count';
 
 /** The persisted settings shape (all sliders/toggles — FR-43/45.6/46.4). */
@@ -132,29 +136,41 @@ export function saveCounterSettings(settings: CounterSettings): void {
 }
 
 /**
- * Load the in-progress remaining count, validated against the current
- * target: null (fresh visit / invalid) → start at T. Stored in localStorage
- * so it PERSISTS across app launches (e.g. an installed home-screen app).
+ * Load the in-progress remaining count for TODAY, validated against the
+ * current target: null (fresh visit / another day / invalid) → start at T.
+ * A count saved on an earlier local day is stale by definition — that
+ * day's partial reps already live in the practice history — so it is
+ * never carried forward. (A legacy un-stamped value is treated as stale
+ * too: a one-time fresh start at upgrade.)
  */
-export function loadCounterCount(target: number): number | null {
+export function loadCounterCount(target: number, today: string): number | null {
   if (!storageAvailable('localStorage')) return null;
   try {
     const raw = window.localStorage.getItem(COUNT_KEY);
     if (raw === null) return null;
-    const n = Number(raw);
+    const parsed = JSON.parse(raw) as unknown;
+    if (
+      !parsed ||
+      typeof parsed !== 'object' ||
+      typeof (parsed as { n?: unknown }).n !== 'number' ||
+      (parsed as { d?: unknown }).d !== today
+    ) {
+      return null; // another day / legacy format / corrupt → fresh at T
+    }
+    const n = (parsed as { n: number }).n;
     if (!Number.isFinite(n)) return null;
-    const clamped = clamp(Math.round(n), 0, target);
-    return clamped;
+    return clamp(Math.round(n), 0, target);
   } catch {
     return null;
   }
 }
 
-/** Persist the remaining count after every commit/reset (localStorage — survives app launches). */
-export function saveCounterCount(remaining: number): void {
+/** Persist the remaining count after every commit/reset, stamped with the
+    local day ('YYYY-MM-DD') it belongs to (localStorage — survives launches). */
+export function saveCounterCount(remaining: number, day: string): void {
   if (!storageAvailable('localStorage')) return;
   try {
-    window.localStorage.setItem(COUNT_KEY, String(remaining));
+    window.localStorage.setItem(COUNT_KEY, JSON.stringify({ n: remaining, d: day }));
   } catch {
     /* private mode: the count lives in memory for this page only */
   }

@@ -2,13 +2,15 @@
  * Feast Cards v4 — persistence proof (FR-47) + More-settings capture.
  *
  *   P1  one full hold → 94, then RELOAD (same tab) → count restored (94)
- *       — the sessionStorage in-progress count (FR-47.2).
+ *       — the DAY-STAMPED localStorage in-progress count (FR-47.2).
  *   P2  open "More settings", nudge dwell 3.0→3.5 s (ArrowRight on the
  *       native range) and switch Sound off, RELOAD → both persisted
  *       (localStorage settings — FR-47.1); screenshot the open panel.
- *   P3  a brand-NEW TAB (fresh sessionStorage, same localStorage) starts
- *       at the target again (95) while keeping dwell 3.5/sound-off —
- *       "a fresh visit starts at the target" (FR-47.2).
+ *   P3  a brand-NEW TAB on the SAME day restores the in-progress count
+ *       (94) and keeps dwell 3.5/sound-off — the day's devotional run is
+ *       one run, whatever tab or launch it continues in.
+ *   P4  a count stamped with an EARLIER day is stale: seeded as another
+ *       day's leftover, a reload starts fresh at the target (95).
  *
  * Run:  node tools/persistence-test.mjs   (app on :3000)
  */
@@ -47,7 +49,7 @@ await page.goto(APP, { waitUntil: 'networkidle' });
 await page.waitForSelector('.count-circle');
 await page.waitForTimeout(400);
 
-/* P1 — commit one, reload, count survives (sessionStorage) */
+/* P1 — commit one, reload, count survives (day-stamped localStorage) */
 const box = await page.locator('.count-circle').boundingBox();
 await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
 await page.mouse.down();
@@ -82,7 +84,7 @@ check(
   JSON.stringify(s),
 );
 
-/* P3 — a new tab: fresh count at target, same persisted settings */
+/* P3 — a new tab on the SAME day: the run continues (94), settings kept */
 const fresh = await context.newPage();
 await fresh.goto(APP, { waitUntil: 'networkidle' });
 await fresh.waitForTimeout(600);
@@ -90,10 +92,22 @@ await fresh.locator('.counter-more > summary').click();
 await fresh.waitForTimeout(300);
 s = await readState(fresh);
 check(
-  'P3  fresh tab: 95 + settings kept',
-  s.num === '95' && s.dwell.includes('3.5') && s.sound === 'false',
+  'P3  same-day tab: 94 + settings kept',
+  s.num === '94' && s.dwell.includes('3.5') && s.sound === 'false',
   JSON.stringify(s),
 );
+
+/* P4 — a count stamped with an earlier day is stale → fresh at target */
+await fresh.evaluate(() => {
+  window.localStorage.setItem(
+    'ff-transcendental-count',
+    JSON.stringify({ n: 37, d: '2000-01-01' }),
+  );
+});
+await fresh.reload({ waitUntil: 'networkidle' });
+await fresh.waitForTimeout(600);
+s = await readState(fresh);
+check('P4  stale-day count discarded → 95', s.num === '95', JSON.stringify(s));
 
 await browser.close();
 console.log(results.join('\n'));

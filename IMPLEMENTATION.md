@@ -190,14 +190,19 @@ nodes stop + disconnect after the tail (no graph leaks).
 
 - **Settings** `{target, dwellSec, zInterval, soundOn, hapticOn}` →
   `localStorage["ff-transcendental-settings"]`, field-sanitized on load.
-- **In-progress count** → `sessionStorage["ff-transcendental-count"]` —
-  survives an accidental reload in the tab; a fresh visit starts at T.
+- **In-progress count** → `localStorage["ff-transcendental-count"]`,
+  **day-stamped** (`{n, d:"YYYY-MM-DD"}`) — survives reloads, new tabs,
+  and app relaunches *within the local day*; a count stamped with an
+  earlier day is stale (that day's partial reps are already in the
+  practice history), so a new day always starts fresh at T. The logic
+  hook also rolls a *live* session over at midnight (visibility return,
+  a minute watch, and every interaction/commit re-check the day).
 - All storage + matchMedia + Web Audio touched **after mount only**; the
   server render is a stable default shell (95 / 3.0 s / 19 / on / on) —
   no hydration mismatch (the FeastBand discipline; FR-47.4).
 - Proof (`tools/persistence-test.mjs`): reload keeps 94 ✓; dwell 3.5 s +
-  sound-off survive reload ✓; a **new tab** starts back at 95 while
-  keeping the persisted settings ✓.
+  sound-off survive reload ✓; a **same-day tab** continues at 94 with the
+  persisted settings ✓; a **stale-day** count is discarded → 95 ✓.
 
 ### Reverence (D9 / counter-spec §5)
 

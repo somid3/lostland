@@ -27,8 +27,10 @@
  * become brief static highlights (the CSS side of the contract).
  *
  * PERSISTENCE (FR-47): settings → localStorage; the in-progress count →
- * sessionStorage; both touched only after mount (static-export-safe —
- * the server render is the stable default shell, the FeastBand pattern).
+ * localStorage, DAY-STAMPED (a count from an earlier local day is never
+ * carried forward — see counter-storage.ts); both touched only after
+ * mount (static-export-safe — the server render is the stable default
+ * shell, the FeastBand pattern).
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ensureAudio, playCompletion, playMilestone, playTick } from '@/lib/chime';
@@ -105,10 +107,19 @@ export function useTranscendentalCounterLogic(
   const t0Ref = useRef(0); // performance.now() at PRESS_START
   const activePointerRef = useRef<number | null>(null);
   const lastReleaseRef = useRef(0);
+  // Release time of the last COUNTED tap — the tap-side pause clock. An
+  // early (non-counting) release must not truncate the measured pause,
+  // mirroring the mic detector's counted-utterances-only silence clock.
+  const lastCountedReleaseRef = useRef(0);
   const armTimerRef = useRef<number | null>(null);
   const rafRef = useRef<number | null>(null);
   const cueTimerRef = useRef<number | null>(null);
   const ringRef = useRef<SVGCircleElement>(null);
+  // The LOCAL calendar day this in-memory session belongs to. An installed
+  // home-screen app can stay alive in memory for days — when the day no
+  // longer matches, the dial starts the new day fresh (yesterday's partial
+  // progress is already in the practice history, recorded on every count).
+  const dayRef = useRef<string>(dayKey());
   // First-recitation time of the current run → daily duration (practice history).
   const runStartRef = useRef<number | null>(null);
   // Time of the PREVIOUS count → per-repetition gap seconds (pace history).
@@ -212,6 +223,52 @@ export function useTranscendentalCounterLogic(
     [],
   );
 
+  /**
+   * DAY ROLLOVER: if the local calendar day changed since this session's
+   * state was built (app left open / resumed from memory overnight), start
+   * the new day fresh — full target, empty pace chain, the new day's
+   * journal. Yesterday's partial progress needs no saving here: every count
+   * already wrote it to the practice history under yesterday's key.
+   * Checked on visibility return, on a minute watch, and at the start of
+   * every interaction — including inside commit(), so even a hold that
+   * STRADDLES midnight can't book yesterday's cumulative reps into today.
+   * Returns true when a rollover actually happened.
+   */
+  const rolloverIfNewDay = useCallback((): boolean => {
+    const today = dayKey();
+    if (dayRef.current === today) return false;
+    dayRef.current = today;
+    // cancel any in-flight hold, exactly like abort()
+    activePointerRef.current = null;
+    holdRef.current = 'idle';
+    clearHoldTimers();
+    paintRing(0);
+    setHold('idle');
+    // the dial: a fresh run at the full target
+    const t = settingsRef.current.target;
+    remainingRef.current = t;
+    setRemaining(t);
+    saveCounterCount(t, today);
+    runStartRef.current = null;
+    lastCommitRef.current = null;
+    lastCountedReleaseRef.current = 0;
+    pendingTimingRef.current = null;
+    setCue('');
+    setLiveMessage('');
+    // the journal panel now belongs to the new day
+    setJournalText(loadJournalText(today));
+    setJournalClipUrl((prev) => {
+      if (prev) URL.revokeObjectURL(prev);
+      return null;
+    });
+    void loadJournalClip(today).then((blob) => {
+      if (blob && dayRef.current === today) {
+        setJournalClipUrl(URL.createObjectURL(blob));
+      }
+    });
+    return true;
+  }, [clearHoldTimers, paintRing]);
+
   /* ------------------------------------------------------------------ */
   /* The state machine (counter-spec §2.3 transition table)              */
   /* ------------------------------------------------------------------ */
@@ -219,6 +276,7 @@ export function useTranscendentalCounterLogic(
   /** IDLE --PRESS_START--> HOLDING (guards: N>0, single pointer, debounce). */
   const pressStart = useCallback(
     (pointerId: number) => {
+      rolloverIfNewDay(); // a first press on a new day starts the day fresh
       const now = performance.now();
       if (activePointerRef.current !== null) return; // one active pointer only
       if (remainingRef.current <= 0) return; // DONE is inert (FR-44.7)
@@ -276,11 +334,15 @@ export function useTranscendentalCounterLogic(
         rafRef.current = window.requestAnimationFrame(tick);
       }
     },
-    [fadeAudio, paintRing, vibrate],
+    [fadeAudio, paintRing, rolloverIfNewDay, vibrate],
   );
 
   /** The COMMIT action — the one and only place a count registers (D3). */
   const commit = useCallback(() => {
+    // A hold can straddle midnight: roll over FIRST so this count opens the
+    // new day (fresh run, no cross-day gap, reps recorded from 1) instead of
+    // booking yesterday's cumulative reps into today's history.
+    rolloverIfNewDay();
     const t = settingsRef.current.target;
     const z = settingsRef.current.zInterval;
     const now = Date.now();
@@ -310,7 +372,7 @@ export function useTranscendentalCounterLogic(
     const next = Math.max(0, remainingRef.current - 1); // floor 0 (FR-44.7)
     remainingRef.current = next;
     setRemaining(next);
-    saveCounterCount(next); // survive an accidental reload (FR-47.2)
+    saveCounterCount(next, dayRef.current); // survive an accidental reload (FR-47.2)
 
     const completed = t - next;
 
@@ -328,6 +390,9 @@ export function useTranscendentalCounterLogic(
       gapSec: gapSec != null && gapSec <= 3600 ? gapSec : undefined,
       speechSec: speechSec != null && speechSec <= 3600 ? speechSec : undefined,
       pauseSec: pauseSec != null && pauseSec <= 3600 ? pauseSec : undefined,
+      // the day this session belongs to — never re-read the clock here, or a
+      // commit racing midnight could book this day's reps under the next
+      dateKey: dayRef.current,
     });
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('ff:practice-updated'));
@@ -357,7 +422,7 @@ export function useTranscendentalCounterLogic(
       if (settingsRef.current.soundOn && settingsRef.current.tickOn) playTick();
       setLiveMessage(fillTemplate(locale, dict.counter.srCount, { n: next }));
     }
-  }, [dict, fireCue, locale, vibrate]);
+  }, [dict, fireCue, locale, rolloverIfNewDay, vibrate]);
 
   /** HOLDING/ARMED --PRESS_END--> IDLE|DONE (counts iff armed — D3). */
   const pressEnd = useCallback(
@@ -365,27 +430,33 @@ export function useTranscendentalCounterLogic(
       if (activePointerRef.current !== pointerId) return; // not our pointer
       activePointerRef.current = null;
       const releaseAt = performance.now();
-      const prevRelease = lastReleaseRef.current; // BEFORE we overwrite it
-      lastReleaseRef.current = releaseAt;
+      lastReleaseRef.current = releaseAt; // the debounce clock (every release)
       const wasArmed = holdRef.current === 'armed';
       if (wasArmed) {
         // TAP TIMING: the configured hold window IS the "saying it" time;
         // anything held beyond it counts as pause, as does the quiet gap
-        // since the previous release (the breathing space).
+        // since the previous COUNTED release (the breathing space) — an
+        // accidental brush of the dial never truncates the measured pause.
         const heldSec = (releaseAt - t0Ref.current) / 1000;
         const dwell = settingsRef.current.dwellSec;
         const speechSec = dwell > 0 ? Math.min(dwell, heldSec) : heldSec;
+        const prevCounted = lastCountedReleaseRef.current;
         pendingTimingRef.current = {
           speechSec,
           extraSec: Math.max(0, heldSec - speechSec),
-          gapBeforeSec: prevRelease > 0 ? Math.max(0, (t0Ref.current - prevRelease) / 1000) : 0,
+          gapBeforeSec: prevCounted > 0 ? Math.max(0, (t0Ref.current - prevCounted) / 1000) : 0,
         };
       }
       holdRef.current = 'idle';
       clearHoldTimers();
       paintRing(0); // ring empties either way
       setHold('idle');
-      if (wasArmed) commit(); // deliberate release after the full dwell = ONE
+      if (wasArmed) {
+        commit(); // deliberate release after the full dwell = ONE
+        // stamp AFTER commit: if commit just rolled the day over (and zeroed
+        // the pause clock), this release still anchors the new day's chain
+        lastCountedReleaseRef.current = releaseAt;
+      }
       /* early release (HOLDING): counts NOTHING — never an error tone */
     },
     [clearHoldTimers, commit, paintRing],
@@ -403,12 +474,15 @@ export function useTranscendentalCounterLogic(
 
   /* ---- mount: storage + reduce-motion + global abort listeners ---- */
   useEffect(() => {
-    // Rehydrate settings (localStorage) + in-progress count (session) —
+    // Rehydrate settings (localStorage) + today's in-progress count —
     // client-only, after mount: the server shell showed the defaults.
+    // A count saved on an earlier day comes back null → fresh at target.
     const loaded = loadCounterSettings();
     setSettings(loaded);
     settingsRef.current = loaded;
-    const savedCount = loadCounterCount(loaded.target);
+    const today = dayKey();
+    dayRef.current = today;
+    const savedCount = loadCounterCount(loaded.target, today);
     const n = savedCount ?? loaded.target;
     setRemaining(n);
     remainingRef.current = n;
@@ -421,9 +495,12 @@ export function useTranscendentalCounterLogic(
     mq.addEventListener?.('change', onMq);
 
     // System interruptions abort the hold with no count (FR-44.6).
+    // Coming BACK is the day-rollover moment: an installed app resumed
+    // from memory on a later day must not carry a stale half-count.
     const onBlur = () => abort();
     const onVisibility = () => {
       if (document.hidden) abort();
+      else rolloverIfNewDay();
     };
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') abort();
@@ -432,16 +509,22 @@ export function useTranscendentalCounterLogic(
     document.addEventListener('visibilitychange', onVisibility);
     window.addEventListener('keydown', onKey);
 
+    // Minute watch: the wake lock below keeps the screen on, so a device
+    // left on the nightstand never fires visibilitychange — without this,
+    // yesterday's dial (or its DONE caption) would still be showing at 6 am.
+    const dayWatch = window.setInterval(rolloverIfNewDay, 60_000);
+
     return () => {
       mq.removeEventListener?.('change', onMq);
       window.removeEventListener('blur', onBlur);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('keydown', onKey);
+      window.clearInterval(dayWatch);
       // no timers left running after unmount (FR-49.3)
       clearHoldTimers();
       if (cueTimerRef.current !== null) window.clearTimeout(cueTimerRef.current);
     };
-  }, [abort, clearHoldTimers]);
+  }, [abort, clearHoldTimers, rolloverIfNewDay]);
 
   /* ---- input handlers (FR-44.4/44.5 — Pointer Events + Space) ---- */
 
@@ -527,9 +610,10 @@ export function useTranscendentalCounterLogic(
       applySettings({ target: clamped });
       remainingRef.current = clamped;
       setRemaining(clamped);
-      saveCounterCount(clamped);
+      saveCounterCount(clamped, dayRef.current);
       runStartRef.current = null;
       lastCommitRef.current = null; // a new target = a fresh run + pace chain
+      lastCountedReleaseRef.current = 0;
       setCue('');
       setLiveMessage('');
     },
@@ -704,6 +788,7 @@ export function useTranscendentalCounterLogic(
       const handle = await startVoiceCounter({
         sensitivity: settingsRef.current.micSensitivity,
         onUtterance: (u) => {
+          rolloverIfNewDay(); // a repetition heard on a new day starts it fresh
           if (activePointerRef.current !== null) return; // a manual hold owns this count
           if (remainingRef.current <= 0) return; // done — inert
           // LISTEN TIMING: spoken span vs the silence that preceded it
@@ -722,7 +807,7 @@ export function useTranscendentalCounterLogic(
       setMicErr(true); // denied / no device / insecure context
       setMicOn(false);
     }
-  }, [commit, stopMic]);
+  }, [commit, rolloverIfNewDay, stopMic]);
 
   /** The (i) privacy note beside the mic button (plain UI disclosure). */
   const toggleMicInfo = useCallback(() => setMicInfoOpen((v) => !v), []);
@@ -744,7 +829,8 @@ export function useTranscendentalCounterLogic(
     let revoked = false;
     let url: string | null = null;
     void loadJournalClip(key).then((blob) => {
-      if (!blob || revoked) return;
+      // day guard: a rollover racing this read must win (mount at 23:59:59)
+      if (!blob || revoked || dayRef.current !== key) return;
       url = URL.createObjectURL(blob);
       setJournalClipUrl(url);
     });
@@ -755,10 +841,18 @@ export function useTranscendentalCounterLogic(
   }, []);
 
   /** Type into the journal — saved to today's record as you go. */
-  const updateJournal = useCallback((text: string) => {
-    setJournalText(text);
-    saveJournalText(dayKey(), text);
-  }, []);
+  const updateJournal = useCallback(
+    (text: string) => {
+      // Past midnight the textarea still shows YESTERDAY's note — saving it
+      // under today's key would duplicate it into the new day. Roll over
+      // instead (the panel re-renders with today's empty note) and drop
+      // this one keystroke.
+      if (rolloverIfNewDay()) return;
+      setJournalText(text);
+      saveJournalText(dayRef.current, text); // dayRef, not the clock: no midnight race
+    },
+    [rolloverIfNewDay],
+  );
 
   /** Start/stop the journal recording (a separate, deliberate capture). */
   const toggleJournalRecording = useCallback(async () => {
@@ -767,10 +861,15 @@ export function useTranscendentalCounterLogic(
       rec.stop();
       return;
     }
+    // a new day: swap the panel over first; the user re-presses to record
+    if (rolloverIfNewDay()) return;
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const mr = new MediaRecorder(stream);
       const chunks: BlobPart[] = [];
+      // A recording belongs to the day it STARTED on — a clip begun at 23:58
+      // and stopped at 00:01 files under yesterday, where the sitting was.
+      const startDay = dayRef.current;
       mr.ondataavailable = (e) => {
         if (e.data.size) chunks.push(e.data);
       };
@@ -779,11 +878,14 @@ export function useTranscendentalCounterLogic(
         recRef.current = null;
         setJournalRecording(false);
         const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
-        void saveJournalClip(dayKey(), blob);
-        setJournalClipUrl((prev) => {
-          if (prev) URL.revokeObjectURL(prev);
-          return URL.createObjectURL(blob);
-        });
+        void saveJournalClip(startDay, blob);
+        // only show it if the panel still displays that day
+        if (dayRef.current === startDay) {
+          setJournalClipUrl((prev) => {
+            if (prev) URL.revokeObjectURL(prev);
+            return URL.createObjectURL(blob);
+          });
+        }
       };
       recRef.current = mr;
       mr.start();
@@ -791,16 +893,19 @@ export function useTranscendentalCounterLogic(
     } catch {
       setJournalRecording(false); // denied / unsupported → stay quiet
     }
-  }, []);
+  }, [rolloverIfNewDay]);
 
   /** Discard today's journal clip. */
   const deleteJournalRecording = useCallback(() => {
-    void deleteJournalClip(dayKey());
+    // past midnight the shown clip is yesterday's — swap the panel instead
+    // of deleting today's (possibly different) stored clip
+    if (rolloverIfNewDay()) return;
+    void deleteJournalClip(dayRef.current); // dayRef, not the clock: no midnight race
     setJournalClipUrl((prev) => {
       if (prev) URL.revokeObjectURL(prev);
       return null;
     });
-  }, []);
+  }, [rolloverIfNewDay]);
 
   /* stop any journal recording if the user leaves the screen */
   useEffect(() => {
@@ -816,9 +921,10 @@ export function useTranscendentalCounterLogic(
     const t = settingsRef.current.target;
     remainingRef.current = t;
     setRemaining(t);
-    saveCounterCount(t);
+    saveCounterCount(t, dayRef.current);
     runStartRef.current = null;
     lastCommitRef.current = null;
+    lastCountedReleaseRef.current = 0;
     setCue('');
     setLiveMessage('');
   }, [abort]);

@@ -137,9 +137,15 @@ export function recordProgress(input: {
   speechSec?: number;
   /** Seconds paused before this repetition. */
   pauseSec?: number;
+  /**
+   * The local day this progress belongs to ('YYYY-MM-DD'). Callers that
+   * already track the session's day pass it so a commit racing midnight
+   * can't book one day's reps under the next; defaults to today.
+   */
+  dateKey?: string;
 }): void {
   if (!available()) return;
-  const key = dayKey();
+  const key = input.dateKey ?? dayKey();
   const h = loadHistory();
   const rec: DayRecord = h[key] ?? { date: key, target: input.target, reps: 0, completed: false };
   rec.target = input.target;
