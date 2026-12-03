@@ -26,6 +26,7 @@ import { dawnBreakersCardsFa } from './dawn-breakers';
 import { exileTrailsCardsFa } from './exile-trails';
 import { nineteenDaysCardsFa } from './nineteen-days';
 import { aroundTheWorldCardsFa } from './around-the-world';
+import { huququllahCardsFa } from './huququllah';
 import { memoryLaneCardsFa } from './memory-lane';
 import { consultationCornerCardsFa } from './consultation-corner';
 import { serviceSprintsCardsFa } from './service-sprints';
@@ -49,6 +50,7 @@ export const faCards: Record<string, DeckCardTranslations> = {
   'exile-trails': exileTrailsCardsFa,
   'nineteen-days': nineteenDaysCardsFa,
   'around-the-world': aroundTheWorldCardsFa,
+  'huququllah': huququllahCardsFa,
   'memory-lane': memoryLaneCardsFa,
   'consultation-corner': consultationCornerCardsFa,
   'service-sprints': serviceSprintsCardsFa,

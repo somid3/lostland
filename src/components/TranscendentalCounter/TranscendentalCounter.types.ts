@@ -99,7 +99,7 @@ export interface TranscendentalCounterLogic {
   /** aria-live announcement (commit / milestone / completion only). */
   liveMessage: string;
   /** Ref to the SVG progress circle — the rAF loop paints it. */
-  ringRef: React.RefObject<SVGCircleElement>;
+  ringRef: React.RefObject<SVGCircleElement | null>;
   /** Press-hold handlers for the circle button (pointer + Space). */
   onPointerDown: (e: React.PointerEvent<HTMLButtonElement>) => void;
   onPointerUp: (e: React.PointerEvent<HTMLButtonElement>) => void;

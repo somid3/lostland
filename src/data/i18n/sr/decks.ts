@@ -100,6 +100,11 @@ export const srDecks: Record<string, DeckTranslation> = {
     description: 'Zajedno istražite svetsku bahai zajednicu',
     scoreNoun: 'Putovanje',
   },
+  'huququllah': {
+    name: "Huqúqu'lláh",
+    description: "Upoznajte Božje pravo kroz kviz pitanja",
+    scoreNoun: 'Težina',
+  },
   'memory-lane': {
     name: 'Staza uspomena',
     description: 'Oživite omiljene trenutke našeg zajedničkog života',

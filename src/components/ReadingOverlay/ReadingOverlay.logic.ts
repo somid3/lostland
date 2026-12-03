@@ -14,8 +14,8 @@ import type { MouseEvent } from 'react';
 import type { ReadingOverlayProps } from './ReadingOverlay.types';
 
 export interface ReadingOverlayLogic {
-  overlayRef: React.RefObject<HTMLDivElement>;
-  closeRef: React.RefObject<HTMLButtonElement>;
+  overlayRef: React.RefObject<HTMLDivElement | null>;
+  closeRef: React.RefObject<HTMLButtonElement | null>;
   onScrimClick: (event: MouseEvent<HTMLDivElement>) => void;
 }
 

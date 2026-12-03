@@ -5,7 +5,7 @@
  * Builds the two entry-card view models from the dictionary + the central
  * route helpers, so the hub can never drift from the real route tree.
  */
-import { feastCardsHref, transcendentalHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 import type { HubCard } from './Hub.types';
@@ -27,12 +27,12 @@ export function hubCards(locale: Locale, dict: Dictionary): HubCard[] {
       href: feastCardsHref(locale),
     },
     {
-      id: 'transcendental',
+      id: 'meditation',
       kicker: dict.hub.trKicker,
       title: dict.hub.trTitle,
       description: dict.hub.trDesc,
       enter: dict.hub.trEnter,
-      href: transcendentalHref(locale),
+      href: meditationHref(locale),
     },
   ];
 }

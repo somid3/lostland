@@ -99,6 +99,11 @@ export const ptDecks: Record<string, DeckTranslation> = {
     description: 'Explorem juntos a comunidade bahá’í mundial',
     scoreNoun: 'Aventura',
   },
+  'huququllah': {
+    name: "Huqúqu'lláh",
+    description: "Aprenda sobre o Direito de Deus com perguntas de trivia",
+    scoreNoun: 'Dificuldade',
+  },
   'memory-lane': {
     name: 'Baú de Memórias',
     description: 'Reviva momentos queridos da vida em comunidade',

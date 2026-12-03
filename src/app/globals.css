@@ -30,6 +30,12 @@
   --ink-500: #666666;
   --ink-400: #8f8f8f;
   --ink-300: #b3b3b3;
+  /* --- theme-aware extras: text ON an ink fill, the 'deeper than ink'
+     hover of a filled control, and a translucent paper for floating chips --- */
+  --on-ink: #ffffff;
+  --ink-1000: #000000;
+  --paper-glass: rgba(255, 255, 255, 0.95);
+  color-scheme: light;
   /* --- shadows (always neutral rgba of #111, never colored) --- */
   --shadow-1: 0 1px 2px rgba(17, 17, 17, 0.08);
   --shadow-2: 0 4px 10px rgba(17, 17, 17, 0.14);
@@ -80,6 +86,34 @@
   --slider-w: 300px;
   --slider-track-h: 4px;
   --slider-thumb: 18px;  /* grows 20 hover / 22 drag; hit strip 32px */
+}
+
+/* ---------------- dark mode ----------------
+   The SAME grayscale system with paper and ink swapped: deep neutral
+   papers, light inks. Set on <html data-theme> before first paint by the
+   inline script in the root layout (stored choice, else the OS setting)
+   and flipped by ThemeToggle. Deck art keeps its own colors; the
+   reading-mode scrim stays dark in both themes. */
+html[data-theme='dark'] {
+  --paper-0:   #29292d;  /* cards sit clearly above the table */
+  --paper-50:  #121214;
+  --paper-100: #18181b;
+  --paper-200: #1f1f23;
+  --line-200:  #2b2b30;
+  --line-300:  #45454c;
+  --ink-900: #f4f4f5;
+  --ink-700: #d2d2d6;
+  --ink-500: #a1a1a8;
+  --ink-400: #7e7e86;
+  --ink-300: #58585f;
+  --on-ink: #121214;
+  --ink-1000: #ffffff;
+  --paper-glass: rgba(41, 41, 45, 0.94);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 4px 10px rgba(0, 0, 0, 0.45);
+  --shadow-3: 0 10px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lift: 0 18px 36px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
 }
 
 /* ---------------- base ---------------- */
@@ -152,7 +186,7 @@ html[lang='ar'] body {
 }
 .btn-primary {
   background: var(--ink-900);
-  color: #fff;
+  color: var(--on-ink);
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -162,7 +196,7 @@ html[lang='ar'] body {
 .btn-primary:hover {
   transform: translateY(-1px);
   box-shadow: var(--shadow-3);
-  background: #000;
+  background: var(--ink-1000);
 }
 .btn-primary:active {
   transform: none;

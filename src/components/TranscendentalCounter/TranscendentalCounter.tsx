@@ -1,7 +1,8 @@
 'use client';
 
 /**
- * TranscendentalCounter — rendering only (the ENTIRE machine lives in
+ * TranscendentalCounter (the MEDITATION section's counter; the component
+ * keeps its original name) — rendering only (the ENTIRE machine lives in
  * TranscendentalCounter.logic.ts). The v4 devotional counter screen
  * (FR-42..FR-47, design-spec-v4 §2/§3): top → down — the reverent framing
  * line, the TARGET slider (default 95, 1–200, with 19/95 quick chips), the
@@ -54,10 +55,23 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <span className="rv-icon">⟲</span>
         <span>Please rotate your phone</span>
       </div>
-      {/* THE COUNT CIRCLE — Nest-style: the huge dial IS the top of the
-          screen (owner request, thermostat reference). The number is frozen
-          while held; only the dwell ring moves. A real <button>:
-          Space holds, the focus ring proves keyboard reach (D5). */}
+      {/* the section header — the same wordmark-between-rules treatment as
+          the Feast Cards shelf (the name is invariant, the line localizes) */}
+      <header className="counter-header">
+        <div className="counter-wordmark-row">
+          <span className="rule" aria-hidden="true" />
+          <h1 className="counter-wordmark">{dict.hub.trTitle}</h1>
+          <span className="rule" aria-hidden="true" />
+        </div>
+        <p className="counter-tagline">{dict.hub.trDesc}</p>
+      </header>
+
+      {/* the "table": the dial and its actions rest on the same recessed
+          panel the play screen deals cards onto */}
+      <section className="counter-table">
+      {/* THE COUNT CIRCLE — the large dial (thermostat reference). The
+          number is frozen while held; only the dwell ring moves. A real
+          <button>: Space holds, the focus ring proves keyboard reach (D5). */}
       <div className="count-stage">
         <button
           type="button"
@@ -133,6 +147,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       </div>
       {logic.micInfoOpen && <p className="mic-privacy">{dict.counter.micInfo}</p>}
       {logic.micErr && <p className="mic-err">{dict.counter.micErr}</p>}
+      </section>
 
       {/* the reverent framing line (FR-42.2) — now below the dial */}
       <p className="counter-frame">{dict.counter.frame}</p>

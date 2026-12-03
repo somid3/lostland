@@ -16,7 +16,7 @@ export const fa: Dictionary = {
       'کارتی بردارید؛ گفت‌وگویی آغاز کنید. دسته‌های کارت برای شادتر شدن ضیافت نوزده‌روزه.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'دسته پیدا نشد — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
@@ -26,7 +26,7 @@ export const fa: Dictionary = {
     ffDesc: 'دسته‌های کارت برای گفت‌وگو در ضیافت.',
     ffEnter: 'باز کردن دسته‌ها',
     trKicker: 'یاریگر نیایش',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'شمارش ۹۵ ذکر روزانهٔ اسم اعظم، با درنگ.',
     trEnter: 'باز کردن شمارگر',
   },
@@ -36,6 +36,7 @@ export const fa: Dictionary = {
     home: 'خانه',
     homeAria: 'خانه — Lostland',
     sectionsAria: 'بخش‌ها',
+    themeToggle: 'جابه‌جایی بین حالت روشن و تیره',
   },
 
   /* v4 FR-42..46 — شمارگر Transcendental (با احترام؛ counter-spec §5). */
@@ -147,6 +148,8 @@ export const fa: Dictionary = {
     previous: '‹ قبلی',
     next: 'بعدی ›',
     finish: 'پایان ›',
+    prevCardAria: 'کارت قبلی',
+    nextCardAria: 'کارت بعدی',
     cardOf: 'کارت {k} از {n}',
     restoreNote: 'از همان‌جا که بودید ادامه می‌دهیم.',
   },

@@ -99,6 +99,11 @@ export const arDecks: Record<string, DeckTranslation> = {
     description: 'استكشفوا معًا الجامعة البهائية العالمية',
     scoreNoun: 'شغف السفر',
   },
+  'huququllah': {
+    name: "حقوق الله",
+    description: "تعرّفوا على حقوق الله من خلال أسئلة المعلومات",
+    scoreNoun: 'صعوبة',
+  },
   'memory-lane': {
     name: 'درب الذكريات',
     description: 'استعيدوا أجمل لحظات حياتنا المجتمعية',

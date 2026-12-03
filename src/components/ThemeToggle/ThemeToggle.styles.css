@@ -1,0 +1,42 @@
+/* ============================================================
+   ThemeToggle — the light / dark mode button. Quiet grayscale
+   chrome in the nav bar and the playbar; the icon shown follows
+   <html data-theme> (moon = "go dark", sun = "go light").
+   ============================================================ */
+.theme-toggle {
+  appearance: none;
+  cursor: pointer;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ink-500);
+  transition:
+    color var(--t-fast),
+    background var(--t-fast),
+    border-color var(--t-fast);
+}
+.theme-toggle:hover {
+  color: var(--ink-900);
+  background: var(--paper-100);
+  border-color: var(--line-200);
+}
+.theme-toggle .tt-icon {
+  width: 16px;
+  height: 16px;
+}
+.theme-toggle .tt-sun {
+  display: none;
+}
+html[data-theme='dark'] .theme-toggle .tt-sun {
+  display: block;
+}
+html[data-theme='dark'] .theme-toggle .tt-moon {
+  display: none;
+}

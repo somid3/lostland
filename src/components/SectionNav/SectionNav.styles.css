@@ -35,7 +35,7 @@
   white-space: nowrap;
 }
 .snav-brand:hover .snav-mark {
-  color: #000;
+  color: var(--ink-1000);
 }
 .snav-brand:focus-visible {
   outline: 2px solid var(--ink-900);
@@ -72,16 +72,17 @@
 /* active section = filled ink pill (the v3 collection-switch language) */
 .snav-link.is-active {
   background: var(--ink-900);
-  color: #fff;
+  color: var(--on-ink);
 }
 .snav-link.is-active:hover {
-  background: #000;
+  background: var(--ink-1000);
 }
 
 .snav-end {
   flex: none;
   display: flex;
   align-items: center;
+  gap: 6px;
 }
 /* seam: LanguageSwitcher — its base rule floats it at the shelf corner;
    inside the nav bar it must ride in-flow (same override the playbar uses) */

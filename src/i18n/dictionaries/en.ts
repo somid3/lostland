@@ -14,7 +14,7 @@ export const en: Dictionary = {
       'Draw a card. Spark a conversation. Decks of prompt cards that make the Nineteen Day Feast more fun.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Deck not found — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
@@ -25,7 +25,7 @@ export const en: Dictionary = {
     ffDesc: 'Card decks to spark conversation at the Feast.',
     ffEnter: 'Open the decks',
     trKicker: 'A devotional aid',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'Count the daily ninety-five, at a dwelling pace.',
     trEnter: 'Open the counter',
   },
@@ -35,6 +35,7 @@ export const en: Dictionary = {
     home: 'Home',
     homeAria: 'Home — Lostland',
     sectionsAria: 'Sections',
+    themeToggle: 'Switch between light and dark mode',
   },
 
   /* v4 FR-42..46 — the Transcendental counter (reverent; see counter-spec). */
@@ -147,6 +148,8 @@ export const en: Dictionary = {
     previous: '‹ Previous',
     next: 'Next ›',
     finish: 'Finish ›',
+    prevCardAria: 'Previous card',
+    nextCardAria: 'Next card',
     cardOf: 'Card {k} of {n}',
     restoreNote: 'Picking up where you left off.',
   },

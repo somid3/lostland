@@ -3,15 +3,13 @@
 /**
  * InstallHint logic — pick the default device tab from the user agent (they can
  * switch it), detect whether we're already installed (standalone → hide the
- * hint), and whether we're on the dark counter route (→ dark footer). All
+ * hint). All
  * browser reads happen after mount so the server shell never mismatches.
  */
-import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import type { InstallHintLogic, InstallOs } from './InstallHint.types';
 
 export function useInstallHintLogic(): InstallHintLogic {
-  const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
   const [standalone, setStandalone] = useState(false);
   const [os, setOs] = useState<InstallOs>('ios');
@@ -40,6 +38,5 @@ export function useInstallHintLogic(): InstallHintLogic {
     standalone,
     os,
     selectOs: setOs,
-    dark: (pathname ?? '').includes('/transcendental'),
   };
 }

@@ -41,7 +41,7 @@ export interface LanguageSwitcherLogic {
   /** True → apply the `.lang-menu--7` scroll cap (seven locales, FR-21.8). */
   menuScrolls: boolean;
   /** <details> ref — closed on outside click / Escape. */
-  detailsRef: React.RefObject<HTMLDetailsElement>;
+  detailsRef: React.RefObject<HTMLDetailsElement | null>;
 }
 
 export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitcherLogic {

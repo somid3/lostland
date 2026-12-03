@@ -25,6 +25,7 @@ import { dawnBreakersCardsEs } from './dawn-breakers';
 import { exileTrailsCardsEs } from './exile-trails';
 import { nineteenDaysCardsEs } from './nineteen-days';
 import { aroundTheWorldCardsEs } from './around-the-world';
+import { huququllahCardsEs } from './huququllah';
 import { memoryLaneCardsEs } from './memory-lane';
 import { consultationCornerCardsEs } from './consultation-corner';
 import { serviceSprintsCardsEs } from './service-sprints';
@@ -48,6 +49,7 @@ export const esCards: Record<string, DeckCardTranslations> = {
   'exile-trails': exileTrailsCardsEs,
   'nineteen-days': nineteenDaysCardsEs,
   'around-the-world': aroundTheWorldCardsEs,
+  'huququllah': huququllahCardsEs,
   'memory-lane': memoryLaneCardsEs,
   'consultation-corner': consultationCornerCardsEs,
   'service-sprints': serviceSprintsCardsEs,

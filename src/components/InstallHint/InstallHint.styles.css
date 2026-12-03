@@ -1,8 +1,8 @@
 /* ============================================================
    InstallHint — an interactive "add to home screen" footer.
    A sliding iOS/Android toggle; the chosen device's steps rise
-   in one-by-one. Light by default (hub / gallery / play), dark
-   variant on the Transcendental counter route. Grayscale chrome.
+   in one-by-one. Shared by every route;
+   the page theme (light / dark) recolors it through the tokens.
    ============================================================ */
 .install-hint {
   margin-top: 56px;
@@ -26,7 +26,7 @@
   display: inline-flex;
   padding: 4px;
   border-radius: 999px;
-  background: rgba(0, 0, 0, 0.06);
+  background: color-mix(in srgb, var(--ink-900) 7%, transparent);
 }
 .ih-seg-thumb {
   position: absolute;
@@ -35,8 +35,8 @@
   left: 4px;
   width: var(--seg-w);
   border-radius: 999px;
-  background: #fff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
   transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .ih-seg-thumb--ios {
@@ -99,7 +99,7 @@
   margin-top: 1px;
   border-radius: 999px;
   background: var(--ink-900, #141414);
-  color: #fff;
+  color: var(--on-ink, #fff);
   font-size: 11px;
   font-weight: 700;
   display: grid;
@@ -116,7 +116,7 @@
   gap: 4px;
   padding: 1px 7px;
   border-radius: 6px;
-  background: rgba(0, 0, 0, 0.06);
+  background: color-mix(in srgb, var(--ink-900) 7%, transparent);
   font-weight: 600;
   color: var(--ink-900, #141414);
   white-space: nowrap;
@@ -137,47 +137,10 @@
   margin: 18px auto 0;
   opacity: 0.7;
 }
-.install-hint--dark .ih-wordmark {
-  filter: invert(1); /* black wordmark → white on the dark field */
+/* the wordmark PNG is black: flip it to white in dark mode */
+html[data-theme='dark'] .ih-wordmark {
+  filter: invert(1);
   opacity: 0.85;
-}
-
-/* ---- dark "sanctuary" variant (counter route) ---- */
-.install-hint--dark {
-  /* the footer is mounted outside the min-height:100vh counter field, so on
-     the dark route give it its own dark background (and drop the top margin)
-     — otherwise the white text lands on the light body and can't be read */
-  margin-top: 0;
-  background: var(--ink-900, #141414);
-  border-top-color: #000; /* was a faint white hairline — blend into the dark field */
-  color: rgba(255, 255, 255, 0.62);
-}
-.install-hint--dark .ih-lead {
-  color: #fff;
-}
-.install-hint--dark .ih-seg {
-  background: rgba(255, 255, 255, 0.1);
-}
-.install-hint--dark .ih-seg-thumb {
-  background: rgba(255, 255, 255, 0.18);
-  box-shadow: none;
-}
-.install-hint--dark .ih-seg-btn {
-  color: rgba(255, 255, 255, 0.6);
-}
-.install-hint--dark .ih-seg-btn.is-active {
-  color: #fff;
-}
-.install-hint--dark .ih-badge {
-  background: #fff;
-  color: #111;
-}
-.install-hint--dark .ih-text {
-  color: rgba(255, 255, 255, 0.75);
-}
-.install-hint--dark .ih-chip {
-  background: rgba(255, 255, 255, 0.14);
-  color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -16,10 +16,11 @@
 import type { Deck } from '@/lib/types';
 import { FEAST_DECKS } from '@/data/feast-decks';
 
-/** Cover asset convention (FR-7.3): /public/images/decks/<deckId>.png */
-const cover = (deckId: string): string => `/images/decks/${deckId}.png`;
+/** Cover asset convention: /public/images/decks/<deckId>.svg — the animated
+    light-blue set (scripts/build-svg-covers.mjs; welcome-circle is hand-drawn). */
+const cover = (deckId: string): string => `/images/decks/${deckId}.svg`;
 
-/** The 20 original game decks (collection applied in DECKS below). */
+/** The 21 game decks (collection applied in DECKS below). */
 const GAME_DECKS: Omit<Deck, 'collection'>[] = [
   {
     deckId: 'welcome-circle', sortOrder: 1, category: 'Icebreakers',
@@ -27,7 +28,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Easy openers for newcomers and old friends',
     scoreNoun: 'Depth', medallion: 'WC',
     coverImage: cover('welcome-circle'),
-    coverGradient: 'linear-gradient(168deg,#f5a623,#d94f30)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'what-would-you-do', sortOrder: 2, category: 'Discussion',
@@ -35,7 +36,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Hypothetical dilemmas to spark lively discussion',
     scoreNoun: 'Boldness', medallion: 'WW',
     coverImage: cover('what-would-you-do'),
-    coverGradient: 'linear-gradient(168deg,#9ccc65,#2e7d32)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'would-you-rather', sortOrder: 3, category: 'Icebreakers',
@@ -43,7 +44,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Two options, one choice, endless friendly debate',
     scoreNoun: 'Toughness', medallion: 'WR',
     coverImage: cover('would-you-rather'),
-    coverGradient: 'linear-gradient(168deg,#1fb8b2,#ff6f61)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'hot-seat', sortOrder: 4, category: 'Discussion',
@@ -51,7 +52,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Personal questions that turn up the heat',
     scoreNoun: 'Spiciness', medallion: 'HS',
     coverImage: cover('hot-seat'),
-    coverGradient: 'linear-gradient(168deg,#ff9d3c,#c1272d)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'story-harvest', sortOrder: 5, category: 'Discussion',
@@ -59,7 +60,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Share memories and stories from your life',
     scoreNoun: 'Openness', medallion: 'SH',
     coverImage: cover('story-harvest'),
-    coverGradient: 'linear-gradient(168deg,#f7b733,#4c9a2a)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'gratitude-garden', sortOrder: 6, category: 'Reflection',
@@ -67,7 +68,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Prompts to notice and share daily blessings',
     scoreNoun: 'Warmth', medallion: 'GG',
     coverImage: cover('gratitude-garden'),
-    coverGradient: 'linear-gradient(168deg,#ffcc66,#e75480)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'virtue-charades', sortOrder: 7, category: 'Party Games',
@@ -75,7 +76,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Act out virtues while friends guess quickly',
     scoreNoun: 'Challenge', medallion: 'VC',
     coverImage: cover('virtue-charades'),
-    coverGradient: 'linear-gradient(168deg,#8e24aa,#c62828)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
     howToPlay:
       'Flip a card, then act the virtue silently for 60 seconds while everyone guesses.',
   },
@@ -85,7 +86,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Sketch the clue while your team guesses',
     scoreNoun: 'Hardness', medallion: 'DT',
     coverImage: cover('draw-that'),
-    coverGradient: 'linear-gradient(168deg,#ff6b6b,#ffd93d 52%,#2bb5a0)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
     howToPlay: 'Sketch the clue in 90 seconds — no letters, numbers, or talking.',
   },
   {
@@ -94,7 +95,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Spot the invented story among true ones',
     scoreNoun: 'Trickiness', medallion: 'TT',
     coverImage: cover('two-truths-one-tale'),
-    coverGradient: 'linear-gradient(168deg,#6a1b9a,#00838f)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
     howToPlay:
       "Tell three short stories on the card's theme; the group votes for the invented one.",
   },
@@ -104,7 +105,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Share songs, prayers, and favorite uplifting verses',
     scoreNoun: 'Courage', medallion: 'SS',
     coverImage: cover('sing-or-say'),
-    coverGradient: 'linear-gradient(168deg,#ff8a65,#7e57c2)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
     howToPlay: 'Do what the card asks — or gracefully pass it to a brave friend.',
   },
   {
@@ -113,7 +114,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Playful questions made especially for young friends',
     scoreNoun: 'Silliness', medallion: 'KC',
     coverImage: cover('kids-corner'),
-    coverGradient: 'linear-gradient(168deg,#ff8fab,#64b5f6)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'quote-quest', sortOrder: 12, category: 'Knowledge',
@@ -121,7 +122,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Guess the source of famous sacred words',
     scoreNoun: 'Obscurity', medallion: 'QQ',
     coverImage: cover('quote-quest'),
-    coverGradient: 'linear-gradient(168deg,#e8b923,#7a4f13)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'dawn-breakers', sortOrder: 13, category: 'Knowledge',
@@ -129,7 +130,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: 'Trivia from the heroic dawn of the Faith',
     scoreNoun: 'Difficulty', medallion: 'DB',
     coverImage: cover('dawn-breakers'),
-    coverGradient: 'linear-gradient(180deg,#ffca3a,#ff7b54 48%,#8a4f7d)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'exile-trails', sortOrder: 14, category: 'Knowledge',
@@ -137,7 +138,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: "Follow Bahá'u'lláh's journeys through trivia questions",
     scoreNoun: 'Difficulty', medallion: 'ET',
     coverImage: cover('exile-trails'),
-    coverGradient: 'linear-gradient(168deg,#e0b15e,#1f6f8b)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'nineteen-days', sortOrder: 15, category: 'Knowledge',
@@ -145,7 +146,7 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: "Test your knowledge of the Badí' calendar",
     scoreNoun: 'Difficulty', medallion: '19',
     coverImage: cover('nineteen-days'),
-    coverGradient: 'linear-gradient(180deg,#3d348b 0%,#5e54b8 55%,#f7b32b 100%)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
     deckId: 'around-the-world', sortOrder: 16, category: 'Knowledge',
@@ -153,47 +154,55 @@ const GAME_DECKS: Omit<Deck, 'collection'>[] = [
     description: "Explore the worldwide Bahá'í community together",
     scoreNoun: 'Wanderlust', medallion: 'AW',
     coverImage: cover('around-the-world'),
-    coverGradient: 'linear-gradient(168deg,#00acc1,#ff7043)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
-    deckId: 'memory-lane', sortOrder: 17, category: 'Reflection',
+    deckId: 'huququllah', sortOrder: 17, category: 'Knowledge',
+    name: "Huqúqu'lláh",
+    description: 'Learn about the Right of God through trivia questions',
+    scoreNoun: 'Difficulty', medallion: 'HQ',
+    coverImage: cover('huququllah'),
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
+  },
+  {
+    deckId: 'memory-lane', sortOrder: 18, category: 'Reflection',
     name: 'Memory Lane',
     description: 'Relive favorite moments from our community life',
     scoreNoun: 'Nostalgia', medallion: 'ML',
     coverImage: cover('memory-lane'),
-    coverGradient: 'linear-gradient(180deg,#9c8577,#c98a5b 55%,#e4573d)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
-    deckId: 'consultation-corner', sortOrder: 18, category: 'Discussion',
+    deckId: 'consultation-corner', sortOrder: 19, category: 'Discussion',
     name: 'Consultation Corner',
     description: 'Big questions for thoughtful group conversation',
     scoreNoun: 'Depth', medallion: 'CC',
     coverImage: cover('consultation-corner'),
-    coverGradient: 'linear-gradient(180deg,#a9d6ff,#144b7f)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
   {
-    deckId: 'service-sprints', sortOrder: 19, category: 'Reflection',
+    deckId: 'service-sprints', sortOrder: 20, category: 'Reflection',
     name: 'Service Sprints',
     description: 'Small acts of service to try this month',
     scoreNoun: 'Effort', medallion: 'SV',
     coverImage: cover('service-sprints'),
-    coverGradient: 'linear-gradient(168deg,#f4b860,#4a7d6d)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
     howToPlay: 'Draw one card and commit to it before the next Feast.',
   },
   {
-    deckId: 'future-visions', sortOrder: 20, category: 'Discussion',
+    deckId: 'future-visions', sortOrder: 21, category: 'Discussion',
     name: 'Future Visions',
     description: 'Imagine tomorrow and dream out loud together',
     scoreNoun: 'Imagination', medallion: 'FV',
     coverImage: cover('future-visions'),
-    coverGradient: 'linear-gradient(168deg,#6a5ae0,#41c7b9)',
+    coverGradient: 'linear-gradient(168deg,#eaf6ff,#b4d8f8)',
   },
 ];
 
 /**
- * The full catalog the repository seeds (FR-32.1): the 20 game decks
+ * The full catalog the repository seeds (FR-32.1): the 21 game decks
  * (collection 'game', applied here in ONE place so the v0 literals stay
- * verbatim) followed by the 19 feast decks (sortOrder 21–39). GSI1 ordering
+ * verbatim) followed by the 19 feast decks (sortOrder 22–40). GSI1 ordering
  * and every existing access pattern are unchanged.
  */
 export const DECKS: Deck[] = [

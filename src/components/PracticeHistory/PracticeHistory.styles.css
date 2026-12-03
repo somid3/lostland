@@ -1,15 +1,14 @@
 /* ============================================================
-   PracticeHistory — compact calendar under the Transcendental
-   counter (dark "sanctuary" field). Grayscale chrome + a single
-   warm gold for completed days; amber ring for started-but-
-   unfinished (never a time). Everything self-contained in rgba
-   so it reads correctly on the dark screen.
+   PracticeHistory — compact calendar under the Meditation
+   counter. Grayscale chrome from the shared tokens (so light and
+   dark mode both work) + a single warm gold for completed days;
+   amber ring for started-but-unfinished (never a time).
    ============================================================ */
 .phist {
   max-width: 340px;
   margin: 4px auto calc(28px + env(safe-area-inset-bottom, 0px));
   padding: 14px;
-  color: rgba(255, 255, 255, 0.82);
+  color: color-mix(in srgb, var(--ink-900) 82%, transparent);
   font-size: 12px;
 }
 .phist-past {
@@ -19,7 +18,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
 }
 
 .phist-head {
@@ -31,7 +30,7 @@
 .phist-title {
   font-weight: 600;
   font-size: 13px;
-  color: #fff;
+  color: var(--ink-900);
   letter-spacing: 0.02em;
 }
 .phist-nav {
@@ -41,7 +40,7 @@
 .phist-arrow {
   background: none;
   border: none;
-  color: rgba(255, 255, 255, 0.55);
+  color: color-mix(in srgb, var(--ink-900) 55%, transparent);
   cursor: pointer;
   font-size: 15px;
   line-height: 1;
@@ -49,8 +48,8 @@
   border-radius: 6px;
 }
 .phist-arrow:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink-900);
+  background: color-mix(in srgb, var(--ink-900) 8%, transparent);
 }
 
 .phist-grid {
@@ -65,7 +64,7 @@
   text-align: center;
   font-size: 9.5px;
   letter-spacing: 0.05em;
-  color: rgba(255, 255, 255, 0.4);
+  color: color-mix(in srgb, var(--ink-900) 40%, transparent);
   text-transform: uppercase;
 }
 
@@ -78,7 +77,7 @@
   border-radius: 7px;
   border: 1px solid transparent;
   background: transparent;
-  color: rgba(255, 255, 255, 0.42);
+  color: color-mix(in srgb, var(--ink-900) 42%, transparent);
   cursor: pointer;
   transition: background 120ms ease, color 120ms ease;
 }
@@ -87,13 +86,13 @@
   cursor: default;
 }
 .phist-cell:hover {
-  color: #fff;
+  color: var(--ink-900);
 }
 
 /* started but NOT finished — distinct colour, no fill, no time (owner rule) */
 .phist-cell.is-partial {
-  color: rgba(255, 255, 255, 0.92);
-  border-color: rgba(226, 170, 98, 0.85);
+  color: color-mix(in srgb, var(--ink-900) 92%, transparent);
+  border-color: rgba(204, 140, 60, 0.95);
 }
 
 /* completed — warm gold fill; --done (0.5..1) deepens with a longer sitting */
@@ -105,10 +104,10 @@
 }
 
 .phist-cell.is-today {
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink-900) 55%, transparent);
 }
 .phist-cell.is-selected {
-  outline: 2px solid rgba(255, 255, 255, 0.72);
+  outline: 2px solid color-mix(in srgb, var(--ink-900) 72%, transparent);
   outline-offset: 1px;
 }
 
@@ -116,14 +115,14 @@
   margin: 12px 0 0;
   text-align: center;
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.8);
+  color: color-mix(in srgb, var(--ink-900) 80%, transparent);
   min-height: 1.3em;
 }
 .phist-detail b {
-  color: #fff;
+  color: var(--ink-900);
 }
 .phist-empty {
-  color: rgba(255, 255, 255, 0.45);
+  color: color-mix(in srgb, var(--ink-900) 45%, transparent);
 }
 
 /* per-count pace graph (day detail): gold bars, one per repetition */
@@ -137,7 +136,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.45);
+  color: color-mix(in srgb, var(--ink-900) 45%, transparent);
 }
 .phist-pace-svg {
   display: block;
@@ -148,13 +147,13 @@
   fill: rgba(214, 178, 120, 0.85); /* gold — time spent saying it */
 }
 .phist-pace-bar.is-pause {
-  fill: rgba(255, 255, 255, 0.38); /* quiet grey — the breathing space */
+  fill: color-mix(in srgb, var(--ink-900) 38%, transparent); /* quiet grey — the breathing space */
 }
 .phist-pace-cap {
   margin: 6px 0 0;
   text-align: center;
   font-size: 10.5px;
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
 }
 
 .phist-legend {
@@ -164,7 +163,7 @@
   gap: 6px;
   margin: 9px 0 0;
   font-size: 10px;
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
 }
 .phist-legend .lg {
   width: 11px;
@@ -193,9 +192,10 @@
 /* Match the Session Notes card: same border, radius, and surface, and the
    same small uppercase title treatment (owner request). */
 .phist {
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-card);
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
   padding: 14px;
   max-width: 400px;
   margin: 26px auto calc(28px + env(safe-area-inset-bottom, 0px));
@@ -207,7 +207,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.65);
+  color: color-mix(in srgb, var(--ink-900) 65%, transparent);
 }
 
 /* the calendar sits outside .counter-body, so subtract that page gutter to

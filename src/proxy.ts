@@ -1,5 +1,6 @@
 /**
- * Feast Cards — locale routing middleware (FR-17.2).
+ * Feast Cards — locale routing proxy (FR-17.2; Next 16 renamed
+ * `middleware` to `proxy` — same behavior, Node.js runtime).
  *
  * Every page lives under /[locale]/…; this middleware:
  *   1. Leaves locale-prefixed requests alone (and refreshes the ff-locale
@@ -59,10 +60,13 @@ function remapLegacyPath(rest: string): string {
   // "feast-fury[/…]" (the pre-rename section slug) → "feast-cards[/…]"
   const legacyFury = rest.match(/^feast-fury(\/.*)?$/);
   if (legacyFury) return `feast-cards${legacyFury[1] ?? ''}`;
+  // "transcendental[/…]" (the section's former name) → "meditation[/…]"
+  const legacyTr = rest.match(/^transcendental(\/.*)?$/);
+  if (legacyTr) return `meditation${legacyTr[1] ?? ''}`;
   return '';
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const firstSegment = pathname.split('/')[1];
 

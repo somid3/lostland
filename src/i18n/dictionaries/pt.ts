@@ -15,7 +15,7 @@ export const pt: Dictionary = {
       'Tire uma carta. Acenda a conversa. Baralhos de cartas que tornam a Festa de Dezenove Dias mais divertida.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Baralho não encontrado — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — o hub de seções (nomes de seção invariantes). */
@@ -25,7 +25,7 @@ export const pt: Dictionary = {
     ffDesc: 'Baralhos para animar a conversa na Festa.',
     ffEnter: 'Abrir os baralhos',
     trKicker: 'Um auxílio devocional',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'Conte os noventa e cinco diários, com calma.',
     trEnter: 'Abrir o contador',
   },
@@ -35,6 +35,7 @@ export const pt: Dictionary = {
     home: 'Início',
     homeAria: 'Início — Lostland',
     sectionsAria: 'Seções',
+    themeToggle: 'Alternar entre modo claro e escuro',
   },
 
   /* v4 FR-42..46 — o contador Transcendental (reverente). */
@@ -146,6 +147,8 @@ export const pt: Dictionary = {
     previous: '‹ Anterior',
     next: 'Próxima ›',
     finish: 'Terminar ›',
+    prevCardAria: 'Carta anterior',
+    nextCardAria: 'Próxima carta',
     cardOf: 'Carta {k} de {n}',
     restoreNote: 'Retomando de onde você parou.',
   },

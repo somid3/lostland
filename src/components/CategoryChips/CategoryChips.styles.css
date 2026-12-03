@@ -67,14 +67,14 @@
 .cat-chip.is-selected {
   background: var(--ink-900);
   border-color: var(--ink-900);
-  color: #fff;
+  color: var(--on-ink);
   font-weight: 600;
 }
 .cat-chip.is-selected .chip-count {
-  color: rgba(255, 255, 255, 0.7);
+  color: color-mix(in srgb, var(--on-ink) 70%, transparent);
 }
 .cat-chip.is-selected:hover {
-  background: #000; /* stays filled on hover */
+  background: var(--ink-1000); /* stays filled on hover */
 }
 
 /* --- phone: one horizontally-scrollable line; snappy, no scrollbar,

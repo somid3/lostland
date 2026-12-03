@@ -65,6 +65,8 @@ export interface Dictionary {
     homeAria: string;
     /** aria-label of the section-links group ("Sections"). */
     sectionsAria: string;
+    /** aria-label of the light / dark mode button. */
+    themeToggle: string;
   };
 
   /**
@@ -231,6 +233,10 @@ export interface Dictionary {
     previous: string;
     next: string;
     finish: string;
+    /** aria-label of the side arrow that shows the previous card. */
+    prevCardAria: string;
+    /** aria-label of the side arrow that shows the next card. */
+    nextCardAria: string;
     /** "Card {k} of {n}" */
     cardOf: string;
     /** FR-14.4 restore notice — exact designer copy, localized. */

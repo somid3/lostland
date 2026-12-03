@@ -25,7 +25,7 @@ import '../globals.css';
 
 interface LocaleLayoutProps {
   children: ReactNode;
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }
 
 /** Pre-render all seven shipped locales (FR-17.1/FR-21.1). */
@@ -34,8 +34,9 @@ export function generateStaticParams(): { locale: string }[] {
 }
 
 /** Localized <title> / description (FR-17.4). */
-export function generateMetadata({ params }: LocaleLayoutProps): Metadata {
-  const code = isLocale(params.locale) ? params.locale : 'en';
+export async function generateMetadata({ params }: LocaleLayoutProps): Promise<Metadata> {
+  const { locale } = await params;
+  const code = isLocale(locale) ? locale : 'en';
   const dict = getDictionary(code);
   return {
     title: dict.meta.title,
@@ -52,10 +53,22 @@ export const viewport: Viewport = {
   themeColor: '#0b0b0f',
 };
 
-export default function LocaleLayout({ children, params }: LocaleLayoutProps) {
-  const { code, dir } = getLocaleInfo(params.locale);
+/**
+ * Light / dark mode, decided BEFORE first paint so the page never flashes
+ * the wrong theme: the visitor's stored choice (ThemeToggle), else the OS
+ * preference. Sets <html data-theme>; globals.css swaps the tokens.
+ * Key must match THEME_STORAGE_KEY in ThemeToggle.logic.ts.
+ */
+const THEME_INIT = `(function(){try{var t=localStorage.getItem('lostland:theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()`;
+
+export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
+  const { code, dir } = getLocaleInfo((await params).locale);
   return (
-    <html lang={code} dir={dir}>
+    /* suppressHydrationWarning: data-theme is written by THEME_INIT */
+    <html lang={code} dir={dir} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
+      </head>
       <body>
         {children}
         <InstallHint />

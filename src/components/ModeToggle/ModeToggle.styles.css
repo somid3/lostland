@@ -25,7 +25,7 @@
 }
 .mode-toggle button[aria-pressed='true'] {
   background: var(--ink-900);
-  color: #fff;
+  color: var(--on-ink);
   cursor: default;
 }
 .mode-toggle button:not([aria-pressed='true']):hover {

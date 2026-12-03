@@ -20,6 +20,7 @@
  */
 import Link from 'next/link';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { ThemeToggle } from '@/components/ThemeToggle';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { hubHref } from '@/lib/routes';
 import { sectionLinks } from './SectionNav.logic';
@@ -67,6 +68,7 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
       {variant === 'full' ? linksRow : <span className="snav-mid snav-mid--min" />}
 
       <div className="snav-end">
+        <ThemeToggle label={dict.nav.themeToggle} />
         <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} />
       </div>
     </header>

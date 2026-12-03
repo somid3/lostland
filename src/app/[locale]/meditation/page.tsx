@@ -1,6 +1,6 @@
 /**
- * Route "/[locale]/transcendental" — the v4 devotional counter section
- * (FR-42.1, Decision D1: the folder/route name is `transcendental`).
+ * Route "/[locale]/meditation" — the v4 devotional counter section
+ * (FR-42.1, Decision D1: renamed from `transcendental`; old URLs 308 here via proxy.ts).
  *
  * Server component: renders the dark "sanctuary" shell, the most
  * restrained (--min) cross-section nav (FR-41.3 — a single home
@@ -24,24 +24,24 @@ import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 
 interface TranscendentalPageProps {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }
 
 /** Localized browser title, e.g. "Transcendental — Feast Cards". */
-export function generateMetadata({ params }: TranscendentalPageProps): Metadata {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+export async function generateMetadata({ params }: TranscendentalPageProps): Promise<Metadata> {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
   return { title: getDictionary(locale).meta.transcendentalTitle };
 }
 
-export default function TranscendentalPage({ params }: TranscendentalPageProps) {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+export default async function TranscendentalPage({ params }: TranscendentalPageProps) {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
 
   return (
     <div className="counter-screen">
-      {/* seam: SectionNav inverts to white on this dark field (see
-          TranscendentalCounter.styles.css §1) */}
       {/* the STANDARD cross-section bar (same on both sub-apps) */}
-      <SectionNav locale={locale} active="transcendental" variant="full" />
+      <SectionNav locale={locale} active="meditation" variant="full" />
       <TranscendentalCounter locale={locale} />
       {/* daily practice history — compact calendar under the circle */}
       <PracticeHistory locale={locale} />

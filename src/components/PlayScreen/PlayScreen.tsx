@@ -30,6 +30,7 @@ import { ModeToggle } from '@/components/ModeToggle';
 import { PlayControls } from '@/components/PlayControls';
 import { ReadingOverlay } from '@/components/ReadingOverlay';
 import { ScoreSlider } from '@/components/ScoreSlider';
+import { ThemeToggle } from '@/components/ThemeToggle';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { feastCardsHref, hubHref } from '@/lib/routes';
 import { usePlayScreenLogic } from './PlayScreen.logic';
@@ -53,6 +54,7 @@ export const PlayScreen = (props: PlayScreenProps) => {
           <Link className="playbar-home" href={hubHref(locale)}>
             {dict.nav.home}
           </Link>
+          <ThemeToggle label={dict.nav.themeToggle} />
           <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} />
         </span>
       </nav>
@@ -71,6 +73,34 @@ export const PlayScreen = (props: PlayScreenProps) => {
         {/* restore notice: absolutely placed → zero layout shift (FR-14.4) */}
         {logic.showRestoreNote && (
           <p className="restore-note">{dict.play.restoreNote}</p>
+        )}
+
+        {/* side arrows: previous / next card (←/→ keys do the same).
+            Logical sides + a CSS-mirrored chevron, so RTL reads naturally. */}
+        {!logic.ended && (
+          <>
+            <button
+              type="button"
+              className="card-nav card-nav--prev"
+              aria-label={dict.play.prevCardAria}
+              disabled={!logic.canGoBack}
+              onClick={logic.goBack}
+            >
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M10 3L5 8l5 5" />
+            </svg>
+            </button>
+            <button
+              type="button"
+              className="card-nav card-nav--next"
+              aria-label={dict.play.nextCardAria}
+              onClick={logic.goForward}
+            >
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M6 3l5 5-5 5" />
+            </svg>
+            </button>
+          </>
         )}
 
         <div aria-live="polite">

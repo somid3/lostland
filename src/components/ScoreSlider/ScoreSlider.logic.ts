@@ -63,7 +63,7 @@ export interface ScoreSliderLogic {
   /** Index shown by thumb/tooltip: drag preview, else the committed index. */
   displayIndex: number;
   dragging: boolean;
-  sliderRef: React.RefObject<HTMLDivElement>;
+  sliderRef: React.RefObject<HTMLDivElement | null>;
   onPointerDown: (event: PointerEvent<HTMLDivElement>) => void;
   onPointerMove: (event: PointerEvent<HTMLDivElement>) => void;
   onPointerUp: (event: PointerEvent<HTMLDivElement>) => void;

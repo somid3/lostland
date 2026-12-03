@@ -63,12 +63,12 @@ const TABS: Array<{ id: InstallOs; label: string }> = [
 ];
 
 export const InstallHint = () => {
-  const { mounted, standalone, dark, os, selectOs } = useInstallHintLogic();
+  const { mounted, standalone, os, selectOs } = useInstallHintLogic();
   // Nothing to show before mount or once it's already installed.
   if (!mounted || standalone) return null;
 
   return (
-    <footer className={`install-hint${dark ? ' install-hint--dark' : ''}`}>
+    <footer className="install-hint">
       <p className="ih-lead">Save this app to your home screen</p>
 
       <div className="ih-seg" role="tablist" aria-label="Choose your device">
@@ -108,7 +108,7 @@ export const InstallHint = () => {
       <p className="ih-note">Your progress and settings are saved on this device.</p>
 
       {/* Lostland wordmark — transparent PNG; black by default, inverts to
-          white on the dark counter route (one image works on both fields) */}
+          white in dark mode (one image works on both themes) */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="ih-wordmark" src="/lostland-wordmark.png" alt="Lostland" width={100} height={22} />
     </footer>

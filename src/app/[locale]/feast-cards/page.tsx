@@ -15,14 +15,15 @@ import type { Locale } from '@/i18n/config';
 import type { Deck } from '@/lib/types';
 
 interface GalleryPageProps {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }
 
 /** Attach the live card count to each deck (FR-1.4). */
 const withCount = (deck: Deck) => ({ deck, cardCount: getCardCount(deck.deckId) });
 
-export default function GalleryPage({ params }: GalleryPageProps) {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+export default async function GalleryPage({ params }: GalleryPageProps) {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
 
   // Curated sortOrder per collection (future DynamoDB GSI1 queries,
   // FR-1.6/FR-32.1), already localized with per-field English fallback

@@ -42,6 +42,7 @@ import {
 } from '@/lib/session-storage';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { fillTemplate } from '@/i18n/format';
+import { getLocaleInfo } from '@/i18n/config';
 import type { PlayScreenProps } from './PlayScreen.types';
 
 /** How long the restore note lingers before leaving the a11y tree. */
@@ -81,9 +82,15 @@ export interface PlayScreenLogic {
   /** Reading mode open? (FR-15 — view state, never persisted) */
   overlayOpen: boolean;
   /** Table panel (auto-scroll target) + Enlarge control (focus return). */
-  panelRef: React.RefObject<HTMLElement>;
-  enlargeRef: React.RefObject<HTMLButtonElement>;
+  panelRef: React.RefObject<HTMLElement | null>;
+  enlargeRef: React.RefObject<HTMLButtonElement | null>;
   draw: () => void;
+  /** Side arrows + ←/→ keys: is there a card behind the current one? */
+  canGoBack: boolean;
+  /** Show the previous card (draw history in random, order in sorted). */
+  goBack: () => void;
+  /** Show the next card — moves ahead through the history, then draws. */
+  goForward: () => void;
   stepBy: (delta: 1 | -1) => void;
   jumpTo: (index: number, animate: boolean) => void;
   setPreview: (index: number | null) => void;
@@ -217,6 +224,48 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     [session.sorted.index, total, jumpTo, interact],
   );
 
+  /* ---- side arrows + ←/→ keys: a different card ---------------------- */
+
+  // Where the table card sits in the random draw history (-1 before a draw).
+  const historyIndex =
+    session.random.activeCardId === null
+      ? -1
+      : session.random.drawnIds.indexOf(session.random.activeCardId);
+
+  /** Show a card that was already drawn, face-down, with the deal-in. */
+  const revisit = useCallback(
+    (cardId: string) => {
+      interact();
+      dispatch({ type: 'REVISITED', cardId });
+      setDealSeq((n) => n + 1);
+    },
+    [interact],
+  );
+
+  /** Back: the previously drawn card (random) or the previous in order (sorted). */
+  const goBack = useCallback(() => {
+    if (session.mode === 'sorted') {
+      if (session.sorted.index > 0) stepBy(-1);
+      return;
+    }
+    if (historyIndex > 0) revisit(session.random.drawnIds[historyIndex - 1]);
+  }, [session.mode, session.sorted.index, session.random.drawnIds, historyIndex, stepBy, revisit]);
+
+  /** Forward: retrace the history first; at its end, draw a new card (random)
+      — past the last card both modes finish, exactly like the main button. */
+  const goForward = useCallback(() => {
+    if (session.mode === 'sorted') {
+      stepBy(1);
+      return;
+    }
+    const ids = session.random.drawnIds;
+    if (historyIndex >= 0 && historyIndex < ids.length - 1) {
+      revisit(ids[historyIndex + 1]);
+    } else {
+      draw();
+    }
+  }, [session.mode, session.random.drawnIds, historyIndex, stepBy, revisit, draw]);
+
   /** FR-3.4 — the same gesture flips the card both ways. */
   const toggleFlip = useCallback(() => {
     interact();
@@ -267,6 +316,39 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
   /* ---- derivations ---------------------------------------------------- */
   const active = activeCard(session, cards, sortedCards);
   const ended = session.mode === 'random' ? session.random.ended : session.sorted.ended;
+  const canGoBack =
+    !ended && (session.mode === 'sorted' ? session.sorted.index > 0 : historyIndex > 0);
+
+  /* ---- ←/→ keys: the same back/forward as the side arrows ------------- */
+  // Latest handlers in a ref, so the listener binds once and never goes stale.
+  const navRef = useRef({ goBack, goForward, ended, overlayOpen });
+  navRef.current = { goBack, goForward, ended, overlayOpen };
+  const rtl = getLocaleInfo(locale).dir === 'rtl';
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+      const nav = navRef.current;
+      if (nav.ended || nav.overlayOpen) return; // reading mode keeps its card
+      // Leave arrows alone where they already mean something: text fields,
+      // the score slider (it steps by key itself), an open language menu.
+      const target = event.target as HTMLElement | null;
+      if (
+        target?.closest(
+          'input, textarea, select, [contenteditable="true"], [role="slider"], details[open]',
+        )
+      ) {
+        return;
+      }
+      event.preventDefault();
+      // Right-to-left locales read the deck the other way: ← is "next".
+      const forward = (event.key === 'ArrowRight') !== rtl;
+      if (forward) nav.goForward();
+      else nav.goBack();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [rtl]);
   const drawnCount = session.random.drawnIds.length;
   const remaining = total - drawnCount;
 
@@ -331,6 +413,9 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     panelRef,
     enlargeRef,
     draw,
+    canGoBack,
+    goBack,
+    goForward,
     stepBy,
     jumpTo,
     setPreview: setPreviewState,

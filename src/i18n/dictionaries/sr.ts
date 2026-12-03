@@ -15,7 +15,7 @@ export const sr: Dictionary = {
       'Izvucite kartu. Pokrenite razgovor. Špilovi kartica koji Gozbu devetnaestog dana čine zabavnijom.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Špil nije pronađen — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
@@ -25,7 +25,7 @@ export const sr: Dictionary = {
     ffDesc: 'Špilovi za razgovor na gozbi.',
     ffEnter: 'Otvori špilove',
     trKicker: 'Molitveni pomoćnik',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'Broji dnevnih devedeset pet, bez žurbe.',
     trEnter: 'Otvori brojač',
   },
@@ -35,6 +35,7 @@ export const sr: Dictionary = {
     home: 'Početna',
     homeAria: 'Početna — Lostland',
     sectionsAria: 'Odeljci',
+    themeToggle: 'Prebaci između svetlog i tamnog režima',
   },
 
   /* v4 FR-42..46 — brojač Transcendental (s poštovanjem). */
@@ -146,6 +147,8 @@ export const sr: Dictionary = {
     previous: '‹ Prethodna',
     next: 'Sledeća ›',
     finish: 'Završi ›',
+    prevCardAria: 'Prethodna karta',
+    nextCardAria: 'Sledeća karta',
     cardOf: 'Karta {k} od {n}',
     restoreNote: 'Nastavljamo tamo gde ste stali.',
   },

@@ -3,7 +3,7 @@
  *
  * v4 restructures the app into sections: the hub lives at /[locale], the whole
  * deck experience moved under /[locale]/feast-cards, and the new devotional
- * counter lives at /[locale]/transcendental. EVERY internal link is built
+ * counter lives at /[locale]/meditation. EVERY internal link is built
  * here so a future move touches exactly one file (the v3 lesson: deckHref
  * lived in DeckTile.logic and FeastBand inlined the same string twice).
  *
@@ -27,7 +27,7 @@ export function deckHref(locale: Locale, deckId: string): string {
   return `/${locale}/feast-cards/deck/${deckId}`;
 }
 
-/** The Transcendental devotional counter (FR-42.1). */
-export function transcendentalHref(locale: Locale): string {
-  return `/${locale}/transcendental`;
+/** The Meditation devotional counter (FR-42.1; formerly /transcendental). */
+export function meditationHref(locale: Locale): string {
+  return `/${locale}/meditation`;
 }

@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "covers": "node scripts/generate-covers.mjs",
+    "covers:svg": "node scripts/build-svg-covers.mjs",
     "videos": "node scripts/generate-cover-videos.mjs",
     "videos:preflight": "node scripts/generate-cover-videos.mjs --preflight",
     "icon": "node scripts/generate-icon.mjs",
@@ -15,15 +16,15 @@
     "test:calendar": "node scripts/test-bahai-calendar.mjs"
   },
   "dependencies": {
-    "next": "14.2.35",
-    "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
-    "@types/react": "^18.3.3",
-    "@types/react-dom": "^18.3.0",
-    "sharp": "^0.33.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.6",
     "typescript": "^5.5.4"
   }
 }

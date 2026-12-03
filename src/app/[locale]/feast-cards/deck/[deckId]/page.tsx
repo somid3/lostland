@@ -16,7 +16,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { fillTemplate } from '@/i18n/format';
 
 interface DeckPageProps {
-  params: { locale: string; deckId: string };
+  params: Promise<{ locale: string; deckId: string }>;
 }
 
 /** Pre-render all locale × deck routes at build time (7 × 39 = 273). */
@@ -27,10 +27,11 @@ export function generateStaticParams(): { locale: string; deckId: string }[] {
 }
 
 /** Per-deck, per-locale browser title, e.g. "Hot Seat — Feast Cards". */
-export function generateMetadata({ params }: DeckPageProps): Metadata {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+export async function generateMetadata({ params }: DeckPageProps): Promise<Metadata> {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
   const dict = getDictionary(locale);
-  const deck = getDeck(params.deckId, locale);
+  const deck = getDeck(p.deckId, locale);
   return {
     title: deck
       ? fillTemplate(locale, dict.meta.deckTitle, { deck: deck.name })
@@ -38,9 +39,10 @@ export function generateMetadata({ params }: DeckPageProps): Metadata {
   };
 }
 
-export default function DeckPage({ params }: DeckPageProps) {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
-  const deck = getDeck(params.deckId, locale);
+export default async function DeckPage({ params }: DeckPageProps) {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
+  const deck = getDeck(p.deckId, locale);
   if (!deck) {
     notFound(); // unknown deckId → [locale]/not-found.tsx (FR-10.1)
   }

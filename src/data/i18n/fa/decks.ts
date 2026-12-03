@@ -98,6 +98,11 @@ export const faDecks: Record<string, DeckTranslation> = {
     description: 'جامعهٔ جهانی بهائی را با هم کشف کنید',
     scoreNoun: 'شوق سفر',
   },
+  'huququllah': {
+    name: "حقوق‌الله",
+    description: "با پرسش‌های دانستنی با حقوق‌الله آشنا شو",
+    scoreNoun: 'دشواری',
+  },
   'memory-lane': {
     name: 'کوچهٔ خاطرات',
     description: 'لحظه‌های دوست‌داشتنی زندگی جمعی‌مان را زنده کن',

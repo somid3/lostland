@@ -13,7 +13,7 @@ export const es: Dictionary = {
       'Saca una carta. Enciende la conversación. Mazos de cartas que hacen más divertida la Fiesta de Diecinueve Días.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Mazo no encontrado — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — el hub de secciones (nombres de sección invariantes). */
@@ -23,7 +23,7 @@ export const es: Dictionary = {
     ffDesc: 'Barajas para animar la conversación en la Fiesta.',
     ffEnter: 'Abrir las barajas',
     trKicker: 'Una ayuda devocional',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'Cuenta los noventa y cinco diarios, sin prisa.',
     trEnter: 'Abrir el contador',
   },
@@ -33,6 +33,7 @@ export const es: Dictionary = {
     home: 'Inicio',
     homeAria: 'Inicio — Lostland',
     sectionsAria: 'Secciones',
+    themeToggle: 'Cambiar entre modo claro y oscuro',
   },
 
   /* v4 FR-42..46 — el contador Transcendental (reverente). */
@@ -144,6 +145,8 @@ export const es: Dictionary = {
     previous: '‹ Anterior',
     next: 'Siguiente ›',
     finish: 'Terminar ›',
+    prevCardAria: 'Carta anterior',
+    nextCardAria: 'Carta siguiente',
     cardOf: 'Carta {k} de {n}',
     restoreNote: 'Retomamos donde lo dejaste.',
   },

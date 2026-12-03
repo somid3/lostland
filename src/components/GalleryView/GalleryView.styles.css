@@ -40,7 +40,7 @@
   text-decoration: none;
 }
 .wordmark-link:hover .wordmark {
-  color: #000;
+  color: var(--ink-1000);
 }
 .tagline {
   margin: 12px 0 0;

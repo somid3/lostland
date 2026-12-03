@@ -99,6 +99,11 @@ export const esDecks: Record<string, DeckTranslation> = {
     description: 'Explora juntos la comunidad bahá’í mundial',
     scoreNoun: 'Aventura',
   },
+  'huququllah': {
+    name: "Huqúqu'lláh",
+    description: "Aprende sobre el Derecho de Dios con preguntas de trivia",
+    scoreNoun: 'Dificultad',
+  },
   'memory-lane': {
     name: 'Senda de Recuerdos',
     description: 'Revive momentos queridos de nuestra vida comunitaria',

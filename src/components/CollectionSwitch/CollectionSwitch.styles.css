@@ -50,7 +50,7 @@
 /* selected = filled ink (same language as the chips + mode-toggle) */
 .collection-seg[aria-pressed='true'] {
   background: var(--ink-900);
-  color: #fff;
+  color: var(--on-ink);
   cursor: default;
 }
 

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 /**
- * Web app manifest (served at /manifest.webmanifest — the middleware matcher
+ * Web app manifest (served at /manifest.webmanifest — the proxy matcher
  * skips dotted paths, so it is NOT locale-redirected). Lets "Add to Home
  * Screen" install a real standalone app (Android install + iOS standalone).
  * Static-export-safe: a plain constant, no request-time data.

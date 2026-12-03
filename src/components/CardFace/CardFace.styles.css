@@ -71,7 +71,7 @@ html[lang='fa'] .card-face .face-prompt {
   appearance: none;
   cursor: pointer;
   border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.94);
+  background: var(--paper-glass);
   border: 1px solid var(--line-300);
   font: 600 12px var(--font-sans);
   color: var(--ink-700);

@@ -25,6 +25,7 @@ import { dawnBreakersCards } from '@/data/cards/dawn-breakers';
 import { exileTrailsCards } from '@/data/cards/exile-trails';
 import { nineteenDaysCards } from '@/data/cards/nineteen-days';
 import { aroundTheWorldCards } from '@/data/cards/around-the-world';
+import { huququllahCards } from '@/data/cards/huququllah';
 import { memoryLaneCards } from '@/data/cards/memory-lane';
 import { consultationCornerCards } from '@/data/cards/consultation-corner';
 import { serviceSprintsCards } from '@/data/cards/service-sprints';
@@ -68,6 +69,7 @@ export const CARD_SETS: Record<string, SeedCard[]> = {
   'exile-trails': exileTrailsCards,
   'nineteen-days': nineteenDaysCards,
   'around-the-world': aroundTheWorldCards,
+  'huququllah': huququllahCards,
   'memory-lane': memoryLaneCards,
   'consultation-corner': consultationCornerCards,
   'service-sprints': serviceSprintsCards,

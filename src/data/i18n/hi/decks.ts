@@ -98,6 +98,11 @@ export const hiDecks: Record<string, DeckTranslation> = {
     description: 'विश्वभर के बहाई समुदाय को साथ जानिए',
     scoreNoun: 'घुमक्कड़ी',
   },
+  'huququllah': {
+    name: "हुक़ूक़ुल्लाह",
+    description: "प्रश्नोत्तरी के ज़रिए ईश्वर के अधिकार को जानिए",
+    scoreNoun: 'कठिनाई',
+  },
   'memory-lane': {
     name: 'यादों की गली',
     description: 'सामुदायिक जीवन के प्यारे पल फिर जी लीजिए',

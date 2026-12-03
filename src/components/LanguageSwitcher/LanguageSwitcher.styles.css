@@ -95,32 +95,3 @@
     inset-inline-end: 14px;
   }
 }
-
-/* ============================================================
-   Dark "sanctuary" context (Transcendental counter): the whole
-   popover inverts to dark so the language dialog matches the dark
-   field instead of the light app chrome. Scoped to .counter-screen
-   so the light sections are untouched.
-   ============================================================ */
-.counter-screen .lang-switch summary {
-  color: rgba(255, 255, 255, 0.72);
-}
-.counter-screen .lang-switch summary b,
-.counter-screen .lang-switch summary:hover {
-  color: #fff;
-}
-.counter-screen .lang-switch .lang-menu {
-  background: #15161d;
-  border-color: rgba(255, 255, 255, 0.14);
-  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
-}
-.counter-screen .lang-switch .lang-menu a {
-  color: rgba(255, 255, 255, 0.72);
-}
-.counter-screen .lang-switch .lang-menu a:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-}
-.counter-screen .lang-switch .lang-menu a[aria-current='true'] {
-  color: #fff;
-}

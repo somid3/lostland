@@ -67,6 +67,7 @@ export interface PlaySession {
  */
 export type PlaySessionAction =
   | { type: 'CARD_DRAWN'; cardId: string } // random: picked card hits the table
+  | { type: 'REVISITED'; cardId: string } // random: step back/forward through cards ALREADY drawn
   | { type: 'STEPPED'; index: number; cardId: string } // sorted: step OR slider jump (FR-13.4)
   | { type: 'FINISHED' } // past the last card → end state (FR-2.6)
   | { type: 'FLIP_TOGGLED' } // FR-3.4 flip / flip back
@@ -110,6 +111,18 @@ export function playSessionReducer(
           drawnIds: [...state.random.drawnIds, action.cardId],
           activeCardId: action.cardId,
         },
+      };
+
+    case 'REVISITED':
+      // Back/forward through the draw history: drawnIds (and so the
+      // remaining count and the recap) never change — only which drawn card
+      // is on the table. It arrives face-down, like every presented card.
+      if (!state.random.drawnIds.includes(action.cardId)) return state;
+      return {
+        ...state,
+        flipped: false,
+        answerShown: false,
+        random: { ...state.random, activeCardId: action.cardId },
       };
 
     case 'STEPPED':

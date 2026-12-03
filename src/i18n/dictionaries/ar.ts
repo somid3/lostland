@@ -18,7 +18,7 @@ export const ar: Dictionary = {
       'اسحب بطاقة. أشعل حوارًا. مجموعات من بطاقات الأسئلة تجعل ضيافة التسعة عشر يومًا أكثر بهجة.',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'المجموعة غير موجودة — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
@@ -28,7 +28,7 @@ export const ar: Dictionary = {
     ffDesc: 'مجموعات بطاقات لإثراء الحوار في الضيافة.',
     ffEnter: 'افتح المجموعات',
     trKicker: 'عونٌ للذكر',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'عُدَّ الخمس والتسعين يوميًّا، على مهلٍ وتأمّل.',
     trEnter: 'افتح العدّاد',
   },
@@ -38,6 +38,7 @@ export const ar: Dictionary = {
     home: 'الرئيسية',
     homeAria: 'الرئيسية — Lostland',
     sectionsAria: 'الأقسام',
+    themeToggle: 'التبديل بين الوضع الفاتح والداكن',
   },
 
   /* v4 FR-42..46 — عدّاد Transcendental (بكل توقير؛ counter-spec §5). */
@@ -149,6 +150,8 @@ export const ar: Dictionary = {
     previous: '‹ السابقة',
     next: 'التالية ›',
     finish: 'إنهاء ›',
+    prevCardAria: 'البطاقة السابقة',
+    nextCardAria: 'البطاقة التالية',
     cardOf: 'البطاقة {k} من {n}',
     restoreNote: 'نكمل من حيث توقفت.',
   },

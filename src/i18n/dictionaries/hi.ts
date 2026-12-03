@@ -15,7 +15,7 @@ export const hi: Dictionary = {
       'एक कार्ड खींचिए। बातचीत जगाइए। कार्डों के ऐसे डेक जो उन्नीस-दिवसीय दावत को और मज़ेदार बनाते हैं।',
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'डेक नहीं मिला — Feast Cards',
-    transcendentalTitle: 'Transcendental — Lostland',
+    transcendentalTitle: 'Meditation — Lostland',
   },
 
   /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
@@ -25,7 +25,7 @@ export const hi: Dictionary = {
     ffDesc: 'भोज में बातचीत जगाने के लिए कार्ड डेक।',
     ffEnter: 'डेक खोलें',
     trKicker: 'एक भक्ति-सहायक',
-    trTitle: 'Transcendental',
+    trTitle: 'Meditation',
     trDesc: 'दैनिक पचानवे को ठहरकर गिनें।',
     trEnter: 'गणक खोलें',
   },
@@ -35,6 +35,7 @@ export const hi: Dictionary = {
     home: 'होम',
     homeAria: 'होम — Lostland',
     sectionsAria: 'खंड',
+    themeToggle: 'लाइट और डार्क मोड के बीच बदलें',
   },
 
   /* v4 FR-42..46 — Transcendental गणक (श्रद्धापूर्ण; counter-spec §5)। */
@@ -146,6 +147,8 @@ export const hi: Dictionary = {
     previous: '‹ पिछला',
     next: 'अगला ›',
     finish: 'समाप्त ›',
+    prevCardAria: 'पिछला कार्ड',
+    nextCardAria: 'अगला कार्ड',
     cardOf: '{n} में से कार्ड {k}',
     restoreNote: 'वहीं से आगे बढ़ रहे हैं जहाँ आप थे।',
   },

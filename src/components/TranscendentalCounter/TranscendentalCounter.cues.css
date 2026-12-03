@@ -13,7 +13,7 @@
   position: absolute;
   inset: 7%;
   border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0);
+  border: 2px solid color-mix(in srgb, var(--ink-900) 0%, transparent);
   pointer-events: none;
   opacity: 0;
   transform: scale(1);
@@ -26,12 +26,12 @@
   0% {
     opacity: 0.55;
     transform: scale(1);
-    border-color: rgba(255, 255, 255, 0.55);
+    border-color: color-mix(in srgb, var(--ink-900) 55%, transparent);
   }
   100% {
     opacity: 0;
     transform: scale(1.32);
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: color-mix(in srgb, var(--ink-900) 20%, transparent);
   }
 }
 .count-circle.cue-milestone .cc-num {
@@ -47,31 +47,31 @@
   }
 }
 .count-circle.cue-milestone .cc-face {
-  border-color: rgba(255, 255, 255, 0.6);
+  border-color: color-mix(in srgb, var(--ink-900) 60%, transparent);
 }
 
 /* COMPLETION: distinctly LARGER + a soft wash — reverent resolution,
    clearly bigger/longer than a milestone. NO confetti, NO celebration. */
 .count-circle.cue-completion .cue-bloom {
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0) 70%);
-  box-shadow: 0 0 60px 20px rgba(255, 255, 255, 0.1);
+  background: radial-gradient(circle, color-mix(in srgb, var(--ink-900) 10%, transparent), color-mix(in srgb, var(--ink-900) 0%, transparent) 70%);
+  box-shadow: 0 0 60px 20px color-mix(in srgb, var(--ink-900) 10%, transparent);
   animation: tc-bloom-completion 1600ms var(--ease-out) both;
 }
 @keyframes tc-bloom-completion {
   0% {
     opacity: 0.5;
     transform: scale(1);
-    border-color: rgba(255, 255, 255, 0.45);
+    border-color: color-mix(in srgb, var(--ink-900) 45%, transparent);
   }
   100% {
     opacity: 0;
     transform: scale(1.9);
-    border-color: rgba(255, 255, 255, 0.1);
+    border-color: color-mix(in srgb, var(--ink-900) 10%, transparent);
   }
 }
 .count-circle.cue-completion .cc-face {
-  border-color: rgba(255, 255, 255, 0.7);
-  box-shadow: 0 0 40px rgba(255, 255, 255, 0.18);
+  border-color: color-mix(in srgb, var(--ink-900) 70%, transparent);
+  box-shadow: 0 0 40px color-mix(in srgb, var(--ink-900) 18%, transparent);
 }
 
 /* the DONE caption (title + "N said") — calm, dignified */
@@ -83,13 +83,13 @@
   display: block;
   font-family: var(--font-serif);
   font-size: 22px;
-  color: #fff;
+  color: var(--ink-900);
 }
 .counter-done .cd-said {
   display: block;
   margin-top: 4px;
   font-size: 13px;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
 }
 
 /* --- 5. the reverent phrase (D9) — dignified, NEVER a score --- */
@@ -103,14 +103,14 @@
   font-size: 26px;
   line-height: 1.2;
   letter-spacing: 0.01em;
-  color: #fff;
+  color: var(--ink-900);
 }
 .cp-arabic {
   display: block;
   margin-top: 8px;
   font-size: 27px;
   line-height: 1.4;
-  color: var(--on-scrim-90);
+  color: var(--ink-900);
   /* system Arabic stacks (no webfont), matching the app's approach */
   font-family: 'Geeza Pro', 'Segoe UI', Tahoma, 'Noto Naskh Arabic', serif;
 }
@@ -118,13 +118,13 @@
   display: block;
   margin-top: 12px;
   font-size: 12px;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
 }
 .cp-gloss-k {
   text-transform: uppercase;
   letter-spacing: 1.4px;
   font-weight: 600;
-  color: var(--on-scrim-40);
+  color: var(--ink-400);
   margin-inline-end: 4px;
 }
 
@@ -143,9 +143,9 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  background: transparent;
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-65);
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-700);
   border-radius: var(--radius-pill);
   font: 600 11.5px var(--font-sans);
   letter-spacing: 0.04em;
@@ -155,19 +155,19 @@
     color var(--t-fast);
 }
 .counter-mic:hover {
-  border-color: #fff;
-  color: #fff;
+  border-color: var(--ink-900);
+  color: var(--ink-900);
 }
 .counter-mic .mic-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--on-scrim-40);
+  background: var(--line-300);
 }
 /* live: brighter pill + a calm pulsing dot */
 .counter-mic.is-on {
   border-color: rgba(226, 170, 98, 0.85);
-  color: #fff;
+  color: var(--ink-900);
 }
 .counter-mic.is-on .mic-dot {
   background: rgba(226, 170, 98, 0.95);
@@ -191,9 +191,9 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  border: 1px solid var(--on-scrim-40);
+  border: 1px solid var(--line-300);
   background: transparent;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
   font: italic 600 12px var(--font-serif);
   line-height: 1;
   display: inline-flex;
@@ -205,15 +205,15 @@
 }
 .mic-info-btn:hover,
 .mic-info-btn.is-open {
-  border-color: #fff;
-  color: #fff;
+  border-color: var(--ink-900);
+  color: var(--ink-900);
 }
 .mic-privacy {
   margin: 10px auto 0;
   max-width: 340px;
   text-align: center;
   font: 500 11.5px/1.55 var(--font-sans);
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
   padding: 0 18px;
 }
 
@@ -221,7 +221,7 @@
   margin: 8px 0 0;
   text-align: center;
   font: 500 11.5px var(--font-sans);
-  color: rgba(255, 180, 140, 0.8);
+  color: #c2572b;
 }
 @media (prefers-reduced-motion: reduce) {
   .counter-mic.is-on .mic-dot {
@@ -235,9 +235,9 @@
   cursor: pointer;
   display: block;
   margin: 0;
-  background: transparent;
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-65);
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-700);
   border-radius: var(--radius-pill);
   font: 600 11.5px var(--font-sans);
   letter-spacing: 0.04em;
@@ -247,8 +247,8 @@
     color var(--t-fast);
 }
 .counter-restart:hover {
-  border-color: #fff;
-  color: #fff;
+  border-color: var(--ink-900);
+  color: var(--ink-900);
 }
 
 /* --- 6. "More settings" disclosure --- */
@@ -260,7 +260,7 @@
   list-style: none;
   cursor: pointer;
   text-align: center;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
   font: 600 12px var(--font-sans);
   letter-spacing: 0.04em;
   padding: 10px;
@@ -276,14 +276,14 @@
   content: ' ⌃';
 }
 .counter-more > summary:hover {
-  color: #fff;
+  color: var(--ink-900);
 }
 .more-panel {
   margin-top: 10px;
   padding: 8px 20px 22px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid color-mix(in srgb, var(--ink-900) 12%, transparent);
   border-radius: var(--radius-panel);
-  background: rgba(255, 255, 255, 0.03);
+  background: color-mix(in srgb, var(--ink-900) 3%, transparent);
 }
 .more-row {
   display: flex;
@@ -293,20 +293,20 @@
   padding: 12px 0;
 }
 .more-row + .more-row {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid color-mix(in srgb, var(--ink-900) 8%, transparent);
 }
 .more-row--slider {
   display: block; /* the dwell slider spans the full row */
 }
 .more-label {
   font: 600 12.5px var(--font-sans);
-  color: var(--on-scrim-90);
+  color: var(--ink-900);
 }
 .more-sub {
   display: block;
   margin-top: 2px;
   font: 400 11px var(--font-sans);
-  color: var(--on-scrim-40);
+  color: var(--ink-400);
   letter-spacing: 0.02em;
 }
 .more-panel .cslider {
@@ -327,25 +327,25 @@
   height: 30px;
   border-radius: 50%;
   background: transparent;
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-90);
+  border: 1px solid var(--line-300);
+  color: var(--ink-900);
   font: 600 15px var(--font-sans);
   line-height: 1;
 }
 .zctl button:hover {
-  border-color: #fff;
-  color: #fff;
+  border-color: var(--ink-900);
+  color: var(--ink-900);
 }
 .zctl button[disabled] {
-  color: var(--on-scrim-40);
-  border-color: rgba(255, 255, 255, 0.15);
+  color: var(--ink-400);
+  border-color: color-mix(in srgb, var(--ink-900) 15%, transparent);
   cursor: default;
 }
 .zctl .zval {
   min-width: 44px;
   text-align: center;
   font: 600 14px var(--font-sans);
-  color: #fff;
+  color: var(--ink-900);
   font-variant-numeric: tabular-nums;
 }
 
@@ -357,7 +357,7 @@
   width: 44px;
   height: 26px;
   border-radius: var(--radius-pill);
-  background: var(--on-scrim-40);
+  background: var(--line-300);
   border: 0;
   transition: background var(--t-fast);
   flex: none;
@@ -370,18 +370,19 @@
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
   transition: inset-inline-start var(--t-fast) var(--ease-out);
 }
 .toggle[aria-checked='true'] {
-  background: #fff;
+  background: var(--ink-900);
 }
 .toggle[aria-checked='true']::after {
   inset-inline-start: 21px;
-  background: var(--ink-900);
+  background: var(--paper-0);
 }
 .toggle:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--ink-900);
   outline-offset: 3px;
 }
 
@@ -407,25 +408,25 @@
 .track-select {
   appearance: none;
   -webkit-appearance: none;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-90);
+  background-color: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-900);
   border-radius: 10px;
   font: 600 12.5px var(--font-sans);
   padding: 8px 30px 8px 12px;
   cursor: pointer;
-  /* a small chevron so it reads as a picker on the dark field */
-  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ffffff' stroke-opacity='.7' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  /* a small neutral chevron so it reads as a picker in both themes */
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888888' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 10px center;
 }
 .track-select:hover {
-  border-color: rgba(255, 255, 255, 0.7);
+  border-color: color-mix(in srgb, var(--ink-900) 70%, transparent);
 }
 .track-select option {
   /* native popup: give it readable colors on every platform */
-  background: #17171b;
-  color: #fff;
+  background: var(--paper-0);
+  color: var(--ink-900);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -439,7 +440,7 @@
   }
 }
 .count-circle.is-reduce.is-holding .cc-face {
-  border-color: rgba(255, 255, 255, 0.55);
+  border-color: color-mix(in srgb, var(--ink-900) 55%, transparent);
   border-width: 2px;
   transform: none;
 }
@@ -457,11 +458,11 @@
   transform: none !important;
 }
 .count-circle.is-reduce.cue-milestone .cc-face {
-  border-color: #fff;
+  border-color: var(--ink-900);
   border-width: 2.5px;
 }
 .count-circle.is-reduce.cue-completion .cc-face {
-  border-color: #fff;
+  border-color: var(--ink-900);
   border-width: 3.5px;
   box-shadow: none;
 }
@@ -469,7 +470,24 @@
 /* --- 8. responsive: the sanctuary stays centered + calm on ~390 --- */
 @media (max-width: 639px) {
   .counter-body {
-    padding: 4px 18px 64px;
+    padding: 4px 18px 0;
+  }
+  .counter-header {
+    padding-top: 16px;
+  }
+  .counter-wordmark {
+    font-size: 30px;
+  }
+  .counter-wordmark-row .rule {
+    max-width: 44px;
+  }
+  .counter-tagline {
+    font-size: 14px;
+  }
+  .counter-table {
+    margin-top: 16px;
+    padding: 18px 12px 20px;
+    border-radius: 20px;
   }
   /* (the dial keeps its Nest-scale base width — no mobile cap; owner request) */
   .cp-translit {
@@ -485,7 +503,7 @@
    so the panel reads as sections, not one long list.
    ============================================================ */
 .more-group {
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);
   border-radius: 12px;
   margin: 0 0 12px;
   padding: 4px 14px 10px;
@@ -496,7 +514,7 @@
   font: 600 10px var(--font-sans);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
 }
 
 /* the mic-sensitivity slider's two endpoint labels */
@@ -506,7 +524,7 @@
   margin-top: 2px;
   font: 500 10px var(--font-sans);
   letter-spacing: 0.04em;
-  color: var(--on-scrim-40);
+  color: var(--ink-400);
 }
 
 /* ============================================================
@@ -516,7 +534,7 @@
 .journal {
   width: min(100%, 400px);
   margin: 26px auto 0;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);
   border-radius: 12px;
   padding: 14px;
 }
@@ -526,24 +544,24 @@
   font: 600 10px var(--font-sans);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--on-scrim-65);
+  color: var(--ink-500);
 }
 .jr-text {
   display: block;
   width: 100%;
   resize: vertical;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: color-mix(in srgb, var(--ink-900) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);
   border-radius: 9px;
-  color: var(--on-scrim-90);
+  color: var(--ink-900);
   font: 400 13px/1.55 var(--font-sans);
   padding: 10px 12px;
 }
 .jr-text::placeholder {
-  color: var(--on-scrim-40);
+  color: var(--ink-400);
 }
 .jr-text:focus-visible {
-  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline: 2px solid color-mix(in srgb, var(--ink-900) 60%, transparent);
   outline-offset: 1px;
 }
 .jr-actions {
@@ -560,9 +578,9 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  background: transparent;
-  border: 1px solid var(--on-scrim-40);
-  color: var(--on-scrim-65);
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-700);
   border-radius: var(--radius-pill);
   font: 600 11.5px var(--font-sans);
   letter-spacing: 0.04em;
@@ -573,18 +591,18 @@
 }
 .jr-rec:hover,
 .jr-del:hover {
-  border-color: #fff;
-  color: #fff;
+  border-color: var(--ink-900);
+  color: var(--ink-900);
 }
 .jr-rec .jr-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--on-scrim-40);
+  background: var(--line-300);
 }
 .jr-rec.is-rec {
   border-color: rgba(226, 120, 98, 0.9);
-  color: #fff;
+  color: var(--ink-900);
 }
 .jr-rec.is-rec .jr-dot {
   background: rgba(226, 120, 98, 0.95);
@@ -611,9 +629,9 @@
   width: min(100%, 400px);
   margin: 22px auto 0;
   padding: 6px 14px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.03);
+  background: color-mix(in srgb, var(--ink-900) 3%, transparent);
 }
 /* inside the card the disclosure needs no second frame of its own */
 .counter-controls .counter-more {
@@ -627,5 +645,27 @@
 
 /* the journal shares the exact surface of the other two cards */
 .journal {
-  background: rgba(255, 255, 255, 0.03);
+  background: color-mix(in srgb, var(--ink-900) 3%, transparent);
+}
+
+/* ============================================================
+   Feast Cards surface language for the three cards: white paper,
+   a hairline border, the soft card shadow — in both themes.
+   ============================================================ */
+.counter-controls,
+.journal {
+  background: var(--paper-0);
+  border-color: var(--line-200);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-1);
+}
+.more-group {
+  border-color: var(--line-200);
+}
+.more-row + .more-row {
+  border-top-color: var(--line-200);
+}
+.jr-text {
+  background: var(--paper-50);
+  border-color: var(--line-300);
 }

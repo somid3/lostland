@@ -14,11 +14,12 @@ import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
 
 interface HubPageProps {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }
 
-export default function HubPage({ params }: HubPageProps) {
-  const locale: Locale = isLocale(params.locale) ? params.locale : 'en';
+export default async function HubPage({ params }: HubPageProps) {
+  const p = await params;
+  const locale: Locale = isLocale(p.locale) ? p.locale : 'en';
 
   return (
     <>
