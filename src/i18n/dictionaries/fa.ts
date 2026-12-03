@@ -17,11 +17,12 @@ export const fa: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'دسته پیدا نشد — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
   hub: {
-    welcome: 'دو بخش، یک خانهٔ آرام. از کجا آغاز می‌کنید؟',
+    welcome: "سه بخش، یک خانهٔ آرام. از کجا آغاز می‌کنید؟",
     ffTitle: 'Feast Cards',
     ffDesc: 'دسته‌های کارت برای گفت‌وگو در ضیافت.',
     ffEnter: 'باز کردن دسته‌ها',
@@ -29,6 +30,20 @@ export const fa: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'شمارش ۹۵ ذکر روزانهٔ اسم اعظم، با درنگ.',
     trEnter: 'باز کردن شمارگر',
+    dyTitle: 'Daily',
+    dyDesc: "یک بیان و یک مناجات برای هر روز از سال بهائی.",
+    dyEnter: "باز کردن صفحهٔ امروز",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "بیان",
+    prayerLabel: "مناجات",
+    loading: "در حال یافتن تاریخ امروز…",
+    unavailable: "متن‌های امروز بارگذاری نشد.",
+    excerpt: "گزیده",
+    sourceNote: "متن‌ها از کتابخانهٔ مرجع بهائی:",
+    englishNote: "متن‌ها به زبان انگلیسی نمایش داده می‌شوند.",
   },
 
   /* v4 FR-41.2/41.4 — پیمایش میان بخش‌ها. */

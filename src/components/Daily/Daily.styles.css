@@ -1,0 +1,226 @@
+/* Daily — the quote + prayer page. Prefix: daily-
+   Same paper field, wordmark-between-rules header and quiet cards as the
+   Feast Cards shelf and Meditation; ink/paper/line tokens only, so light
+   and dark mode both come for free. */
+
+.daily-screen {
+  min-height: 100vh;
+  display: flow-root;
+  background: var(--paper-50);
+  color: var(--ink-900);
+}
+
+.daily-body {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px 24px 56px;
+}
+
+.daily-header {
+  text-align: center;
+  padding: 26px 0 4px;
+}
+.daily-wordmark-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+.daily-wordmark-row .rule {
+  flex: 1;
+  max-width: 110px;
+  height: 1px;
+  background: var(--line-300);
+}
+.daily-wordmark {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 38px;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  color: var(--ink-900);
+  white-space: nowrap;
+}
+.daily-tagline {
+  margin: 10px 0 0;
+  font-size: 15px;
+  color: var(--ink-500);
+}
+
+/* the hero: the month's scene in a rounded frame, date on a glass plate */
+.daily-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 300px;
+  margin: 28px 0 22px;
+  padding: 0 16px 18px;
+  overflow: hidden;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  background: var(--paper-100);
+  box-shadow: var(--shadow-1);
+}
+.daily-hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* the SVG itself slices to fill (xMidYMid slice) */
+  animation: daily-fade 600ms var(--ease-out) both;
+}
+@keyframes daily-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.daily-date {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin: 0;
+  padding: 12px 26px 13px;
+  text-align: center;
+  border-radius: 18px;
+}
+.daily-hero.is-ready .daily-date {
+  background: var(--paper-glass);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--line-200);
+  box-shadow: var(--shadow-1);
+}
+.daily-date-bahai {
+  font-family: var(--font-serif);
+  font-size: 23px;
+  color: var(--ink-900);
+}
+.daily-date-greg {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--ink-500);
+}
+
+/* an oversized opening quotation mark above the quote */
+.daily-mark {
+  display: block;
+  height: 44px;
+  margin: -6px 0 2px;
+  font-family: var(--font-serif);
+  font-size: 84px;
+  line-height: 1;
+  text-align: center;
+  color: var(--line-300);
+}
+
+.daily-card {
+  margin: 0 0 22px;
+  padding: 30px 34px 26px;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
+}
+.daily-card--empty {
+  min-height: 300px;
+  box-shadow: none;
+  background: var(--paper-100);
+}
+
+.daily-label {
+  margin: 0 0 18px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  text-align: center;
+}
+
+.daily-text {
+  font-family: var(--font-serif);
+  color: var(--ink-900);
+  text-align: left;
+}
+.daily-text p {
+  margin: 0 0 0.9em;
+}
+.daily-text p:last-child {
+  margin-bottom: 0;
+}
+.daily-card--quote .daily-text {
+  font-size: 21px;
+  line-height: 1.55;
+}
+.daily-card--prayer .daily-text {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.daily-cite {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-200);
+  text-align: right;
+}
+.daily-author {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  color: var(--ink-900);
+}
+.daily-source {
+  font-size: 12.5px;
+  color: var(--ink-500);
+}
+
+.daily-foot {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-500);
+}
+.daily-foot p {
+  margin: 0;
+}
+.daily-foot a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 639px) {
+  .daily-body {
+    padding: 4px 16px 40px;
+  }
+  .daily-wordmark {
+    font-size: 32px;
+  }
+  .daily-card {
+    padding: 24px 22px 20px;
+  }
+  .daily-hero {
+    height: 240px;
+    margin-top: 22px;
+  }
+  .daily-card--quote .daily-text {
+    font-size: 19px;
+  }
+  .daily-card--prayer .daily-text {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-hero-art {
+    animation: none;
+  }
+}

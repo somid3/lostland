@@ -15,12 +15,13 @@ export const en: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Deck not found — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
      in every locale (designer flag 1); only kicker/desc/CTA localize. */
   hub: {
-    welcome: 'Two rooms, one quiet home. Choose where to begin.',
+    welcome: "Three rooms, one quiet home. Choose where to begin.",
     ffTitle: 'Feast Cards',
     ffDesc: 'Card decks to spark conversation at the Feast.',
     ffEnter: 'Open the decks',
@@ -28,6 +29,20 @@ export const en: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'Count the daily ninety-five, at a dwelling pace.',
     trEnter: 'Open the counter',
+    dyTitle: 'Daily',
+    dyDesc: "A quote and a prayer for each day of the Bahá’í year.",
+    dyEnter: "Open today’s page",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "Quote",
+    prayerLabel: "Prayer",
+    loading: "Finding today’s date…",
+    unavailable: "Today’s texts could not be loaded.",
+    excerpt: "excerpt",
+    sourceNote: "Texts from the Bahá’í Reference Library:",
+    englishNote: "",
   },
 
   /* v4 FR-41.2/41.4 — cross-section navigation. */

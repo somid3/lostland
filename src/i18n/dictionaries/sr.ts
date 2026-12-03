@@ -16,11 +16,12 @@ export const sr: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Špil nije pronađen — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
   hub: {
-    welcome: 'Dve sobe, jedan tih dom. Izaberi odakle početi.',
+    welcome: "Tri sobe, jedan tih dom. Izaberi odakle početi.",
     ffTitle: 'Feast Cards',
     ffDesc: 'Špilovi za razgovor na gozbi.',
     ffEnter: 'Otvori špilove',
@@ -28,6 +29,20 @@ export const sr: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'Broji dnevnih devedeset pet, bez žurbe.',
     trEnter: 'Otvori brojač',
+    dyTitle: 'Daily',
+    dyDesc: "Citat i molitva za svaki dan bahá’í godine.",
+    dyEnter: "Otvori današnju stranicu",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "Citat",
+    prayerLabel: "Molitva",
+    loading: "Tražim današnji datum…",
+    unavailable: "Današnji tekstovi nisu mogli da se učitaju.",
+    excerpt: "odlomak",
+    sourceNote: "Tekstovi iz Bahá’í referentne biblioteke:",
+    englishNote: "Tekstovi su prikazani na engleskom.",
   },
 
   /* v4 FR-41.2/41.4 — navigacija između odeljaka. */

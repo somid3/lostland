@@ -27,8 +27,8 @@
 
 .hub-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
   margin-top: 40px;
   align-items: stretch;
 }
@@ -167,6 +167,45 @@
   border-radius: 50%;
   background: var(--ink-500);
 }
+/* Daily: a single page with a few lines — today's reading */
+.hub-art--page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hub-art--page .hpage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  width: 66px;
+  height: 86px;
+  padding: 0 13px;
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  border-radius: 8px;
+  box-shadow: var(--shadow-1);
+}
+.hub-art--page .hline {
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ink-500);
+}
+.hub-art--page .hline--short {
+  width: 45%;
+  background: var(--ink-900);
+}
+.hub-art--page .hline--mid {
+  width: 70%;
+}
+
+/* three across needs room: two columns on tablets, one on phones */
+@media (max-width: 899px) and (min-width: 640px) {
+  .hub-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* the counter card leans a touch dimmer in grayscale — it previews the
    calm room it opens into (still paper, still no color). */
 .hub-card--ring {

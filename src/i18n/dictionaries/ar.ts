@@ -19,11 +19,12 @@ export const ar: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'المجموعة غير موجودة — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
   hub: {
-    welcome: 'غرفتان، وبيتٌ هادئ واحد. اختر من أين تبدأ.',
+    welcome: "ثلاث غرف، وبيتٌ هادئ واحد. اختر من أين تبدأ.",
     ffTitle: 'Feast Cards',
     ffDesc: 'مجموعات بطاقات لإثراء الحوار في الضيافة.',
     ffEnter: 'افتح المجموعات',
@@ -31,6 +32,20 @@ export const ar: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'عُدَّ الخمس والتسعين يوميًّا، على مهلٍ وتأمّل.',
     trEnter: 'افتح العدّاد',
+    dyTitle: 'Daily',
+    dyDesc: "اقتباس ودعاء لكل يوم من أيام السنة البهائية.",
+    dyEnter: "افتح صفحة اليوم",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "اقتباس",
+    prayerLabel: "دعاء",
+    loading: "جارٍ تحديد تاريخ اليوم…",
+    unavailable: "تعذّر تحميل نصوص اليوم.",
+    excerpt: "مقتطف",
+    sourceNote: "النصوص من المكتبة المرجعية البهائية:",
+    englishNote: "تُعرض النصوص باللغة الإنجليزية.",
   },
 
   /* v4 FR-41.2/41.4 — التنقّل بين الأقسام. */

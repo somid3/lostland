@@ -2,7 +2,8 @@
  * Hub — rendering only (view models in Hub.logic.ts).
  * The v4 section landing at /[locale] (FR-41.1, design-spec-v4 §1.1):
  * a calm, uncrowded home on the light paper palette. One short localized
- * welcome line, then TWO large entry cards — Feast Cards (hints a small
+ * welcome line, then THREE large entry cards — Daily (a page with a few
+ * quiet lines), Feast Cards (hints a small
  * stacked-deck edge, echoing the shelf tile) and Transcendental (hints a
  * single quiet ring + one settled dot, previewing the counter circle,
  * with the disambiguating kicker above the name).
@@ -18,6 +19,9 @@ import { hubCards } from './Hub.logic';
 import type { HubProps } from './Hub.types';
 import './Hub.styles.css';
 
+/** Which abstract art (and card tone) each section uses. */
+const ART = { 'feast-cards': 'deck', meditation: 'ring', daily: 'page' } as const;
+
 export const Hub = ({ locale }: HubProps) => {
   const dict = getDictionary(locale);
   const cards = hubCards(locale, dict);
@@ -32,7 +36,7 @@ export const Hub = ({ locale }: HubProps) => {
         {cards.map((card) => (
           <Link
             key={card.id}
-            className={`hub-card hub-card--${card.id === 'feast-cards' ? 'deck' : 'ring'}`}
+            className={`hub-card hub-card--${ART[card.id]}`}
             href={card.href}
           >
             {/* abstract grayscale art — decorative only (aria-hidden) */}
@@ -42,10 +46,20 @@ export const Hub = ({ locale }: HubProps) => {
                 <span className="hcd hcd-2" />
                 <span className="hcd hcd-1" />
               </span>
-            ) : (
+            ) : card.id === 'meditation' ? (
               <span className="hub-art hub-art--ring" aria-hidden="true">
                 <span className="hring" />
                 <span className="hring-dot" />
+              </span>
+            ) : (
+              /* Daily: one page with a few quiet lines of text */
+              <span className="hub-art hub-art--page" aria-hidden="true">
+                <span className="hpage">
+                  <span className="hline hline--short" />
+                  <span className="hline" />
+                  <span className="hline" />
+                  <span className="hline hline--mid" />
+                </span>
               </span>
             )}
 

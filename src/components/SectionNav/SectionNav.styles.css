@@ -142,7 +142,24 @@
     gap: 2px;
   }
   .snav-link {
-    padding: 5px 8px;
-    font-size: 12px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+  }
+  /* three section links no longer fit beside the wordmark and switcher:
+     the links take their own centred second row */
+  .section-nav {
+    flex-wrap: wrap;
+  }
+  .section-nav .snav-end {
+    margin-inline-start: auto;
+  }
+  .section-nav > .snav-mid {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+    margin-top: 4px;
+  }
+  .section-nav > .snav-mid--min {
+    display: none;
   }
 }

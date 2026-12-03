@@ -16,11 +16,12 @@ export const pt: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'Baralho não encontrado — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — o hub de seções (nomes de seção invariantes). */
   hub: {
-    welcome: 'Duas salas, um lar tranquilo. Escolha por onde começar.',
+    welcome: "Três salas, um lar tranquilo. Escolha por onde começar.",
     ffTitle: 'Feast Cards',
     ffDesc: 'Baralhos para animar a conversa na Festa.',
     ffEnter: 'Abrir os baralhos',
@@ -28,6 +29,20 @@ export const pt: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'Conte os noventa e cinco diários, com calma.',
     trEnter: 'Abrir o contador',
+    dyTitle: 'Daily',
+    dyDesc: "Uma citação e uma oração para cada dia do ano bahá’í.",
+    dyEnter: "Abrir a página de hoje",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "Citação",
+    prayerLabel: "Oração",
+    loading: "Buscando a data de hoje…",
+    unavailable: "Não foi possível carregar os textos de hoje.",
+    excerpt: "excerto",
+    sourceNote: "Textos da Biblioteca de Referência Bahá’í:",
+    englishNote: "Os textos são apresentados em inglês.",
   },
 
   /* v4 FR-41.2/41.4 — navegação entre seções. */

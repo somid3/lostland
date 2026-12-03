@@ -31,3 +31,8 @@ export function deckHref(locale: Locale, deckId: string): string {
 export function meditationHref(locale: Locale): string {
   return `/${locale}/meditation`;
 }
+
+/** Daily — a quote and a prayer for each day of the Bahá'í year. */
+export function dailyHref(locale: Locale): string {
+  return `/${locale}/daily`;
+}

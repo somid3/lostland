@@ -16,11 +16,12 @@ export const hi: Dictionary = {
     deckTitle: '{deck} — Feast Cards',
     notFoundTitle: 'डेक नहीं मिला — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
+    dailyTitle: 'Daily — Lostland',
   },
 
   /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
   hub: {
-    welcome: 'दो कक्ष, एक शांत घर। तय करें कहाँ से शुरू करें।',
+    welcome: "तीन कक्ष, एक शांत घर। तय करें कहाँ से शुरू करें।",
     ffTitle: 'Feast Cards',
     ffDesc: 'भोज में बातचीत जगाने के लिए कार्ड डेक।',
     ffEnter: 'डेक खोलें',
@@ -28,6 +29,20 @@ export const hi: Dictionary = {
     trTitle: 'Meditation',
     trDesc: 'दैनिक पचानवे को ठहरकर गिनें।',
     trEnter: 'गणक खोलें',
+    dyTitle: 'Daily',
+    dyDesc: "बहाई वर्ष के हर दिन के लिए एक उद्धरण और एक प्रार्थना।",
+    dyEnter: "आज का पृष्ठ खोलें",
+  },
+
+  /* Daily — today's quote and prayer. */
+  daily: {
+    quoteLabel: "उद्धरण",
+    prayerLabel: "प्रार्थना",
+    loading: "आज की तिथि खोजी जा रही है…",
+    unavailable: "आज के पाठ लोड नहीं हो सके।",
+    excerpt: "अंश",
+    sourceNote: "पाठ बहाई संदर्भ पुस्तकालय से:",
+    englishNote: "पाठ अंग्रेज़ी में दिखाए गए हैं।",
   },
 
   /* v4 FR-41.2/41.4 — खंडों के बीच नेविगेशन। */

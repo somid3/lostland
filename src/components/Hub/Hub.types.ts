@@ -10,7 +10,7 @@ export interface HubProps {
 /** One fully-derived entry card — the TSX renders it verbatim. */
 export interface HubCard {
   /** Section id — also picks the card's abstract grayscale art. */
-  id: 'feast-cards' | 'meditation';
+  id: 'feast-cards' | 'meditation' | 'daily';
   /** Optional small uppercase kicker (the counter's "A devotional aid"). */
   kicker: string | null;
   /** Section name (a stable coined name in every locale). */

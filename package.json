@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "covers": "node scripts/generate-covers.mjs",
+    "daily": "node scripts/build-daily.mjs",
     "covers:svg": "node scripts/build-svg-covers.mjs",
     "videos": "node scripts/generate-cover-videos.mjs",
     "videos:preflight": "node scripts/generate-cover-videos.mjs --preflight",

@@ -35,6 +35,8 @@ export interface Dictionary {
     notFoundTitle: string;
     /** v4 — browser title of the counter page ("Transcendental — …"). */
     transcendentalTitle: string;
+    /** Browser title of the Daily page. */
+    dailyTitle: string;
   };
 
   /**
@@ -55,6 +57,26 @@ export interface Dictionary {
     trTitle: string;
     trDesc: string;
     trEnter: string;
+    /** Daily card: name (invariant), description, CTA. */
+    dyTitle: string;
+    dyDesc: string;
+    dyEnter: string;
+  };
+
+  /** The Daily page — today's quote and prayer by the Bahá'í date. */
+  daily: {
+    quoteLabel: string;
+    prayerLabel: string;
+    /** Shown for a moment while today's date is resolved. */
+    loading: string;
+    /** Shown if the texts cannot be loaded or the date is out of range. */
+    unavailable: string;
+    /** Marks a quote that is the opening of a longer passage. */
+    excerpt: string;
+    /** "Texts from the Bahá'í Reference Library:" (a link follows). */
+    sourceNote: string;
+    /** Non-English sites: says the texts are shown in English ('' in en). */
+    englishNote: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */

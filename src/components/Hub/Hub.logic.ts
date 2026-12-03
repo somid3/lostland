@@ -5,14 +5,15 @@
  * Builds the two entry-card view models from the dictionary + the central
  * route helpers, so the hub can never drift from the real route tree.
  */
-import { feastCardsHref, meditationHref } from '@/lib/routes';
+import { dailyHref, feastCardsHref, meditationHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 import type { HubCard } from './Hub.types';
 
 /**
- * The two rooms, in display order: Feast Cards (the deck experience),
- * then Transcendental (the devotional counter). The counter card carries
+ * The rooms, in display order: Feast Cards (the deck experience),
+ * Meditation (the devotional counter), then Daily (a quote and a prayer
+ * for today's Bahá'í date). The counter card carries
  * the disambiguating kicker ("A devotional aid") so the coined name never
  * reads as the trademarked program (design-spec-v4 §1.1 / D1).
  */
@@ -33,6 +34,14 @@ export function hubCards(locale: Locale, dict: Dictionary): HubCard[] {
       description: dict.hub.trDesc,
       enter: dict.hub.trEnter,
       href: meditationHref(locale),
+    },
+    {
+      id: 'daily',
+      kicker: null,
+      title: dict.hub.dyTitle,
+      description: dict.hub.dyDesc,
+      enter: dict.hub.dyEnter,
+      href: dailyHref(locale),
     },
   ];
 }
