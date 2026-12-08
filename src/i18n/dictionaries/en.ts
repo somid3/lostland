@@ -16,6 +16,7 @@ export const en: Dictionary = {
     notFoundTitle: 'Deck not found — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "Saved — Lostland",
   },
 
   /* v4 FR-41.1 — the two-room hub. Section names are stable coined names
@@ -43,6 +44,24 @@ export const en: Dictionary = {
     excerpt: "excerpt",
     sourceNote: "Texts from the Bahá’í Reference Library:",
     englishNote: "",
+    prevDay: "Previous day",
+    nextDay: "Next day",
+    today: "Today",
+    bookmark: "Save",
+    removeBookmark: "Remove from saved",
+    share: "Share",
+    listen: "Listen",
+    stopListening: "Stop",
+    smallerText: "Smaller text",
+    largerText: "Larger text",
+    saved: "Saved",
+    savedEmpty: "Nothing saved yet. Select some words in a quote or prayer, or tap the bookmark on a card.",
+    remove: "Remove",
+    shareTitle: "Share this passage",
+    shareImage: "Share image",
+    shareVideo: "Share video",
+    preparing: "Preparing…",
+    close: "Close",
   },
 
   /* v4 FR-41.2/41.4 — cross-section navigation. */

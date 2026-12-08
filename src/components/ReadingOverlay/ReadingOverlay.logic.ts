@@ -9,7 +9,7 @@
  * Focus RETURN to the Enlarge trigger is the caller's job (it owns the
  * trigger ref) — invoked via onClose.
  */
-import { useCallback, useEffect, useRef } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
 import type { ReadingOverlayProps } from './ReadingOverlay.types';
 
@@ -17,6 +17,10 @@ export interface ReadingOverlayLogic {
   overlayRef: React.RefObject<HTMLDivElement | null>;
   closeRef: React.RefObject<HTMLButtonElement | null>;
   onScrimClick: (event: MouseEvent<HTMLDivElement>) => void;
+  /** The share sheet for this prompt. */
+  sharing: boolean;
+  openShare: () => void;
+  closeShare: () => void;
 }
 
 export function useReadingOverlayLogic(props: ReadingOverlayProps): ReadingOverlayLogic {
@@ -41,6 +45,7 @@ export function useReadingOverlayLogic(props: ReadingOverlayProps): ReadingOverl
 
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
+        if (document.querySelector('.share-scrim')) return; // the share sheet closes first
         event.preventDefault();
         onClose();
         return;
@@ -67,5 +72,10 @@ export function useReadingOverlayLogic(props: ReadingOverlayProps): ReadingOverl
     };
   }, [onClose]);
 
-  return { overlayRef, closeRef, onScrimClick };
+  // Share this prompt as a picture (the shared ShareSheet does the work).
+  const [sharing, setSharing] = useState(false);
+  const openShare = useCallback(() => setSharing(true), []);
+  const closeShare = useCallback(() => setSharing(false), []);
+
+  return { overlayRef, closeRef, onScrimClick, sharing, openShare, closeShare };
 }

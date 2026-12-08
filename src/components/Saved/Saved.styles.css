@@ -1,0 +1,24 @@
+/* Saved — the bookmarks page. Prefix: saved-  (cards reuse daily-*) */
+
+.saved-back {
+  display: flex;
+  margin: 26px 0 18px;
+}
+[dir='rtl'] .saved-back svg {
+  transform: scaleX(-1);
+}
+
+.saved-empty {
+  max-width: 420px;
+  margin: 60px auto;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-500);
+}
+
+.saved-date {
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: none;
+}

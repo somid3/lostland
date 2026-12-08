@@ -37,6 +37,8 @@ export interface Dictionary {
     transcendentalTitle: string;
     /** Browser title of the Daily page. */
     dailyTitle: string;
+    /** Browser title of the Saved (bookmarks) page. */
+    savedTitle: string;
   };
 
   /**
@@ -77,6 +79,28 @@ export interface Dictionary {
     sourceNote: string;
     /** Non-English sites: says the texts are shown in English ('' in en). */
     englishNote: string;
+    /** Day browsing (aria-labels) and the "back to today" button. */
+    prevDay: string;
+    nextDay: string;
+    today: string;
+    /** Card actions. */
+    bookmark: string;
+    removeBookmark: string;
+    share: string;
+    listen: string;
+    stopListening: string;
+    smallerText: string;
+    largerText: string;
+    /** The Saved page: link/title, empty state, delete. */
+    saved: string;
+    savedEmpty: string;
+    remove: string;
+    /** Share sheet. */
+    shareTitle: string;
+    shareImage: string;
+    shareVideo: string;
+    preparing: string;
+    close: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */

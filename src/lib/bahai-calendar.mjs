@@ -135,3 +135,25 @@ export function feastForDate(date) {
   }
   return null; // out of table range — never guess (FR-34.5)
 }
+
+/**
+ * Which day of the Bahá'í year a date is: month 1–19 and day 1–19, or
+ * month null during Ayyám-i-Há (the 4–5 intercalary days that follow Mulk,
+ * month 18, and precede the Fast). Local civil date, like feastForDate.
+ *
+ * @param {Date} date
+ * @returns {{ bahaiYear: number, month: number | null, day: number } | null}
+ */
+export function bahaiDayForDate(date) {
+  const resolved = feastForDate(date);
+  if (!resolved) return null;
+  const { bahaiYear, feastMonth, startsOn } = resolved.current;
+  const [y, m, d] = startsOn.split('-').map(Number);
+  // UTC stamps so a daylight-saving change never shifts the day count
+  const dayNo =
+    Math.round(
+      (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - Date.UTC(y, m - 1, d)) / 86_400_000,
+    ) + 1;
+  if (feastMonth === 18 && dayNo > 19) return { bahaiYear, month: null, day: dayNo - 19 };
+  return { bahaiYear, month: feastMonth, day: dayNo };
+}

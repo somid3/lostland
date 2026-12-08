@@ -20,6 +20,7 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
+import { OfflineSupport } from '@/components/OfflineSupport';
 import { InstallHint } from '@/components/InstallHint';
 import '../globals.css';
 
@@ -72,6 +73,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       <body>
         {children}
         <InstallHint />
+        <OfflineSupport />
       </body>
     </html>
   );

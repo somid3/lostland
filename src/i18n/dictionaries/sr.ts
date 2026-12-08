@@ -17,6 +17,7 @@ export const sr: Dictionary = {
     notFoundTitle: 'Špil nije pronađen — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "Sačuvano — Lostland",
   },
 
   /* v4 FR-41.1 — hab sa odeljcima (imena odeljaka su svuda ista). */
@@ -43,6 +44,24 @@ export const sr: Dictionary = {
     excerpt: "odlomak",
     sourceNote: "Tekstovi iz Bahá’í referentne biblioteke:",
     englishNote: "Tekstovi su prikazani na engleskom.",
+    prevDay: "Prethodni dan",
+    nextDay: "Sledeći dan",
+    today: "Danas",
+    bookmark: "Sačuvaj",
+    removeBookmark: "Ukloni iz sačuvanih",
+    share: "Podeli",
+    listen: "Slušaj",
+    stopListening: "Zaustavi",
+    smallerText: "Manji tekst",
+    largerText: "Veći tekst",
+    saved: "Sačuvano",
+    savedEmpty: "Još ništa nije sačuvano. Izaberi nekoliko reči iz citata ili molitve, ili dodirni obeleživač na kartici.",
+    remove: "Ukloni",
+    shareTitle: "Podeli ovaj odlomak",
+    shareImage: "Podeli sliku",
+    shareVideo: "Podeli video",
+    preparing: "Pripremam…",
+    close: "Zatvori",
   },
 
   /* v4 FR-41.2/41.4 — navigacija između odeljaka. */

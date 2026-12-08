@@ -1,0 +1,133 @@
+/* ShareSheet — prefix: share-  (bottom sheet on phones, dialog on desktop) */
+
+.share-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 10, 14, 0.55);
+  animation: share-in 180ms ease-out both;
+}
+@keyframes share-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.share-sheet {
+  width: min(100%, 420px);
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 20px;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  background: var(--paper-0);
+  box-shadow: var(--shadow-3);
+}
+
+.share-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.share-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink-900);
+}
+.share-close {
+  appearance: none;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line-200);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-700);
+  font-size: 14px;
+  cursor: pointer;
+}
+.share-close:hover {
+  background: var(--paper-100);
+}
+
+/* the card itself: tall cards scroll inside the preview */
+.share-preview {
+  flex: 1;
+  min-height: 220px;
+  overflow: auto;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-card);
+  background: var(--paper-100);
+}
+.share-preview canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.share-status {
+  margin: 10px 0 8px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--ink-500);
+}
+
+.share-actions {
+  display: flex;
+  gap: 10px;
+}
+.share-btn {
+  flex: 1;
+  appearance: none;
+  padding: 12px 14px;
+  border-radius: var(--radius-pill);
+  font: 600 14px var(--font-sans);
+  cursor: pointer;
+}
+.share-btn.btn-primary {
+  border: 0;
+}
+.share-btn--ghost {
+  border: 1px solid var(--line-300);
+  background: transparent;
+  color: var(--ink-900);
+}
+.share-btn--ghost:hover {
+  background: var(--paper-100);
+}
+.share-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.share-btn:focus-visible,
+.share-close:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+
+@media (max-width: 639px) {
+  .share-scrim {
+    align-items: flex-end;
+    padding: 0;
+  }
+  .share-sheet {
+    width: 100%;
+    max-height: 92vh;
+    border-radius: var(--radius-panel) var(--radius-panel) 0 0;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-scrim {
+    animation: none;
+  }
+}

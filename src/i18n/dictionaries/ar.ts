@@ -20,6 +20,7 @@ export const ar: Dictionary = {
     notFoundTitle: 'المجموعة غير موجودة — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "المحفوظات — Lostland",
   },
 
   /* v4 FR-41.1 — واجهة الأقسام (أسماء الأقسام ثابتة في كل اللغات). */
@@ -46,6 +47,24 @@ export const ar: Dictionary = {
     excerpt: "مقتطف",
     sourceNote: "النصوص من المكتبة المرجعية البهائية:",
     englishNote: "تُعرض النصوص باللغة الإنجليزية.",
+    prevDay: "اليوم السابق",
+    nextDay: "اليوم التالي",
+    today: "اليوم",
+    bookmark: "حفظ",
+    removeBookmark: "إزالة من المحفوظات",
+    share: "مشاركة",
+    listen: "استماع",
+    stopListening: "إيقاف",
+    smallerText: "نص أصغر",
+    largerText: "نص أكبر",
+    saved: "المحفوظات",
+    savedEmpty: "لا يوجد شيء محفوظ بعد. حدِّد بعض الكلمات من اقتباس أو دعاء، أو اضغط على الإشارة المرجعية في البطاقة.",
+    remove: "إزالة",
+    shareTitle: "مشاركة هذا النص",
+    shareImage: "مشاركة صورة",
+    shareVideo: "مشاركة فيديو",
+    preparing: "جارٍ التحضير…",
+    close: "إغلاق",
   },
 
   /* v4 FR-41.2/41.4 — التنقّل بين الأقسام. */

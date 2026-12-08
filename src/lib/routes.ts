@@ -36,3 +36,8 @@ export function meditationHref(locale: Locale): string {
 export function dailyHref(locale: Locale): string {
   return `/${locale}/daily`;
 }
+
+/** Saved — the visitor's bookmarked passages (kept on this device). */
+export function savedHref(locale: Locale): string {
+  return `/${locale}/saved`;
+}

@@ -32,10 +32,33 @@ import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
 import './TranscendentalCounter.styles.css';
 import './TranscendentalCounter.cues.css';
 
+/** Pastel petals, cycling round the ring (the deck-cover palette). */
+const PETALS = ['#f39fbd', '#f8b296', '#f2c94c', '#7fcfb1', '#7fb6ee', '#b3a2f0'];
+/** 19 flowers evenly round the dial, the first at 12 o'clock. */
+const FLOWER_RING = Array.from({ length: 19 }, (_, i) => {
+  const angle = (i / 19) * Math.PI * 2 - Math.PI / 2;
+  return {
+    x: +(Math.cos(angle) * 52).toFixed(2),
+    y: +(Math.sin(angle) * 52).toFixed(2),
+    turn: +((i / 19) * 360).toFixed(1),
+    color: PETALS[i % PETALS.length],
+  };
+});
+/** Sparkles in the sky panel: x, y, animation delay (s). */
+const SKY_SPARKS = [[36, 150, 0], [362, 54, -1.4], [300, 210, -2.6], [96, 250, -0.8], [368, 330, -2], [30, 380, -3.1]] as const;
+
 export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) => {
   const dict = getDictionary(locale);
   const logic = useTranscendentalCounterLogic(locale);
   const { settings } = logic;
+
+  /* the garden ring: how many of its 5 petals each of the 19 flowers shows */
+  const counted = settings.target - logic.remaining;
+  const flowers = FLOWER_RING.map((spot, i) => ({
+    ...spot,
+    i,
+    petals: Math.max(0, Math.min(5, Math.floor((counted * 95) / settings.target + 1e-9) - i * 5)),
+  }));
 
   /* circle classes: resting state + optional cue + reduce-motion pin */
   const circleClass = [
@@ -69,10 +92,42 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the "table": the dial and its actions rest on the same recessed
           panel the play screen deals cards onto */}
       <section className="counter-table">
+      {/* a soft pastel sky behind the dial: drifting clouds + sparkles */}
+      <svg className="counter-sky" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g className="sky-cloud sky-cloud--a">
+          <ellipse cx="70" cy="64" rx="44" ry="15" />
+          <ellipse cx="52" cy="54" rx="20" ry="14" />
+          <ellipse cx="82" cy="48" rx="26" ry="18" />
+        </g>
+        <g className="sky-cloud sky-cloud--b">
+          <ellipse cx="330" cy="120" rx="36" ry="12" />
+          <ellipse cx="316" cy="111" rx="16" ry="11" />
+          <ellipse cx="340" cy="107" rx="20" ry="14" />
+        </g>
+        {SKY_SPARKS.map(([x, y, delay], i) => (
+          <path key={i} className="sky-spark" style={{ animationDelay: `${delay}s` }} transform={`translate(${x} ${y})`} d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z" />
+        ))}
+      </svg>
       {/* THE COUNT CIRCLE — the large dial (thermostat reference). The
           number is frozen while held; only the dwell ring moves. A real
           <button>: Space holds, the focus ring proves keyboard reach (D5). */}
       <div className="count-stage">
+        {/* the garden: 19 flowers ring the dial and open one petal per
+            count — 19 × 5 petals = the ninety-five. Decorative only. */}
+        <svg className={`count-garden${logic.uiState === 'done' ? ' is-done' : ''}`} viewBox="-58 -58 116 116" aria-hidden="true">
+          {flowers.map((flower) => (
+            <g key={flower.i} transform={`translate(${flower.x} ${flower.y}) rotate(${flower.turn})`}>
+              <g className={`cg-flower${flower.petals === 5 ? ' is-full' : ''}`} style={{ color: flower.color, animationDelay: `${flower.i * -0.31}s` }}>
+                {[0, 1, 2, 3, 4].map((k) => (
+                  <g key={k} transform={`rotate(${k * 72})`}>
+                    <ellipse className={`cg-petal${k < flower.petals ? ' is-on' : ''}`} cx="0" cy="-2.05" rx="1.25" ry="1.75" />
+                  </g>
+                ))}
+                <circle className={`cg-heart${flower.petals > 0 ? ' is-on' : ''}`} r="1.2" />
+              </g>
+            </g>
+          ))}
+        </svg>
         <button
           type="button"
           className={circleClass}

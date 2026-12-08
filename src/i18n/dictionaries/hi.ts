@@ -17,6 +17,7 @@ export const hi: Dictionary = {
     notFoundTitle: 'डेक नहीं मिला — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "सहेजे गए — Lostland",
   },
 
   /* v4 FR-41.1 — खंडों का हब (खंड-नाम हर भाषा में स्थिर रहते हैं)। */
@@ -43,6 +44,24 @@ export const hi: Dictionary = {
     excerpt: "अंश",
     sourceNote: "पाठ बहाई संदर्भ पुस्तकालय से:",
     englishNote: "पाठ अंग्रेज़ी में दिखाए गए हैं।",
+    prevDay: "पिछला दिन",
+    nextDay: "अगला दिन",
+    today: "आज",
+    bookmark: "सहेजें",
+    removeBookmark: "सहेजे गए से हटाएँ",
+    share: "साझा करें",
+    listen: "सुनें",
+    stopListening: "रोकें",
+    smallerText: "छोटा पाठ",
+    largerText: "बड़ा पाठ",
+    saved: "सहेजे गए",
+    savedEmpty: "अभी कुछ सहेजा नहीं गया है। किसी उद्धरण या प्रार्थना के कुछ शब्द चुनें, या कार्ड पर बुकमार्क दबाएँ।",
+    remove: "हटाएँ",
+    shareTitle: "यह अंश साझा करें",
+    shareImage: "चित्र साझा करें",
+    shareVideo: "वीडियो साझा करें",
+    preparing: "तैयार हो रहा है…",
+    close: "बंद करें",
   },
 
   /* v4 FR-41.2/41.4 — खंडों के बीच नेविगेशन। */

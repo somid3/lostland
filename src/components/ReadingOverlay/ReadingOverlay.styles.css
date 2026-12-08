@@ -107,6 +107,29 @@ html[lang='fa'] .reading-card .face-prompt {
     border-color var(--t-fast),
     background var(--t-fast);
 }
+.overlay-share {
+  position: fixed;
+  top: 18px;
+  inset-inline-end: 74px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--on-scrim-40);
+  color: var(--on-scrim-90);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color var(--t-fast),
+    background var(--t-fast);
+}
+.overlay-share svg {
+  width: 18px;
+  height: 18px;
+}
+.overlay-share:hover,
 .overlay-close:hover {
   border-color: var(--on-scrim-90);
   background: rgba(255, 255, 255, 0.08);

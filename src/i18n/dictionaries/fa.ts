@@ -18,6 +18,7 @@ export const fa: Dictionary = {
     notFoundTitle: 'دسته پیدا نشد — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "ذخیره‌ها — Lostland",
   },
 
   /* v4 FR-41.1 — هاب بخش‌ها (نام بخش‌ها در همهٔ زبان‌ها ثابت است). */
@@ -44,6 +45,24 @@ export const fa: Dictionary = {
     excerpt: "گزیده",
     sourceNote: "متن‌ها از کتابخانهٔ مرجع بهائی:",
     englishNote: "متن‌ها به زبان انگلیسی نمایش داده می‌شوند.",
+    prevDay: "روز قبل",
+    nextDay: "روز بعد",
+    today: "امروز",
+    bookmark: "ذخیره",
+    removeBookmark: "حذف از ذخیره‌ها",
+    share: "هم‌رسانی",
+    listen: "گوش دادن",
+    stopListening: "توقف",
+    smallerText: "متن کوچک‌تر",
+    largerText: "متن بزرگ‌تر",
+    saved: "ذخیره‌ها",
+    savedEmpty: "هنوز چیزی ذخیره نشده است. بخشی از یک بیان یا مناجات را انتخاب کنید، یا نشانک روی کارت را لمس کنید.",
+    remove: "حذف",
+    shareTitle: "هم‌رسانی این متن",
+    shareImage: "هم‌رسانی تصویر",
+    shareVideo: "هم‌رسانی ویدیو",
+    preparing: "در حال آماده‌سازی…",
+    close: "بستن",
   },
 
   /* v4 FR-41.2/41.4 — پیمایش میان بخش‌ها. */

@@ -7,6 +7,7 @@
     "dev": "NODE_ENV=development next dev",
     "build": "next build",
     "start": "next start",
+    "lint": "eslint src",
     "covers": "node scripts/generate-covers.mjs",
     "daily": "node scripts/build-daily.mjs",
     "covers:svg": "node scripts/build-svg-covers.mjs",
@@ -25,6 +26,8 @@
     "@types/node": "^20.14.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0",
     "sharp": "^0.35.6",
     "typescript": "^5.5.4"
   }

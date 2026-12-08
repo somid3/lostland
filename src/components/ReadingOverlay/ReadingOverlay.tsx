@@ -11,6 +11,7 @@
  */
 import { createPortal } from 'react-dom';
 import { CardFace } from '@/components/CardFace';
+import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { formatScoreCorner } from '@/i18n/format';
 import { useReadingOverlayLogic } from './ReadingOverlay.logic';
@@ -40,6 +41,12 @@ export const ReadingOverlay = (props: ReadingOverlayProps) => {
       >
         ✕
       </button>
+      {/* share this prompt as a picture */}
+      <button type="button" className="overlay-share" aria-label={dict.daily.share} onClick={logic.openShare}>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M8 10V2.5M5 5l3-3 3 3M3 9v4.5h10V9" />
+        </svg>
+      </button>
 
       {/* the reading card: same CardFace, reading-size type via the
           .reading-card seam (FR-15.1) — quiz included (FR-15.4/16.5) */}
@@ -57,6 +64,15 @@ export const ReadingOverlay = (props: ReadingOverlayProps) => {
       </div>
 
       <p className="reading-caption">{caption}</p>
+
+      {logic.sharing && (
+        <ShareSheet
+          locale={locale}
+          content={{ text: card.question, author: deck.name, source: 'Feast Cards', art: deck.coverImage ?? null, notice: 'lostland.com' }}
+          filename={`lostland-${deck.deckId}`}
+          onClose={logic.closeShare}
+        />
+      )}
     </div>,
     document.body,
   );

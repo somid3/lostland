@@ -17,6 +17,7 @@ export const pt: Dictionary = {
     notFoundTitle: 'Baralho não encontrado — Feast Cards',
     transcendentalTitle: 'Meditation — Lostland',
     dailyTitle: 'Daily — Lostland',
+    savedTitle: "Guardados — Lostland",
   },
 
   /* v4 FR-41.1 — o hub de seções (nomes de seção invariantes). */
@@ -43,6 +44,24 @@ export const pt: Dictionary = {
     excerpt: "excerto",
     sourceNote: "Textos da Biblioteca de Referência Bahá’í:",
     englishNote: "Os textos são apresentados em inglês.",
+    prevDay: "Dia anterior",
+    nextDay: "Dia seguinte",
+    today: "Hoje",
+    bookmark: "Guardar",
+    removeBookmark: "Remover dos guardados",
+    share: "Partilhar",
+    listen: "Ouvir",
+    stopListening: "Parar",
+    smallerText: "Texto menor",
+    largerText: "Texto maior",
+    saved: "Guardados",
+    savedEmpty: "Ainda não há nada guardado. Selecione algumas palavras de uma citação ou oração, ou toque no marcador de um cartão.",
+    remove: "Remover",
+    shareTitle: "Partilhar esta passagem",
+    shareImage: "Partilhar imagem",
+    shareVideo: "Partilhar vídeo",
+    preparing: "A preparar…",
+    close: "Fechar",
   },
 
   /* v4 FR-41.2/41.4 — navegação entre seções. */

@@ -7,7 +7,8 @@
  *
  * Usage:  npm run test:calendar     (exits non-zero on any failure)
  */
-import { NAWRUZ_TABLE, feastForDate, feastStartDate } from '../src/lib/bahai-calendar.mjs';
+import { NAWRUZ_TABLE, feastForDate,
+  bahaiDayForDate, feastStartDate } from '../src/lib/bahai-calendar.mjs';
 
 let failures = 0;
 /** Tiny assert helper: prints ✓/✗ and tracks the exit code. */
@@ -83,6 +84,18 @@ check('2026-07-13 flips to Kalimát (7)', r?.current.feastMonth, 7);
 // Out-of-range dates resolve to null → the UI hides the band (FR-35.5).
 check('1999-01-01 → null (before table)', feastForDate(at('1999-01-01')), null);
 check('2070-01-01 → null (after table)', feastForDate(at('2070-01-01')), null);
+
+console.log('— day of the year (Daily) —');
+const dayOf = (iso) => { const x = bahaiDayForDate(at(iso)); return x ? `${x.month ?? 'ha'}/${x.day}/${x.bahaiYear}` : null; };
+check('Naw-Rúz 183 = 1 Bahá', dayOf('2026-03-21'), '1/1/183');
+check('2026-12-03 = 11 Qawl 183', dayOf('2026-12-03'), '14/11/183');
+check('last day of Mulk 183', dayOf('2027-02-25'), '18/19/183');
+check('first day of Ayyám-i-Há 183', dayOf('2027-02-26'), 'ha/1/183');
+check('last day of Ayyám-i-Há 183 (4 days)', dayOf('2027-03-01'), 'ha/4/183');
+check('first day of the Fast 183', dayOf('2027-03-02'), '19/1/183');
+check('last day of 183', dayOf('2027-03-20'), '19/19/183');
+check('Naw-Rúz 184 = 1 Bahá', dayOf('2027-03-21'), '1/1/184');
+check('out of range → null', dayOf('1999-01-01'), null);
 
 console.log(`\n${failures === 0 ? '✓ all calendar anchors pass' : `✗ ${failures} failure(s)`}`);
 process.exit(failures === 0 ? 0 : 1);

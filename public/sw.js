@@ -1,0 +1,78 @@
+/* Lostland service worker — lets the installed app open without a
+   connection. Deliberately conservative:
+     • pages          → network first, cached copy only when offline
+     • build assets   → cache first (/_next/static files are content-hashed)
+     • images + daily → cached copy at once, refreshed in the background
+   Audio and video are never cached (large, range-requested). */
+const VERSION = 'lostland-v1';
+const PAGES = `${VERSION}-pages`;
+const ASSETS = `${VERSION}-assets`;
+
+self.addEventListener('install', () => self.skipWaiting());
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((k) => !k.startsWith(VERSION)).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+const put = (cacheName, request, response) => {
+  if (response && response.ok && response.type === 'basic') {
+    const copy = response.clone();
+    caches.open(cacheName).then((cache) => cache.put(request, copy));
+  }
+  return response;
+};
+
+/** A language home page (/en, /fa …) the visitor has opened before. */
+const anyHome = () =>
+  caches.open(PAGES).then((cache) =>
+    cache.keys().then((keys) => {
+      const home = keys.find((k) => /^\/[a-z]{2}$/.test(new URL(k.url).pathname) && !new URL(k.url).search);
+      return home ? cache.match(home) : undefined;
+    }),
+  );
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  if (request.headers.has('range') || /^\/(soundtracks|videos)\//.test(url.pathname)) return;
+
+  // hashed build output never changes
+  if (url.pathname.startsWith('/_next/static/')) {
+    event.respondWith(
+      caches.match(request).then((hit) => hit || fetch(request).then((res) => put(ASSETS, request, res))),
+    );
+    return;
+  }
+
+  // artwork, icons and the daily texts: fast from cache, refreshed quietly
+  if (/^\/(images|data)\//.test(url.pathname) || /\.(png|svg|webmanifest)$/.test(url.pathname)) {
+    event.respondWith(
+      caches.match(request).then((hit) => {
+        const fresh = fetch(request).then((res) => put(ASSETS, request, res));
+        return hit || fresh;
+      }),
+    );
+    return;
+  }
+
+  // pages (and their data requests): always try the network first
+  event.respondWith(
+    fetch(request)
+      .then((res) => put(PAGES, request, res))
+      .catch(() =>
+        caches
+          .match(request)
+          .then((hit) => hit || caches.match(request, { ignoreSearch: true }))
+          // "/" redirects to a language home; offline, open one already visited
+          .then((hit) => hit || (request.mode === 'navigate' ? anyHome() : undefined))
+          .then((hit) => hit || Response.error()),
+      ),
+  );
+});
