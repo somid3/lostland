@@ -216,3 +216,122 @@
   width: min(calc(100% - 36px), 400px);
   max-width: none;
 }
+
+/* ------------------------------------------------------------
+   Bigger, cuter day numbers — to match the Meditation garden.
+   Round cells, a rounded numeral face, and completed days as
+   a plain light gray circle. --done (0.5..1) still deepens the gray
+   slightly for a longer sitting; started-but-unfinished keeps its own dashed ring.
+   ------------------------------------------------------------ */
+.phist-grid {
+  gap: 6px;
+}
+.phist-weekdays {
+  margin-bottom: 8px;
+}
+.phist-wd {
+  font-size: 11px;
+  font-weight: 700;
+}
+.phist-title {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.phist-cell {
+  position: relative;
+  font-family: ui-rounded, 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Nunito', 'Quicksand', var(--font-sans);
+  font-size: clamp(16px, 4.6vw, 19px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  border-radius: 50%;
+  border-width: 2px;
+  color: color-mix(in srgb, var(--ink-900) 46%, transparent);
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .phist-cell:hover {
+    transform: scale(1.14) rotate(-4deg);
+    background: color-mix(in srgb, var(--ink-900) 6%, transparent);
+  }
+}
+.phist-cell:active {
+  transform: scale(0.92);
+}
+
+/* completed: a plain light gray circle, the number in the normal ink.
+   --done (0.5..1) deepens the gray very slightly for a longer sitting. */
+.phist-cell.is-done {
+  color: var(--ink-900);
+  font-weight: 700;
+  background: color-mix(in srgb, var(--ink-900) calc(var(--done, 0.9) * 16%), transparent);
+  box-shadow: none;
+}
+
+/* started but not finished: a gray dotted ring, never a fill */
+.phist-cell.is-partial {
+  border-style: dotted;
+  border-color: color-mix(in srgb, var(--ink-900) 45%, transparent);
+}
+
+/* today: a soft double ring; selected: a little lift */
+.phist-cell.is-today {
+  box-shadow:
+    0 0 0 2px var(--paper-0),
+    0 0 0 4px color-mix(in srgb, var(--ink-900) 70%, transparent);
+  color: var(--ink-900);
+}
+.phist-cell.is-done.is-today {
+  box-shadow:
+    0 0 0 2px var(--paper-0),
+    0 0 0 4px color-mix(in srgb, var(--ink-900) 70%, transparent);
+}
+.phist-cell.is-selected {
+  outline: none;
+  transform: scale(1.12);
+  background-color: color-mix(in srgb, var(--ink-900) 10%, transparent);
+  color: var(--ink-900);
+}
+.phist-cell.is-done.is-selected {
+  background: color-mix(in srgb, var(--ink-900) 24%, transparent);
+}
+.phist-cell:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+
+/* legend swatches follow the new shapes */
+.phist-legend {
+  font-size: 11px;
+}
+.phist-legend .lg {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.phist-legend .lg-done {
+  background: color-mix(in srgb, var(--ink-900) 16%, transparent);
+}
+.phist-legend .lg-partial {
+  border: 2px dotted color-mix(in srgb, var(--ink-900) 45%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phist-cell,
+  .phist-cell:hover,
+  .phist-cell.is-selected {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* circles 10% smaller than their grid column, centred in it */
+.phist-cell {
+  width: 90%;
+  justify-self: center;
+  align-self: center;
+}
