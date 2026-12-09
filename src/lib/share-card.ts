@@ -5,6 +5,8 @@
  * Nothing is uploaded; the result goes to the phone's own share sheet.
  */
 
+import { drawSceneMotion } from './scene-motion';
+
 export interface ShareContent {
   text: string;
   author: string;
@@ -24,12 +26,8 @@ const SANS = '-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 const PAPER = '#fffdf8';
 const INK = '#2f3550';
 const SOFT = '#7b8098';
-
-/** Sparkles that twinkle over the scene in the video. */
-const SPARKS = [
-  [130, 96, 0.0], [320, 210, 0.35], [560, 70, 0.6], [790, 180, 0.15],
-  [960, 90, 0.8], [220, 330, 0.5], [880, 340, 0.25], [480, 290, 0.9],
-] as const;
+/** The loop phase used for the still picture (mid-motion looks fuller). */
+const STILL = 0.37;
 
 async function loadArt(url: string): Promise<HTMLImageElement | null> {
   try {
@@ -64,20 +62,6 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): st
   }
   lines.pop();
   return lines;
-}
-
-function sparkle(ctx: CanvasRenderingContext2D, x: number, y: number, r: number, alpha: number) {
-  ctx.save();
-  ctx.globalAlpha = alpha;
-  ctx.fillStyle = '#ffffff';
-  ctx.beginPath();
-  ctx.moveTo(x, y - r);
-  ctx.quadraticCurveTo(x + r * 0.16, y - r * 0.16, x + r, y);
-  ctx.quadraticCurveTo(x + r * 0.16, y + r * 0.16, x, y + r);
-  ctx.quadraticCurveTo(x - r * 0.16, y + r * 0.16, x - r, y);
-  ctx.quadraticCurveTo(x - r * 0.16, y - r * 0.16, x, y - r);
-  ctx.fill();
-  ctx.restore();
 }
 
 export interface ShareCard {
@@ -118,7 +102,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
     ctx.rect(0, 0, W, BAND);
     ctx.clip();
     if (art) {
-      const zoom = 1.04 + 0.03 * wave;
+      const zoom = 1.05 + 0.04 * wave;
       const dw = W * zoom;
       const dh = (dw * art.height) / art.width;
       ctx.drawImage(art, (W - dw) / 2, (BAND - dh) * 0.5, dw, dh);
@@ -129,10 +113,8 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
       ctx.fillStyle = sky;
       ctx.fillRect(0, 0, W, BAND);
     }
-    for (const [x, y, offset] of SPARKS) {
-      const tw = 0.5 + 0.5 * Math.sin((phase + offset) * Math.PI * 2);
-      sparkle(ctx, x, y, 9 + 11 * tw, 0.25 + 0.7 * tw);
-    }
+    // the month's own moving layer (the same one that plays on Daily)
+    drawSceneMotion(ctx, content.art, W, BAND, phase);
     ctx.restore();
 
     // paper rises over the scene in a soft curve
@@ -182,7 +164,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
     ctx.fillText(content.notice, W / 2, H - 44);
   };
 
-  draw(0);
+  draw(STILL);
   return { canvas, draw };
 }
 
@@ -212,7 +194,7 @@ export async function shareFile(blob: Blob, filename: string, title: string): Pr
 }
 
 export function cardToPng(card: ShareCard): Promise<Blob> {
-  card.draw(0);
+  card.draw(STILL);
   return new Promise((resolve, reject) =>
     card.canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('png'))), 'image/png'),
   );
@@ -230,8 +212,8 @@ export function videoFormat(): { mime: string; ext: string } | null {
   return options.find((o) => MediaRecorder.isTypeSupported(o.mime)) ?? null;
 }
 
-/** Record one seamless loop of the animated card (about four seconds). */
-export function cardToVideo(card: ShareCard, seconds = 4): Promise<{ blob: Blob; ext: string }> {
+/** Record one seamless loop of the animated card (about six seconds). */
+export function cardToVideo(card: ShareCard, seconds = 6): Promise<{ blob: Blob; ext: string }> {
   const format = videoFormat();
   if (!format) return Promise.reject(new Error('unsupported'));
   return new Promise((resolve, reject) => {
@@ -242,7 +224,7 @@ export function cardToVideo(card: ShareCard, seconds = 4): Promise<{ blob: Blob;
     recorder.onerror = () => reject(new Error('record'));
     recorder.onstop = () => {
       stream.getTracks().forEach((t) => t.stop());
-      card.draw(0);
+      card.draw(STILL);
       resolve({ blob: new Blob(chunks, { type: format.mime.split(';')[0] }), ext: format.ext });
     };
     const start = performance.now();

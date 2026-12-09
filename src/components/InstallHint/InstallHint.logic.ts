@@ -21,8 +21,8 @@ export function useInstallHintLogic(): InstallHintLogic {
       // iPadOS 13+ reports as "MacIntel" — tell it apart by touch support
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const isAndroid = /android/i.test(ua);
-    // Default the tab to the user's device; fall back to iOS on desktop.
-    setOs(isAndroid && !isIOS ? 'android' : 'ios');
+    // Default the tab to the user's device; anything else is a laptop/desktop.
+    setOs(isAndroid ? 'android' : isIOS ? 'ios' : 'laptop');
 
     const nav = window.navigator as Navigator & { standalone?: boolean };
     const standaloneMq =

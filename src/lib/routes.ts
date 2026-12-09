@@ -12,7 +12,7 @@
  */
 import type { Locale } from '@/i18n/config';
 
-/** The section landing hub — the app home (FR-41.1). */
+/** The app home. Since Daily became the landing page, this IS Daily. */
 export function hubHref(locale: Locale): string {
   return `/${locale}`;
 }
@@ -32,9 +32,10 @@ export function meditationHref(locale: Locale): string {
   return `/${locale}/meditation`;
 }
 
-/** Daily — a quote and a prayer for each day of the Bahá'í year. */
+/** Daily — a quote and a prayer for each day of the Bahá'í year. It is the
+ *  landing page; the old /[locale]/daily address redirects here. */
 export function dailyHref(locale: Locale): string {
-  return `/${locale}/daily`;
+  return hubHref(locale);
 }
 
 /** Saved — the visitor's bookmarked passages (kept on this device). */

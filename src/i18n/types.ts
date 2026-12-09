@@ -75,6 +75,8 @@ export interface Dictionary {
     unavailable: string;
     /** Marks a quote that is the opening of a longer passage. */
     excerpt: string;
+    /** Label of the (i) button that reveals a text's source. */
+    sourceLabel: string;
     /** "Texts from the Bahá'í Reference Library:" (a link follows). */
     sourceNote: string;
     /** Non-English sites: says the texts are shown in English ('' in en). */
@@ -101,6 +103,39 @@ export interface Dictionary {
     shareVideo: string;
     preparing: string;
     close: string;
+    /** The (i) tips dialog on Daily. */
+    tips: string;
+    tipsTitle: string;
+    tipSelect: string;
+    tipShare: string;
+    tipSave: string;
+    tipListen: string;
+    tipBrowse: string;
+    tipSong: string;
+    /** Label above the YouTube / Spotify / SoundCloud choice. */
+    playerLabel: string;
+  };
+
+  /** Daily's "next Feast" card: countdown, notepad and two email drafts. */
+  feastPrep: {
+    label: string;
+    /** "Feast of {name}" — the month name is never translated. */
+    feastOf: string;
+    /** The Bahá'í day begins at sunset the evening before. */
+    eveNote: string;
+    openCards: string;
+    notesLabel: string;
+    notesPlaceholder: string;
+    assemblyLabel: string;
+    emailIdeas: string;
+    requestHost: string;
+    /** Says the notes stay on this device and the buttons open a draft. */
+    privateNote: string;
+    /** Email drafts; {name} = month name, {date} = its first day. */
+    ideasSubject: string;
+    ideasIntro: string;
+    hostSubject: string;
+    hostBody: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */

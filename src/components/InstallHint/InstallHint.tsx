@@ -2,7 +2,7 @@
 
 /**
  * InstallHint — a footer that shows how to save Feast Cards to the home screen.
- * The user picks their device with a sliding iOS/Android toggle and the steps
+ * The user picks their device with a sliding iPhone / Android / Laptop toggle and the steps
  * for that device animate in one after another (a small, calm reveal). Hidden
  * once already installed (standalone). English copy for now.
  */
@@ -37,8 +37,18 @@ const DotsIcon = () => (
   </svg>
 );
 
+/** Desktop "install app" glyph (a screen with a down arrow). */
+const InstallIcon = () => (
+  <svg className="ih-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M8 4H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3" />
+    <path d="M12 3v8" />
+    <path d="M9 8.5l3 3 3-3" />
+    <path d="M8 20h8" />
+  </svg>
+);
+
 interface Step {
-  icon?: 'share' | 'dots';
+  icon?: 'share' | 'dots' | 'install';
   pre: string;
   strong: string;
   post?: string;
@@ -55,11 +65,17 @@ const STEPS: Record<InstallOs, Step[]> = {
     { pre: 'Choose', strong: 'Add to Home screen', post: '(or “Install app”).' },
     { pre: 'Tap', strong: 'Install', post: '— Lostland lands on your home screen.' },
   ],
+  laptop: [
+    { icon: 'install', pre: 'In Chrome or Edge, click', strong: 'Install', post: 'at the right end of the address bar.' },
+    { pre: 'Click', strong: 'Install', post: '— Lostland opens in its own window, like an app.' },
+    { pre: 'In Safari on a Mac, choose', strong: 'File → Add to Dock', post: 'instead.' },
+  ],
 };
 
 const TABS: Array<{ id: InstallOs; label: string }> = [
   { id: 'ios', label: 'iPhone / iPad' },
   { id: 'android', label: 'Android' },
+  { id: 'laptop', label: 'Laptop' },
 ];
 
 export const InstallHint = () => {
@@ -69,43 +85,48 @@ export const InstallHint = () => {
 
   return (
     <footer className="install-hint">
-      <p className="ih-lead">Save this app to your home screen</p>
+      {/* the instructions sit together on their own off-white band;
+          the wordmark rests below it on the page */}
+      <div className="ih-panel">
+        <p className="ih-lead">{os === 'laptop' ? 'Save this app to your laptop' : 'Save this app to your home screen'}</p>
 
-      <div className="ih-seg" role="tablist" aria-label="Choose your device">
-        <span className={`ih-seg-thumb ih-seg-thumb--${os}`} aria-hidden="true" />
-        {TABS.map((tab) => (
-          <button
-            key={tab.id}
-            type="button"
-            role="tab"
-            aria-selected={os === tab.id}
-            className={`ih-seg-btn${os === tab.id ? ' is-active' : ''}`}
-            onClick={() => selectOs(tab.id)}
-          >
-            {tab.label}
-          </button>
-        ))}
-      </div>
+        <div className="ih-seg" role="tablist" aria-label="Choose your device">
+          <span className={`ih-seg-thumb ih-seg-thumb--${os}`} aria-hidden="true" />
+          {TABS.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={os === tab.id}
+              className={`ih-seg-btn${os === tab.id ? ' is-active' : ''}`}
+              onClick={() => selectOs(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
 
-      {/* key={os} remounts the list so the staggered reveal replays on switch */}
-      <ol className="ih-steps" key={os}>
-        {STEPS[os].map((s, i) => (
-          <li className="ih-step" style={{ animationDelay: `${i * 90}ms` }} key={i}>
-            <span className="ih-badge">{i + 1}</span>
-            <span className="ih-text">
-              {s.pre}{' '}
-              <span className="ih-chip">
-                {s.icon === 'share' && <ShareIcon />}
-                {s.icon === 'dots' && <DotsIcon />}
-                {s.strong}
+        {/* key={os} remounts the list so the staggered reveal replays on switch */}
+        <ol className="ih-steps" key={os}>
+          {STEPS[os].map((s, i) => (
+            <li className="ih-step" style={{ animationDelay: `${i * 90}ms` }} key={i}>
+              <span className="ih-badge">{i + 1}</span>
+              <span className="ih-text">
+                {s.pre}{' '}
+                <span className="ih-chip">
+                  {s.icon === 'share' && <ShareIcon />}
+                  {s.icon === 'dots' && <DotsIcon />}
+                  {s.icon === 'install' && <InstallIcon />}
+                  {s.strong}
+                </span>
+                {s.post ? ` ${s.post}` : ''}
               </span>
-              {s.post ? ` ${s.post}` : ''}
-            </span>
-          </li>
-        ))}
-      </ol>
+            </li>
+          ))}
+        </ol>
 
-      <p className="ih-note">Your progress and settings are saved on this device.</p>
+        <p className="ih-note">Your progress and settings are saved on this device.</p>
+      </div>
 
       {/* Lostland wordmark — transparent PNG; black by default, inverts to
           white in dark mode (one image works on both themes) */}

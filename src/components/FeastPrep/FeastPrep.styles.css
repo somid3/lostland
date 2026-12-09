@@ -1,0 +1,170 @@
+/* FeastPrep — the next-Feast card on Daily (prefix: fprep-). */
+.fprep {
+  margin: 0 0 22px;
+  padding: 30px 34px 26px;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-panel);
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
+}
+.fprep-label {
+  margin: 0 0 18px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  text-align: center;
+}
+
+.fprep-count {
+  text-align: center;
+}
+.fprep-name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  line-height: 1.25;
+  color: var(--ink-900);
+}
+.fprep-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--ink-500);
+}
+/* "in 3 days" as a pill */
+.fprep-days {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 6px 16px 7px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--ink-900) 8%, transparent);
+  color: var(--ink-700);
+  font: 600 13.5px/1.2 ui-rounded, 'SF Pro Rounded', 'Nunito', var(--font-sans);
+  white-space: nowrap;
+}
+.fprep-days-num {
+  font-size: 17px;
+  font-weight: 700;
+}
+.fprep-eve {
+  margin: 16px 0 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line-200);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-500);
+}
+.fprep-eve a {
+  color: var(--ink-900);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.fprep-field {
+  display: block;
+  margin-top: 20px;
+}
+.fprep-field-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-700);
+}
+.fprep-notes,
+.fprep-email {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-card);
+  background: var(--paper-50);
+  color: var(--ink-900);
+  font: 16px/1.55 var(--font-sans); /* 16px: no zoom-on-focus on iPhone */
+}
+.fprep-notes {
+  min-height: 150px;
+  padding: 14px 16px;
+  resize: vertical;
+  /* faint ruled lines, like a notepad */
+  background-image: linear-gradient(transparent calc(100% - 1px), var(--line-200) 0);
+  background-size: 100% calc(16px * 1.55);
+  background-position: 0 14px;
+  background-attachment: local;
+}
+.fprep-email {
+  height: 46px;
+  padding: 0 16px;
+}
+.fprep-notes::placeholder,
+.fprep-email::placeholder {
+  color: var(--ink-400);
+}
+.fprep-notes:focus-visible,
+.fprep-email:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 1px;
+}
+
+.fprep-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.fprep-btn {
+  appearance: none;
+  flex: 1 1 220px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 18px;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-pill);
+  background: var(--paper-0);
+  color: var(--ink-900);
+  font: 600 14px/1.3 var(--font-sans);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.fprep-btn:hover {
+  border-color: var(--ink-500);
+}
+.fprep-btn--primary {
+  border-color: var(--ink-900);
+  background: var(--ink-900);
+  color: var(--on-ink);
+}
+.fprep-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.fprep-btn:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+.fprep-private {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-500);
+  text-align: center;
+}
+
+@media (max-width: 639px) {
+  .fprep {
+    padding: 24px 22px 20px;
+  }
+  .fprep-name {
+    font-size: 22px;
+  }
+}

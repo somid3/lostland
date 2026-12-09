@@ -12,6 +12,14 @@
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 
+/**
+ * The tag to hand to Intl for dates and relative times. The Serbian site is
+ * written in Latin script, but plain "sr" makes Intl answer in Cyrillic.
+ */
+export function intlLocale(locale: Locale): string {
+  return locale === 'sr' ? 'sr-Latn' : locale;
+}
+
 /** Intl instances are cheap to cache per locale (called in tight loops). */
 const numberFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
 

@@ -25,6 +25,12 @@ export function sectionLinks(
 ): SectionLink[] {
   return [
     {
+      id: 'daily',
+      label: dict.hub.dyTitle,
+      href: dailyHref(locale),
+      isActive: active === 'daily',
+    },
+    {
       id: 'feast-cards',
       label: dict.hub.ffTitle,
       href: feastCardsHref(locale),
@@ -35,12 +41,6 @@ export function sectionLinks(
       label: dict.hub.trTitle,
       href: meditationHref(locale),
       isActive: active === 'meditation',
-    },
-    {
-      id: 'daily',
-      label: dict.hub.dyTitle,
-      href: dailyHref(locale),
-      isActive: active === 'daily',
     },
   ];
 }

@@ -9,9 +9,11 @@
  * notice the Bahá'í Reference Library's terms of use require.
  */
 import Link from 'next/link';
+import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
+import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { savedHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, savedHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
 import type { DailyProps, DailyText } from './Daily.types';
@@ -26,11 +28,12 @@ const Icon = ({ d, filled }: { d: string; filled?: boolean }) => (
 export const ICON = {
   bookmark: 'M4 2.5h8v11.5l-4-3-4 3z',
   share: 'M8 10V2.5M5 5l3-3 3 3M3 9v4.5h10V9',
-  listen: 'M2.5 6.5v3h2.5l3.5 3v-9L5 6.5zM11 5.5a3.5 3.5 0 010 5M12.8 3.5a6.2 6.2 0 010 9',
-  stop: 'M4.5 4.5h7v7h-7z',
+  song: 'M6 12V3.5l7-1.5v8.5M6 12a2 2 0 11-4 0 2 2 0 014 0zM13 10.5a2 2 0 11-4 0 2 2 0 014 0z',
   prev: 'M10 3L5 8l5 5',
   next: 'M6 3l5 5-5 5',
   trash: 'M3 4.5h10M6.5 4.5v-2h3v2M4.5 4.5l.6 9h5.8l.6-9',
+  info: 'M8 1.8a6.2 6.2 0 100 12.4A6.2 6.2 0 008 1.8zM8 7.2v3.6M8 5v.2',
+  select: 'M2.5 4.5v-2h2M11.5 2.5h2v2M13.5 11.5v2h-2M4.5 13.5h-2v-2M5.5 6h5M5.5 8.5h5M5.5 11h3',
 };
 
 interface CardProps {
@@ -43,7 +46,8 @@ interface CardProps {
 
 const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
   const saved = logic.isSaved(kind);
-  const speaking = logic.speaking === kind;
+  const song = logic.songFor(kind);
+  const sourceOpen = logic.sourceOpen === kind;
   return (
     <section className={`daily-card daily-card--${kind}`}>
       <h2 className="daily-label">{label}</h2>
@@ -65,18 +69,25 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
           <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
             <Icon d={ICON.share} />
           </button>
-          {logic.canSpeak && (
-            <button type="button" className={`daily-tool${speaking ? ' is-on' : ''}`} aria-pressed={speaking} aria-label={speaking ? dict.stopListening : dict.listen} title={speaking ? dict.stopListening : dict.listen} onClick={() => logic.toggleSpeak(kind)}>
-              <Icon d={speaking ? ICON.stop : ICON.listen} filled={speaking} />
-            </button>
+          {song && (
+            <a className="daily-tool" href={song.url} target="_blank" rel="noopener noreferrer" aria-label={`${dict.listen} · ${PLAYER_NAMES[song.player]}`} title={`${song.title} · ${PLAYER_NAMES[song.player]}`}>
+              <Icon d={ICON.song} />
+            </a>
           )}
+          {/* the source stays tucked behind an (i) until asked for */}
+          <button type="button" className={`daily-tool${sourceOpen ? ' is-on' : ''}`} aria-expanded={sourceOpen} aria-controls={`daily-source-${kind}`} aria-label={dict.sourceLabel} title={dict.sourceLabel} onClick={() => logic.toggleSource(kind)}>
+            <Icon d={ICON.info} />
+          </button>
         </div>
         <p className="daily-credit" lang="en" dir="ltr">
           <span className="daily-author">{text.author}</span>
-          <span className="daily-source">
-            {text.source}
-            {text.excerpt ? ` (${dict.excerpt})` : ''}
-          </span>
+          {/* shown under the author once the (i) beside the tools is tapped */}
+          {sourceOpen && (
+            <span className="daily-source" id={`daily-source-${kind}`} role="status">
+              {text.source}
+              {text.excerpt ? ` (${dict.excerpt})` : ''}
+            </span>
+          )}
         </p>
       </div>
     </section>
@@ -91,6 +102,38 @@ export const Daily = (props: DailyProps) => {
 
   return (
     <main className="daily-body" style={{ '--daily-scale': sizeScale(logic.size) } as React.CSSProperties}>
+      {/* Daily is the landing page: two doors to the other rooms sit above
+          its title, each with the room's own mark (the counter's ring, the
+          deck's stacked cards — abstract and symbol-free) */}
+      <nav className="daily-rooms" aria-label={full.nav.sectionsAria}>
+        <Link className="daily-room" href={meditationHref(props.locale)}>
+          <span className="daily-room-art daily-room-art--ring" aria-hidden="true">
+            <span />
+          </span>
+          <span className="daily-room-text">
+            <span className="daily-room-title">{full.hub.trTitle}</span>
+            <span className="daily-room-desc">{full.hub.trDesc}</span>
+          </span>
+          <span className="daily-room-go" aria-hidden="true">
+            <Icon d={ICON.next} />
+          </span>
+        </Link>
+        <Link className="daily-room" href={feastCardsHref(props.locale)}>
+          <span className="daily-room-art daily-room-art--deck" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+          <span className="daily-room-text">
+            <span className="daily-room-title">{full.hub.ffTitle}</span>
+            <span className="daily-room-desc">{full.hub.ffDesc}</span>
+          </span>
+          <span className="daily-room-go" aria-hidden="true">
+            <Icon d={ICON.next} />
+          </span>
+        </Link>
+      </nav>
+
       <header className="daily-header">
         <div className="daily-wordmark-row">
           <span className="rule" aria-hidden="true" />
@@ -108,6 +151,7 @@ export const Daily = (props: DailyProps) => {
           // eslint-disable-next-line @next/next/no-img-element -- animated SVG
           <img key={logic.art} className="daily-hero-art" src={logic.art} alt="" aria-hidden="true" />
         )}
+        <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
         <div className="daily-dateline">
           <button type="button" className="daily-nav daily-nav--prev" aria-label={dict.prevDay} onClick={logic.goPrev}>
             <Icon d={ICON.prev} />
@@ -133,6 +177,9 @@ export const Daily = (props: DailyProps) => {
       {/* the quiet tool row: back to today, text size, saved passages */}
       <div className="daily-bar">
         <div className="daily-bar-side">
+          <button type="button" className={`daily-chip daily-chip--icon${logic.tipsOpen ? ' is-on' : ''}`} aria-label={dict.tips} title={dict.tips} aria-expanded={logic.tipsOpen} onClick={logic.toggleTips}>
+            <Icon d={ICON.info} />
+          </button>
           {logic.offset !== 0 && (
             <button type="button" className="daily-chip" onClick={logic.goToday}>
               {dict.today}
@@ -165,6 +212,9 @@ export const Daily = (props: DailyProps) => {
         <div className="daily-card daily-card--empty" aria-hidden="true" />
       )}
 
+      {/* getting ready for the next Nineteen-Day Feast */}
+      <FeastPrep locale={props.locale} />
+
       <footer className="daily-foot">
         {dict.englishNote && <p>{dict.englishNote}</p>}
         <p>
@@ -175,6 +225,47 @@ export const Daily = (props: DailyProps) => {
         </p>
         <p lang="en">Copyright © Bahá’í International Community</p>
       </footer>
+
+      {/* (i) — a floating card of tips; a tap anywhere outside closes it */}
+      {logic.tipsOpen && (
+        <div className="daily-tips-scrim" onClick={logic.closeTips}>
+          <div className="daily-tips" role="dialog" aria-modal="true" aria-labelledby="daily-tips-title" onClick={(e) => e.stopPropagation()}>
+            <h2 id="daily-tips-title">{dict.tipsTitle}</h2>
+            <ul>
+              {(
+                [
+                  [ICON.select, dict.tipSelect],
+                  [ICON.share, dict.tipShare],
+                  [ICON.bookmark, dict.tipSave],
+                  [ICON.song, dict.tipSong],
+                  [ICON.next, dict.tipBrowse],
+                ] as const
+              ).map(([icon, tip]) => (
+                <li key={tip}>
+                  <span className="daily-tips-icon">
+                    <Icon d={icon} />
+                  </span>
+                  {tip}
+                </li>
+              ))}
+            </ul>
+            {/* which service the music button opens */}
+            <div className="daily-player">
+              <span className="daily-player-label" id="daily-player-label">{dict.playerLabel}</span>
+              <div className="daily-player-row" role="radiogroup" aria-labelledby="daily-player-label">
+                {PLAYERS.map((id) => (
+                  <button key={id} type="button" role="radio" aria-checked={logic.player === id} className={`daily-chip${logic.player === id ? ' is-picked' : ''}`} onClick={() => logic.setPlayer(id)}>
+                    {PLAYER_NAMES[id]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <button type="button" className="daily-chip" autoFocus onClick={logic.closeTips}>
+              {dict.close}
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Save / Share for the words currently selected */}
       {logic.selection && (

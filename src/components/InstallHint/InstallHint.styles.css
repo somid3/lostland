@@ -6,12 +6,18 @@
    ============================================================ */
 .install-hint {
   margin-top: 56px;
-  padding: 22px 16px calc(24px + env(safe-area-inset-bottom, 0px));
-  border-top: 1px solid var(--line-300, rgba(0, 0, 0, 0.12));
+  padding: 0 0 calc(64px + env(safe-area-inset-bottom, 0px));
   text-align: center;
   color: var(--ink-500, #5a5a5a);
   font-size: 12.5px;
   line-height: 1.55;
+}
+/* the instructions' own off-white band, so they read as one piece */
+.ih-panel {
+  padding: 34px 16px 36px;
+  border-top: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
+  border-bottom: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
+  background: var(--paper-100);
 }
 .install-hint .ih-lead {
   margin: 0 0 12px;
@@ -21,7 +27,7 @@
 
 /* ---- segmented device toggle with a sliding thumb ---- */
 .ih-seg {
-  --seg-w: 122px;
+  --seg-w: 102px;
   position: relative;
   display: inline-flex;
   padding: 4px;
@@ -44,6 +50,12 @@
 }
 .ih-seg-thumb--android {
   transform: translateX(var(--seg-w));
+}
+.ih-seg-thumb--laptop {
+  transform: translateX(calc(var(--seg-w) * 2));
+}
+[dir='rtl'] .ih-seg {
+  direction: ltr; /* the thumb slides by left offsets */
 }
 .ih-seg-btn {
   position: relative;
@@ -127,14 +139,14 @@
 }
 
 .ih-note {
-  margin: 16px 0 0;
+  margin: 26px 0 0;
   opacity: 0.72;
 }
 .ih-wordmark {
   display: block;
   height: 22px;
   width: auto;
-  margin: 18px auto 0;
+  margin: 56px auto 0;
   opacity: 0.7;
 }
 /* the wordmark PNG is black: flip it to white in dark mode */
