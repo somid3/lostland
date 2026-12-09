@@ -7,6 +7,7 @@
  * ready-written email to the Local Spiritual Assembly in the visitor's own
  * mail app.
  */
+import { Caveat } from 'next/font/google';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { fillTemplate } from '@/i18n/format';
@@ -14,6 +15,9 @@ import { deckHref } from '@/lib/routes';
 import { useFeastPrepLogic } from './FeastPrep.logic';
 import type { FeastPrepProps } from './FeastPrep.types';
 import './FeastPrep.styles.css';
+
+/* handwriting for the notepad (self-hosted by next/font) */
+const penFont = Caveat({ weight: ['500'], subsets: ['latin', 'latin-ext'], variable: '--font-pen', display: 'swap' });
 
 export const FeastPrep = (props: FeastPrepProps) => {
   const dict = getDictionary(props.locale).feastPrep;
@@ -53,8 +57,8 @@ export const FeastPrep = (props: FeastPrepProps) => {
       <label className="fprep-field">
         <span className="fprep-field-label">{dict.notesLabel}</span>
         <textarea
-          className="fprep-notes"
-          rows={6}
+          className={`fprep-notes ${penFont.variable}`}
+          rows={5}
           dir="auto"
           value={logic.notes}
           placeholder={dict.notesPlaceholder}

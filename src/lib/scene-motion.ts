@@ -452,7 +452,7 @@ export function drawSceneMotion(ctx: Ctx, art: string | null, w: number, h: numb
  * Play a scene's moving layer on a canvas laid over the picture. Returns
  * the stop function. Draws nothing under prefers-reduced-motion.
  */
-export function playSceneMotion(canvas: HTMLCanvasElement, art: string | null, periodMs = 9000): () => void {
+export function playSceneMotion(canvas: HTMLCanvasElement, art: string | null, periodMs = 36000): () => void {
   const ctx = canvas.getContext('2d');
   if (!ctx || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
   let raf = 0;

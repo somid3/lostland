@@ -14,7 +14,7 @@ import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { feastCardsHref, meditationHref, savedHref } from '@/lib/routes';
-import { sizeScale, useDailyLogic } from './Daily.logic';
+import { initialOf, sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
 import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
@@ -57,9 +57,21 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
         </span>
       )}
       <div className="daily-text" lang="en" dir="ltr" data-daily-text={kind}>
-        {text.paras.map((para, i) => (
-          <p key={i}>{para}</p>
-        ))}
+        {text.paras.map((para, i) => {
+          const initial = i === 0 ? initialOf(para) : null;
+          return initial ? (
+            <p key={i}>
+              {/* an illuminated tile stands in for the first letter; the
+                  letter itself stays in the text (unseen) for copy and share */}
+              {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
+              <img className="daily-initial" src={`/images/initials/${initial}-${kind === 'quote' ? 'rose' : 'blue'}.svg`} alt="" aria-hidden="true" />
+              <span className="daily-initial-letter">{para[0]}</span>
+              {para.slice(1)}
+            </p>
+          ) : (
+            <p key={i}>{para}</p>
+          );
+        })}
       </div>
       <div className="daily-cite">
         <div className="daily-tools">
@@ -148,8 +160,9 @@ export const Daily = (props: DailyProps) => {
           resting on it and a day-browsing arrow on either side. */}
       <div className={`daily-hero${logic.art ? ' is-ready' : ''}`}>
         {logic.art && (
+          // the half-speed copy of the scene (scripts/build-slow-scenes.mjs)
           // eslint-disable-next-line @next/next/no-img-element -- animated SVG
-          <img key={logic.art} className="daily-hero-art" src={logic.art} alt="" aria-hidden="true" />
+          <img key={logic.art} className="daily-hero-art" src={logic.art.replace('/decks/', '/decks/slow/')} alt="" aria-hidden="true" />
         )}
         <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
         <div className="daily-dateline">

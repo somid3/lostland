@@ -333,13 +333,11 @@
 .daily-text p:last-child {
   margin-bottom: 0;
 }
-.daily-card--quote .daily-text {
-  font-size: calc(21px * var(--daily-scale, 1));
-  line-height: 1.55;
-}
+/* the quote and the prayer are set at the same size */
+.daily-card--quote .daily-text,
 .daily-card--prayer .daily-text {
-  font-size: calc(18px * var(--daily-scale, 1));
-  line-height: 1.7;
+  font-size: calc(19px * var(--daily-scale, 1));
+  line-height: 1.65;
 }
 
 .daily-cite {
@@ -561,11 +559,9 @@
   .daily-cite {
     gap: 10px;
   }
-  .daily-card--quote .daily-text {
-    font-size: calc(19px * var(--daily-scale, 1));
-  }
+  .daily-card--quote .daily-text,
   .daily-card--prayer .daily-text {
-    font-size: calc(17px * var(--daily-scale, 1));
+    font-size: calc(18px * var(--daily-scale, 1));
   }
 }
 
@@ -675,4 +671,21 @@
   border-color: var(--ink-900);
   background: var(--ink-900);
   color: var(--on-ink);
+}
+
+/* illuminated initial, as in old manuscripts: a small decorated tile
+   (public/images/initials) in place of the first letter — rose for the
+   quote, blue for the prayer */
+.daily-initial {
+  float: left;
+  width: 2.9em;
+  height: 2.9em;
+  margin: 0.28em 0.7em 0.1em 0;
+  border-radius: 0.5em;
+  box-shadow: var(--shadow-1);
+  user-select: none;
+}
+.daily-initial-letter {
+  /* the real letter: kept for copying and selecting, never drawn */
+  font-size: 0;
 }

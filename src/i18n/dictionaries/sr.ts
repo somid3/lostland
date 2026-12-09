@@ -82,7 +82,7 @@ export const sr: Dictionary = {
     openCards: "Otvori Feast Cards za ovu Gozbu",
     notesLabel: "Ideje za savetovanje na sledećoj Gozbi",
     notesPlaceholder: "Ideje za zajednicu, teme za savetovanje, šta bismo mogli da unapredimo…",
-    assemblyLabel: "Imejl vaše Mesne duhovne skupštine",
+    assemblyLabel: "Imejl vaše lokalne institucije",
     emailIdeas: "Pošalji lokalnoj instituciji",
     requestHost: "Ponudi se za domaćina Gozbe",
     privateNote: "Vaše beleške ostaju na ovom uređaju. Dugmad otvaraju nacrt u vašoj aplikaciji za poštu; ništa se ne šalje dok vi ne pošaljete.",

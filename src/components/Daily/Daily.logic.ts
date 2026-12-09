@@ -106,6 +106,16 @@ function labelFor(date: BahaiDay): string {
   return `${date.day} ${name} ${date.bahaiYear} B.E.`;
 }
 
+/**
+ * The illuminated-initial tile for a paragraph: its first character as a
+ * plain a–z letter ("Ḥ" → "h"), or null when it opens with anything else
+ * (a quotation mark, say) — then the paragraph is simply set as it is.
+ */
+export function initialOf(para: string): string | null {
+  const letter = (para[0] ?? '').normalize('NFD')[0]?.toLowerCase() ?? '';
+  return /^[a-z]$/.test(letter) ? letter : null;
+}
+
 const whole = (text: DailyText) => text.paras.join('\n\n');
 
 export function useDailyLogic({ locale }: DailyProps): DailyLogic {

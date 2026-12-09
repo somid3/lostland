@@ -82,7 +82,7 @@ export const pt: Dictionary = {
     openCards: "Abrir os seus Feast Cards",
     notesLabel: "Ideias para consultar na próxima Festa",
     notesPlaceholder: "Ideias para a comunidade, temas de consulta, coisas que podemos melhorar…",
-    assemblyLabel: "E-mail da sua Assembleia Espiritual Local",
+    assemblyLabel: "E-mail da sua instituição local",
     emailIdeas: "Enviar à instituição local",
     requestHost: "Oferecer-me para acolher a Festa",
     privateNote: "As suas notas ficam neste dispositivo. Os botões abrem um rascunho na sua própria aplicação de e-mail; nada é enviado até que o envie.",

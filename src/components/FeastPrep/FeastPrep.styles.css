@@ -46,11 +46,10 @@
   border-radius: var(--radius-pill);
   background: color-mix(in srgb, var(--ink-900) 8%, transparent);
   color: var(--ink-700);
-  font: 600 13.5px/1.2 ui-rounded, 'SF Pro Rounded', 'Nunito', var(--font-sans);
+  font: 600 14.5px/1.2 ui-rounded, 'SF Pro Rounded', 'Nunito', var(--font-sans);
   white-space: nowrap;
 }
 .fprep-days-num {
-  font-size: 17px;
   font-weight: 700;
 }
 .fprep-eve {
@@ -90,13 +89,15 @@
   font: 16px/1.55 var(--font-sans); /* 16px: no zoom-on-focus on iPhone */
 }
 .fprep-notes {
-  min-height: 150px;
-  padding: 14px 16px;
+  --rule: 48px; /* one ruled line: double spacing, room to breathe */
+  min-height: calc(var(--rule) * 5 + 24px);
+  padding: 12px 22px;
+  line-height: var(--rule);
   resize: vertical;
-  /* faint ruled lines, like a notepad */
+  /* faint ruled lines, like a notepad: one under each line of writing */
   background-image: linear-gradient(transparent calc(100% - 1px), var(--line-200) 0);
-  background-size: 100% calc(16px * 1.55);
-  background-position: 0 14px;
+  background-size: 100% var(--rule);
+  background-position: 0 6px;
   background-attachment: local;
 }
 .fprep-email {
@@ -167,4 +168,23 @@
   .fprep-name {
     font-size: 22px;
   }
+}
+
+/* the notes read as if written with a blue pen */
+.fprep-notes {
+  font-family: var(--font-pen), 'Bradley Hand', 'Segoe Print', cursive, var(--font-sans);
+  font-size: 25px;
+  font-weight: 500;
+  color: #1f4fa3;
+  caret-color: #1f4fa3;
+}
+.fprep-notes::placeholder {
+  color: color-mix(in srgb, #1f4fa3 45%, transparent);
+}
+html[data-theme='dark'] .fprep-notes {
+  color: #9dc0f2;
+  caret-color: #9dc0f2;
+}
+html[data-theme='dark'] .fprep-notes::placeholder {
+  color: color-mix(in srgb, #9dc0f2 45%, transparent);
 }
