@@ -72,6 +72,10 @@ export const pt: Dictionary = {
     tipBrowse: "Use as setas ao lado da data para ler outros dias, e A A para mudar o tamanho do texto.",
     tipSong: "Toque na nota musical, quando existir, para ouvir a passagem cantada.",
     playerLabel: "Abrir músicas em",
+    songYoutube: "Ver no YouTube",
+    songSuggest: "Sugerir uma canção",
+    songSuggestSoon: "Em breve haverá um formulário para sugerir canções.",
+    songSuggestBack: "Voltar ao Daily",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

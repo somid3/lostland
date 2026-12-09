@@ -75,6 +75,10 @@ export const ar: Dictionary = {
     tipBrowse: "استخدم السهمين بجانب التاريخ لقراءة أيام أخرى، و A A لتغيير حجم النص.",
     tipSong: "اضغط على رمز النغمة، حيثما وُجد، للاستماع إلى النص مُنشَدًا.",
     playerLabel: "فتح الأناشيد في",
+    songYoutube: "المشاهدة على يوتيوب",
+    songSuggest: "اقتراح أنشودة",
+    songSuggestSoon: "سيتوفر قريبًا نموذج لاقتراح الأناشيد.",
+    songSuggestBack: "العودة إلى Daily",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

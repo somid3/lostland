@@ -648,29 +648,65 @@
   height: 15px;
 }
 
-/* music-player choice inside the tips card */
-.daily-player {
-  margin: 0 0 20px;
+/* floating song player (opened by a card's music note) */
+.daily-song {
+  width: min(400px, 100%);
+}
+.daily-song h2 {
+  margin-bottom: 18px;
+}
+.daily-song-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: start;
+}
+.daily-song-list li {
+  display: grid;
+  gap: 2px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line-200);
+}
+.daily-song-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.daily-song-artist {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+.daily-song-title {
+  font: italic 400 15.5px/1.4 var(--font-serif);
+  color: var(--ink-700);
+}
+.daily-song-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 6px;
+  font-size: 13.5px;
+}
+.daily-song-links a {
+  color: var(--ink-900);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.daily-song-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
   padding-top: 16px;
   border-top: 1px solid var(--line-200);
 }
-.daily-player-label {
-  display: block;
-  margin-bottom: 10px;
-  font-size: 13px;
-  font-weight: 600;
+.daily-song-suggest {
+  font-size: 13.5px;
   color: var(--ink-700);
-}
-.daily-player-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-}
-.daily-chip.is-picked {
-  border-color: var(--ink-900);
-  background: var(--ink-900);
-  color: var(--on-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* illuminated initial, as in old manuscripts: a small decorated tile

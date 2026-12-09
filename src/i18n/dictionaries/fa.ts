@@ -73,6 +73,10 @@ export const fa: Dictionary = {
     tipBrowse: "با پیکان‌های کنار تاریخ روزهای دیگر را بخوانید و با A A اندازهٔ متن را تغییر دهید.",
     tipSong: "هر جا نت موسیقی دیدید، آن را بزنید تا متن را به‌صورت آواز بشنوید.",
     playerLabel: "باز کردن آهنگ‌ها در",
+    songYoutube: "تماشا در یوتیوب",
+    songSuggest: "پیشنهاد آهنگ",
+    songSuggestSoon: "فرم پیشنهاد آهنگ به‌زودی آماده می‌شود.",
+    songSuggestBack: "بازگشت به Daily",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

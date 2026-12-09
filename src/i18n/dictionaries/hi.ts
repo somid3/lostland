@@ -72,6 +72,10 @@ export const hi: Dictionary = {
     tipBrowse: "अन्य दिन पढ़ने के लिए तारीख़ के पास के तीरों का, और पाठ का आकार बदलने के लिए A A का उपयोग करें।",
     tipSong: "जहाँ संगीत का चिह्न हो, उस पर टैप करके अंश को गाया हुआ सुनें।",
     playerLabel: "गीत यहाँ खोलें",
+    songYoutube: "YouTube पर देखें",
+    songSuggest: "गीत सुझाएँ",
+    songSuggestSoon: "गीत सुझाने का फ़ॉर्म जल्द आ रहा है।",
+    songSuggestBack: "Daily पर वापस",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

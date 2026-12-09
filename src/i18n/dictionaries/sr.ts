@@ -72,6 +72,10 @@ export const sr: Dictionary = {
     tipBrowse: "Strelicama pored datuma čitajte druge dane, a sa A A menjajte veličinu teksta.",
     tipSong: "Dodirnite notu, tamo gde postoji, da čujete odlomak otpevan.",
     playerLabel: "Otvaraj pesme u",
+    songYoutube: "Gledaj na YouTube-u",
+    songSuggest: "Predloži pesmu",
+    songSuggestSoon: "Obrazac za predlaganje pesama stiže uskoro.",
+    songSuggestBack: "Nazad na Daily",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

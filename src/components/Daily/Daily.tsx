@@ -13,7 +13,7 @@ import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { feastCardsHref, meditationHref, savedHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { initialOf, sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
 import type { DailyProps, DailyText } from './Daily.types';
@@ -82,9 +82,9 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
             <Icon d={ICON.share} />
           </button>
           {song && (
-            <a className="daily-tool" href={song.url} target="_blank" rel="noopener noreferrer" aria-label={`${dict.listen} · ${PLAYER_NAMES[song.player]}`} title={`${song.title} · ${PLAYER_NAMES[song.player]}`}>
+            <button type="button" className={`daily-tool${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
               <Icon d={ICON.song} />
-            </a>
+            </button>
           )}
           {/* the source stays tucked behind an (i) until asked for */}
           <button type="button" className={`daily-tool${sourceOpen ? ' is-on' : ''}`} aria-expanded={sourceOpen} aria-controls={`daily-source-${kind}`} aria-label={dict.sourceLabel} title={dict.sourceLabel} onClick={() => logic.toggleSource(kind)}>
@@ -110,6 +110,7 @@ export const Daily = (props: DailyProps) => {
   const full = getDictionary(props.locale);
   const dict = full.daily;
   const logic = useDailyLogic(props);
+  const openSong = logic.songOpen ? logic.songFor(logic.songOpen) : null;
   const { state } = logic;
 
   return (
@@ -239,6 +240,39 @@ export const Daily = (props: DailyProps) => {
         <p lang="en">Copyright © Bahá’í International Community</p>
       </footer>
 
+      {/* music note — a floating list of the sung versions: artist, song
+          name, and a link to each service that has it. Nothing is embedded. */}
+      {openSong && (
+        <div className="daily-tips-scrim" onClick={logic.closeSong}>
+          <div className="daily-tips daily-song" role="dialog" aria-modal="true" aria-labelledby="daily-song-title" onClick={(e) => e.stopPropagation()}>
+            <h2 id="daily-song-title">{dict.listen}</h2>
+            <ul className="daily-song-list">
+              {openSong.map((rec) => (
+                <li key={`${rec.artist}|${rec.title}`}>
+                  <span className="daily-song-artist">{rec.artist}</span>
+                  <span className="daily-song-title">{rec.title}</span>
+                  <span className="daily-song-links">
+                    {PLAYERS.filter((id) => rec[id]).map((id) => (
+                      <a key={id} href={rec[id]} target="_blank" rel="noopener noreferrer">
+                        {PLAYER_NAMES[id]}
+                      </a>
+                    ))}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div className="daily-song-foot">
+              <Link className="daily-song-suggest" href={suggestSongHref(props.locale)}>
+                {dict.songSuggest}
+              </Link>
+              <button type="button" className="daily-chip" autoFocus onClick={logic.closeSong}>
+                {dict.close}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* (i) — a floating card of tips; a tap anywhere outside closes it */}
       {logic.tipsOpen && (
         <div className="daily-tips-scrim" onClick={logic.closeTips}>
@@ -262,17 +296,6 @@ export const Daily = (props: DailyProps) => {
                 </li>
               ))}
             </ul>
-            {/* which service the music button opens */}
-            <div className="daily-player">
-              <span className="daily-player-label" id="daily-player-label">{dict.playerLabel}</span>
-              <div className="daily-player-row" role="radiogroup" aria-labelledby="daily-player-label">
-                {PLAYERS.map((id) => (
-                  <button key={id} type="button" role="radio" aria-checked={logic.player === id} className={`daily-chip${logic.player === id ? ' is-picked' : ''}`} onClick={() => logic.setPlayer(id)}>
-                    {PLAYER_NAMES[id]}
-                  </button>
-                ))}
-              </div>
-            </div>
             <button type="button" className="daily-chip" autoFocus onClick={logic.closeTips}>
               {dict.close}
             </button>

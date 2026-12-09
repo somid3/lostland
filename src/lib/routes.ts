@@ -42,3 +42,9 @@ export function dailyHref(locale: Locale): string {
 export function savedHref(locale: Locale): string {
   return `/${locale}/saved`;
 }
+
+/** "Suggest a song" — where visitors will propose a sung version of a text
+ *  (a placeholder page until the intake form is designed). */
+export function suggestSongHref(locale: Locale): string {
+  return `/${locale}/suggest-song`;
+}

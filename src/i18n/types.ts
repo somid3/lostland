@@ -114,6 +114,10 @@ export interface Dictionary {
     tipSong: string;
     /** Label above the YouTube / Spotify / SoundCloud choice. */
     playerLabel: string;
+    songYoutube: string;
+    songSuggest: string;
+    songSuggestSoon: string;
+    songSuggestBack: string;
   };
 
   /** Daily's "next Feast" card: countdown, notepad and two email drafts. */
