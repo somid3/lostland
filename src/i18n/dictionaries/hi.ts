@@ -43,6 +43,8 @@ export const hi: Dictionary = {
     unavailable: "आज के पाठ लोड नहीं हो सके।",
     excerpt: "अंश",
     sourceLabel: "स्रोत",
+    lengthLabel: "प्रार्थना की लंबाई",
+    lengths: { short: "छोटी", medium: "मध्यम", long: "लंबी" },
     sourceNote: "पाठ बहाई संदर्भ पुस्तकालय से:",
     englishNote: "पाठ अंग्रेज़ी में दिखाए गए हैं।",
     prevDay: "पिछला दिन",

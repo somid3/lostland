@@ -41,6 +41,8 @@ export const es: Dictionary = {
     unavailable: "No se pudieron cargar los textos de hoy.",
     excerpt: "extracto",
     sourceLabel: "Fuente",
+    lengthLabel: "Extensión de la oración",
+    lengths: { short: "Corta", medium: "Media", long: "Larga" },
     sourceNote: "Textos de la Biblioteca de Referencia Bahá’í:",
     englishNote: "Los textos se muestran en inglés.",
     prevDay: "Día anterior",

@@ -46,6 +46,8 @@ export const ar: Dictionary = {
     unavailable: "تعذّر تحميل نصوص اليوم.",
     excerpt: "مقتطف",
     sourceLabel: "المصدر",
+    lengthLabel: "طول الدعاء",
+    lengths: { short: "قصير", medium: "متوسط", long: "طويل" },
     sourceNote: "النصوص من المكتبة المرجعية البهائية:",
     englishNote: "تُعرض النصوص باللغة الإنجليزية.",
     prevDay: "اليوم السابق",

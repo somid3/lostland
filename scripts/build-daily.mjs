@@ -9,8 +9,9 @@
  * Community" and attribution, which the Daily page renders.
  *
  * Output: public/data/daily/month-01.json … month-19.json (19 days each) and
- * public/data/daily/ayyam-i-ha.json (5 days): one UNIQUE quote + prayer per day
- * of the Bahá'í year (366 pairs). Source files are cached in
+ * public/data/daily/ayyam-i-ha.json (5 days): one UNIQUE quote per day of the Bahá'í year
+ * (366), each with a short, a medium and a long prayer (prayers repeat
+ * through the year, each length on its own cycle). Source files are cached in
  * .cache/daily-src/ (git-ignored); delete the cache to re-download.
  *
  *   node scripts/build-daily.mjs            build
@@ -39,6 +40,9 @@ const SOURCES = {
 
 /** Longest texts shown on the page (words). */
 const MAX_PRAYER_WORDS = Number(process.env.MAXP || 520);
+/** A day's three prayers: short up to SHORT_MAX words, medium up to MEDIUM_MAX, long beyond. */
+const SHORT_MAX = 100;
+const MEDIUM_MAX = 220;
 const MAX_QUOTE_WORDS = Number(process.env.MAXQ || 200);
 const MIN_QUOTE_WORDS = 18;
 /** Prayer topics for particular occasions — not suited to a daily page. */
@@ -289,20 +293,32 @@ take('Intercalary Days').forEach((p, i) => pinned.set(HA + i, p));
 take('The Fast').forEach((p, i) => pinned.set(slot(19, 1 + i * 4), p)); // spread through the Fast
 
 const pinnedSet = new Set(pinned.values());
-// when there are spare prayers, leave out the longest ones
-const free = prayerPool
-  .filter((p) => !pinnedSet.has(p))
-  .sort((x, y) => words(x.paras) - words(y.paras))
-  .slice(0, DAYS - pinned.size);
-const freePrayers = shuffle(free, 19);
 const quotes = shuffle(quotePool, 95).slice(0, DAYS);
 
+// Every day offers a SHORT, a MEDIUM and a LONG prayer (the page opens on
+// the medium one). There are not 3 × 366 prayers, so each length cycles
+// through its own shuffled list: a prayer returns only after every other
+// prayer of its length has had its day.
+const LENGTHS = ['short', 'medium', 'long'];
+const lengthOf = (p) => (words(p.paras) <= SHORT_MAX ? 'short' : words(p.paras) <= MEDIUM_MAX ? 'medium' : 'long');
+const cycles = Object.fromEntries(
+  LENGTHS.map((len, n) => [len, shuffle(prayerPool.filter((p) => !pinnedSet.has(p) && lengthOf(p) === len), 19 + n)]),
+);
+const used = { short: 0, medium: 0, long: 0 };
+
 const year = [];
-for (let i = 0, f = 0; i < DAYS; i++) {
+for (let i = 0; i < DAYS; i++) {
   const q = quotes[i];
+  const pin = pinned.get(i); // a prayer revealed for this very day
+  const prayers = {};
+  for (const len of LENGTHS) {
+    prayers[len] = strip(pin && lengthOf(pin) === len ? pin : cycles[len][used[len]++ % cycles[len].length]);
+  }
   year.push({
     quote: { ...strip(q), ...(q.excerpt ? { excerpt: true } : {}) },
-    prayer: strip(pinned.get(i) ?? freePrayers[f++]),
+    prayers,
+    // on its occasion the pinned prayer is the one shown first
+    ...(pin && lengthOf(pin) !== 'medium' ? { first: lengthOf(pin) } : {}),
   });
 }
 
@@ -315,12 +331,12 @@ for (let m = 1; m <= 19; m++) {
 fs.writeFileSync(path.join(OUT, 'ayyam-i-ha.json'), JSON.stringify({ days: year.slice(HA) }));
 
 const uq = new Set(year.map((d) => key(d.quote))).size;
-const up = new Set(year.map((d) => key(d.prayer))).size;
-console.log(`daily: ${year.length} days written to public/data/daily (${uq} unique quotes, ${up} unique prayers)`);
+console.log(`daily: ${year.length} days written to public/data/daily (${uq} unique quotes)`);
+console.log('prayers per length:', Object.fromEntries(LENGTHS.map((len) => [len, cycles[len].length])), `+ ${pinned.size} pinned to occasions`);
 if (REPORT) {
   const wq = year.map((d) => words(d.quote.paras));
-  const wp = year.map((d) => words(d.prayer.paras));
   const avg = (a) => Math.round(a.reduce((x, y) => x + y, 0) / a.length);
-  console.log({ quoteWords: { avg: avg(wq), max: Math.max(...wq) }, prayerWords: { avg: avg(wp), max: Math.max(...wp) } });
+  console.log({ quoteWords: { avg: avg(wq), max: Math.max(...wq) } });
+  console.log(Object.fromEntries(LENGTHS.map((len) => [len, avg(year.map((d) => words(d.prayers[len].paras)))])));
   console.log({ excerpts: year.filter((d) => d.quote.excerpt).length, pinned: pinned.size });
 }

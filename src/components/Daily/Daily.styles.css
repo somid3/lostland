@@ -725,3 +725,27 @@
   /* the real letter: kept for copying and selecting, never drawn */
   font-size: 0;
 }
+
+/* Short · Medium · Long — which of the day's three prayers is showing */
+.daily-lengths {
+  display: flex;
+  width: fit-content;
+  margin: -6px auto 22px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--ink-900) 7%, transparent);
+}
+.daily-length {
+  padding: 6px 16px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  font: 600 13px/1.2 var(--font-sans);
+  color: var(--ink-500);
+  cursor: pointer;
+}
+.daily-length.is-on {
+  background: var(--paper-0);
+  color: var(--ink-900);
+  box-shadow: var(--shadow-1);
+}

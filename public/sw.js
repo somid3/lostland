@@ -51,8 +51,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // artwork, icons and the daily texts: fast from cache, refreshed quietly
-  if (/^\/(images|data)\//.test(url.pathname) || /\.(png|svg|webmanifest)$/.test(url.pathname)) {
+  // the daily texts: the newest copy when online, the saved one when not
+  if (url.pathname.startsWith('/data/')) {
+    event.respondWith(
+      fetch(request)
+        .then((res) => put(ASSETS, request, res))
+        .catch(() => caches.match(request)),
+    );
+    return;
+  }
+
+  // artwork and icons: fast from cache, refreshed quietly
+  if (url.pathname.startsWith('/images/') || /\.(png|svg|webmanifest)$/.test(url.pathname)) {
     event.respondWith(
       caches.match(request).then((hit) => {
         const fresh = fetch(request).then((res) => put(ASSETS, request, res));

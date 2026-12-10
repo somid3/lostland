@@ -44,6 +44,8 @@ export const fa: Dictionary = {
     unavailable: "متن‌های امروز بارگذاری نشد.",
     excerpt: "گزیده",
     sourceLabel: "منبع",
+    lengthLabel: "طول مناجات",
+    lengths: { short: "کوتاه", medium: "متوسط", long: "بلند" },
     sourceNote: "متن‌ها از کتابخانهٔ مرجع بهائی:",
     englishNote: "متن‌ها به زبان انگلیسی نمایش داده می‌شوند.",
     prevDay: "روز قبل",

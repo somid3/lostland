@@ -18,6 +18,22 @@ export interface DailyText {
   excerpt?: boolean;
 }
 
+/** The three prayers a day offers, by length. */
+export const PRAYER_LENGTHS = ['short', 'medium', 'long'] as const;
+export type PrayerLength = (typeof PRAYER_LENGTHS)[number];
+
+/** One day as stored in public/data/daily/*.json. */
+export interface DailyDay {
+  quote: DailyText;
+  prayers: Record<PrayerLength, DailyText>;
+  /** Set when a prayer revealed for this very day is not the medium one:
+   *  that length is shown first instead. */
+  first?: PrayerLength;
+  /** Older files (still in an offline cache) held a single prayer. */
+  prayer?: DailyText;
+}
+
+/** The quote and the prayer on screen. */
 export interface DailyPair {
   quote: DailyText;
   prayer: DailyText;

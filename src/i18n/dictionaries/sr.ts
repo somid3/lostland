@@ -43,6 +43,8 @@ export const sr: Dictionary = {
     unavailable: "Današnji tekstovi nisu mogli da se učitaju.",
     excerpt: "odlomak",
     sourceLabel: "Izvor",
+    lengthLabel: "Dužina molitve",
+    lengths: { short: "Kratka", medium: "Srednja", long: "Duga" },
     sourceNote: "Tekstovi iz Bahá’í referentne biblioteke:",
     englishNote: "Tekstovi su prikazani na engleskom.",
     prevDay: "Prethodni dan",

@@ -16,6 +16,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { initialOf, sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
+import { PRAYER_LENGTHS } from './Daily.types';
 import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
 
@@ -51,6 +52,16 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
   return (
     <section className={`daily-card daily-card--${kind}`}>
       <h2 className="daily-label">{label}</h2>
+      {/* the day's prayer comes in three lengths; medium shows first */}
+      {kind === 'prayer' && logic.prayerLength && (
+        <div className="daily-lengths" role="radiogroup" aria-label={dict.lengthLabel}>
+          {PRAYER_LENGTHS.map((length) => (
+            <button key={length} type="button" role="radio" aria-checked={logic.prayerLength === length} className={`daily-length${logic.prayerLength === length ? ' is-on' : ''}`} onClick={() => logic.setPrayerLength(length)}>
+              {dict.lengths[length]}
+            </button>
+          ))}
+        </div>
+      )}
       {kind === 'quote' && (
         <span className="daily-mark" aria-hidden="true">
           “
@@ -217,10 +228,10 @@ export const Daily = (props: DailyProps) => {
         </div>
       </div>
 
-      {state.kind === 'ready' ? (
+      {logic.pair ? (
         <>
-          <TextCard kind="quote" label={dict.quoteLabel} text={state.pair.quote} logic={logic} dict={dict} />
-          <TextCard kind="prayer" label={dict.prayerLabel} text={state.pair.prayer} logic={logic} dict={dict} />
+          <TextCard kind="quote" label={dict.quoteLabel} text={logic.pair.quote} logic={logic} dict={dict} />
+          <TextCard kind="prayer" label={dict.prayerLabel} text={logic.pair.prayer} logic={logic} dict={dict} />
         </>
       ) : (
         <div className="daily-card daily-card--empty" aria-hidden="true" />

@@ -43,6 +43,8 @@ export const pt: Dictionary = {
     unavailable: "Não foi possível carregar os textos de hoje.",
     excerpt: "excerto",
     sourceLabel: "Fonte",
+    lengthLabel: "Extensão da oração",
+    lengths: { short: "Curta", medium: "Média", long: "Longa" },
     sourceNote: "Textos da Biblioteca de Referência Bahá’í:",
     englishNote: "Os textos são apresentados em inglês.",
     prevDay: "Dia anterior",

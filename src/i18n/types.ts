@@ -77,6 +77,8 @@ export interface Dictionary {
     excerpt: string;
     /** Label of the (i) button that reveals a text's source. */
     sourceLabel: string;
+    lengthLabel: string;
+    lengths: { short: string; medium: string; long: string };
     /** "Texts from the Bahá'í Reference Library:" (a link follows). */
     sourceNote: string;
     /** Non-English sites: says the texts are shown in English ('' in en). */
