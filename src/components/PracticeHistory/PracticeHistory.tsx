@@ -43,6 +43,9 @@ const PaceGraph = ({
   const W = 300;
   const H = 54;
   const max = Math.max(...values);
+  // a day of all-zero values (very quick taps) still draws its small stub
+  // bars: never divide by a tallest bar of 0
+  const scale = max > 0 ? (H - 3) / max : 0;
   const total = values.reduce((a, b) => a + b, 0);
   const avg = total / values.length;
   const bw = W / values.length;
@@ -57,7 +60,7 @@ const PaceGraph = ({
         preserveAspectRatio="none"
       >
         {values.map((v, i) => {
-          const h = Math.max(1.5, (v / max) * (H - 3));
+          const h = Math.max(1.5, v * scale);
           return (
             <rect
               key={i}

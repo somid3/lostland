@@ -77,7 +77,7 @@ const CHROME_KEYS = [
   // v4 counter block (FR-42..46/48.1) — spot keys across the section:
   'targetLabel',
   'dwellValue',
-  'chimeOff',
+  'eachSoundBefore',
   'holdToCount',
   'instr',
   'doneSaid',

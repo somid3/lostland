@@ -6,7 +6,7 @@
  * in-memory behavior when storage is blocked.
  *
  * Two scopes, deliberately different:
- *   SETTINGS  → localStorage — target, dwell, Z, sound, haptic survive
+ *   SETTINGS  → localStorage — target, dwell, Z, sounds, haptic survive
  *               across visits (FR-47.1).
  *   COUNT     → localStorage, DAY-STAMPED — the in-progress remaining count
  *               survives reloads and app relaunches (an installed
@@ -35,14 +35,16 @@ export interface CounterSettings {
   target: number;
   /** Dwell seconds D — default 3.0, range 0–10 step 0.5 (0 = tap-to-count). */
   dwellSec: number;
-  /** Milestone interval Z — default 19, 0 = off, else 1–19 (D2). */
+  /** Milestone interval Z — default 19, range 1–19 (D2): the visual cue
+      (and, with stepSound, the bell) every Z counts. */
   zInterval: number;
-  /** Sound on/off (FR-45.6) — never disables the visual cue. */
-  soundOn: boolean;
+  /** "Sound when finished" — the completion chime at zero (FR-45.3). */
+  finishSound: boolean;
+  /** "Sound each Z repetitions" — the milestone bell (FR-45.2). Neither
+      sound ever disables the visual cue (FR-45.6). */
+  stepSound: boolean;
   /** Haptic on/off (FR-46.4) — a third channel, never the only one. */
   hapticOn: boolean;
-  /** Per-count tick (secondary sound) — plays on every ordinary count. */
-  tickOn: boolean;
   /** Ambient soundtrack: 0 = off, 1–6 = /soundtracks/track-NN.mp3 (looped). */
   soundtrack: number;
   /** Ambient soundtrack volume, 0–1 (default 0.45). */
@@ -59,9 +61,9 @@ export const DEFAULT_SETTINGS: CounterSettings = {
   target: 95,
   dwellSec: 3,
   zInterval: 19,
-  soundOn: true,
+  finishSound: true,
+  stepSound: true,
   hapticOn: true,
-  tickOn: true,
   soundtrack: 0,
   soundtrackVol: 0.45,
   micSensitivity: 0.5,
@@ -89,7 +91,10 @@ export function loadCounterSettings(): CounterSettings {
   try {
     const raw = window.localStorage.getItem(SETTINGS_KEY);
     if (!raw) return { ...DEFAULT_SETTINGS };
-    const parsed = JSON.parse(raw) as Partial<CounterSettings>;
+    const parsed = JSON.parse(raw) as Partial<CounterSettings> & { soundOn?: unknown };
+    // Earlier versions had one master Sound switch and allowed Z = 0 (no
+    // milestones): carry a visitor's choice over to the two sound toggles.
+    const oldSound = typeof parsed.soundOn === 'boolean' ? parsed.soundOn : undefined;
     return {
       target:
         typeof parsed.target === 'number' && Number.isFinite(parsed.target)
@@ -100,13 +105,21 @@ export function loadCounterSettings(): CounterSettings {
           ? clamp(Math.round(parsed.dwellSec * 2) / 2, 0, 10)
           : DEFAULT_SETTINGS.dwellSec,
       zInterval:
-        typeof parsed.zInterval === 'number' && Number.isFinite(parsed.zInterval)
-          ? clamp(Math.round(parsed.zInterval), 0, 19)
+        typeof parsed.zInterval === 'number' && Number.isFinite(parsed.zInterval) && parsed.zInterval >= 1
+          ? clamp(Math.round(parsed.zInterval), 1, 19)
           : DEFAULT_SETTINGS.zInterval,
-      soundOn: typeof parsed.soundOn === 'boolean' ? parsed.soundOn : DEFAULT_SETTINGS.soundOn,
+      finishSound:
+        typeof parsed.finishSound === 'boolean'
+          ? parsed.finishSound
+          : (oldSound ?? DEFAULT_SETTINGS.finishSound),
+      stepSound:
+        typeof parsed.stepSound === 'boolean'
+          ? parsed.stepSound
+          : oldSound !== undefined
+            ? oldSound && parsed.zInterval !== 0
+            : DEFAULT_SETTINGS.stepSound,
       hapticOn:
         typeof parsed.hapticOn === 'boolean' ? parsed.hapticOn : DEFAULT_SETTINGS.hapticOn,
-      tickOn: typeof parsed.tickOn === 'boolean' ? parsed.tickOn : DEFAULT_SETTINGS.tickOn,
       soundtrack:
         typeof parsed.soundtrack === 'number' && Number.isFinite(parsed.soundtrack)
           ? clamp(Math.round(parsed.soundtrack), 0, 6)

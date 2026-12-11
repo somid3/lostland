@@ -19,6 +19,7 @@ import { FEAST_DECKS } from '@/data/feast-decks';
 import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate } from '@/lib/bahai-calendar.mjs';
 import { useBookmarks } from '@/lib/bookmarks';
+import { tintFor } from '@/lib/initials';
 import { playSceneMotion } from '@/lib/scene-motion';
 import type { ShareContent } from '@/lib/share-card';
 import type { BahaiDay, DailyDay, DailyPair, DailyProps, DailyText, PrayerLength } from './Daily.types';
@@ -109,16 +110,6 @@ function labelFor(date: BahaiDay): string {
   if (date.month === null) return `Ayyám-i-Há ${date.day} · ${date.bahaiYear} B.E.`;
   const name = FEAST_DECKS.find((deck) => deck.feastMonth === date.month)?.name ?? '';
   return `${date.day} ${name} ${date.bahaiYear} B.E.`;
-}
-
-/**
- * The illuminated-initial tile for a paragraph: its first character as a
- * plain a–z letter ("Ḥ" → "h"), or null when it opens with anything else
- * (a quotation mark, say) — then the paragraph is simply set as it is.
- */
-export function initialOf(para: string): string | null {
-  const letter = (para[0] ?? '').normalize('NFD')[0]?.toLowerCase() ?? '';
-  return /^[a-z]$/.test(letter) ? letter : null;
 }
 
 const whole = (text: DailyText) => text.paras.join('\n\n');
@@ -229,7 +220,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const shareText = (kind: Kind, text: string) => {
     if (!ready) return;
     const source = ready.pair[kind];
-    setSharing({ text, author: source.author, source: source.source, art, notice: NOTICE });
+    setSharing({ text, author: source.author, source: source.source, art, notice: NOTICE, tint: tintFor(kind) });
   };
 
   /* ---- selection toolbar: appears under words selected inside a card ---- */

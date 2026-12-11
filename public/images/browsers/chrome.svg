@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Chrome's logo, marking the Chrome steps of the install hint. -->
+  <circle cx="24" cy="24" r="12" fill="#fff"/>
+  <path fill="#EA4335" d="M24 12h20.785A24 24 0 0 0 3.215 12l10.393 18A12 12 0 0 1 24 12z"/>
+  <path fill="#FBBC04" d="M34.392 30 24 48A24 24 0 0 0 44.785 12H24a12 12 0 0 1 10.392 18z"/>
+  <path fill="#34A853" d="M13.608 30 3.215 12A24 24 0 0 0 24 48l10.392-18a12 12 0 0 1-20.784 0z"/>
+  <circle cx="24" cy="24" r="9.6" fill="#1A73E8"/>
+</svg>

@@ -3,8 +3,9 @@
 /**
  * InstallHint — a footer that shows how to save Feast Cards to the home screen.
  * The user picks their device with a sliding iPhone / Android / Laptop toggle and the steps
- * for that device animate in one after another (a small, calm reveal). Hidden
- * once already installed (standalone). English copy for now.
+ * for that device animate in one after another (a small, calm reveal), bundled
+ * per browser under its logo (Chrome, Safari). Hidden once already installed
+ * (standalone). English copy for now.
  */
 import { useInstallHintLogic } from './InstallHint.logic';
 import type { InstallOs } from './InstallHint.types';
@@ -54,23 +55,66 @@ interface Step {
   post?: string;
 }
 
-const STEPS: Record<InstallOs, Step[]> = {
+type Browser = 'chrome' | 'safari';
+
+/** One browser's steps, shown together under its logo. */
+interface Bundle {
+  browser: Browser;
+  name: string;
+  steps: Step[];
+}
+
+const BUNDLES: Record<InstallOs, Bundle[]> = {
   ios: [
-    { icon: 'share', pre: 'Tap', strong: 'Share', post: 'in the Safari toolbar.' },
-    { pre: 'Scroll down and choose', strong: 'Add to Home Screen', post: '.' },
-    { pre: 'Tap', strong: 'Add', post: '— Lostland lands on your home screen.' },
+    {
+      browser: 'safari',
+      name: 'Safari',
+      steps: [
+        { icon: 'share', pre: 'Tap', strong: 'Share', post: 'in the toolbar.' },
+        { pre: 'Scroll down and choose', strong: 'Add to Home Screen', post: '.' },
+        { pre: 'Tap', strong: 'Add', post: '— Lostland lands on your home screen.' },
+      ],
+    },
   ],
   android: [
-    { icon: 'dots', pre: 'Tap the', strong: 'menu', post: '(top-right in Chrome).' },
-    { pre: 'Choose', strong: 'Add to Home screen', post: '(or “Install app”).' },
-    { pre: 'Tap', strong: 'Install', post: '— Lostland lands on your home screen.' },
+    {
+      browser: 'chrome',
+      name: 'Chrome',
+      steps: [
+        { icon: 'dots', pre: 'Tap the', strong: 'menu', post: 'at the top right.' },
+        { pre: 'Choose', strong: 'Add to Home screen', post: '(or “Install app”).' },
+        { pre: 'Tap', strong: 'Install', post: '— Lostland lands on your home screen.' },
+      ],
+    },
   ],
   laptop: [
-    { icon: 'install', pre: 'In Chrome or Edge, click', strong: 'Install', post: 'at the right end of the address bar.' },
-    { pre: 'Click', strong: 'Install', post: '— Lostland opens in its own window, like an app.' },
-    { pre: 'In Safari on a Mac, choose', strong: 'File → Add to Dock', post: 'instead.' },
+    {
+      browser: 'chrome',
+      name: 'Chrome or Edge',
+      steps: [
+        { icon: 'install', pre: 'Click', strong: 'Install', post: 'at the right end of the address bar.' },
+        { pre: 'Click', strong: 'Install', post: '— Lostland opens in its own window, like an app.' },
+      ],
+    },
+    {
+      browser: 'safari',
+      name: 'Safari on a Mac',
+      steps: [
+        { pre: 'Choose', strong: 'File → Add to Dock', post: '.' },
+        { pre: 'Click', strong: 'Add', post: '— Lostland opens from your Dock, like an app.' },
+      ],
+    },
   ],
 };
+
+/** The browser's own logo, so each bundle of steps is easy to spot. */
+const BrowserLogo = ({ browser }: { browser: Browser }) => (
+  // eslint-disable-next-line @next/next/no-img-element -- tiny SVG
+  <img className="ih-logo" src={`/images/browsers/${browser}.svg`} alt="" aria-hidden="true" width={20} height={20} />
+);
+
+/** A step's closing words: punctuation sits right against the chip. */
+const after = (post?: string) => (!post ? '' : /^[.,;:!?]/.test(post) ? post : ` ${post}`);
 
 const TABS: Array<{ id: InstallOs; label: string }> = [
   { id: 'ios', label: 'iPhone / iPad' },
@@ -106,24 +150,34 @@ export const InstallHint = () => {
           ))}
         </div>
 
-        {/* key={os} remounts the list so the staggered reveal replays on switch */}
-        <ol className="ih-steps" key={os}>
-          {STEPS[os].map((s, i) => (
-            <li className="ih-step" style={{ animationDelay: `${i * 90}ms` }} key={i}>
-              <span className="ih-badge">{i + 1}</span>
-              <span className="ih-text">
-                {s.pre}{' '}
-                <span className="ih-chip">
-                  {s.icon === 'share' && <ShareIcon />}
-                  {s.icon === 'dots' && <DotsIcon />}
-                  {s.icon === 'install' && <InstallIcon />}
-                  {s.strong}
-                </span>
-                {s.post ? ` ${s.post}` : ''}
-              </span>
-            </li>
+        {/* key={os} remounts the bundles so the staggered reveal replays on switch */}
+        <div className="ih-bundles" key={os}>
+          {BUNDLES[os].map((bundle, g) => (
+            <div className="ih-bundle" style={{ animationDelay: `${g * 160}ms` }} key={bundle.browser}>
+              <p className="ih-browser">
+                <BrowserLogo browser={bundle.browser} />
+                {bundle.name}
+              </p>
+              <ol className="ih-steps" aria-label={bundle.name}>
+                {bundle.steps.map((s, i) => (
+                  <li className="ih-step" style={{ animationDelay: `${g * 160 + 80 + i * 90}ms` }} key={i}>
+                    <span className="ih-badge">{i + 1}</span>
+                    <span className="ih-text">
+                      {s.pre}{' '}
+                      <span className="ih-chip">
+                        {s.icon === 'share' && <ShareIcon />}
+                        {s.icon === 'dots' && <DotsIcon />}
+                        {s.icon === 'install' && <InstallIcon />}
+                        {s.strong}
+                      </span>
+                      {after(s.post)}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           ))}
-        </ol>
+        </div>
 
         <p className="ih-note">Your progress and settings are saved on this device.</p>
       </div>

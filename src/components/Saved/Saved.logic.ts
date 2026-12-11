@@ -7,6 +7,7 @@
 import { useCallback, useState } from 'react';
 import { useBookmarks } from '@/lib/bookmarks';
 import type { Bookmark } from '@/lib/bookmarks';
+import { tintFor } from '@/lib/initials';
 import type { ShareContent } from '@/lib/share-card';
 
 export interface SavedLogic {
@@ -27,7 +28,14 @@ export function useSavedLogic(): SavedLogic {
     remove,
     sharing,
     share: (item) =>
-      setSharing({ text: item.text, author: item.author, source: item.source, art: item.art, notice: NOTICE }),
+      setSharing({
+        text: item.text,
+        author: item.author,
+        source: item.source,
+        art: item.art,
+        notice: NOTICE,
+        tint: tintFor(item.kind),
+      }),
     closeShare: useCallback(() => setSharing(null), []),
   };
 }

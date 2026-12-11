@@ -164,14 +164,53 @@
   border-radius: 50%;
   background: var(--line-300);
 }
-/* live: brighter pill + a calm pulsing dot */
+/* live (owner request): the pill, its text and its dot turn a gently
+   pulsing red. NO border appears: the 1px border only goes transparent
+   (the red fill runs under it), so the pill keeps its exact size and place.
+   The text stays at least 4.8:1 on the fill at every point of the pulse,
+   in both themes. The plain values below are the steady red that reduced
+   motion shows; the keyframes only breathe between two nearby reds. */
 .counter-mic.is-on {
-  border-color: rgba(226, 170, 98, 0.85);
-  color: var(--ink-900);
+  border-color: transparent;
+  background-color: #fbdfdf;
+  color: #b71c1c;
+  animation: tc-mic-live 1.8s ease-in-out infinite;
 }
 .counter-mic.is-on .mic-dot {
-  background: rgba(226, 170, 98, 0.95);
+  background: #e53935;
   animation: tc-mic-pulse 1.8s ease-in-out infinite;
+}
+@keyframes tc-mic-live {
+  0%,
+  100% {
+    background-color: #fcebeb;
+    color: #c62828;
+  }
+  50% {
+    background-color: #f9d3d3;
+    color: #a31515;
+  }
+}
+/* dark: a deep red fill with a light red text (its own keyframes, so a
+   theme switch mid-pulse restarts on the right reds) */
+html[data-theme='dark'] .counter-mic.is-on {
+  background-color: #5b3436;
+  color: #ff9e94;
+  animation-name: tc-mic-live-dark;
+}
+html[data-theme='dark'] .counter-mic.is-on .mic-dot {
+  background: #ff5252;
+}
+@keyframes tc-mic-live-dark {
+  0%,
+  100% {
+    background-color: #4d3133;
+    color: #ff8a80;
+  }
+  50% {
+    background-color: #683638;
+    color: #ffb4ab;
+  }
 }
 @keyframes tc-mic-pulse {
   0%,
@@ -224,6 +263,11 @@
   color: #c2572b;
 }
 @media (prefers-reduced-motion: reduce) {
+  /* the pulse stops; the pill holds its steady red */
+  .counter-mic.is-on,
+  html[data-theme='dark'] .counter-mic.is-on {
+    animation: none;
+  }
   .counter-mic.is-on .mic-dot {
     animation: none;
     opacity: 1;
@@ -314,7 +358,7 @@
   margin: 0;
 }
 
-/* Z / milestone stepper (default 19, range Off + 1–19) */
+/* Z / milestone stepper (default 19, range 1–19) */
 .zctl {
   display: inline-flex;
   align-items: center;
@@ -347,6 +391,28 @@
   font: 600 14px var(--font-sans);
   color: var(--ink-900);
   font-variant-numeric: tabular-nums;
+}
+
+/* "Sound each [− 19 +] repetitions": a smaller stepper inside the sentence,
+   which wraps under itself on a narrow phone, never under the toggle */
+.more-label--each {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.zctl--inline {
+  gap: 6px;
+}
+.zctl--inline button {
+  width: 26px;
+  height: 26px;
+  font-size: 14px;
+}
+.zctl--inline .zval {
+  min-width: 22px;
 }
 
 /* toggle switches (sound, haptic): on = filled white, knob at inline-end */

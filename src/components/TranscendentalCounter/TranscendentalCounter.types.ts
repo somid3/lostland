@@ -42,8 +42,8 @@ export const TARGET_MAX = 200;
 export const DWELL_MIN = 0; // 0 = tap-to-count (no hold); readout shows "Tap"
 export const DWELL_MAX = 10;
 export const DWELL_STEP = 0.5;
-/** Z bounds (Decision D2): 0 = off, else 1–19. */
-export const Z_MIN = 0;
+/** Z bounds (Decision D2): a sound / visual cue every 1–19 counts. */
+export const Z_MIN = 1;
 export const Z_MAX = 19;
 
 /** Ambient soundtrack display names (invariant) — track N plays
@@ -79,10 +79,12 @@ export interface TranscendentalCounterLogic {
   remainingDisplay: string;
   /** Persisted settings (defaults until mount — hydration-safe). */
   settings: CounterSettings;
-  /** Locale readouts: target digits, "3.5 s", Z digits or the Off word. */
+  /** Locale readouts: target digits, "3.5 s", Z digits. */
   targetReadout: string;
   dwellReadout: string;
   zReadout: string;
+  /** The word after the Z stepper ("repetitions", or "repetition" at 1). */
+  zUnit: string;
   /** The 19/95 quick-set chips, fully derived (labels in locale digits). */
   quickChips: QuickChip[];
   /** Localized word under the number (idle/holding/armed; '' when done). */
@@ -112,9 +114,9 @@ export interface TranscendentalCounterLogic {
   setTarget: (t: number) => void;
   setDwell: (s: number) => void;
   stepZ: (delta: number) => void;
-  toggleSound: () => void;
+  toggleFinishSound: () => void;
+  toggleStepSound: () => void;
   toggleHaptic: () => void;
-  toggleTick: () => void;
   setSoundtrack: (n: number) => void;
   setSoundtrackVol: (v: number) => void;
   /** Volume slider visibility: a track is on AND not a mobile device. */

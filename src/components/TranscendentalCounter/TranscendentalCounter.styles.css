@@ -208,8 +208,9 @@
   width: min(100%, 360px);
   margin: 22px auto 0;
 }
-.cslider--target {
-  /* ~70% of the former width (owner request), still centered under the dial */
+.cslider--lead {
+  /* the one slider under the dial (mic sensitivity): ~70% of the former
+     width (owner request), still centered */
   margin: 20px auto 0;
   width: min(70%, 252px);
 }

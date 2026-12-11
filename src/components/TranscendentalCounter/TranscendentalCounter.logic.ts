@@ -33,7 +33,7 @@
  * shell, the FeastBand pattern).
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ensureAudio, playCompletion, playMilestone, playTick } from '@/lib/chime';
+import { ensureAudio, playCompletion, playMilestone } from '@/lib/chime';
 import {
   DEFAULT_SETTINGS,
   loadCounterCount,
@@ -337,6 +337,14 @@ export function useTranscendentalCounterLogic(
     [fadeAudio, paintRing, rolloverIfNewDay, vibrate],
   );
 
+  /** Stop Listen mode and release the microphone. Defined before commit(),
+      which calls it when a run finishes. */
+  const stopMic = useCallback(() => {
+    voiceRef.current?.stop();
+    voiceRef.current = null;
+    setMicOn(false);
+  }, []);
+
   /** The COMMIT action — the one and only place a count registers (D3). */
   const commit = useCallback(() => {
     // A hold can straddle midnight: roll over FIRST so this count opens the
@@ -400,12 +408,15 @@ export function useTranscendentalCounterLogic(
 
     if (next === 0) {
       // Completion ALWAYS wins at zero (§2.5) — even though 95 % 19 === 0.
-      if (settingsRef.current.soundOn) playCompletion();
+      if (settingsRef.current.finishSound) playCompletion();
       fireCue('completion');
       vibrate([30, 60, 30]);
       setLiveMessage(fillTemplate(locale, dict.counter.srDone, { t }));
+      // The run is finished: release the microphone, however this last
+      // count was made (a hold, a tap or a spoken repetition).
+      stopMic();
     } else if (z > 0 && completed % z === 0) {
-      if (settingsRef.current.soundOn) playMilestone();
+      if (settingsRef.current.stepSound) playMilestone();
       fireCue('milestone');
       vibrate(20);
       // milestone + the new remaining count, both announced (§4.3)
@@ -417,12 +428,9 @@ export function useTranscendentalCounterLogic(
         )}`,
       );
     } else {
-      // the optional secondary sound: a soft tick on every ordinary count
-      // (milestone/completion counts already ring their own chime)
-      if (settingsRef.current.soundOn && settingsRef.current.tickOn) playTick();
       setLiveMessage(fillTemplate(locale, dict.counter.srCount, { n: next }));
     }
-  }, [dict, fireCue, locale, rolloverIfNewDay, vibrate]);
+  }, [dict, fireCue, locale, rolloverIfNewDay, stopMic, vibrate]);
 
   /** HOLDING/ARMED --PRESS_END--> IDLE|DONE (counts iff armed — D3). */
   const pressEnd = useCallback(
@@ -629,7 +637,7 @@ export function useTranscendentalCounterLogic(
     [applySettings],
   );
 
-  /** Z stepper: 0 = off, else 1–19 (Decision D2). */
+  /** Z stepper, 1–19 (Decision D2): the N of "Sound each N repetitions". */
   const stepZ = useCallback(
     (delta: number) => {
       applySettings({
@@ -639,16 +647,16 @@ export function useTranscendentalCounterLogic(
     [applySettings],
   );
 
-  const toggleSound = useCallback(
-    () => applySettings({ soundOn: !settingsRef.current.soundOn }),
+  const toggleFinishSound = useCallback(
+    () => applySettings({ finishSound: !settingsRef.current.finishSound }),
+    [applySettings],
+  );
+  const toggleStepSound = useCallback(
+    () => applySettings({ stepSound: !settingsRef.current.stepSound }),
     [applySettings],
   );
   const toggleHaptic = useCallback(
     () => applySettings({ hapticOn: !settingsRef.current.hapticOn }),
-    [applySettings],
-  );
-  const toggleTick = useCallback(
-    () => applySettings({ tickOn: !settingsRef.current.tickOn }),
     [applySettings],
   );
   /** SOUNDTRACK_CHANGE: 0 = off, 1–6 = the looped ambient track. */
@@ -767,16 +775,10 @@ export function useTranscendentalCounterLogic(
     };
   }, []);
 
-  /** Stop Listen mode and release the microphone. */
-  const stopMic = useCallback(() => {
-    voiceRef.current?.stop();
-    voiceRef.current = null;
-    setMicOn(false);
-  }, []);
-
   /** LISTEN MODE: each detected spoken repetition routes through the SAME
       commit() as a hold — so gap seconds, history, chimes, and the pace
-      graph all record identically. Auto-stops on completion. */
+      graph all record identically. Auto-stops on completion (commit()
+      releases the mic whichever input made the last count). */
   const toggleMic = useCallback(async () => {
     if (voiceRef.current) {
       stopMic();
@@ -797,8 +799,7 @@ export function useTranscendentalCounterLogic(
             extraSec: 0,
             gapBeforeSec: u.silenceSec,
           };
-          commit();
-          if (remainingRef.current <= 0) stopMic(); // completion → release the mic
+          commit(); // the last count releases the mic itself
         },
       });
       voiceRef.current = handle;
@@ -950,10 +951,8 @@ export function useTranscendentalCounterLogic(
       settings.dwellSec === 0
         ? dict.counter.dwellTap
         : fillTemplate(locale, dict.counter.dwellValue, { s: settings.dwellSec }),
-    zReadout:
-      settings.zInterval === 0
-        ? dict.counter.chimeOff
-        : formatNumber(locale, settings.zInterval),
+    zReadout: formatNumber(locale, settings.zInterval),
+    zUnit: settings.zInterval === 1 ? dict.counter.eachSoundAfterOne : dict.counter.eachSoundAfter,
     quickChips: QUICK_TARGETS.map((value) => ({
       value,
       label: formatNumber(locale, value),
@@ -979,9 +978,9 @@ export function useTranscendentalCounterLogic(
     setTarget,
     setDwell,
     stepZ,
-    toggleSound,
+    toggleFinishSound,
+    toggleStepSound,
     toggleHaptic,
-    toggleTick,
     setSoundtrack,
     setSoundtrackVol,
     reset,

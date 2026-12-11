@@ -5,6 +5,8 @@
  * Nothing is uploaded; the result goes to the phone's own share sheet.
  */
 
+import { initialOf, initialSrc, splitInitial } from './initials';
+import type { InitialTint } from './initials';
 import { drawSceneMotion } from './scene-motion';
 
 export interface ShareContent {
@@ -15,6 +17,8 @@ export interface ShareContent {
   art: string | null;
   /** Small print under the citation, e.g. the copyright notice. */
   notice: string;
+  /** Colour of the illuminated first letter, as on Daily; none → plain text. */
+  tint?: InitialTint;
 }
 
 const W = 1080;
@@ -29,10 +33,10 @@ const SOFT = '#7b8098';
 /** The loop phase used for the still picture (mid-motion looks fuller). */
 const STILL = 0.37;
 
-async function loadArt(url: string): Promise<HTMLImageElement | null> {
+async function loadSvg(url: string, width: number, height: number): Promise<HTMLImageElement | null> {
   try {
     // give the SVG a real pixel size, or canvases draw it at a tiny default
-    const svg = (await (await fetch(url)).text()).replace('<svg ', '<svg width="900" height="1440" ');
+    const svg = (await (await fetch(url)).text()).replace('<svg ', `<svg width="${width}" height="${height}" `);
     const blobUrl = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
     const img = new Image();
     img.decoding = 'async';
@@ -47,21 +51,80 @@ async function loadArt(url: string): Promise<HTMLImageElement | null> {
   }
 }
 
-function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
-  const lines: string[] = [];
-  for (const para of text.split(/\n+/)) {
+interface Line {
+  text: string;
+  /** From the left margin: lines beside the illuminated letter move right. */
+  x: number;
+  /** Top of the line, from the top of the passage. */
+  y: number;
+}
+
+interface Layout {
+  lines: Line[];
+  height: number;
+  /** Where the illuminated letter sits (top, from the top of the passage). */
+  tile: { y: number; edge: number } | null;
+}
+
+/**
+ * Set the passage as lines. With an illuminated letter, as on Daily, the
+ * tile is about two lines tall and the words wrap around it; a short
+ * opening line ("O God!") sits beside it, centred, and the next paragraph
+ * begins below.
+ */
+function setPassage(
+  ctx: CanvasRenderingContext2D,
+  paras: string[],
+  size: number,
+  tile: 'none' | 'wrap' | 'opening',
+): Layout {
+  const lead = Math.round(size * 1.5);
+  const edge = Math.round(size * 2.6);
+  const indent = tile === 'none' ? 0 : edge + Math.round(size * 0.6);
+  let tileY = Math.round(size * 0.12); // level with the tops of the first letters
+  const lines: Line[] = [];
+  let y = 0;
+  const besideTile = (top: number) => (tile !== 'none' && top < tileY + edge ? indent : 0);
+
+  const setPara = (para: string, fixedX?: number): Line[] => {
+    const first = lines.length;
     let line = '';
-    for (const word of para.trim().split(/\s+/)) {
+    let x = fixedX ?? besideTile(y);
+    for (const word of para.split(/\s+/)) {
       const next = line ? `${line} ${word}` : word;
-      if (line && ctx.measureText(next).width > maxWidth) {
-        lines.push(line);
+      if (line && ctx.measureText(next).width > W - PAD * 2 - x) {
+        lines.push({ text: line, x, y });
+        y += lead;
         line = word;
+        x = fixedX ?? besideTile(y);
       } else line = next;
     }
-    lines.push(line, ''); // blank line between paragraphs
-  }
-  lines.pop();
-  return lines;
+    lines.push({ text: line, x, y });
+    y += lead;
+    return lines.slice(first);
+  };
+
+  paras.forEach((para, i) => {
+    if (i > 0) y += lead * 0.55; // space between paragraphs
+    if (i > 0 || tile !== 'opening') {
+      setPara(para);
+      return;
+    }
+    // centre the opening line(s) on the tile, or the tile on them
+    const row = setPara(para, indent);
+    const capTop = row[0].y + size * 0.31;
+    const baseline = row[row.length - 1].y + size;
+    const shift = Math.round(tileY + edge / 2 - (capTop + baseline) / 2);
+    if (shift > 0) row.forEach((l) => (l.y += shift));
+    else tileY -= shift;
+    y = Math.max(y + Math.max(shift, 0), tileY + edge);
+  });
+
+  return {
+    lines,
+    height: tile === 'none' ? y : Math.max(y, tileY + edge),
+    tile: tile === 'none' ? null : { y: tileY, edge },
+  };
 }
 
 export interface ShareCard {
@@ -72,20 +135,26 @@ export interface ShareCard {
 
 /** Lay the card out once; `draw` can then repaint it for each video frame. */
 export async function createShareCard(content: ShareContent): Promise<ShareCard> {
-  const art = content.art ? await loadArt(content.art) : null;
+  const art = content.art ? await loadSvg(content.art, 900, 1440) : null;
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d') as CanvasRenderingContext2D;
+
+  // the illuminated first letter, as on Daily — but a selection that starts
+  // mid-sentence (small letter) keeps its own words
+  const paras = content.text.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+  const first = paras[0] ?? '';
+  const letter = content.tint && /^\p{Lu}/u.test(first) ? initialOf(first) : null;
+  const tile = letter && content.tint ? await loadSvg(initialSrc(letter, content.tint), 360, 360) : null;
+  if (tile) paras[0] = splitInitial(first)[1];
 
   // type shrinks as the passage grows, so short quotes feel generous
   const n = content.text.length;
   const size = n < 160 ? 58 : n < 320 ? 50 : n < 600 ? 42 : n < 1000 ? 36 : 31;
-  const lead = Math.round(size * 1.5);
   ctx.font = `${size}px ${SERIF}`;
-  const lines = wrap(ctx, content.text, W - PAD * 2);
-  const textH = lines.reduce((h, l) => h + (l ? lead : lead * 0.55), 0);
+  const passage = setPassage(ctx, paras, size, !tile ? 'none' : paras.length > 1 && first.length <= 60 ? 'opening' : 'wrap');
   const citeH = 150;
   const footH = 96;
-  const need = BAND + 150 + textH + citeH + footH;
+  const need = BAND + 150 + passage.height + citeH + footH;
   const H = Math.max(MIN_H, Math.ceil(need));
   const top = BAND + 150 + (H - need) / 2; // centre short passages
   canvas.width = W;
@@ -132,18 +201,23 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
     ctx.font = `170px ${SERIF}`;
     ctx.fillText('“', W / 2, BAND + 132);
 
+    // the illuminated first letter, with the soft shadow it has on Daily
+    if (tile && passage.tile) {
+      ctx.save();
+      ctx.shadowColor = 'rgba(47, 53, 80, 0.22)';
+      ctx.shadowBlur = Math.round(size * 0.22);
+      ctx.shadowOffsetY = Math.round(size * 0.05);
+      ctx.drawImage(tile, PAD, top + passage.tile.y, passage.tile.edge, passage.tile.edge);
+      ctx.restore();
+    }
+
     // the words
     ctx.fillStyle = INK;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'alphabetic';
     ctx.font = `${size}px ${SERIF}`;
-    let y = top + size;
-    for (const line of lines) {
-      if (line) {
-        ctx.fillText(line, PAD, y);
-        y += lead;
-      } else y += lead * 0.55;
-    }
+    for (const line of passage.lines) ctx.fillText(line.text, PAD + line.x, top + line.y + size);
+    let y = top + size + passage.height;
 
     // citation
     y += 22;

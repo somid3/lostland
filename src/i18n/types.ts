@@ -173,20 +173,18 @@ export interface Dictionary {
     dwellValue: string;
     /** Dwell readout when the slider is at 0 (tap to count, no hold). */
     dwellTap: string;
-    /** Z / milestone stepper: label, unit word, the "off" word, ± arias. */
-    chimeLabel: string;
-    chimeUnit: string;
-    chimeOff: string;
+    /** The two sound toggles: "Sound when finished", and "Sound each [Z]
+        repetitions" (the words before and after the inline Z stepper; the
+        singular after-word when Z is 1) with the stepper's ± arias. */
+    finishSoundLabel: string;
+    eachSoundBefore: string;
+    eachSoundAfter: string;
+    eachSoundAfterOne: string;
     zLess: string;
     zMore: string;
-    /** Sound + haptic toggles (labels + small clarifying sublines). */
-    soundLabel: string;
-    soundSub: string;
+    /** Haptic toggle (label + small clarifying subline). */
     hapticLabel: string;
     hapticSub: string;
-    /** Per-count tick toggle (secondary sound on every count). */
-    tickLabel: string;
-    tickSub: string;
     /** Ambient soundtrack picker (Off + ten looped tracks; names invariant). */
     trackLabel: string;
     trackSub: string;
@@ -201,8 +199,7 @@ export interface Dictionary {
     /** "More settings" group legends. */
     secCounting: string;
     secSound: string;
-    secMic: string;
-    /** Mic sensitivity slider: label + its two endpoints. */
+    /** Mic sensitivity slider (the one control under the dial): label + its two endpoints. */
     micSensLabel: string;
     micSensQuiet: string;
     micSensLoud: string;

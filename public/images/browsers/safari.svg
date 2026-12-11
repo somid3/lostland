@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Safari's compass, marking the Safari steps of the install hint. -->
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d5dae1"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1bd4fe"/>
+      <stop offset="1" stop-color="#1d5bef"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="23.5" fill="url(#rim)"/>
+  <circle cx="24" cy="24" r="21" fill="url(#sky)"/>
+  <!-- 36 marks round the dial -->
+  <circle cx="24" cy="24" r="18.7" fill="none" stroke="#fff" stroke-opacity="0.8" stroke-width="2.4" pathLength="360" stroke-dasharray="1.6 8.4"/>
+  <!-- the needle: red to the north-east, white to the south-west -->
+  <g transform="rotate(45 24 24)">
+    <path fill="#ff3b30" d="M24 6.5 27.3 24h-6.6z"/>
+    <path fill="#fff" d="M24 41.5 20.7 24h6.6z"/>
+  </g>
+</svg>

@@ -76,13 +76,43 @@
   color: var(--ink-900, #141414);
 }
 
+/* ---- one card per browser: its logo and name, then its own steps ---- */
+.ih-bundles {
+  margin: 18px auto 0;
+  max-width: 330px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+.ih-bundle {
+  padding: 12px 14px 14px;
+  border-radius: 14px;
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
+  opacity: 0;
+  animation: ih-rise 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+.ih-browser {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-900, #141414);
+}
+.ih-logo {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
 /* ---- the numbered steps ---- */
 .ih-steps {
   list-style: none;
-  margin: 16px auto 0;
+  margin: 0;
   padding: 0;
-  max-width: 306px;
-  text-align: left;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -120,7 +150,7 @@
 .ih-text {
   font-size: 12.5px;
   line-height: 1.5;
-  color: var(--ink-600, #4a4a4a);
+  color: var(--ink-700, #3d3d3d);
 }
 .ih-chip {
   display: inline-flex;
@@ -156,6 +186,7 @@ html[data-theme='dark'] .ih-wordmark {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ih-bundle,
   .ih-step {
     animation: none;
     opacity: 1;

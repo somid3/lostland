@@ -13,8 +13,9 @@ import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
+import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
-import { initialOf, sizeScale, useDailyLogic } from './Daily.logic';
+import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
 import type { DailyProps, DailyText } from './Daily.types';
@@ -70,17 +71,18 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
       <div className="daily-text" lang="en" dir="ltr" data-daily-text={kind}>
         {text.paras.map((para, i) => {
           const initial = i === 0 ? initialOf(para) : null;
-          return initial ? (
+          if (!initial) return <p key={i}>{para}</p>;
+          // the letter (and a space after a one-letter word like "O") stays
+          // in the text, unseen, for copy and share
+          const [lead, rest] = splitInitial(para);
+          return (
             <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
-              {/* an illuminated tile stands in for the first letter; the
-                  letter itself stays in the text (unseen) for copy and share */}
+              {/* an illuminated tile stands in for the first letter */}
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
-              <img className="daily-initial" src={`/images/initials/${initial}-${kind === 'quote' ? 'rose' : 'blue'}.svg`} alt="" aria-hidden="true" />
-              <span className="daily-initial-letter">{para[0]}</span>
-              {para.slice(1)}
+              <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
+              <span className="daily-initial-letter">{lead}</span>
+              {rest}
             </p>
-          ) : (
-            <p key={i}>{para}</p>
           );
         })}
       </div>

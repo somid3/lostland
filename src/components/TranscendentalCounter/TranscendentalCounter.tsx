@@ -25,6 +25,8 @@ import {
   SOUNDTRACK_NAMES,
   TARGET_MAX,
   TARGET_MIN,
+  Z_MAX,
+  Z_MIN,
 } from './TranscendentalCounter.types';
 import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
 /* part 1: screen + sliders + circle/ring; part 2: cues + phrase +
@@ -207,45 +209,79 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the reverent framing line (FR-42.2) — now below the dial */}
       <p className="counter-frame">{dict.counter.frame}</p>
 
-      {/* the CONTROLS card: repetitions + settings, fenced off from the
-          journal and the calendar below it */}
+      {/* the CONTROLS card: microphone sensitivity + settings, fenced off
+          from the journal and the calendar below it */}
       <div className="counter-controls">
-      {/* TARGET slider (FR-43.1) — a control row under the dial, Nest-style */}
-      <div className="cslider cslider--target">
+      {/* MIC SENSITIVITY — the one control under the dial (owner request:
+          it matters more than the target); applies live while listening */}
+      <div className="cslider cslider--lead cslider--sens">
         <div className="cslider-head">
-          <label className="cslider-label" htmlFor="tc-target">
-            {dict.counter.targetLabel}
+          <label className="cslider-label" htmlFor="tc-sens">
+            {dict.counter.micSensLabel}
           </label>
-          <span className="cslider-val" aria-hidden="true">
-            {logic.targetReadout}
-          </span>
         </div>
         <div
           className="cslider-rail"
-          style={{ '--pct01': logic.targetFraction } as React.CSSProperties}
+          style={{ '--pct01': settings.micSensitivity } as React.CSSProperties}
         >
           <span className="cslider-fill" aria-hidden="true" />
           <input
-            id="tc-target"
+            id="tc-sens"
             type="range"
-            min={TARGET_MIN}
-            max={TARGET_MAX}
-            step={1}
-            value={settings.target}
-            aria-valuetext={logic.targetReadout}
-            onChange={(e) => logic.setTarget(Number(e.target.value))}
+            min={0}
+            max={1}
+            step={0.05}
+            value={settings.micSensitivity}
+            aria-label={dict.counter.micSensLabel}
+            onChange={(e) => logic.setMicSensitivity(Number(e.target.value))}
           />
+        </div>
+        {/* which end is which: out loud ← → whisper */}
+        <div className="cslider-ends" aria-hidden="true">
+          <span>{dict.counter.micSensLoud}</span>
+          <span>{dict.counter.micSensQuiet}</span>
         </div>
       </div>
 
       {/* MORE SETTINGS — collapsed by default so the screen stays calm
-          (FR-42.4): dwell slider, Z stepper, sound + haptic toggles */}
+          (FR-42.4): target + dwell sliders, the two sound toggles (with the
+          Z stepper), soundtrack, haptic */}
       <details className="counter-more">
         <summary>{dict.counter.more}</summary>
         <div className="more-panel">
           {/* ── Counting ── */}
           <fieldset className="more-group">
             <legend>{dict.counter.secCounting}</legend>
+          {/* TARGET slider (FR-43.1) */}
+          <div className="more-row more-row--slider">
+            <div className="cslider cslider--target">
+              <div className="cslider-head">
+                <label className="cslider-label" htmlFor="tc-target">
+                  {dict.counter.targetLabel}
+                </label>
+                <span className="cslider-val" aria-hidden="true">
+                  {logic.targetReadout}
+                </span>
+              </div>
+              <div
+                className="cslider-rail"
+                style={{ '--pct01': logic.targetFraction } as React.CSSProperties}
+              >
+                <span className="cslider-fill" aria-hidden="true" />
+                <input
+                  id="tc-target"
+                  type="range"
+                  min={TARGET_MIN}
+                  max={TARGET_MAX}
+                  step={1}
+                  value={settings.target}
+                  aria-valuetext={logic.targetReadout}
+                  onChange={(e) => logic.setTarget(Number(e.target.value))}
+                />
+              </div>
+            </div>
+          </div>
+
           <div className="more-row more-row--slider">
             <div className="cslider cslider--dwell">
               <div className="cslider-head">
@@ -280,60 +316,52 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
           {/* ── Sound ── */}
           <fieldset className="more-group">
             <legend>{dict.counter.secSound}</legend>
+          {/* the completion chime at zero */}
           <div className="more-row">
-            <span className="more-label">
-              {dict.counter.chimeLabel}
-              <span className="more-sub">{dict.counter.chimeUnit}</span>
-            </span>
-            <span className="zctl">
-              <button
-                type="button"
-                aria-label={dict.counter.zLess}
-                disabled={settings.zInterval <= 0}
-                onClick={() => logic.stepZ(-1)}
-              >
-                −
-              </button>
-              <span className="zval">{logic.zReadout}</span>
-              <button
-                type="button"
-                aria-label={dict.counter.zMore}
-                disabled={settings.zInterval >= 19}
-                onClick={() => logic.stepZ(1)}
-              >
-                +
-              </button>
-            </span>
-          </div>
-
-          <div className="more-row">
-            <span className="more-label">
-              {dict.counter.soundLabel}
-              <span className="more-sub">{dict.counter.soundSub}</span>
-            </span>
+            <span className="more-label">{dict.counter.finishSoundLabel}</span>
             <button
               type="button"
               className="toggle"
               role="switch"
-              aria-checked={settings.soundOn}
-              aria-label={dict.counter.soundLabel}
-              onClick={logic.toggleSound}
+              aria-checked={settings.finishSound}
+              aria-label={dict.counter.finishSoundLabel}
+              onClick={logic.toggleFinishSound}
             />
           </div>
 
-          {/* the optional per-count tick (secondary sound) */}
+          {/* the milestone bell: "Sound each [− 19 +] repetitions" — the
+              stepper sits inside the sentence; Z also paces the visual cue */}
           <div className="more-row">
-            <span className="more-label">
-              {dict.counter.tickLabel}
-              <span className="more-sub">{dict.counter.tickSub}</span>
+            <span className="more-label more-label--each">
+              <span>{dict.counter.eachSoundBefore}</span>
+              <span className="zctl zctl--inline">
+                <button
+                  type="button"
+                  aria-label={dict.counter.zLess}
+                  disabled={settings.zInterval <= Z_MIN}
+                  onClick={() => logic.stepZ(-1)}
+                >
+                  −
+                </button>
+                <span className="zval">{logic.zReadout}</span>
+                <button
+                  type="button"
+                  aria-label={dict.counter.zMore}
+                  disabled={settings.zInterval >= Z_MAX}
+                  onClick={() => logic.stepZ(1)}
+                >
+                  +
+                </button>
+              </span>
+              <span>{logic.zUnit}</span>
             </span>
             <button
               type="button"
               className="toggle"
               role="switch"
-              aria-checked={settings.tickOn}
-              aria-label={dict.counter.tickLabel}
-              onClick={logic.toggleTick}
+              aria-checked={settings.stepSound}
+              aria-label={`${dict.counter.eachSoundBefore} ${logic.zReadout} ${logic.zUnit}`}
+              onClick={logic.toggleStepSound}
             />
           </div>
 
@@ -402,41 +430,6 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
                 aria-label={dict.counter.hapticLabel}
                 onClick={logic.toggleHaptic}
               />
-            </div>
-          </fieldset>
-
-          {/* ── Microphone ── */}
-          <fieldset className="more-group">
-            <legend>{dict.counter.secMic}</legend>
-            <div className="more-row more-row--slider">
-              <div className="cslider cslider--sens">
-                <div className="cslider-head">
-                  <label className="cslider-label" htmlFor="tc-sens">
-                    {dict.counter.micSensLabel}
-                  </label>
-                </div>
-                <div
-                  className="cslider-rail"
-                  style={{ '--pct01': settings.micSensitivity } as React.CSSProperties}
-                >
-                  <span className="cslider-fill" aria-hidden="true" />
-                  <input
-                    id="tc-sens"
-                    type="range"
-                    min={0}
-                    max={1}
-                    step={0.05}
-                    value={settings.micSensitivity}
-                    aria-label={dict.counter.micSensLabel}
-                    onChange={(e) => logic.setMicSensitivity(Number(e.target.value))}
-                  />
-                </div>
-                {/* which end is which: out loud ← → whisper */}
-                <div className="cslider-ends" aria-hidden="true">
-                  <span>{dict.counter.micSensLoud}</span>
-                  <span>{dict.counter.micSensQuiet}</span>
-                </div>
-              </div>
             </div>
           </fieldset>
 
