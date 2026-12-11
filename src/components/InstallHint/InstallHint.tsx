@@ -1,20 +1,21 @@
 'use client';
 
 /**
- * InstallHint — a footer that shows how to save Lostland to the home screen,
- * then how to make it the browser's start page.
- * The user picks their device with a sliding iPhone / Android / Laptop toggle and the steps
- * for that device animate in one after another (a small, calm reveal), bundled
- * per browser under its logo. The start-page steps sit behind one quiet button
- * and follow the same toggle: on a laptop, one card at a time for Chrome, Edge,
- * Safari or Firefox (a second, smaller toggle that opens on the visitor's own
- * browser); on Android, Chrome's Homepage setting; on iPhone and iPad, where
- * Safari and Chrome can't be set to open a page, a short note instead of the
- * button. Hidden once already installed (standalone). English copy for now.
+ * InstallHint — a footer that shows how to save Lostland as an app, or how to
+ * make it the browser's start page.
+ * A toggle on top picks between the two ("Install as app" / "Make start page");
+ * under it the user picks their device with a sliding iPhone / Android / Laptop
+ * toggle, and the steps for that device animate in one after another (a small,
+ * calm reveal), bundled per browser under its logo. For the start page: on a
+ * laptop, one card at a time for Chrome, Edge, Safari or Firefox (a third,
+ * smaller toggle that opens on the visitor's own browser); on Android, Chrome's
+ * Homepage setting; on iPhone and iPad, where Safari and Chrome can't be set to
+ * open a page, a short note that points back to installing the app. Hidden once
+ * already installed (standalone). English copy for now.
  */
 import type { ReactElement } from 'react';
 import { useInstallHintLogic } from './InstallHint.logic';
-import type { Browser, Bundle, InstallOs, StepIcon } from './InstallHint.types';
+import type { Browser, Bundle, HintMode, InstallOs, StepIcon } from './InstallHint.types';
 import './InstallHint.styles.css';
 
 /** iOS share glyph (box + up arrow). */
@@ -69,13 +70,6 @@ const InstallIcon = () => (
     <path d="M12 3v8" />
     <path d="M9 8.5l3 3 3-3" />
     <path d="M8 20h8" />
-  </svg>
-);
-
-/** The start-page button's chevron (turns over when the steps are open). */
-const ChevronIcon = () => (
-  <svg className="ih-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="m6 9 6 6 6-6" />
   </svg>
 );
 
@@ -222,6 +216,25 @@ const BundleCard = ({ bundle, delay }: { bundle: Bundle; delay: number }) => (
   </div>
 );
 
+const MODE_TABS: Array<{ id: HintMode; label: string }> = [
+  { id: 'install', label: 'Install as app' },
+  { id: 'start', label: 'Make start page' },
+];
+
+/** The line over the device toggle: what the steps below will do. */
+const LEADS: Record<HintMode, Record<InstallOs, string>> = {
+  install: {
+    ios: 'Save this app to your home screen',
+    android: 'Save this app to your home screen',
+    laptop: 'Save this app to your laptop',
+  },
+  start: {
+    ios: 'Keep Lostland a tap away',
+    android: 'Make Lostland Chrome’s homepage',
+    laptop: 'Open Lostland each time your browser starts',
+  },
+};
+
 const TABS: Array<{ id: InstallOs; label: string }> = [
   { id: 'ios', label: 'iPhone / iPad' },
   { id: 'android', label: 'Android' },
@@ -236,11 +249,10 @@ const BROWSER_TABS: Array<{ id: Browser; label: string }> = [
 ];
 
 export const InstallHint = () => {
-  const { mounted, standalone, os, selectOs, startOpen, toggleStart, browser, selectBrowser } = useInstallHintLogic();
+  const { mounted, standalone, mode, selectMode, os, selectOs, browser, selectBrowser } = useInstallHintLogic();
   // Nothing to show before mount or once it's already installed.
   if (!mounted || standalone) return null;
 
-  const bundles = BUNDLES[os];
   const start = os === 'laptop' ? START_LAPTOP[browser] : os === 'android' ? START_ANDROID : null;
 
   return (
@@ -251,7 +263,24 @@ export const InstallHint = () => {
       {/* the instructions sit together on their own off-white band;
           the wordmark rests below it on the page */}
       <div className="ih-panel">
-        <p className="ih-lead">{os === 'laptop' ? 'Save this app to your laptop' : 'Save this app to your home screen'}</p>
+        {/* what to set up: the app itself, or the browser's start page */}
+        <div className="ih-seg ih-seg--mode" role="tablist" aria-label="Choose what to set up">
+          <span className={`ih-seg-thumb ih-seg-thumb--${mode}`} aria-hidden="true" />
+          {MODE_TABS.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={mode === tab.id}
+              className={`ih-seg-btn${mode === tab.id ? ' is-active' : ''}`}
+              onClick={() => selectMode(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+
+        <p className="ih-lead">{LEADS[mode][os]}</p>
 
         <div className="ih-seg" role="tablist" aria-label="Choose your device">
           <span className={`ih-seg-thumb ih-seg-thumb--${os}`} aria-hidden="true" />
@@ -269,58 +298,48 @@ export const InstallHint = () => {
           ))}
         </div>
 
-        {/* key={os} remounts the bundles so the staggered reveal replays on switch */}
-        <div className="ih-bundles" key={os}>
-          {bundles.map((bundle, g) => (
-            <BundleCard bundle={bundle} delay={g * 160} key={bundle.browser} />
-          ))}
-        </div>
-
-        {/* Start page: one quiet button that opens its steps, so the footer
-            stays short. key: on a device switch this part rises after the
-            install cards; a browser switch re-reveals just its card */}
-        <div className="ih-start" style={{ animationDelay: `${bundles.length * 160}ms` }} key={`start-${os}`}>
-          {start ? (
-            <>
-              <button
-                type="button"
-                className="ih-start-btn"
-                aria-expanded={startOpen}
-                aria-controls="ih-start-steps"
-                onClick={toggleStart}
-              >
-                {os === 'android' ? 'Make Lostland your homepage' : 'Make Lostland your start page'}
-                <ChevronIcon />
-              </button>
-              <div className="ih-start-steps" id="ih-start-steps" hidden={!startOpen}>
-                {os === 'laptop' && (
-                  <div className="ih-seg ih-seg--browsers" role="tablist" aria-label="Choose your browser">
-                    <span className={`ih-seg-thumb ih-seg-thumb--${browser}`} aria-hidden="true" />
-                    {BROWSER_TABS.map((tab) => (
-                      <button
-                        key={tab.id}
-                        type="button"
-                        role="tab"
-                        aria-selected={browser === tab.id}
-                        className={`ih-seg-btn${browser === tab.id ? ' is-active' : ''}`}
-                        onClick={() => selectBrowser(tab.id)}
-                      >
-                        {tab.label}
-                      </button>
-                    ))}
-                  </div>
-                )}
-                <div className="ih-bundles" key={start.browser}>
-                  <BundleCard bundle={start} delay={0} />
-                </div>
+        {mode === 'install' ? (
+          // the key remounts the cards, so the staggered reveal replays on a switch
+          <div className="ih-bundles" key={`install-${os}`}>
+            {BUNDLES[os].map((bundle, g) => (
+              <BundleCard bundle={bundle} delay={g * 160} key={bundle.browser} />
+            ))}
+          </div>
+        ) : (
+          // key: a device switch re-reveals this part; a browser switch, just its card
+          <div className="ih-start" key={`start-${os}`}>
+            {os === 'laptop' && (
+              <div className="ih-seg ih-seg--browsers" role="tablist" aria-label="Choose your browser">
+                <span className={`ih-seg-thumb ih-seg-thumb--${browser}`} aria-hidden="true" />
+                {BROWSER_TABS.map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={browser === tab.id}
+                    className={`ih-seg-btn${browser === tab.id ? ' is-active' : ''}`}
+                    onClick={() => selectBrowser(tab.id)}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
               </div>
-            </>
-          ) : (
-            <p className="ih-start-none">
-              Safari and Chrome on iPhone and iPad can’t open to a page you pick — use the home-screen icon instead.
-            </p>
-          )}
-        </div>
+            )}
+            {start ? (
+              <div className="ih-bundles" key={start.browser}>
+                <BundleCard bundle={start} delay={0} />
+              </div>
+            ) : (
+              <p className="ih-start-none">
+                Safari and Chrome on iPhone and iPad can’t open to a page you pick — use the home-screen icon
+                instead.{' '}
+                <button type="button" className="ih-link" onClick={() => selectMode('install')}>
+                  Show me how
+                </button>
+              </p>
+            )}
+          </div>
+        )}
 
         <p className="ih-note">Your progress and settings are saved on this device.</p>
       </div>

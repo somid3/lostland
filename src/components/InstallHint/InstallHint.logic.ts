@@ -1,14 +1,15 @@
 'use client';
 
 /**
- * InstallHint logic — pick the default device tab from the user agent (they can
- * switch it), pick the default browser for the start-page steps the same way,
- * open and close those steps, and detect whether we're already installed
- * (standalone → hide the hint). All
- * browser reads happen after mount so the server shell never mismatches.
+ * InstallHint logic — keep which option the top toggle shows (install the app,
+ * or make it the start page), pick the default device tab from the user agent
+ * (they can switch it), pick the default browser for the start-page steps the
+ * same way, and detect whether we're already installed (standalone → hide the
+ * hint). All browser reads happen after mount so the server shell never
+ * mismatches.
  */
 import { useEffect, useState } from 'react';
-import type { Browser, InstallHintLogic, InstallOs } from './InstallHint.types';
+import type { Browser, HintMode, InstallHintLogic, InstallOs } from './InstallHint.types';
 
 /**
  * The visitor's browser, for the Laptop start-page card. Edge and Opera also
@@ -27,8 +28,8 @@ function detectBrowser(ua: string): Browser {
 export function useInstallHintLogic(): InstallHintLogic {
   const [mounted, setMounted] = useState(false);
   const [standalone, setStandalone] = useState(false);
+  const [mode, setMode] = useState<HintMode>('install');
   const [os, setOs] = useState<InstallOs>('ios');
-  const [startOpen, setStartOpen] = useState(false);
   const [browser, setBrowser] = useState<Browser>('chrome');
 
   useEffect(() => {
@@ -54,10 +55,10 @@ export function useInstallHintLogic(): InstallHintLogic {
   return {
     mounted,
     standalone,
+    mode,
+    selectMode: setMode,
     os,
     selectOs: setOs,
-    startOpen,
-    toggleStart: () => setStartOpen((open) => !open),
     browser,
     selectBrowser: setBrowser,
   };

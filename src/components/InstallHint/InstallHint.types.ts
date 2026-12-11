@@ -1,5 +1,8 @@
 /** InstallHint — types for the interactive "add to home screen" footer. */
 
+/** What the footer explains: saving the app, or making it the browser's start page. */
+export type HintMode = 'install' | 'start';
+
 export type InstallOs = 'ios' | 'android' | 'laptop';
 
 /** A browser with its own logo (public/images/browsers/<id>.svg) and steps. */
@@ -28,14 +31,14 @@ export interface InstallHintLogic {
   mounted: boolean;
   /** Already running as an installed standalone app → hide the hint. */
   standalone: boolean;
+  /** Which option the top toggle shows: install the app (the default) or make it the start page. */
+  mode: HintMode;
+  /** Switch between the two options. */
+  selectMode: (mode: HintMode) => void;
   /** Which device tab is selected (defaults to the detected device). */
   os: InstallOs;
   /** Switch the selected device tab. */
   selectOs: (os: InstallOs) => void;
-  /** Whether the start-page steps are open (closed by default, so the footer stays short). */
-  startOpen: boolean;
-  /** Open or close the start-page steps. */
-  toggleStart: () => void;
   /** Which browser's start-page steps the Laptop tab shows (defaults to the detected browser). */
   browser: Browser;
   /** Switch the start-page browser. */
