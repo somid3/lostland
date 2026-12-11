@@ -16,3 +16,4 @@ npm-debug.log*
 # unused generated cover videos (manifest is empty — kept locally, not committed/deployed)
 public/videos/
 .cache/
+__pycache__/
