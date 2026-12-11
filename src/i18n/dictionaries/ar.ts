@@ -159,6 +159,31 @@ export const ar: Dictionary = {
     srDone: 'اكتمل — {t} قيلت',
   },
 
+  /* تقويم الذكر تحت العدّاد ("Past"). «د» و«ث» اختصاران للدقيقة والثانية،
+     والفاصلة «،» بدل «·» لأن الصفر نقطة. */
+  history: {
+    sectionAria: 'سجل الذكر',
+    past: 'السجل',
+    prevYear: 'السنة السابقة',
+    prevMonth: 'الشهر السابق',
+    nextMonth: 'الشهر التالي',
+    nextYear: 'السنة التالية',
+    progress: '{reps} من {target}',
+    completed: 'اكتمل',
+    notFinished: 'لم يكتمل',
+    separator: '، ',
+    emptyHint: 'اضغط على يوم. يُحفظ ذكرك اليومي على هذا الجهاز.',
+    speechTitle: 'مدة نطق كل تكرار',
+    pausesTitle: 'الوقفة بين التكرارات',
+    gapsTitle: 'ثوانٍ لكل عدّة',
+    paceCaption: 'المجموع {total}، المتوسط {avg}، الأقصى {max}',
+    seconds: '{s} ث',
+    minutesSeconds: '{m} د {s} ث',
+    legendDone: 'مكتمل',
+    legendPartial: 'جزئي',
+    legendHint: 'كلما طال كان أفضل',
+  },
+
   gallery: {
     tagline: 'اسحب بطاقة. أشعل حوارًا.',
     footer: 'صُنع لضيافة التسعة عشر يومًا · اختر مجموعة والعب',

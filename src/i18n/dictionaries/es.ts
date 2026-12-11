@@ -154,6 +154,30 @@ export const es: Dictionary = {
     srDone: 'Completo — {t} recitadas',
   },
 
+  /* El calendario de práctica bajo el contador ("Past"). */
+  history: {
+    sectionAria: 'Historial de práctica',
+    past: 'Historial',
+    prevYear: 'Año anterior',
+    prevMonth: 'Mes anterior',
+    nextMonth: 'Mes siguiente',
+    nextYear: 'Año siguiente',
+    progress: '{reps}/{target}',
+    completed: 'Completado',
+    notFinished: 'Sin terminar',
+    separator: ' · ',
+    emptyHint: 'Toca un día. Tu práctica diaria se guarda en este dispositivo.',
+    speechTitle: 'Tiempo al decir cada repetición',
+    pausesTitle: 'Pausa entre repeticiones',
+    gapsTitle: 'Segundos por conteo',
+    paceCaption: 'total {total} · media {avg} · máx. {max}',
+    seconds: '{s} s',
+    minutesSeconds: '{m} min {s} s',
+    legendDone: 'completado',
+    legendPartial: 'empezado',
+    legendHint: 'más tiempo, mejor',
+  },
+
   gallery: {
     tagline: 'Saca una carta. Enciende la conversación.',
     footer: 'HECHO PARA LA FIESTA DE DIECINUEVE DÍAS · ELIGE UN MAZO Y A JUGAR',

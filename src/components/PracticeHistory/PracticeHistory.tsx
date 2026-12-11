@@ -5,26 +5,14 @@
  * shown below the counter. Completed days get a warm fill (deeper the longer
  * the sitting — "longer is better"); started-but-unfinished days get a distinct
  * amber ring and NEVER a time. Rendering only; state in the logic hook.
- * Copy is English for now (dates/numbers are localized via Intl).
+ * Copy comes from the dictionary's `history` block; dates, counts and
+ * durations arrive from the logic hook already in the locale's digits.
  */
 import type { CSSProperties } from 'react';
+import { getDictionary } from '@/i18n/get-dictionary';
 import { usePracticeHistoryLogic } from './PracticeHistory.logic';
 import type { PracticeHistoryProps } from './PracticeHistory.types';
 import './PracticeHistory.styles.css';
-
-function formatDuration(ms: number): string {
-  const total = Math.round(ms / 1000);
-  const m = Math.floor(total / 60);
-  const s = total % 60;
-  return m > 0 ? `${m}m ${s}s` : `${s}s`;
-}
-
-/** Seconds → a compact "4m 12s" (or "38s") total. */
-function formatTotal(sec: number): string {
-  const s = Math.round(sec);
-  const m = Math.floor(s / 60);
-  return m > 0 ? `${m}m ${s % 60}s` : `${s}s`;
-}
 
 /**
  * PaceGraph — one bar per repetition. Two of these are stacked in the day
@@ -34,10 +22,12 @@ function formatTotal(sec: number): string {
 const PaceGraph = ({
   values,
   title,
+  caption,
   variant,
 }: {
   values: number[];
   title: string;
+  caption: string;
   variant: 'speech' | 'pause';
 }) => {
   const W = 300;
@@ -46,8 +36,6 @@ const PaceGraph = ({
   // a day of all-zero values (very quick taps) still draws its small stub
   // bars: never divide by a tallest bar of 0
   const scale = max > 0 ? (H - 3) / max : 0;
-  const total = values.reduce((a, b) => a + b, 0);
-  const avg = total / values.length;
   const bw = W / values.length;
   return (
     <div className="phist-pace">
@@ -74,35 +62,35 @@ const PaceGraph = ({
           );
         })}
       </svg>
-      <p className="phist-pace-cap">
-        total {formatTotal(total)} · avg {avg.toFixed(1)}s · max {max.toFixed(1)}s
-      </p>
+      <p className="phist-pace-cap">{caption}</p>
     </div>
   );
 };
 
 export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
+  const dict = getDictionary(locale);
+  const sep = dict.history.separator;
   const l = usePracticeHistoryLogic(locale);
   if (!l.mounted) return null;
 
   return (
-    <section className="phist" aria-label="Practice history">
-      <h2 className="phist-past">Past</h2>
+    <section className="phist" aria-label={dict.history.sectionAria}>
+      <h2 className="phist-past">{dict.history.past}</h2>
       <div className="phist-head">
         <div className="phist-nav">
-          <button type="button" className="phist-arrow" aria-label="Previous year" onClick={l.prevYear}>
+          <button type="button" className="phist-arrow" aria-label={dict.history.prevYear} onClick={l.prevYear}>
             «
           </button>
-          <button type="button" className="phist-arrow" aria-label="Previous month" onClick={l.prevMonth}>
+          <button type="button" className="phist-arrow" aria-label={dict.history.prevMonth} onClick={l.prevMonth}>
             ‹
           </button>
         </div>
         <span className="phist-title">{l.monthLabel}</span>
         <div className="phist-nav">
-          <button type="button" className="phist-arrow" aria-label="Next month" onClick={l.nextMonth}>
+          <button type="button" className="phist-arrow" aria-label={dict.history.nextMonth} onClick={l.nextMonth}>
             ›
           </button>
-          <button type="button" className="phist-arrow" aria-label="Next year" onClick={l.nextYear}>
+          <button type="button" className="phist-arrow" aria-label={dict.history.nextYear} onClick={l.nextYear}>
             »
           </button>
         </div>
@@ -140,7 +128,7 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
               aria-pressed={l.selected?.key === c.key}
               onClick={() => c.key && l.select(c.key)}
             >
-              {c.day}
+              {c.label}
             </button>
           ),
         )}
@@ -150,16 +138,25 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
         {l.selected?.record ? (
           l.selected.record.completed ? (
             <>
-              <b>{l.selectedLabel}</b> · {l.selected.record.reps}/{l.selected.record.target} ·{' '}
-              {l.selected.record.durationMs != null ? formatDuration(l.selected.record.durationMs) : '—'} · Completed
+              <b>{l.selectedLabel}</b>
+              {sep}
+              {l.selectedProgress}
+              {sep}
+              {l.selectedDuration}
+              {sep}
+              {dict.history.completed}
             </>
           ) : (
             <>
-              <b>{l.selectedLabel}</b> · {l.selected.record.reps}/{l.selected.record.target} · Not finished
+              <b>{l.selectedLabel}</b>
+              {sep}
+              {l.selectedProgress}
+              {sep}
+              {dict.history.notFinished}
             </>
           )
         ) : (
-          <span className="phist-empty">Tap a day. Your daily practice is saved on this device.</span>
+          <span className="phist-empty">{dict.history.emptyHint}</span>
         )}
       </p>
 
@@ -167,14 +164,16 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
       {l.selected?.record?.speech && l.selected.record.speech.length >= 2 && (
         <PaceGraph
           values={l.selected.record.speech}
-          title="Time saying each repetition"
+          title={dict.history.speechTitle}
+          caption={l.paceCaption(l.selected.record.speech)}
           variant="speech"
         />
       )}
       {l.selected?.record?.pauses && l.selected.record.pauses.length >= 2 && (
         <PaceGraph
           values={l.selected.record.pauses}
-          title="Pause between repetitions"
+          title={dict.history.pausesTitle}
+          caption={l.paceCaption(l.selected.record.pauses)}
           variant="pause"
         />
       )}
@@ -184,15 +183,16 @@ export const PracticeHistory = ({ locale }: PracticeHistoryProps) => {
         l.selected.record.gaps.length >= 2 && (
           <PaceGraph
             values={l.selected.record.gaps}
-            title="Seconds per count"
+            title={dict.history.gapsTitle}
+            caption={l.paceCaption(l.selected.record.gaps)}
             variant="speech"
           />
         )}
 
       <p className="phist-legend" aria-hidden="true">
-        <span className="lg lg-done" /> completed
-        <span className="lg lg-partial" /> started
-        <span className="phist-hint">longer is better</span>
+        <span className="lg lg-done" /> {dict.history.legendDone}
+        <span className="lg lg-partial" /> {dict.history.legendPartial}
+        <span className="phist-hint">{dict.history.legendHint}</span>
       </p>
     </section>
   );

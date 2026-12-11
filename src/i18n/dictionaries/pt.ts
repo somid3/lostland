@@ -156,6 +156,30 @@ export const pt: Dictionary = {
     srDone: 'Completo — {t} recitadas',
   },
 
+  /* O calendário de prática sob o contador ("Past"). */
+  history: {
+    sectionAria: 'Histórico de prática',
+    past: 'Histórico',
+    prevYear: 'Ano anterior',
+    prevMonth: 'Mês anterior',
+    nextMonth: 'Mês seguinte',
+    nextYear: 'Ano seguinte',
+    progress: '{reps}/{target}',
+    completed: 'Concluído',
+    notFinished: 'Não concluído',
+    separator: ' · ',
+    emptyHint: 'Toque num dia. A sua prática diária fica guardada neste dispositivo.',
+    speechTitle: 'Tempo para dizer cada repetição',
+    pausesTitle: 'Pausa entre repetições',
+    gapsTitle: 'Segundos por contagem',
+    paceCaption: 'total {total} · média {avg} · máx. {max}',
+    seconds: '{s} s',
+    minutesSeconds: '{m} min {s} s',
+    legendDone: 'concluído',
+    legendPartial: 'iniciado',
+    legendHint: 'quanto mais tempo, melhor',
+  },
+
   gallery: {
     tagline: 'Tire uma carta. Acenda a conversa.',
     footer: 'FEITO PARA A FESTA DE DEZENOVE DIAS · ESCOLHA UM BARALHO E JOGUE',

@@ -157,6 +157,31 @@ export const fa: Dictionary = {
     srDone: 'کامل شد — {t} گفته شد',
   },
 
+  /* تقویم ذکر زیر شمارگر ("Past"). «از» به جای «/» و «،» به جای «·»،
+     تا با ممیز و صفر اشتباه نشوند. */
+  history: {
+    sectionAria: 'تاریخچهٔ ذکر',
+    past: 'گذشته',
+    prevYear: 'سال قبل',
+    prevMonth: 'ماه قبل',
+    nextMonth: 'ماه بعد',
+    nextYear: 'سال بعد',
+    progress: '{reps} از {target}',
+    completed: 'کامل شد',
+    notFinished: 'ناتمام',
+    separator: '، ',
+    emptyHint: 'روی یک روز بزنید. ذکر روزانهٔ شما روی همین دستگاه ذخیره می‌شود.',
+    speechTitle: 'زمان گفتن هر تکرار',
+    pausesTitle: 'مکث میان تکرارها',
+    gapsTitle: 'ثانیه به ازای هر شمارش',
+    paceCaption: 'مجموع {total}، میانگین {avg}، حداکثر {max}',
+    seconds: '{s} ثانیه',
+    minutesSeconds: '{m} دقیقه و {s} ثانیه',
+    legendDone: 'کامل',
+    legendPartial: 'شروع‌شده',
+    legendHint: 'هرچه طولانی‌تر، بهتر',
+  },
+
   gallery: {
     tagline: 'کارتی بردارید؛ گفت‌وگویی آغاز کنید.',
     footer: 'ساخته‌شده برای ضیافت نوزده‌روزه · دسته‌ای برگزینید و بازی کنید',

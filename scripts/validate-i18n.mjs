@@ -84,6 +84,8 @@ const CHROME_KEYS = [
   'glossLabel',
   'srDone',
   'transcendentalTitle',
+  // the practice calendar under the counter ("Past"):
+  'paceCaption',
 ];
 
 let errors = 0;

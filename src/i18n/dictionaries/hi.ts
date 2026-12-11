@@ -156,6 +156,30 @@ export const hi: Dictionary = {
     srDone: 'पूर्ण — {t} बार कहा गया',
   },
 
+  /* गणक के नीचे अभ्यास का कैलेंडर ("Past")। */
+  history: {
+    sectionAria: 'अभ्यास का इतिहास',
+    past: 'इतिहास',
+    prevYear: 'पिछला वर्ष',
+    prevMonth: 'पिछला महीना',
+    nextMonth: 'अगला महीना',
+    nextYear: 'अगला वर्ष',
+    progress: '{reps}/{target}',
+    completed: 'पूर्ण',
+    notFinished: 'अधूरा',
+    separator: ' · ',
+    emptyHint: 'किसी दिन पर टैप करें। आपका दैनिक अभ्यास इसी डिवाइस पर सहेजा जाता है।',
+    speechTitle: 'हर पुनरावृत्ति कहने का समय',
+    pausesTitle: 'पुनरावृत्तियों के बीच विराम',
+    gapsTitle: 'प्रति गिनती सेकंड',
+    paceCaption: 'कुल {total} · औसत {avg} · अधिकतम {max}',
+    seconds: '{s} सेकंड',
+    minutesSeconds: '{m} मिनट {s} सेकंड',
+    legendDone: 'पूर्ण',
+    legendPartial: 'शुरू किया',
+    legendHint: 'जितना लंबा, उतना अच्छा',
+  },
+
   gallery: {
     tagline: 'एक कार्ड खींचिए। बातचीत जगाइए।',
     footer: 'उन्नीस-दिवसीय दावत के लिए बना · एक डेक चुनिए और खेलिए',

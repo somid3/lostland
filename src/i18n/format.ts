@@ -23,17 +23,39 @@ export function intlLocale(locale: Locale): string {
 /** Intl instances are cheap to cache per locale (called in tight loops). */
 const numberFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
 
+/**
+ * The tag every number is formatted with. fa-IR uses Extended Arabic-Indic
+ * (Persian) digits; ar is pinned to the Eastern-Arabic ("arab") numbering
+ * system explicitly so FR-21.4 holds on every ICU build. hi keeps Intl's
+ * default (Western digits — the localization plan's documented choice).
+ */
+function numberTag(locale: Locale): string {
+  return locale === 'fa' ? 'fa-IR' : locale === 'ar' ? 'ar-u-nu-arab' : locale;
+}
+
 /** Locale-conventional digits: en/es/pt/hi/sr → "16", fa → "۱۶", ar → "١٦". */
 export function formatNumber(locale: Locale, value: number): string {
   const nf = (numberFormats[locale] ??= new Intl.NumberFormat(
-    // fa-IR uses Extended Arabic-Indic (Persian) digits; ar is pinned to the
-    // Eastern-Arabic ("arab") numbering system explicitly so FR-21.4 holds on
-    // every ICU build. hi keeps Intl's default (Western digits — the
-    // localization plan's documented choice); en/es/pt/sr group nothing
-    // below 1000, and grouping is disabled anyway for our 1–317 range.
-    locale === 'fa' ? 'fa-IR' : locale === 'ar' ? 'ar-u-nu-arab' : locale,
+    // en/es/pt/sr group nothing below 1000, and grouping is disabled anyway
+    // for our 1–317 range.
+    numberTag(locale),
     { useGrouping: false },
   ));
+  return nf.format(value);
+}
+
+const tenthsFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
+
+/**
+ * One decimal place, always shown, in the same digits as formatNumber and
+ * the locale's own decimal mark: "2.0" / "2,0" (es/pt/sr) / "۲٫۰" / "٢٫٠".
+ */
+export function formatTenths(locale: Locale, value: number): string {
+  const nf = (tenthsFormats[locale] ??= new Intl.NumberFormat(numberTag(locale), {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+    useGrouping: false,
+  }));
   return nf.format(value);
 }
 
