@@ -2,6 +2,27 @@
 
 export type InstallOs = 'ios' | 'android' | 'laptop';
 
+/** A browser with its own logo (public/images/browsers/<id>.svg) and steps. */
+export type Browser = 'chrome' | 'edge' | 'safari' | 'firefox';
+
+/** The small glyphs a step can show inside its highlighted chip. */
+export type StepIcon = 'share' | 'dots' | 'dotsH' | 'menu' | 'install';
+
+/** One numbered step: plain words, the highlighted button or setting, then the rest. */
+export interface Step {
+  icon?: StepIcon;
+  pre: string;
+  strong: string;
+  post?: string;
+}
+
+/** One browser's steps, shown together on a card under its logo. */
+export interface Bundle {
+  browser: Browser;
+  name: string;
+  steps: Step[];
+}
+
 export interface InstallHintLogic {
   /** True only after client mount (avoids SSR/hydration mismatch). */
   mounted: boolean;
@@ -11,4 +32,12 @@ export interface InstallHintLogic {
   os: InstallOs;
   /** Switch the selected device tab. */
   selectOs: (os: InstallOs) => void;
+  /** Whether the start-page steps are open (closed by default, so the footer stays short). */
+  startOpen: boolean;
+  /** Open or close the start-page steps. */
+  toggleStart: () => void;
+  /** Which browser's start-page steps the Laptop tab shows (defaults to the detected browser). */
+  browser: Browser;
+  /** Switch the start-page browser. */
+  selectBrowser: (browser: Browser) => void;
 }

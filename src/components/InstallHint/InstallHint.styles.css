@@ -1,7 +1,8 @@
 /* ============================================================
    InstallHint — an interactive "add to home screen" footer.
    A sliding iOS/Android toggle; the chosen device's steps rise
-   in one-by-one. Shared by every route;
+   in one-by-one, then the "make it your start page" steps for
+   that device. Shared by every route;
    the page theme (light / dark) recolors it through the tokens.
    ============================================================ */
 .install-hint {
@@ -168,6 +169,79 @@
   height: 13px;
 }
 
+/* ---- start page: one quiet button; open, a smaller browser toggle
+   (laptop) and that browser's card ---- */
+.ih-start {
+  margin-top: 26px;
+  opacity: 0;
+  animation: ih-rise 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+.ih-start-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px 7px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink-900) 7%, transparent);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-900, #141414);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.ih-start-btn:hover {
+  background: color-mix(in srgb, var(--ink-900) 11%, transparent);
+}
+.ih-chevron {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.ih-start-btn[aria-expanded='true'] .ih-chevron {
+  transform: rotate(180deg);
+}
+.ih-start-steps {
+  margin-top: 14px;
+  opacity: 0;
+  animation: ih-rise 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+/* with no browser toggle (Android) the card sits right under the button */
+.ih-start .ih-bundles {
+  margin-top: 0;
+}
+.ih-start .ih-seg + .ih-bundles {
+  margin-top: 14px;
+}
+/* the device toggle's smaller sibling, four across */
+.ih-seg--browsers {
+  --seg-w: 74px;
+}
+.ih-seg--browsers .ih-seg-btn {
+  padding: 5px 0;
+  font-size: 12px;
+}
+.ih-seg-thumb--chrome {
+  transform: translateX(0);
+}
+.ih-seg-thumb--edge {
+  transform: translateX(var(--seg-w));
+}
+.ih-seg-thumb--safari {
+  transform: translateX(calc(var(--seg-w) * 2));
+}
+.ih-seg-thumb--firefox {
+  transform: translateX(calc(var(--seg-w) * 3));
+}
+/* iPhone / iPad: Safari and Chrome there can't be set to open a page */
+.ih-start-none {
+  max-width: 330px;
+  margin: 0 auto;
+  opacity: 0.72;
+}
+
 .ih-note {
   margin: 26px 0 0;
   opacity: 0.72;
@@ -187,11 +261,15 @@ html[data-theme='dark'] .ih-wordmark {
 
 @media (prefers-reduced-motion: reduce) {
   .ih-bundle,
-  .ih-step {
+  .ih-step,
+  .ih-start,
+  .ih-start-steps {
     animation: none;
     opacity: 1;
   }
-  .ih-seg-thumb {
+  .ih-seg-thumb,
+  .ih-start-btn,
+  .ih-chevron {
     transition: none;
   }
 }
