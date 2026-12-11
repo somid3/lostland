@@ -71,7 +71,7 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
         {text.paras.map((para, i) => {
           const initial = i === 0 ? initialOf(para) : null;
           return initial ? (
-            <p key={i}>
+            <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
               {/* an illuminated tile stands in for the first letter; the
                   letter itself stays in the text (unseen) for copy and share */}
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}

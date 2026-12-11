@@ -749,3 +749,17 @@
   color: var(--ink-900);
   box-shadow: var(--shadow-1);
 }
+
+/* a short opening line ("Glorified art Thou, O Lord my God!") stands on its
+   own beside the tile, centred on it; the prayer then begins below at full
+   width instead of wrapping around the tile's lower half */
+.daily-text p.daily-opening {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.7em;
+}
+.daily-opening .daily-initial {
+  float: none;
+  flex: none;
+  margin: 0 0.4em 0 0;
+}
