@@ -233,6 +233,47 @@ export interface Dictionary {
     srDone: string;
   };
 
+  /**
+   * The practice calendar under the counter, headed "Past". Templates use
+   * {reps}/{target} for a day's count, {m} and {s} for a duration, and
+   * {total}/{avg}/{max} for the ready-made durations under a pace chart.
+   * Month, weekday and date names come from Intl, not from here.
+   */
+  history: {
+    /** aria-label of the whole calendar section. */
+    sectionAria: string;
+    /** The small heading above the calendar. */
+    past: string;
+    /** Month and year arrows (aria-labels). */
+    prevYear: string;
+    prevMonth: string;
+    nextMonth: string;
+    nextYear: string;
+    /** The chosen day: "{reps}/{target}", then how it ended. */
+    progress: string;
+    completed: string;
+    notFinished: string;
+    /** Between the parts of the chosen day's line (" · "). fa and ar use
+        "، " instead, since their zero is a dot. */
+    separator: string;
+    /** Shown until a day is chosen. */
+    emptyHint: string;
+    /** Pace chart titles: saying each repetition, the pause before it, and
+        the single combined chart of days recorded before that split. */
+    speechTitle: string;
+    pausesTitle: string;
+    gapsTitle: string;
+    /** Under each chart: "total {total} · avg {avg} · max {max}". */
+    paceCaption: string;
+    /** Durations: "{s}s" (whole or tenths) and "{m}m {s}s". */
+    seconds: string;
+    minutesSeconds: string;
+    /** Legend: the two day marks, then the hint beside them. */
+    legendDone: string;
+    legendPartial: string;
+    legendHint: string;
+  };
+
   gallery: {
     tagline: string;
     footer: string;

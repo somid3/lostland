@@ -158,6 +158,30 @@ export const en: Dictionary = {
     srDone: 'Complete — {t} said',
   },
 
+  /* The practice calendar under the counter ("Past"). */
+  history: {
+    sectionAria: 'Practice history',
+    past: 'Past',
+    prevYear: 'Previous year',
+    prevMonth: 'Previous month',
+    nextMonth: 'Next month',
+    nextYear: 'Next year',
+    progress: '{reps}/{target}',
+    completed: 'Completed',
+    notFinished: 'Not finished',
+    separator: ' · ',
+    emptyHint: 'Tap a day. Your daily practice is saved on this device.',
+    speechTitle: 'Time saying each repetition',
+    pausesTitle: 'Pause between repetitions',
+    gapsTitle: 'Seconds per count',
+    paceCaption: 'total {total} · avg {avg} · max {max}',
+    seconds: '{s}s',
+    minutesSeconds: '{m}m {s}s',
+    legendDone: 'completed',
+    legendPartial: 'started',
+    legendHint: 'longer is better',
+  },
+
   gallery: {
     tagline: 'Draw a card. Spark a conversation.',
     footer: 'MADE FOR THE NINETEEN DAY FEAST · PICK A DECK AND PLAY',

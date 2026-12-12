@@ -158,6 +158,30 @@ export const sr: Dictionary = {
     srDone: 'Završeno — {t} izgovoreno',
   },
 
+  /* Kalendar prakse ispod brojača ("Past"). */
+  history: {
+    sectionAria: 'Istorija prakse',
+    past: 'Istorija',
+    prevYear: 'Prethodna godina',
+    prevMonth: 'Prethodni mesec',
+    nextMonth: 'Sledeći mesec',
+    nextYear: 'Sledeća godina',
+    progress: '{reps}/{target}',
+    completed: 'Završeno',
+    notFinished: 'Nije završeno',
+    separator: ' · ',
+    emptyHint: 'Dodirnite dan. Vaša svakodnevna praksa čuva se na ovom uređaju.',
+    speechTitle: 'Vreme izgovaranja svakog ponavljanja',
+    pausesTitle: 'Pauza između ponavljanja',
+    gapsTitle: 'Sekunde po brojanju',
+    paceCaption: 'ukupno {total} · prosek {avg} · maks. {max}',
+    seconds: '{s} s',
+    minutesSeconds: '{m} min {s} s',
+    legendDone: 'završeno',
+    legendPartial: 'započeto',
+    legendHint: 'duže je bolje',
+  },
+
   gallery: {
     tagline: 'Izvucite kartu. Pokrenite razgovor.',
     footer: 'NAPRAVLJENO ZA GOZBU DEVETNAESTOG DANA · IZABERITE ŠPIL I IGRAJTE',
