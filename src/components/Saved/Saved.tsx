@@ -10,7 +10,7 @@ import { ICON } from '@/components/Daily/Daily';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { dailyHref } from '@/lib/routes';
-import { useSavedLogic } from './Saved.logic';
+import { savedLang, useSavedLogic } from './Saved.logic';
 import type { SavedProps } from './Saved.types';
 import '@/components/Daily/Daily.styles.css';
 import './Saved.styles.css';
@@ -57,7 +57,7 @@ export const Saved = ({ locale }: SavedProps) => {
                 </span>
               )}
             </h2>
-            <div className="daily-text" lang="en" dir="ltr">
+            <div className="daily-text" {...savedLang(item)}>
               {item.text.split(/\n+/).map((para, i) => (
                 <p key={i}>{para}</p>
               ))}
@@ -71,10 +71,12 @@ export const Saved = ({ locale }: SavedProps) => {
                   <Icon d={ICON.trash} />
                 </button>
               </div>
-              <p className="daily-credit" lang="en" dir="ltr">
-                <span className="daily-author">{item.author}</span>
+              <p className="daily-credit">
+                <span className="daily-author" {...savedLang(item)}>
+                  {item.author}
+                </span>
                 <span className="daily-source">
-                  {item.source}
+                  <bdi {...savedLang(item)}>{item.source}</bdi>
                   {item.partial ? ` (${dict.excerpt})` : ''}
                 </span>
               </p>

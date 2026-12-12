@@ -81,6 +81,14 @@ export const ar: Dictionary = {
     songSuggest: "اقتراح أنشودة",
     songSuggestSoon: "سيتوفر قريبًا نموذج لاقتراح الأناشيد.",
     songSuggestBack: "العودة إلى Daily",
+    readIn: "القراءة باللغة",
+    textsFrom: "النصوص من:",
+    songWhole: "النص كاملًا",
+    songMore: "المقطع الكامل الذي أُخذ منه",
+    songPara: "الفقرة {n}",
+    songParas: "الفقرات {n}",
+    songPart: "جزء من هذا المقطع",
+    sung: "مُنشَد في أنشودة",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

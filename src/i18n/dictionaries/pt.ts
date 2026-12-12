@@ -78,6 +78,14 @@ export const pt: Dictionary = {
     songSuggest: "Sugerir uma canção",
     songSuggestSoon: "Em breve haverá um formulário para sugerir canções.",
     songSuggestBack: "Voltar ao Daily",
+    readIn: "Ler em",
+    textsFrom: "Textos de:",
+    songWhole: "O texto completo",
+    songMore: "Toda a passagem de onde vem",
+    songPara: "Parágrafo {n}",
+    songParas: "Parágrafos {n}",
+    songPart: "Parte desta passagem",
+    sung: "Cantado numa canção",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

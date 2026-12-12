@@ -19,6 +19,9 @@ export interface ShareContent {
   notice: string;
   /** Colour of the illuminated first letter, as on Daily; none → plain text. */
   tint?: InitialTint;
+  /** The words' language (BCP 47) and direction; English, left to right, if unset. */
+  lang?: string;
+  dir?: 'ltr' | 'rtl';
 }
 
 const W = 1080;
@@ -26,6 +29,21 @@ const BAND = 500; // height of the scene on top
 const PAD = 84;
 const MIN_H = 1350; // 4:5 — the tallest shape feeds show in full
 const SERIF = 'Georgia, "Iowan Old Style", "Times New Roman", serif';
+/**
+ * The words' typeface: the site's serif, or — for scripts it lacks — a
+ * system face made for that script (no font is downloaded, as on the page).
+ */
+const SCRIPT_SERIF: Record<string, string> = {
+  arab: '"Times New Roman", "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif',
+  deva: '"Kohinoor Devanagari", "Noto Serif Devanagari", "Nirmala UI", Mangal, serif',
+};
+const ARABIC_SCRIPT = new Set(['ar', 'fa', 'ur', 'ps', 'ckb']);
+function serifFor(lang: string | undefined): string {
+  const base = (lang ?? 'en').split('-')[0];
+  if (ARABIC_SCRIPT.has(base)) return SCRIPT_SERIF.arab;
+  if (['hi', 'mr', 'ne'].includes(base)) return SCRIPT_SERIF.deva;
+  return SERIF;
+}
 const SANS = '-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 const PAPER = '#fffdf8';
 const INK = '#2f3550';
@@ -77,8 +95,9 @@ function setPassage(
   paras: string[],
   size: number,
   tile: 'none' | 'wrap' | 'opening',
+  leading = 1.5,
 ): Layout {
-  const lead = Math.round(size * 1.5);
+  const lead = Math.round(size * leading);
   const edge = Math.round(size * 2.6);
   const indent = tile === 'none' ? 0 : edge + Math.round(size * 0.6);
   let tileY = Math.round(size * 0.12); // level with the tops of the first letters
@@ -150,8 +169,15 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
   // type shrinks as the passage grows, so short quotes feel generous
   const n = content.text.length;
   const size = n < 160 ? 58 : n < 320 ? 50 : n < 600 ? 42 : n < 1000 ? 36 : 31;
-  ctx.font = `${size}px ${SERIF}`;
-  const passage = setPassage(ctx, paras, size, !tile ? 'none' : paras.length > 1 && first.length <= 60 ? 'opening' : 'wrap');
+  const rtl = content.dir === 'rtl';
+  const serif = serifFor(content.lang);
+  // Arabic script carries its vowel marks above and below: a little more room
+  const leading = serif === SCRIPT_SERIF.arab ? 1.75 : 1.5;
+  canvas.lang = content.lang ?? 'en';
+  canvas.dir = rtl ? 'rtl' : 'ltr';
+  await document.fonts?.load(`${size}px ${serif}`, first.slice(0, 40)).catch(() => undefined);
+  ctx.font = `${size}px ${serif}`;
+  const passage = setPassage(ctx, paras, size, !tile ? 'none' : paras.length > 1 && first.length <= 60 ? 'opening' : 'wrap', leading);
   const citeH = 150;
   const footH = 96;
   const need = BAND + 150 + passage.height + citeH + footH;
@@ -211,25 +237,28 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
       ctx.restore();
     }
 
-    // the words
+    // the words — set from the right for a right-to-left language
     ctx.fillStyle = INK;
-    ctx.textAlign = 'left';
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    ctx.textAlign = rtl ? 'right' : 'left';
     ctx.textBaseline = 'alphabetic';
-    ctx.font = `${size}px ${SERIF}`;
-    for (const line of passage.lines) ctx.fillText(line.text, PAD + line.x, top + line.y + size);
+    ctx.font = `${size}px ${serif}`;
+    for (const line of passage.lines) ctx.fillText(line.text, rtl ? W - PAD - line.x : PAD + line.x, top + line.y + size);
     let y = top + size + passage.height;
 
-    // citation
+    // citation, at the end of the lines (the left, in a right-to-left language)
     y += 22;
     ctx.fillStyle = '#e6d9c8';
-    ctx.fillRect(W - PAD - 120, y - size, 120, 3);
-    ctx.textAlign = 'right';
+    ctx.fillRect(rtl ? PAD : W - PAD - 120, y - size, 120, 3);
+    ctx.textAlign = rtl ? 'left' : 'right';
+    const end = rtl ? PAD : W - PAD;
     ctx.fillStyle = INK;
-    ctx.font = `38px ${SERIF}`;
-    ctx.fillText(content.author, W - PAD, y + 30);
+    ctx.font = `38px ${serif}`;
+    ctx.fillText(content.author, end, y + 30);
     ctx.fillStyle = SOFT;
     ctx.font = `26px ${SANS}`;
-    ctx.fillText(content.source, W - PAD, y + 72);
+    ctx.fillText(content.source, end, y + 72);
+    ctx.direction = 'ltr';
 
     // small print
     ctx.textAlign = 'center';

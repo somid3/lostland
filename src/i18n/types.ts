@@ -120,6 +120,21 @@ export interface Dictionary {
     songSuggest: string;
     songSuggestSoon: string;
     songSuggestBack: string;
+    /** Label of the reading-language menu ("Read in" [English ▾]). */
+    readIn: string;
+    /** Footer: "Texts from:" before the reading language's source(s). */
+    textsFrom: string;
+    /** Which part of the shown text a song sings (in the song list). */
+    songWhole: string;
+    /** The shown text is part of a passage the song sings whole. */
+    songMore: string;
+    /** "Paragraph {n}" / "Paragraphs {n}" — {n}: "3" / "3–4", "1, 3". */
+    songPara: string;
+    songParas: string;
+    /** The song's paragraphs cannot be matched to this language's. */
+    songPart: string;
+    /** Tooltip of the small music mark beside a sung paragraph. */
+    sung: string;
   };
 
   /** Daily's "next Feast" card: countdown, notepad and two email drafts. */

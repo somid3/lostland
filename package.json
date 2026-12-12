@@ -15,6 +15,7 @@
     "videos:preflight": "node scripts/generate-cover-videos.mjs --preflight",
     "icon": "node scripts/generate-icon.mjs",
     "validate:i18n": "node scripts/validate-i18n.mjs",
+    "validate:daily": "node --no-warnings scripts/validate-daily.mjs",
     "test:calendar": "node scripts/test-bahai-calendar.mjs"
   },
   "dependencies": {

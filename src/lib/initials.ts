@@ -10,13 +10,14 @@ export type InitialTint = 'rose' | 'blue';
 export const tintFor = (kind: 'quote' | 'prayer'): InitialTint => (kind === 'quote' ? 'rose' : 'blue');
 
 /**
- * The tile's letter for a paragraph: its first character as a plain a–z
- * letter ("Ḥ" → "h"), or null when it opens with anything else (a quotation
- * mark, say) — then the paragraph is simply set as it is.
+ * The tile's letter for a paragraph: its first character, when it is a
+ * plain A–Z letter (the tiles' alphabet). A paragraph that opens with
+ * anything else — a letter with a mark ("Ḥ", "É"), another script, a
+ * quotation mark — has no tile drawn for it, so it is simply set as it is.
  */
 export function initialOf(para: string): string | null {
-  const letter = (para[0] ?? '').normalize('NFD')[0]?.toLowerCase() ?? '';
-  return /^[a-z]$/.test(letter) ? letter : null;
+  const letter = para[0] ?? '';
+  return /^[A-Za-z]$/.test(letter) ? letter.toLowerCase() : null;
 }
 
 export const initialSrc = (letter: string, tint: InitialTint) => `/images/initials/${letter}-${tint}.svg`;

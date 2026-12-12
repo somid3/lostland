@@ -1,0 +1,68 @@
+/**
+ * The language Daily's texts are read in — chosen apart from the site's
+ * language, in this order:
+ *  1. the visitor's own choice from the "Read in" menu, kept on this device
+ *     (localStorage) for later visits;
+ *  2. else their country's main language (the `lostland-geo-lang` cookie,
+ *     set from the visitor's IP by src/proxy.ts), when Daily has it;
+ *  3. else the site's language, when Daily has it;
+ *  4. else English.
+ * Only the visitor's own choice is ever saved.
+ */
+import { DAILY_LANGUAGES } from '@/data/daily-languages';
+
+export const READ_LANG_KEY = 'lostland:daily-lang';
+export const GEO_COOKIE = 'lostland-geo-lang';
+
+/** Tags that name a Daily language under another code. */
+const ALIASES: Record<string, string> = {
+  prs: 'fa', // Dari, the Persian of Afghanistan
+};
+
+/** The Daily language a BCP 47 tag ("pt-br", "ar", "zh-hant") is read in, if Daily has it. */
+export function dailyCodeFor(tag: string | null | undefined): string | null {
+  if (!tag) return null;
+  const t = tag.trim().toLowerCase();
+  const base = t.split('-')[0];
+  const code = [t, base, ALIASES[t], ALIASES[base]].find((c) => c && DAILY_LANGUAGES.some((l) => l.code === c));
+  return code ?? null;
+}
+
+/** The reading language before anything on the device is known (server render, first paint). */
+export const defaultReadingLanguage = (locale: string): string => dailyCodeFor(locale) ?? 'en';
+
+function cookie(name: string): string | null {
+  const hit = document.cookie.split(/;\s*/).find((c) => c.startsWith(`${name}=`));
+  if (!hit) return null;
+  try {
+    return decodeURIComponent(hit.slice(name.length + 1));
+  } catch {
+    return null;
+  }
+}
+
+/** The reading language on this device (browser only). */
+export function readingLanguage(locale: string): string {
+  try {
+    const saved = dailyCodeFor(window.localStorage.getItem(READ_LANG_KEY));
+    if (saved) return saved;
+  } catch {
+    /* storage blocked: fall through */
+  }
+  return dailyCodeFor(cookie(GEO_COOKIE)) ?? defaultReadingLanguage(locale);
+}
+
+/** Keeps the visitor's own choice for later visits. */
+export function saveReadingLanguage(code: string): void {
+  try {
+    window.localStorage.setItem(READ_LANG_KEY, code);
+  } catch {
+    /* not remembered — still applies for this visit */
+  }
+}
+
+/** A month's file of Daily texts in a language. */
+export function dailyFileUrl(lang: string, month: number | null): string {
+  const file = month === null ? 'ayyam-i-ha' : `month-${String(month).padStart(2, '0')}`;
+  return `/data/daily/${lang}/${file}.json`;
+}

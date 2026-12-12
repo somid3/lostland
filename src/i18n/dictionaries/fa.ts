@@ -79,6 +79,14 @@ export const fa: Dictionary = {
     songSuggest: "پیشنهاد آهنگ",
     songSuggestSoon: "فرم پیشنهاد آهنگ به‌زودی آماده می‌شود.",
     songSuggestBack: "بازگشت به Daily",
+    readIn: "خواندن به زبان",
+    textsFrom: "متن‌ها از:",
+    songWhole: "کل متن",
+    songMore: "کل بخشی که این متن از آن است",
+    songPara: "بند {n}",
+    songParas: "بندهای {n}",
+    songPart: "بخشی از این متن",
+    sung: "در آهنگی خوانده شده",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

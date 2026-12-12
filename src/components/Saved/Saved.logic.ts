@@ -5,6 +5,7 @@
  * this device) plus the share sheet for any one of them.
  */
 import { useCallback, useState } from 'react';
+import { dirOf } from '@/data/daily-languages';
 import { useBookmarks } from '@/lib/bookmarks';
 import type { Bookmark } from '@/lib/bookmarks';
 import { tintFor } from '@/lib/initials';
@@ -18,7 +19,14 @@ export interface SavedLogic {
   closeShare: () => void;
 }
 
+/** The notice of passages saved before it was kept with them (all English). */
 const NOTICE = '© Bahá’í International Community · bahai.org/library · lostland.com';
+
+/** A saved passage's language and writing direction (English before languages were kept). */
+export const savedLang = (item: Bookmark) => {
+  const lang = item.lang ?? 'en';
+  return { lang, dir: dirOf(lang) };
+};
 
 export function useSavedLogic(): SavedLogic {
   const { items, remove } = useBookmarks();
@@ -33,8 +41,9 @@ export function useSavedLogic(): SavedLogic {
         author: item.author,
         source: item.source,
         art: item.art,
-        notice: NOTICE,
+        notice: item.notice ?? NOTICE,
         tint: tintFor(item.kind),
+        ...savedLang(item),
       }),
     closeShare: useCallback(() => setSharing(null), []),
   };

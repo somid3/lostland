@@ -78,6 +78,14 @@ export const sr: Dictionary = {
     songSuggest: "Predloži pesmu",
     songSuggestSoon: "Obrazac za predlaganje pesama stiže uskoro.",
     songSuggestBack: "Nazad na Daily",
+    readIn: "Čitaj na",
+    textsFrom: "Tekstovi iz:",
+    songWhole: "Ceo tekst",
+    songMore: "Ceo odlomak iz kog je ovo",
+    songPara: "Pasus {n}",
+    songParas: "Pasusi {n}",
+    songPart: "Deo ovog odlomka",
+    sung: "Otpevano u pesmi",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

@@ -20,6 +20,11 @@ export interface Bookmark {
   art: string | null;
   /** e.g. "11 Qawl 183 B.E." — the day it was read. */
   dateLabel: string;
+  /** The language it was read in (BCP 47). Unset in passages saved before
+   *  Daily had other languages: those are English. */
+  lang?: string;
+  /** The small print its shared picture carries (its source's notice). */
+  notice?: string;
   savedAt: number;
 }
 

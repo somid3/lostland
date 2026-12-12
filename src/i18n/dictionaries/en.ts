@@ -78,6 +78,14 @@ export const en: Dictionary = {
     songSuggest: "Suggest a song",
     songSuggestSoon: "A form for suggesting songs is coming soon.",
     songSuggestBack: "Back to Daily",
+    readIn: "Read in",
+    textsFrom: "Texts from:",
+    songWhole: "The whole text",
+    songMore: "The whole passage this is from",
+    songPara: "Paragraph {n}",
+    songParas: "Paragraphs {n}",
+    songPart: "Part of this passage",
+    sung: "Sung in a song",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */

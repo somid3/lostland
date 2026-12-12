@@ -3,16 +3,22 @@
 /**
  * Daily — rendering only (dates, loading and tools in Daily.logic.ts).
  * The day's quote FIRST, then its prayer, chosen by the Bahá'í date.
- * The texts are shown verbatim in their authorised English translation in
- * every locale (never machine-translated), so the text blocks are always
- * lang="en" dir="ltr" even on the RTL sites. The footer carries the
- * notice the Bahá'í Reference Library's terms of use require.
+ * The texts are shown verbatim from an official source in the language the
+ * visitor reads in — chosen in the "Read in" menu, apart from the site's
+ * language — and never machine-translated. Each text block carries its
+ * own lang and dir, whatever the site's direction. The footer credits the
+ * reading language's sources with the notice their terms ask for.
  */
 import Link from 'next/link';
+import { DAILY_LANGUAGES } from '@/data/daily-languages';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
+import { formatNumber, intlLocale } from '@/i18n/format';
+import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
+import { defaultReadingLanguage } from '@/lib/daily-reading';
+import type { SongPart } from '@/lib/daily-texts';
 import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
@@ -36,20 +42,57 @@ export const ICON = {
   trash: 'M3 4.5h10M6.5 4.5v-2h3v2M4.5 4.5l.6 9h5.8l.6-9',
   info: 'M8 1.8a6.2 6.2 0 100 12.4A6.2 6.2 0 008 1.8zM8 7.2v3.6M8 5v.2',
   select: 'M2.5 4.5v-2h2M11.5 2.5h2v2M13.5 11.5v2h-2M4.5 13.5h-2v-2M5.5 6h5M5.5 8.5h5M5.5 11h3',
+  down: 'M4 6.5l4 4 4-4',
 };
+
+type DailyDict = ReturnType<typeof getDictionary>['daily'];
+
+/** "Paragraphs 3–4" — which part of the shown text a song sings, in the site's language. */
+function partLabel(part: SongPart, dict: DailyDict, locale: Locale): string {
+  if (part.kind === 'whole') return dict.songWhole;
+  if (part.kind === 'more') return dict.songMore;
+  if (part.kind === 'part') return dict.songPart;
+  const runs: string[] = [];
+  for (let i = 0; i < part.paras.length; i++) {
+    const from = part.paras[i];
+    while (part.paras[i + 1] === part.paras[i] + 1) i++;
+    const n = (k: number) => formatNumber(locale, k + 1);
+    runs.push(from === part.paras[i] ? n(from) : `${n(from)}–${n(part.paras[i])}`);
+  }
+  const list = new Intl.ListFormat(intlLocale(locale), { style: 'narrow', type: 'unit' }).format(runs);
+  return (part.paras.length === 1 ? dict.songPara : dict.songParas).replace('{n}', list);
+}
+
+/** A language's name in the site's language ("English", "inglés", "انگلیسی"). */
+function languageName(code: string, locale: Locale): string {
+  try {
+    return new Intl.DisplayNames([intlLocale(locale)], { type: 'language' }).of(code) ?? code;
+  } catch {
+    return code;
+  }
+}
 
 interface CardProps {
   kind: 'quote' | 'prayer';
   label: string;
   text: DailyText;
   logic: DailyLogic;
-  dict: ReturnType<typeof getDictionary>['daily'];
+  dict: DailyDict;
 }
 
 const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
   const saved = logic.isSaved(kind);
   const song = logic.songFor(kind);
   const sourceOpen = logic.sourceOpen === kind;
+  const { lang, dir } = logic.langFor(kind);
+  const sung = logic.sungMarks(kind);
+  // a small music mark beside each paragraph a song sings
+  const mark = (i: number) =>
+    sung.has(i) && (
+      <span className="daily-sung" aria-hidden="true" title={dict.sung}>
+        <Icon d={ICON.song} />
+      </span>
+    );
   return (
     <section className={`daily-card daily-card--${kind}`}>
       <h2 className="daily-label">{label}</h2>
@@ -68,15 +111,22 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
           “
         </span>
       )}
-      <div className="daily-text" lang="en" dir="ltr" data-daily-text={kind}>
+      <div className="daily-text" lang={lang} dir={dir} data-daily-text={kind}>
         {text.paras.map((para, i) => {
           const initial = i === 0 ? initialOf(para) : null;
-          if (!initial) return <p key={i}>{para}</p>;
+          if (!initial)
+            return (
+              <p key={i}>
+                {mark(i)}
+                {para}
+              </p>
+            );
           // the letter (and a space after a one-letter word like "O") stays
           // in the text, unseen, for copy and share
           const [lead, rest] = splitInitial(para);
           return (
             <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
+              {mark(i)}
               {/* an illuminated tile stands in for the first letter */}
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
               <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
@@ -104,12 +154,16 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
             <Icon d={ICON.info} />
           </button>
         </div>
-        <p className="daily-credit" lang="en" dir="ltr">
-          <span className="daily-author">{text.author}</span>
+        <p className="daily-credit">
+          <span className="daily-author" lang={lang} dir={dir}>
+            {text.author}
+          </span>
           {/* shown under the author once the (i) beside the tools is tapped */}
           {sourceOpen && (
             <span className="daily-source" id={`daily-source-${kind}`} role="status">
-              {text.source}
+              <bdi lang={lang} dir={dir}>
+                {text.source}
+              </bdi>
               {text.excerpt ? ` (${dict.excerpt})` : ''}
             </span>
           )}
@@ -230,6 +284,21 @@ export const Daily = (props: DailyProps) => {
         </div>
       </div>
 
+      {/* the language the texts are read in, apart from the site's */}
+      <div className="daily-readin">
+        <label htmlFor="daily-readin">{dict.readIn}</label>
+        <span className="daily-readin-pick">
+          <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
+            {DAILY_LANGUAGES.map((l) => (
+              <option key={l.code} value={l.code} lang={l.code}>
+                {l.name}
+              </option>
+            ))}
+          </select>
+          <Icon d={ICON.down} />
+        </span>
+      </div>
+
       {logic.pair ? (
         <>
           <TextCard kind="quote" label={dict.quoteLabel} text={logic.pair.quote} logic={logic} dict={dict} />
@@ -243,14 +312,30 @@ export const Daily = (props: DailyProps) => {
       <FeastPrep locale={props.locale} />
 
       <footer className="daily-foot">
-        {dict.englishNote && <p>{dict.englishNote}</p>}
-        <p>
-          {dict.sourceNote}{' '}
-          <a href="https://www.bahai.org/library/" target="_blank" rel="noopener noreferrer">
-            bahai.org/library
-          </a>
-        </p>
-        <p lang="en">Copyright © Bahá’í International Community</p>
+        {logic.readLang === 'en' && dict.englishNote && <p>{dict.englishNote}</p>}
+        {logic.credits.map((credit) =>
+          logic.readLang === 'en' ? (
+            <p key={credit.url}>
+              {dict.sourceNote}{' '}
+              <a href={credit.url} target="_blank" rel="noopener noreferrer">
+                {credit.label}
+              </a>
+            </p>
+          ) : (
+            <p key={credit.url}>
+              {dict.textsFrom}{' '}
+              <a href={credit.url} target="_blank" rel="noopener noreferrer" lang={logic.readLang ?? undefined}>
+                {credit.name}
+              </a>{' '}
+              <bdi>({credit.label})</bdi>
+            </p>
+          ),
+        )}
+        {[...new Set(logic.credits.map((c) => c.notice))].map((notice) => (
+          <p key={notice} lang={/^[\u0600-\u06FF]/.test(notice) ? logic.readLang ?? undefined : 'en'}>
+            {notice}
+          </p>
+        ))}
       </footer>
 
       {/* music note — a floating list of the sung versions: artist, song
@@ -259,11 +344,18 @@ export const Daily = (props: DailyProps) => {
         <div className="daily-tips-scrim" onClick={logic.closeSong}>
           <div className="daily-tips daily-song" role="dialog" aria-modal="true" aria-labelledby="daily-song-title" onClick={(e) => e.stopPropagation()}>
             <h2 id="daily-song-title">{dict.listen}</h2>
+            {/* the songs in the text's own language, then the same passage's in others */}
             <ul className="daily-song-list">
-              {openSong.map((rec) => (
-                <li key={`${rec.artist}|${rec.title}`}>
+              {openSong.map(({ song: rec, part, other }) => (
+                <li key={`${rec.lang}|${rec.artist}|${rec.title}`}>
                   <span className="daily-song-artist">{rec.artist}</span>
-                  <span className="daily-song-title">{rec.title}</span>
+                  <span className="daily-song-title" lang={rec.lang}>
+                    {rec.title}
+                  </span>
+                  <span className="daily-song-part">
+                    {other && <span className="daily-song-lang">{languageName(rec.lang, props.locale)}</span>}
+                    {partLabel(part, dict, props.locale)}
+                  </span>
                   <span className="daily-song-links">
                     {PLAYERS.filter((id) => rec[id]).map((id) => (
                       <a key={id} href={rec[id]} target="_blank" rel="noopener noreferrer">

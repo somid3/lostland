@@ -78,6 +78,14 @@ export const hi: Dictionary = {
     songSuggest: "गीत सुझाएँ",
     songSuggestSoon: "गीत सुझाने का फ़ॉर्म जल्द आ रहा है।",
     songSuggestBack: "Daily पर वापस",
+    readIn: "पढ़ने की भाषा",
+    textsFrom: "पाठों का स्रोत:",
+    songWhole: "पूरा पाठ",
+    songMore: "वह पूरा अंश जिससे यह लिया गया है",
+    songPara: "अनुच्छेद {n}",
+    songParas: "अनुच्छेद {n}",
+    songPart: "इस अंश का एक भाग",
+    sung: "गीत में गाया गया",
   },
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
