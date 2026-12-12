@@ -1,14 +1,46 @@
 /** InstallHint — types for the interactive "add to home screen" footer. */
 
+/** What the footer explains: saving the app, or making it the browser's start page. */
+export type HintMode = 'install' | 'start';
+
 export type InstallOs = 'ios' | 'android' | 'laptop';
+
+/** A browser with its own logo (public/images/browsers/<id>.svg) and steps. */
+export type Browser = 'chrome' | 'edge' | 'safari' | 'firefox';
+
+/** The small glyphs a step can show inside its highlighted chip. */
+export type StepIcon = 'share' | 'dots' | 'dotsH' | 'menu' | 'install';
+
+/** One numbered step: plain words, the highlighted button or setting, then the rest. */
+export interface Step {
+  icon?: StepIcon;
+  pre: string;
+  strong: string;
+  post?: string;
+}
+
+/** One browser's steps, shown together on a card under its logo. */
+export interface Bundle {
+  browser: Browser;
+  name: string;
+  steps: Step[];
+}
 
 export interface InstallHintLogic {
   /** True only after client mount (avoids SSR/hydration mismatch). */
   mounted: boolean;
   /** Already running as an installed standalone app → hide the hint. */
   standalone: boolean;
+  /** Which option the top toggle shows: install the app (the default) or make it the start page. */
+  mode: HintMode;
+  /** Switch between the two options. */
+  selectMode: (mode: HintMode) => void;
   /** Which device tab is selected (defaults to the detected device). */
   os: InstallOs;
   /** Switch the selected device tab. */
   selectOs: (os: InstallOs) => void;
+  /** Which browser's start-page steps the Laptop tab shows (defaults to the detected browser). */
+  browser: Browser;
+  /** Switch the start-page browser. */
+  selectBrowser: (browser: Browser) => void;
 }
