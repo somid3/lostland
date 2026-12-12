@@ -12,9 +12,20 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { persianEdition, summons } from './bahai-org-fa.mjs';
+import { CREDIT, persianEdition, summons } from './bahai-org-fa.mjs';
 import { CACHE, cached, docParagraphs, unzip, words } from './lib.mjs';
 import { shareBabChapters } from './shared.mjs';
+
+export const language = {
+  code: 'ar',
+  name: 'العربية',
+  dir: 'rtl',
+  credit: 'bahai-org-fa',
+  credits: {
+    'bahai-org-fa': CREDIT,
+    'bahai-ref-ar': { name: 'مكتبة المراجع البهائية', publisher: 'Bahá’í International Community', url: 'https://reference.bahai.org/ar/', label: 'reference.bahai.org/ar', notice: 'حقوق النشر محفوظة. الجامعة البهائية العالمية' },
+  },
+};
 
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
 /** Names and titles as the Arabic Reference Library gives them. */

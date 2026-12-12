@@ -8,7 +8,10 @@
  * Used by the Persian year (texts in both languages, as the Persian
  * library gives them) and the Arabic year (the texts in Arabic).
  */
-import { arabicOrPersian, cachedText, digits, htmlText } from './lib.mjs';
+import { BIC, arabicOrPersian, cachedText, digits, htmlText } from './lib.mjs';
+
+/** How Daily credits the Persian library (Persian and Arabic years). */
+export const CREDIT = { name: 'کتابخانهٔ مراجع بهائی', publisher: 'Bahá’í International Community', url: 'https://www.bahai.org/fa/library/', label: 'bahai.org/fa/library', notice: BIC };
 
 const LIB = 'https://www.bahai.org/fa/library/authoritative-texts/';
 const FILES = {

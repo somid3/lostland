@@ -8,12 +8,28 @@
  * year; a short, a medium and a long prayer, each length cycling through
  * its own list so a prayer returns only after the others have had their
  * day. Lengths are measured against the language's own word counts
- * (scaled by how long its translations of shared passages run).
+ * (scaled by how long its translations of shared passages run) — or, in a
+ * script written without spaces between words, its letter counts.
  */
 import { DAYS, HA, LENGTHS, MAX_PRAYER_WORDS, MAX_QUOTE_WORDS, MEDIUM_MAX, MIN_QUOTE_WORDS, SHORT_MAX, slot } from './en.mjs';
 import { shuffle, words } from './lib.mjs';
 
 export const refId = (ref) => `${ref.w}/${ref.s}`;
+
+/** Scripts written without spaces between words. */
+const UNSPACED = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}\p{Script=Tibetan}]/gu;
+const letterCount = (paras) => (paras.join('').match(/\p{L}/gu) ?? []).length;
+/**
+ * How a language's texts are measured: in words, or — when most of its
+ * letters are in a script without spaces between words — in letters (the
+ * scale against English then converts either to English words).
+ */
+function measureFor(texts) {
+  const sample = texts.slice(0, 400).map((t) => t.paras.join(''));
+  const unspaced = sample.reduce((n, s) => n + (s.match(UNSPACED) ?? []).length, 0);
+  const all = sample.reduce((n, s) => n + letterCount([s]), 0);
+  return all && unspaced / all > 0.5 ? letterCount : words;
+}
 const median = (a) => {
   const s = [...a].sort((x, y) => x - y);
   return s.length ? s[Math.floor(s.length / 2)] : 1;
@@ -23,8 +39,8 @@ const median = (a) => {
  * text set without sentence stops (Arabic and Persian originals), where
  * the paragraph itself is the unit.
  */
-const ENDS = /[.!?؟।॥”’»"…)]$/;
-const standsAlone = (t) => ENDS.test(t.paras[0]) || !/[.!?؟।॥]/.test(t.paras.join(' '));
+const ENDS = /[.!?؟।॥”’»"…)。！？」』）։።፧။]$/u;
+const standsAlone = (t) => ENDS.test(t.paras[0]) || !/[.!?؟।॥。！？։።፧။]/u.test(t.paras.join(' '));
 
 /**
  * @param english  { year, corpus } from buildEnglish
@@ -47,15 +63,16 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
   const find = (ref) => byRef.get(refId(ref)) ?? (names.get(refId(ref)) ?? []).map((id) => byRef.get(id)).find(Boolean);
 
   // how long this language runs against English, over the shared passages
+  const size = measureFor(texts);
   const ratios = [];
-  for (const [id, t] of byRef) if (en.has(id)) ratios.push(words(t.paras) / words(en.get(id).paras));
+  for (const [id, t] of byRef) if (en.has(id)) ratios.push(size(t.paras) / words(en.get(id).paras));
   const scale = Math.round(median(ratios) * 100) / 100;
 
   /** Paragraphs correspond one to one when both have the same count. */
   const aligned = (t) => en.has(refId(t.ref)) && en.get(refId(t.ref)).paras.length === t.paras.length;
   const role = (t) => en.get(refId(t.ref))?.role ?? t.kind;
   const lengthOf = (t) => {
-    const w = words(t.paras);
+    const w = size(t.paras);
     return w <= SHORT_MAX * scale ? 'short' : w <= MEDIUM_MAX * scale ? 'medium' : 'long';
   };
 
@@ -88,8 +105,8 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
       usedQuotes.add(refId(q.ref));
     }
   });
-  const fits = (t) => words(t.paras) >= MIN_QUOTE_WORDS * scale && words(t.paras) <= MAX_QUOTE_WORDS * scale;
-  const fitsPrayer = (t) => words(t.paras) <= MAX_PRAYER_WORDS * scale;
+  const fits = (t) => size(t.paras) >= MIN_QUOTE_WORDS * scale && size(t.paras) <= MAX_QUOTE_WORDS * scale;
+  const fitsPrayer = (t) => size(t.paras) <= MAX_PRAYER_WORDS * scale;
   const free = [...byRef.values()].filter((t) => !usedQuotes.has(refId(t.ref)));
   const wholeQuotes = free.filter((t) => role(t) === 'quote' && fits(t) && !t.fill);
   // openings: of Gleanings first, as in English; of the other works if needed

@@ -14,18 +14,28 @@ import { DAILY_LANGUAGES } from '@/data/daily-languages';
 export const READ_LANG_KEY = 'lostland:daily-lang';
 export const GEO_COOKIE = 'lostland-geo-lang';
 
-/** Tags that name a Daily language under another code. */
+/** Tags that name a Daily language under another code (lowercase). */
 const ALIASES: Record<string, string> = {
   prs: 'fa', // Dari, the Persian of Afghanistan
+  no: 'nb', // Norwegian: Daily's texts are in Bokmål
+  nn: 'nb',
+  zh: 'zh-hans', // Chinese: Daily's texts are in simplified characters
 };
 
-/** The Daily language a BCP 47 tag ("pt-br", "ar", "zh-hant") is read in, if Daily has it. */
+/**
+ * The Daily language a BCP 47 tag ("pt-br", "ar", "zh-hant") is read in, if
+ * Daily has it: the tag itself, else its language alone ("pt"), each also
+ * under another name it goes by. Tags are matched without regard to case.
+ */
 export function dailyCodeFor(tag: string | null | undefined): string | null {
   if (!tag) return null;
   const t = tag.trim().toLowerCase();
   const base = t.split('-')[0];
-  const code = [t, base, ALIASES[t], ALIASES[base]].find((c) => c && DAILY_LANGUAGES.some((l) => l.code === c));
-  return code ?? null;
+  for (const c of [t, ALIASES[t], base, ALIASES[base]]) {
+    const hit = c && DAILY_LANGUAGES.find((l) => l.code.toLowerCase() === c);
+    if (hit) return hit.code;
+  }
+  return null;
 }
 
 /** The reading language before anything on the device is known (server render, first paint). */

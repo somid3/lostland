@@ -5,9 +5,9 @@
  * Every text is taken VERBATIM from an official Bahá'í source — the
  * Bahá'í World Centre's Reference Library and its language editions, a
  * National Spiritual Assembly or its publishing trust — nothing is typed,
- * paraphrased or translated by hand. Each language's sources and credit
- * line are listed in src/data/daily-languages.ts; how each is read is in
- * scripts/daily/<lang>.mjs.
+ * paraphrased or translated by hand. Each language is one reader,
+ * scripts/daily/<code>.mjs: its sources, how they are read, its menu name
+ * and credit lines (scripts/daily/README.md).
  *
  * Output, per reading language (public/data/daily/<lang>/):
  *   month-01.json … month-19.json (19 days each) and ayyam-i-ha.json (5):
@@ -15,7 +15,8 @@
  *   long prayer. English keeps the year it has always had; every other
  *   language shows the same passage on the same day wherever it has it
  *   (scripts/daily/follow.mjs) and fills its other days from its own texts.
- * Also src/data/daily-alignment.json — which passages' paragraphs do not
+ * Also src/data/daily-languages.json — the languages, in menu order, with
+ * their credits (the page's list); src/data/daily-alignment.json — which passages' paragraphs do not
  * match English one to one (`differ`, per language), and which English
  * texts are the same passage as, or whole paragraphs of, a passage in a
  * numbered work (`same`, `parts`) — for songs across languages; and
@@ -26,14 +27,16 @@
  * to download again. PDFs need pdfminer.six (see scripts/daily/lib.mjs).
  *
  *   node scripts/build-daily.mjs                 build every language
- *   node scripts/build-daily.mjs es fa           English + only these
+ *   node scripts/build-daily.mjs es fa           only these languages' years and
+ *                                                indexes (nothing shared is written:
+ *                                                run a full build before committing)
  *   node scripts/build-daily.mjs --report        print selection stats
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { DAILY_LANGUAGES } from '../src/data/daily-languages.ts';
 import { buildEnglish, HA, LENGTHS, slot } from './daily/en.mjs';
 import { followEnglish, refId } from './daily/follow.mjs';
+import { LIST, listEntry, readers } from './daily/languages.mjs';
 import { ROOT } from './daily/lib.mjs';
 
 const OUT = path.join(ROOT, 'public/data/daily');
@@ -82,19 +85,19 @@ function writeIndex(lang, texts) {
   fs.writeFileSync(path.join(INDEX, `${lang}.json`), `${JSON.stringify(sections, null, 0).replace(/,"/g, ',\n"')}\n`);
 }
 
+const all = await readers({ only });
+const full = !only.length;
 const english = await buildEnglish({ report: REPORT });
-const languages = DAILY_LANGUAGES.filter((l) => l.code !== 'en' && (!only.length || only.includes(l.code)));
-// kept for the languages this run does not build
-const previous = fs.existsSync(ALIGN) ? JSON.parse(fs.readFileSync(ALIGN, 'utf8')) : {};
-const alignment = { differ: previous.differ ?? {} };
+const alignment = { differ: {} };
 
-const enBytes = writeYear('en', DAILY_LANGUAGES[0].credit, english.year);
-writeIndex('en', english.corpus);
-console.log(`en: 366 days, ${(enBytes / 1024).toFixed(0)} KB · prayers per length`, english.stats.prayersPerLength, `+ ${english.stats.pinned} pinned`);
+if (full || only.includes('en')) {
+  const enBytes = writeYear('en', all[0].credit, english.year);
+  writeIndex('en', english.corpus);
+  console.log(`en: 366 days, ${(enBytes / 1024).toFixed(0)} KB · prayers per length`, english.stats.prayersPerLength, `+ ${english.stats.pinned} pinned`);
+}
 
-for (const language of languages) {
-  const reader = await import(`./daily/${language.code}.mjs`);
-  const { texts, notes = [] } = await reader.load({ english });
+for (const language of all.filter((l) => l.code !== 'en')) {
+  const { texts, notes = [] } = await language.load({ english });
   const { year, stats, aligned } = followEnglish(english, texts, { seed: language.seed ?? 1 });
   if (stats.missing.length) {
     console.error(`${language.code}: ${stats.missing.length} gaps`, stats.missing.slice(0, 8));
@@ -112,8 +115,14 @@ for (const language of languages) {
   for (const note of notes) console.log(`  ${note}`);
 }
 
-// passages English prints twice: songs and saved texts are known by one name
-alignment.same = english.same;
-alignment.parts = english.parts;
-fs.writeFileSync(ALIGN, `${JSON.stringify(alignment, null, 1)}\n`);
+if (full && !process.exitCode) {
+  // passages English prints twice: songs and saved texts are known by one name
+  alignment.same = english.same;
+  alignment.parts = english.parts;
+  fs.writeFileSync(ALIGN, `${JSON.stringify(alignment, null, 1)}\n`);
+  fs.writeFileSync(LIST, `${JSON.stringify(all.map(listEntry), null, 1)}\n`);
+  // a language whose reader is gone leaves no year behind
+  for (const entry of fs.readdirSync(OUT)) if (!all.some((l) => l.code === entry)) fs.rmSync(path.join(OUT, entry), { recursive: true, force: true });
+  for (const entry of fs.readdirSync(INDEX)) if (!all.some((l) => `${l.code}.json` === entry)) fs.rmSync(path.join(INDEX, entry));
+} else if (!full) console.log('(only some languages: the language list and alignment are left as they are — run a full build before committing)');
 if (REPORT) for (const [copy, name, n] of english.near) console.log(`  same passage, ${n} letter(s) apart: ${copy} = ${name}`);

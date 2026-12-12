@@ -16,6 +16,17 @@ import { cached } from './lib.mjs';
 import { hindiDocx } from './hi-docx.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
+export const language = {
+  code: 'hi',
+  name: 'हिन्दी',
+  dir: 'ltr',
+  credit: 'bahai-in',
+  credits: {
+    // as library.bahai.in names itself and its publisher (page title, footer)
+    'bahai-in': { name: 'बहाई लेखों का संग्रह', publisher: 'भारत के बहाइयों की राष्ट्रिय आध्यात्मिक सभा', url: 'https://library.bahai.in/', label: 'library.bahai.in', notice: '© २०२१ भारत के बहाइयों की राष्ट्रिय आध्यात्मिक सभा' },
+  },
+};
+
 const LIB = 'https://library.bahai.in/wp-content/uploads/';
 const DOCS = {
   hiddenWords: ['hi/Hidden-Words.docx', `${LIB}2021/04/Hidden-Words.docx`],

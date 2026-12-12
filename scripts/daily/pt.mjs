@@ -12,6 +12,17 @@ import path from 'node:path';
 import { CACHE, cached, cachedText, htmlText, pdfLines, roman } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
+export const language = {
+  code: 'pt',
+  name: 'Português',
+  dir: 'ltr',
+  credit: 'bahai-org-br',
+  credits: {
+    // its Biblioteca Virtual and prayer pages; the site gives no other notice
+    'bahai-org-br': { name: 'Biblioteca Virtual Bahá’í', publisher: 'Assembleia Espiritual Nacional dos Bahá’ís do Brasil', url: 'https://bahai.org.br/biblioteca-virtual/', label: 'bahai.org.br', notice: '© TODOS OS DIREITOS RESERVADOS' },
+  },
+};
+
 const SITE = 'https://bahai.org.br';
 const UP = `${SITE}/wp-content/uploads`;
 const PDFS = {

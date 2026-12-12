@@ -9,8 +9,19 @@
  *    con sujeción a las condiciones de uso de www.bahai.org/legal"), as
  *    PDF: Selección de los Escritos del Báb, Oraciones Bahá'ís.
  */
-import { cachedText, cached, pdfLines, roman } from './lib.mjs';
+import { BIC, cachedText, cached, pdfLines, roman } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
+
+export const language = {
+  code: 'es',
+  name: 'Español',
+  dir: 'ltr',
+  credit: 'bibliotecabahai-es',
+  credits: {
+    'bibliotecabahai-es': { name: 'Biblioteca Bahá’í', publisher: 'Asamblea Espiritual Nacional de los Bahá’ís de España', url: 'https://www.bibliotecabahai.es/', label: 'bibliotecabahai.es', notice: '© Biblioteca Bahá’í' },
+    'panel-es': { name: 'Panel Internacional de Traducción al Español', publisher: 'Bahá’í International Community', url: 'https://www.bahaipanel.org/', label: 'bahaipanel.org', notice: BIC },
+  },
+};
 
 const LIB = 'https://www.bibliotecabahai.es/leer/';
 const DRIVE = 'https://drive.google.com/uc?export=download&id=';

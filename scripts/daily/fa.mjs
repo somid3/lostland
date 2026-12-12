@@ -4,8 +4,16 @@
  * holds texts in Persian and, where that is the language they were
  * revealed in, in Arabic — each marked with its own language.
  */
-import { persianEdition } from './bahai-org-fa.mjs';
+import { CREDIT, persianEdition } from './bahai-org-fa.mjs';
 import { shareBabChapters } from './shared.mjs';
+
+export const language = {
+  code: 'fa',
+  name: 'فارسی',
+  dir: 'rtl',
+  credit: 'bahai-org-fa',
+  credits: { 'bahai-org-fa': CREDIT },
+};
 
 export async function load({ english }) {
   const texts = (await persianEdition()).map((t) => ({ ...t, credit: 'bahai-org-fa' }));

@@ -8,7 +8,18 @@
  * language's translation of the same passage, and the songs of it, can
  * be found.
  */
-import { cachedText, paragraphs, htmlText, roman, shuffle, words } from './lib.mjs';
+import { BIC, cachedText, paragraphs, htmlText, roman, shuffle, words } from './lib.mjs';
+
+/** English in Daily's "Read in" menu (see scripts/daily/README.md). */
+export const language = {
+  code: 'en',
+  name: 'English',
+  dir: 'ltr',
+  credit: 'bahai-org',
+  credits: {
+    'bahai-org': { name: 'Bahá’í Reference Library', publisher: 'Bahá’í International Community', url: 'https://www.bahai.org/library/', label: 'bahai.org/library', notice: BIC },
+  },
+};
 
 const LIB = 'https://www.bahai.org/library/authoritative-texts/';
 const SOURCES = {

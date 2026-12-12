@@ -16,6 +16,9 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const CACHE = path.join(ROOT, '.cache/daily-src');
 const UA = { 'user-agent': 'Mozilla/5.0 (content build)' };
 
+/** The notice the Bahá'í International Community asks for (bahai.org/legal). */
+export const BIC = 'Copyright © Bahá’í International Community';
+
 /**
  * A source file, downloaded once into .cache/daily-src/<file> (delete the
  * cache to download again). Returns the raw bytes.
@@ -147,6 +150,26 @@ export function docParagraphs(file) {
     t: htmlText(m[2]),
     center: centred.has(m[1]),
   }));
+}
+
+/* ---------------------------------------------------------------- EPUB */
+
+/** The documents of an EPUB in reading order (its spine): path and XHTML. */
+export function epubDocuments(buf) {
+  const files = unzip(buf);
+  const opfPath = files['META-INF/container.xml'].toString('utf8').match(/full-path="([^"]+)"/)[1];
+  const opf = files[opfPath].toString('utf8');
+  const base = opfPath.includes('/') ? opfPath.slice(0, opfPath.lastIndexOf('/') + 1) : '';
+  const items = {};
+  for (const [tag] of opf.matchAll(/<item\b[^>]*>/g)) {
+    const id = tag.match(/\bid="([^"]+)"/)?.[1];
+    const href = tag.match(/\bhref="([^"]+)"/)?.[1];
+    if (id && href) items[id] = path.posix.normalize(base + decodeURIComponent(href));
+  }
+  return [...opf.matchAll(/<itemref\b[^>]*\bidref="([^"]+)"/g)]
+    .map((m) => items[m[1]])
+    .filter(Boolean)
+    .map((file) => ({ path: file, html: files[file]?.toString('utf8') ?? '' }));
 }
 
 /* ----------------------------------------------------------------- PDF */

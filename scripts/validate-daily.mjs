@@ -4,9 +4,10 @@
  *
  * A build-time / CI check, not run by the page: fails (exit 1) when the
  * Daily texts, their languages or the song links are broken. It checks
- *  - every reading language in src/data/daily-languages.ts: a full year in
- *    public/data/daily/<lang>/ (19 months of 19 days and Ayyám-i-Há's 5),
- *    its credits, and its writing direction;
+ *  - every reading language in src/data/daily-languages.json (the list a
+ *    full build writes; it must match the readers, scripts/daily/<code>.mjs):
+ *    a full year in public/data/daily/<lang>/ (19 months of 19 days and
+ *    Ayyám-i-Há's 5), its credits, and its writing direction;
  *  - every day: a quote and a short, a medium and a long prayer, three
  *    different prayers, a valid "first" length;
  *  - every text: paragraphs, author, source and a place in its source
@@ -20,14 +21,17 @@
  *    exists in that language and paragraphs inside it, and links only to
  *    the music services Daily lists.
  *
- *   node scripts/validate-daily.mjs
+ *   node scripts/validate-daily.mjs            everything
+ *   node scripts/validate-daily.mjs de fr      only these languages' years
+ *                                              (as a reader is written)
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
-import { DAILY_LANGUAGES, dirOf } from '../src/data/daily-languages.ts';
+import { dirOf } from '../src/data/text-direction.ts';
 import { DAILY_SONGS, PLAYERS } from '../src/data/daily-songs.ts';
+import { LIST, listEntry, readers } from './daily/languages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'public/data/daily');
@@ -70,6 +74,16 @@ function readJson(file, where) {
 }
 
 /* ---- languages ---- */
+const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const full = !only.length;
+const found = (await readers({ only })).filter((l) => full || only.includes(l.code));
+let DAILY_LANGUAGES = found;
+if (full) {
+  // the page's list, as the last full build wrote it, must still match the readers
+  const listed = readJson(LIST, 'src/data/daily-languages.json') ?? [];
+  if (JSON.stringify(listed) !== JSON.stringify(found.map(listEntry))) fail('src/data/daily-languages.json', 'does not match the readers in scripts/daily — run a full build (npm run daily)');
+  DAILY_LANGUAGES = listed;
+}
 const codes = new Set();
 for (const language of DAILY_LANGUAGES) {
   const where = `language ${language.code}`;
@@ -84,10 +98,12 @@ for (const language of DAILY_LANGUAGES) {
     for (const k of ['name', 'publisher', 'label', 'notice']) if (!c[k]) fail(`${where} credit ${id}`, `no ${k}`);
   }
 }
-if (DAILY_LANGUAGES[0]?.code !== 'en') fail('languages', 'English must come first (the fallback)');
-for (const entry of fs.readdirSync(DATA)) {
-  if (entry.endsWith('.json')) fail(`public/data/daily/${entry}`, 'a file outside the language folders');
-  else if (!codes.has(entry)) fail(`public/data/daily/${entry}/`, 'a folder for a language daily-languages.ts does not list');
+if (full && DAILY_LANGUAGES[0]?.code !== 'en') fail('languages', 'English must come first (the fallback)');
+if (full) {
+  for (const entry of fs.readdirSync(DATA)) {
+    if (entry.endsWith('.json')) fail(`public/data/daily/${entry}`, 'a file outside the language folders');
+    else if (!codes.has(entry)) fail(`public/data/daily/${entry}/`, 'a folder for a language the list does not name');
+  }
 }
 
 /* ---- each language's year ---- */
@@ -157,7 +173,7 @@ for (const language of DAILY_LANGUAGES) {
 }
 
 /* ---- passages English prints twice, and paragraphs that differ ---- */
-const alignment = readJson(ALIGN, 'src/data/daily-alignment.json');
+const alignment = full ? readJson(ALIGN, 'src/data/daily-alignment.json') : null;
 const en = indexes.en ?? {};
 if (alignment) {
   for (const [copy, name] of Object.entries(alignment.same ?? {})) {
@@ -181,7 +197,7 @@ if (alignment) {
 
 /* ---- songs ---- */
 const seen = new Set();
-DAILY_SONGS.forEach((song, n) => {
+(full ? DAILY_SONGS : []).forEach((song, n) => {
   const where = `song ${n + 1} (${song.artist} — ${song.title})`;
   if (!song.artist || !song.title) fail(where, 'no artist or title');
   const index = indexes[song.lang];
@@ -202,7 +218,7 @@ DAILY_SONGS.forEach((song, n) => {
   if (seen.has(key)) fail(where, 'listed twice');
   seen.add(key);
 });
-console.log(`songs: ${DAILY_SONGS.length} recordings of ${new Set(DAILY_SONGS.map((s) => `${s.lang}|${s.work}/${s.section}`)).size} texts`);
+if (full) console.log(`songs: ${DAILY_SONGS.length} recordings of ${new Set(DAILY_SONGS.map((s) => `${s.lang}|${s.work}/${s.section}`)).size} texts`);
 
 for (const w of warnings) console.warn(`⚠ ${w}`);
 if (errors.length) {
@@ -211,4 +227,4 @@ if (errors.length) {
   console.error(`${errors.length} error(s).`);
   process.exit(1);
 }
-console.log('✓ Daily data is whole.');
+console.log(full ? '✓ Daily data is whole.' : `✓ ${only.join(', ')}: whole.`);
