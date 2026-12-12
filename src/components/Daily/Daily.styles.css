@@ -763,3 +763,161 @@
   flex: none;
   margin: 0 0.4em 0 0;
 }
+
+/* ---- the quote and prayer as pages of an old book ----
+   Each card sits in a .daily-leaf with gilt corners (one drawing in
+   public/images/ornaments/corner.svg, used as a mask so the --gold-* tokens
+   colour it in both themes, mirrored into each corner). While the passage is
+   saved, its top right corner is dog-eared: the card's corner is cut away
+   along a fold line, and .daily-fold shows that corner turned over onto the
+   page, its back up, with a soft shadow. The fold stays top right in Persian
+   and Arabic too: the passage is an English, left-to-right page whose
+   illuminated initial opens it at the top left, so its outer corner is the
+   top right, and the fold there balances the initial. Saved shows plain
+   cards; none of this reaches it. */
+.daily-leaf {
+  --fold: 52px; /* the folded corner, and each gilt corner's box */
+  --cut: 0px; /* how much of the card's corner is cut away */
+  position: relative;
+  margin: 0 0 22px;
+}
+.daily-leaf.is-folded {
+  --cut: var(--fold);
+}
+.daily-leaf > .daily-card {
+  position: relative;
+  margin: 0;
+  /* the fold line runs from (100% - cut, 0) to (100%, cut); the polygon
+     reaches 24px past the card on every side so its shadow is kept. At
+     cut 0 the line only grazes the rounded corner's outside. */
+  clip-path: polygon(
+    -24px -24px,
+    calc(100% - var(--cut) - 24px) -24px,
+    calc(100% + 24px) calc(var(--cut) + 24px),
+    calc(100% + 24px) calc(100% + 24px),
+    -24px calc(100% + 24px)
+  );
+}
+
+/* gilt corners: drawn for the top left, set on the card's outer corner
+   (over its 1px border) and mirrored for the other three */
+.daily-gilt {
+  position: absolute;
+  width: var(--fold);
+  height: var(--fold);
+  /* gold leaf catching the light: deeper on the curve, brightest round the
+     leaf and the arms (the drawing spans the first half of this sweep) */
+  background: linear-gradient(135deg, var(--gold-700), var(--gold-500) 22%, var(--gold-300) 36%, var(--gold-400) 46%, var(--gold-500) 60%, var(--gold-700));
+  -webkit-mask: url('/images/ornaments/corner.svg') center / 100% 100% no-repeat;
+  mask: url('/images/ornaments/corner.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.daily-gilt--tl {
+  top: -1px;
+  left: -1px;
+}
+.daily-gilt--tr {
+  top: -1px;
+  right: -1px;
+  transform: scaleX(-1);
+}
+.daily-gilt--bl {
+  bottom: -1px;
+  left: -1px;
+  transform: scaleY(-1);
+}
+.daily-gilt--br {
+  bottom: -1px;
+  right: -1px;
+  transform: scale(-1);
+}
+
+/* the dog-ear: a --fold square on the card's corner whose diagonal, from
+   its top left to its bottom right, is the fold line. Its two faces turn
+   over that line together (transform-origin 0 0 lies on it). */
+.daily-fold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--fold);
+  height: var(--fold);
+  perspective: 260px;
+  filter: drop-shadow(-1px 2px 3px transparent);
+  visibility: hidden;
+  pointer-events: none;
+}
+.daily-leaf.is-folded > .daily-fold {
+  visibility: visible;
+  filter: drop-shadow(var(--shadow-fold));
+}
+.daily-fold-front,
+.daily-fold-back {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+/* front: the card's own corner (upper right half), paper, edge and gilt;
+   it turns face down when the page folds */
+.daily-fold-front {
+  border: solid var(--line-200);
+  border-width: 1px 1px 0 0;
+  border-top-right-radius: var(--radius-panel);
+  background: linear-gradient(to bottom left, var(--paper-0) calc(50% - 0.5px), transparent calc(50% + 0.5px)) border-box;
+  transform: rotate3d(1, 1, 0, 0deg);
+}
+/* back: the back of the page, where the corner lands (lower left half),
+   a little darker toward the fold */
+.daily-fold-back {
+  border: solid var(--leaf-edge);
+  border-width: 0 0 1px 1px;
+  border-bottom-left-radius: var(--radius-panel);
+  background: linear-gradient(to top right, var(--leaf-back) 15%, var(--leaf-crease) calc(50% - 0.5px), transparent calc(50% + 0.5px)) border-box;
+  transform: rotate3d(1, 1, 0, 180deg);
+}
+.daily-leaf.is-folded .daily-fold-front {
+  transform: rotate3d(1, 1, 0, -180deg);
+}
+.daily-leaf.is-folded .daily-fold-back {
+  transform: rotate3d(1, 1, 0, 0deg);
+}
+
+/* motion only when Save is pressed (is-turning, Daily.logic): the corner
+   lifts toward the reader and lands face down. Folding cuts the card's
+   corner at once; unfolding gives it back once the corner is home. */
+.daily-leaf.is-turning > .daily-card {
+  transition: clip-path 0s linear var(--t-flip);
+}
+.daily-leaf.is-turning > .daily-fold {
+  transition:
+    visibility 0s linear var(--t-flip),
+    filter var(--t-flip) var(--ease-flip);
+}
+.daily-leaf.is-turning.is-folded > .daily-card,
+.daily-leaf.is-turning.is-folded > .daily-fold {
+  transition-delay: 0s;
+}
+.daily-leaf.is-turning .daily-fold-front,
+.daily-leaf.is-turning .daily-fold-back {
+  transition: transform var(--t-flip) var(--ease-flip);
+}
+
+@media (max-width: 639px) {
+  .daily-leaf {
+    --fold: 46px;
+  }
+  /* a little air between the bottom corners and the tools */
+  .daily-leaf > .daily-card {
+    padding-bottom: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* the corner is simply folded or not */
+  .daily-leaf.is-turning > .daily-card,
+  .daily-leaf.is-turning > .daily-fold,
+  .daily-leaf.is-turning .daily-fold-front,
+  .daily-leaf.is-turning .daily-fold-back {
+    transition: none;
+  }
+}

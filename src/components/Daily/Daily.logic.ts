@@ -67,6 +67,10 @@ export interface DailyLogic {
   savedCount: number;
   isSaved: (kind: Kind) => boolean;
   toggleSaved: (kind: Kind) => void;
+  /** True for the card whose Save was just pressed: only its folded corner
+   *  turns over in motion. A card that loads saved, or another day or prayer
+   *  length shown in its place, is folded (or not) at once. */
+  isTurning: (kind: Kind) => boolean;
   /** Selection toolbar. */
   selection: SelectionBar | null;
   saveSelection: () => void;
@@ -127,6 +131,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [picked, setPicked] = useState<PrayerLength | null>(null);
   useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
   const bookmarks = useBookmarks();
+  const [turning, setTurning] = useState<Kind | null>(null);
   const hideTimer = useRef<number | undefined>(undefined);
 
   /* ---- the day's texts ---- */
@@ -215,7 +220,15 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const isSaved = (kind: Kind) =>
     !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
   const toggleSaved = (kind: Kind) => {
-    if (ready) bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
+    if (!ready) return;
+    setTurning(kind);
+    bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
+  };
+  /* another day's cards arrive at rest, already folded or not (a new prayer
+     length does the same, in setPrayerLength) */
+  const browse = (next: (o: number) => number) => {
+    setTurning(null);
+    setOffset(next);
   };
   const shareText = (kind: Kind, text: string) => {
     if (!ready) return;
@@ -274,9 +287,9 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     art,
     motionRef,
     offset,
-    goPrev: () => setOffset((o) => o - 1),
-    goNext: () => setOffset((o) => o + 1),
-    goToday: () => setOffset(0),
+    goPrev: () => browse((o) => o - 1),
+    goNext: () => browse((o) => o + 1),
+    goToday: () => browse(() => 0),
     size,
     smaller: () => resize(-1),
     larger: () => resize(1),
@@ -286,6 +299,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setPicked(length);
       setSourceOpen(null);
       setSongOpen(null);
+      setTurning(null);
     },
     songFor: (kind) => (ready ? songLinks(ready.pair[kind].paras) : null),
     songOpen,
@@ -294,6 +308,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     savedCount: bookmarks.items.length,
     isSaved,
     toggleSaved,
+    isTurning: (kind) => turning === kind,
     selection,
     saveSelection: () => {
       if (selection && ready) bookmarks.toggle(entry(selection.kind, selection.text, true));
