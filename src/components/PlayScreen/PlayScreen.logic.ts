@@ -22,6 +22,15 @@
  *   - Cleaner R-3 (opportunistic): `hint`, `caption` and
  *     `showDealAnimation` are derived HERE so PlayScreen.tsx is 100%
  *     declarative — zero view-string ternaries left in the TSX.
+ *
+ * One click per card: every card a gesture brings to the table — a draw,
+ * back/forward through drawn cards, a sorted step or slider jump — is
+ * still dealt face-down, then turns itself face-up the moment it lands
+ * (`autoFlipId` + FlipCard's `onLanded`), with the same flip a tap gives.
+ * Until then it already counts as face-up for the hint, the nudge and the
+ * FR-25 teach state, so none of them flicker. A mode switch and "Shuffle &
+ * start over" still present their card face-down. React-local, never
+ * persisted: a restored table shows the card as it was saved.
  */
 import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
 import type { Card } from '@/lib/types';
@@ -63,6 +72,8 @@ export interface PlayScreenLogic {
   sortedIndex: number;
   /** Indicator index — tracks the slider preview live (FR-13.5). */
   displayIndex: number;
+  /** The table card's own number in its deck (1-based), shown as "No. N". */
+  cardNumber: number | undefined;
   /** Remount key part: bump = play the deal-in animation. */
   dealSeq: number;
   /** R-3: TSX passes this straight to FlipCard's `dealt` prop. */
@@ -95,6 +106,8 @@ export interface PlayScreenLogic {
   jumpTo: (index: number, animate: boolean) => void;
   setPreview: (index: number | null) => void;
   toggleFlip: () => void;
+  /** FlipCard landed: a newly presented card now turns itself face-up. */
+  onCardLanded: () => void;
   showAnswer: () => void;
   changeMode: (mode: PlayMode) => void;
   shuffle: () => void;
@@ -120,6 +133,9 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
   // FR-25 "seen" starts false on the server; the hydrate effect below adopts
   // the sessionStorage truth post-mount (no hydration mismatch).
   const [enlargeSeen, setEnlargeSeen] = useState(false);
+  // One click per card: the cardId of a newly presented card that turns
+  // itself face-up once it has landed; null when nothing is waiting to flip.
+  const [autoFlipId, setAutoFlipId] = useState<string | null>(null);
 
   const panelRef = useRef<HTMLElement>(null);
   const enlargeRef = useRef<HTMLButtonElement>(null);
@@ -160,14 +176,36 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     return () => clearTimeout(timer);
   }, [showRestoreNote]);
 
-  /** Any interaction dismisses the restore note early (FR-14.4). */
-  const interact = useCallback(() => setShowRestoreNote(false), []);
+  /** Any interaction dismisses the restore note early (FR-14.4) and
+      cancels a pending auto-flip: the newer gesture always wins. */
+  const interact = useCallback(() => {
+    setShowRestoreNote(false);
+    setAutoFlipId(null);
+  }, []);
 
   /** FR-25: the teaching moment happened — never show it again tonight. */
   const retireEnlargeTeach = useCallback(() => {
     setEnlargeSeen(true);
     markEnlargeHintSeen();
   }, []);
+
+  /** FR-25: count a face-UP flip; the second one retires the teach pill. */
+  const countFaceUp = useCallback(() => {
+    faceUpFlipsRef.current += 1;
+    if (faceUpFlipsRef.current >= TEACH_FLIP_LIMIT) retireEnlargeTeach();
+  }, [retireEnlargeTeach]);
+
+  /** One click per card: the card just presented turns itself face-up once
+      it has landed (onCardLanded). It counts as face-up from now on — for
+      FR-25 too — so the hint line settles at once instead of changing
+      again when the card lands. */
+  const flipOnLanding = useCallback(
+    (cardId: string) => {
+      setAutoFlipId(cardId);
+      countFaceUp();
+    },
+    [countFaceUp],
+  );
 
   /** FR-12.4: ONE auto-scroll aligns the table on the first mobile draw. */
   const autoScrollOnce = useCallback(() => {
@@ -183,7 +221,9 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
 
   /* ---- gestures ------------------------------------------------------ */
 
-  /** FR-2.3 — uniform pick among the undrawn; the last press finishes. */
+  /** FR-2.3 — uniform pick among the undrawn; the last press finishes.
+      One click: the card is dealt face-down, then turns itself face-up
+      once it has landed. */
   const draw = useCallback(() => {
     interact();
     const next = pickRandomCard(cards, session.random.drawnIds);
@@ -193,10 +233,12 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     }
     dispatch({ type: 'CARD_DRAWN', cardId: next.cardId });
     setDealSeq((n) => n + 1);
+    flipOnLanding(next.cardId);
     autoScrollOnce();
-  }, [cards, session.random.drawnIds, interact, autoScrollOnce]);
+  }, [cards, session.random.drawnIds, interact, flipOnLanding, autoScrollOnce]);
 
-  /** Sorted jump — slider, keys, or buttons (FR-13.4): face-down arrival. */
+  /** Sorted jump — slider, keys, or buttons (FR-13.4): the card arrives
+      face-down, then turns itself face-up once it has landed. */
   const jumpTo = useCallback(
     (index: number, animate: boolean) => {
       interact();
@@ -204,10 +246,11 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
       const card = sortedCards[index];
       dispatch({ type: 'STEPPED', index, cardId: card.cardId });
       if (animate) setDealSeq((n) => n + 1);
+      flipOnLanding(card.cardId);
       setPreviewState(null);
       autoScrollOnce();
     },
-    [total, sortedCards, interact, autoScrollOnce],
+    [total, sortedCards, interact, flipOnLanding, autoScrollOnce],
   );
 
   /** Previous/Next; stepping past the last card finishes (FR-2.6). */
@@ -232,14 +275,16 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
       ? -1
       : session.random.drawnIds.indexOf(session.random.activeCardId);
 
-  /** Show a card that was already drawn, face-down, with the deal-in. */
+  /** Show a card that was already drawn: dealt in face-down, then it turns
+      itself face-up once it has landed. */
   const revisit = useCallback(
     (cardId: string) => {
       interact();
       dispatch({ type: 'REVISITED', cardId });
       setDealSeq((n) => n + 1);
+      flipOnLanding(cardId);
     },
-    [interact],
+    [interact, flipOnLanding],
   );
 
   /** Back: the previously drawn card (random) or the previous in order (sorted). */
@@ -269,13 +314,24 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
   /** FR-3.4 — the same gesture flips the card both ways. */
   const toggleFlip = useCallback(() => {
     interact();
-    // FR-25: count face-UP flips; the second one retires the teach pill.
-    if (!session.flipped) {
-      faceUpFlipsRef.current += 1;
-      if (faceUpFlipsRef.current >= TEACH_FLIP_LIMIT) retireEnlargeTeach();
-    }
+    // FR-25: count face-UP flips — except a card about to flip itself, already
+    // counted when it was presented (a tap before it lands just turns it
+    // over a moment sooner).
+    if (!session.flipped && autoFlipId === null) countFaceUp();
     dispatch({ type: 'FLIP_TOGGLED' });
-  }, [interact, session.flipped, retireEnlargeTeach]);
+  }, [interact, session.flipped, autoFlipId, countFaceUp]);
+
+  /** The dealt card has landed: the card just presented turns itself
+      face-up with the same flip a tap gives (one click brings AND reveals
+      it). A card shown any other way — a mode switch, a reshuffle — stays
+      face-down as before. */
+  const onCardLanded = useCallback(() => {
+    if (autoFlipId === null) return;
+    setAutoFlipId(null);
+    if (activeCard(session, cards, sortedCards)?.cardId === autoFlipId && !session.flipped) {
+      dispatch({ type: 'FLIP_TOGGLED' });
+    }
+  }, [autoFlipId, session, cards, sortedCards]);
 
   /** FR-16 — second tap reveals the answer (persists via the session). */
   const showAnswer = useCallback(() => dispatch({ type: 'ANSWER_SHOWN' }), []);
@@ -352,19 +408,23 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
   const drawnCount = session.random.drawnIds.length;
   const remaining = total - drawnCount;
 
+  // A card waiting to flip itself counts as face-up already: it turns over
+  // the moment it lands, so the hint line never flashes "tap to reveal".
+  const faceUp = session.flipped || autoFlipId !== null;
+
   // FR-14.6: exhausted deck, last card still face-down → one-line nudge.
   const isNudge =
     session.mode === 'random' &&
     !ended &&
     remaining === 0 &&
     active !== null &&
-    !session.flipped;
+    !faceUp;
 
   // FR-25: teaching state — face-up, and the lesson not yet learned.
-  const enlargeFirst = session.flipped && !enlargeSeen;
+  const enlargeFirst = faceUp && !enlargeSeen;
 
   // R-3: the hint line, fully resolved here (teach wins while face-up).
-  const hint = session.flipped
+  const hint = faceUp
     ? enlargeFirst
       ? dict.play.hintTeach
       : dict.play.hintBack
@@ -390,6 +450,12 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     .map((id) => byId(id)?.question)
     .filter((q): q is string => !!q);
 
+  // The table card's own number: its 1-based place in the deck's stable
+  // cardId order, like a numbered tarot card. Same card, same number — in
+  // both modes, going back, and after a restore.
+  const cardIndex = active ? cards.findIndex((c) => c.cardId === active.cardId) : -1;
+  const cardNumber = cardIndex >= 0 ? cardIndex + 1 : undefined;
+
   return {
     mode: session.mode,
     active,
@@ -401,6 +467,7 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     drawnCount,
     sortedIndex: session.sorted.index,
     displayIndex: preview ?? session.sorted.index,
+    cardNumber,
     dealSeq,
     showDealAnimation: dealSeq > 0,
     isNudge,
@@ -420,6 +487,7 @@ export function usePlayScreenLogic(props: PlayScreenProps): PlayScreenLogic {
     jumpTo,
     setPreview: setPreviewState,
     toggleFlip,
+    onCardLanded,
     showAnswer,
     changeMode,
     shuffle,

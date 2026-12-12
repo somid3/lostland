@@ -135,6 +135,9 @@ export const PlayScreen = (props: PlayScreenProps) => {
                       onToggle={logic.toggleFlip}
                       locale={locale}
                       dealt={logic.showDealAnimation}
+                      /* the card turns itself face-up once it lands */
+                      onLanded={logic.onCardLanded}
+                      number={logic.cardNumber}
                       tilted
                       answerShown={logic.answerShown}
                       onShowAnswer={logic.showAnswer}

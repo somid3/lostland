@@ -83,8 +83,11 @@ export interface TranscendentalCounterLogic {
   targetReadout: string;
   dwellReadout: string;
   zReadout: string;
-  /** The word after the Z stepper ("repetitions", or "repetition" at 1). */
+  /** The word after the Z stepper ("mentions", or "mention" at 1). */
   zUnit: string;
+  /** "Vibrate each N mentions": N in locale digits, and the word after it. */
+  hapticReadout: string;
+  hapticUnit: string;
   /** The 19/95 quick-set chips, fully derived (labels in locale digits). */
   quickChips: QuickChip[];
   /** Localized word under the number (idle/holding/armed; '' when done). */
@@ -114,6 +117,7 @@ export interface TranscendentalCounterLogic {
   setTarget: (t: number) => void;
   setDwell: (s: number) => void;
   stepZ: (delta: number) => void;
+  stepHaptic: (delta: number) => void;
   toggleFinishSound: () => void;
   toggleStepSound: () => void;
   toggleHaptic: () => void;

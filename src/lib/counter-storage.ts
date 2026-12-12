@@ -40,11 +40,16 @@ export interface CounterSettings {
   zInterval: number;
   /** "Sound when finished" — the completion chime at zero (FR-45.3). */
   finishSound: boolean;
-  /** "Sound each Z repetitions" — the milestone bell (FR-45.2). Neither
+  /** "Sound each Z mentions" — the milestone bell (FR-45.2). Neither
       sound ever disables the visual cue (FR-45.6). */
   stepSound: boolean;
-  /** Haptic on/off (FR-46.4) — a third channel, never the only one. */
+  /** "Vibrate each N mentions" (FR-46.4) — a third channel, never the only
+      one. Off stills every vibration: the hold-ready tick, the buzz every N
+      and the longer one at the end. */
   hapticOn: boolean;
+  /** N of "Vibrate each N mentions", 1–19 (default 19) — its own count,
+      apart from the bell's Z. */
+  hapticInterval: number;
   /** Ambient soundtrack: 0 = off, 1–6 = /soundtracks/track-NN.mp3 (looped). */
   soundtrack: number;
   /** Ambient soundtrack volume, 0–1 (default 0.45). */
@@ -64,6 +69,7 @@ export const DEFAULT_SETTINGS: CounterSettings = {
   finishSound: true,
   stepSound: true,
   hapticOn: true,
+  hapticInterval: 19,
   soundtrack: 0,
   soundtrackVol: 0.45,
   micSensitivity: 0.5,
@@ -120,6 +126,17 @@ export function loadCounterSettings(): CounterSettings {
             : DEFAULT_SETTINGS.stepSound,
       hapticOn:
         typeof parsed.hapticOn === 'boolean' ? parsed.hapticOn : DEFAULT_SETTINGS.hapticOn,
+      // Vibration used to follow the bell's Z: start a returning visitor there.
+      hapticInterval:
+        typeof parsed.hapticInterval === 'number' &&
+        Number.isFinite(parsed.hapticInterval) &&
+        parsed.hapticInterval >= 1
+          ? clamp(Math.round(parsed.hapticInterval), 1, 19)
+          : typeof parsed.zInterval === 'number' &&
+              Number.isFinite(parsed.zInterval) &&
+              parsed.zInterval >= 1
+            ? clamp(Math.round(parsed.zInterval), 1, 19)
+            : DEFAULT_SETTINGS.hapticInterval,
       soundtrack:
         typeof parsed.soundtrack === 'number' && Number.isFinite(parsed.soundtrack)
           ? clamp(Math.round(parsed.soundtrack), 0, 6)

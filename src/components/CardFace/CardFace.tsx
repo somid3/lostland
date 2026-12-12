@@ -28,6 +28,7 @@ export const CardFace = (props: CardFaceProps) => {
     onShowAnswer,
     showAnswerLabel,
     answerEyebrow,
+    numberText,
     interactive = true,
   } = props;
 
@@ -67,6 +68,14 @@ export const CardFace = (props: CardFaceProps) => {
             </div>
           </div>
         </div>
+      )}
+
+      {/* the card's own number, opposite the score — decorative, so two
+          cards drawn one after another never look identical */}
+      {numberText && (
+        <span className="face-number" aria-hidden="true">
+          {numberText}
+        </span>
       )}
 
       {/* exact localized corner format "ScoreNoun: N" (FR-3.5/FR-17.6) */}

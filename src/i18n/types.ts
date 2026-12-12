@@ -174,7 +174,7 @@ export interface Dictionary {
     /** Dwell readout when the slider is at 0 (tap to count, no hold). */
     dwellTap: string;
     /** The two sound toggles: "Sound when finished", and "Sound each [Z]
-        repetitions" (the words before and after the inline Z stepper; the
+        mentions" (the words before and after the inline Z stepper; the
         singular after-word when Z is 1) with the stepper's ± arias. */
     finishSoundLabel: string;
     eachSoundBefore: string;
@@ -182,8 +182,11 @@ export interface Dictionary {
     eachSoundAfterOne: string;
     zLess: string;
     zMore: string;
-    /** Haptic toggle (label + small clarifying subline). */
-    hapticLabel: string;
+    /** "Vibrate each [N] mentions", built like the sound row, with a small
+        clarifying subline (not every device can vibrate). */
+    eachVibrateBefore: string;
+    eachVibrateAfter: string;
+    eachVibrateAfterOne: string;
     hapticSub: string;
     /** Ambient soundtrack picker (Off + ten looped tracks; names invariant). */
     trackLabel: string;
@@ -345,6 +348,9 @@ export interface Dictionary {
     enlargeLabel: string;
     /** "{deck} deck cover" — poster/gradient alt text. */
     coverAlt: string;
+    /** "No. {n}" — the card's own number in its deck, printed small on
+        both sides of the table card so consecutive draws look different. */
+    cardNumber: string;
   };
 
   reading: {

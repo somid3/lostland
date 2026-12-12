@@ -90,6 +90,31 @@
 .ff-face--back {
   background: var(--paper-0);
 }
+/* the card's own number on the back ("No. 12"): a small frosted label in
+   the bottom inline-start corner, just inside the printed frame — the same
+   corner as on the face, clear of the art's centred figures, readable on
+   any cover in either theme. Same serif italic as the face's number. */
+.ff-back-number {
+  position: absolute;
+  inset-inline-start: 14px;
+  bottom: 14px;
+  z-index: 5;
+  padding: 2px 9px 3px;
+  border-radius: var(--radius-pill);
+  background: var(--paper-glass);
+  box-shadow: var(--shadow-1);
+  font: italic 12px/1.3 var(--font-serif);
+  color: var(--ink-700);
+  white-space: nowrap;
+  pointer-events: none;
+}
+/* no faked italic for Arabic or Devanagari script (as on the face) */
+html[lang='fa'] .ff-back-number,
+html[lang='ar'] .ff-back-number,
+html[lang='hi'] .ff-back-number {
+  font-style: normal;
+}
+
 /* content side — rotated mount point; CardFace brings its own paper,
    border, padding, and typography (FR-3.2) */
 .ff-face--front {

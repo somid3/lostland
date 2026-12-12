@@ -62,6 +62,25 @@ html[lang='fa'] .card-face .face-prompt {
   color: var(--ink-500);
 }
 
+/* the card's own number ("No. 12"): bottom inline-start, opposite the
+   score — left in LTR, right in fa/ar. A quiet serif-italic print mark,
+   like a numbered tarot card; the bottom padding already reserves it. */
+.card-face .face-number {
+  position: absolute;
+  inset-inline-start: 13px;
+  bottom: 11px;
+  font: italic 12.5px var(--font-serif);
+  color: var(--ink-400);
+  white-space: nowrap;
+}
+/* Arabic and Devanagari scripts have no italic (the browser would fake a
+   slant): the number stands upright in fa, ar and hi */
+html[lang='fa'] .card-face .face-number,
+html[lang='ar'] .card-face .face-number,
+html[lang='hi'] .card-face .face-number {
+  font-style: normal;
+}
+
 /* ---- two-tap trivia (FR-16): ghost button, then a 240ms unfold ---- */
 .card-face .face-answer-zone {
   margin-top: 16px;
