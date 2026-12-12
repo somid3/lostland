@@ -130,6 +130,8 @@ const ALSO_READ: Record<string, readonly Locale[]> = {
   PR: ['en'],
   BZ: ['es'],
   GI: ['es'],
+  // India: the browser picks Hindi or English, Hindi when it names neither
+  // (the owner's decision, December 2026; most Indian phones ask for English).
   IN: ['en'],
   FJ: ['hi'],
   SS: ['ar'],
