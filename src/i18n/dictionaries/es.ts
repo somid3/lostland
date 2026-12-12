@@ -251,4 +251,29 @@ export const es: Dictionary = {
     /* v4: el botón principal ahora lleva al hub (inicio de la app). */
     backHome: '← Volver al inicio',
   },
+
+  /* "Descargar el código fuente": la línea al pie de cada página, y su página. */
+  source: {
+    footerLink: "Descargar el código fuente",
+    metaTitle: "Código fuente — Lostland",
+    metaDescription: "Lostland es gratuito y de código abierto. Descarga su código desde GitHub y aloja tu propia copia.",
+    title: "Descargar el código fuente",
+    intro: "Lostland es gratuito y de código abierto. Cualquiera puede descargar su código, cambiarlo y alojar su propia copia.",
+    github: "Abrir en GitHub",
+    zip: "Descargar ZIP",
+    hostTitle: "Aloja tu propia copia",
+    stepNeed: "Instala {node} o una versión más reciente. Incluye npm.",
+    stepInstall: "Descomprime el código, abre una terminal en su carpeta e instala lo que necesita:",
+    stepRun: "Compila el sitio y ponlo en marcha:",
+    stepOpen: "Luego abre {url} en tu navegador.",
+    stepDeploy: "Para publicarlo en internet, haz un fork del repositorio en GitHub e importa tu fork en Vercel, o usa cualquier servicio de alojamiento que ejecute Next.js. No necesita base de datos ni claves secretas.",
+    licenseTitle: "Lo que permite la licencia",
+    licenseAllows: "El código se comparte bajo la Licencia Pública General Affero de GNU (AGPL-3.0). Puedes usarlo, estudiarlo, cambiarlo, compartirlo y alojar tu propia copia.",
+    licenseShare: "Si alojas una copia modificada, debes ofrecer su código fuente, con tus cambios, a todas las personas que la usen, bajo la misma licencia.",
+    licenseExcept: "Los textos bahá’ís y los sonidos de fondo no están bajo esta licencia. Conservan sus propios términos.",
+    licenseLink: "Leer la licencia",
+    textsTitle: "Los textos bahá’ís",
+    textsBody: "Los escritos y las oraciones no son de Lostland, y Lostland no reclama ningún derecho sobre ellos. Siguen bajo los términos de sus editores. La Biblioteca de Referencia Bahá’í permite su uso no comercial con este crédito:",
+    textsKeep: "Si alojas una copia, conserva este crédito junto a los textos y pide permiso al editor antes de cualquier uso comercial. El README indica los créditos de los sonidos de fondo.",
+  },
 };

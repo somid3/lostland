@@ -48,3 +48,9 @@ export function savedHref(locale: Locale): string {
 export function suggestSongHref(locale: Locale): string {
   return `/${locale}/suggest-song`;
 }
+
+/** "Download source code" — how to get Lostland's code and host a copy.
+ *  Linked from the quiet line at the bottom of every page. */
+export function sourceHref(locale: Locale): string {
+  return `/${locale}/source`;
+}

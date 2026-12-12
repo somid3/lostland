@@ -253,4 +253,29 @@ export const sr: Dictionary = {
     /* v4: glavno dugme sada vodi na hab (početnu aplikacije). */
     backHome: '← Nazad na početnu',
   },
+
+  /* „Preuzmite izvorni kod”: red na dnu svake stranice, i njegova stranica. */
+  source: {
+    footerLink: "Preuzmite izvorni kod",
+    metaTitle: "Izvorni kod — Lostland",
+    metaDescription: "Lostland je besplatan i otvorenog koda. Preuzmite njegov kod sa GitHuba i postavite sopstvenu kopiju.",
+    title: "Preuzmite izvorni kod",
+    intro: "Lostland je besplatan i otvorenog koda. Svako može da preuzme njegov kod, da ga menja i da postavi sopstvenu kopiju.",
+    github: "Otvorite na GitHubu",
+    zip: "Preuzmite ZIP",
+    hostTitle: "Postavite sopstvenu kopiju",
+    stepNeed: "Instalirajte {node} ili noviju verziju. Uz nju dolazi i npm.",
+    stepInstall: "Raspakujte ZIP, otvorite terminal u fascikli sa kodom i instalirajte potrebne pakete:",
+    stepRun: "Izgradite sajt i pokrenite ga:",
+    stepOpen: "Zatim u pregledaču otvorite {url}.",
+    stepDeploy: "Da biste ga postavili na internet, napravite fork repozitorijuma na GitHubu i uvezite svoj fork u Vercel, ili koristite bilo koji hosting koji pokreće Next.js. Nisu potrebni ni baza podataka ni tajni ključevi.",
+    licenseTitle: "Šta licenca dozvoljava",
+    licenseAllows: "Kod je objavljen pod licencom GNU Affero General Public License (AGPL-3.0). Možete da ga koristite, proučavate, menjate i delite, kao i da postavite sopstvenu kopiju.",
+    licenseShare: "Ako postavite izmenjenu kopiju, morate da ponudite njen izvorni kod, sa svojim izmenama, svima koji je koriste, pod istom licencom.",
+    licenseExcept: "Bahá’í tekstovi i zvuci u pozadini nisu pod ovom licencom. Oni zadržavaju sopstvene uslove.",
+    licenseLink: "Pročitajte licencu",
+    textsTitle: "Bahá’í tekstovi",
+    textsBody: "Spisi i molitve ne pripadaju Lostlandu i Lostland ne polaže nikakva prava na njih. Oni ostaju pod uslovima svojih izdavača. Bahá’í referentna biblioteka dozvoljava njihovu nekomercijalnu upotrebu uz ovu napomenu:",
+    textsKeep: "Ako postavite kopiju, zadržite ovu napomenu uz tekstove i zatražite dozvolu izdavača pre bilo kakve komercijalne upotrebe. Autori i licence zvukova u pozadini navedeni su u README datoteci.",
+  },
 };
