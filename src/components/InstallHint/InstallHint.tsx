@@ -249,7 +249,8 @@ const BROWSER_TABS: Array<{ id: Browser; label: string }> = [
 ];
 
 export const InstallHint = () => {
-  const { mounted, standalone, mode, selectMode, os, selectOs, browser, selectBrowser } = useInstallHintLogic();
+  const { mounted, standalone, mode, selectMode, installTabRef, showInstall, os, selectOs, browser, selectBrowser } =
+    useInstallHintLogic();
   // Nothing to show before mount or once it's already installed.
   if (!mounted || standalone) return null;
 
@@ -269,6 +270,7 @@ export const InstallHint = () => {
           {MODE_TABS.map((tab) => (
             <button
               key={tab.id}
+              ref={tab.id === 'install' ? installTabRef : undefined}
               type="button"
               role="tab"
               aria-selected={mode === tab.id}
@@ -333,7 +335,7 @@ export const InstallHint = () => {
               <p className="ih-start-none">
                 Safari and Chrome on iPhone and iPad can’t open to a page you pick — use the home-screen icon
                 instead.{' '}
-                <button type="button" className="ih-link" onClick={() => selectMode('install')}>
+                <button type="button" className="ih-link" onClick={showInstall}>
                   Show me how
                 </button>
               </p>

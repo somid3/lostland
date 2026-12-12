@@ -1,4 +1,5 @@
 /** InstallHint — types for the interactive "add to home screen" footer. */
+import type { RefObject } from 'react';
 
 /** What the footer explains: saving the app, or making it the browser's start page. */
 export type HintMode = 'install' | 'start';
@@ -35,6 +36,13 @@ export interface InstallHintLogic {
   mode: HintMode;
   /** Switch between the two options. */
   selectMode: (mode: HintMode) => void;
+  /** The "Install as app" tab, so focus can land on it after "Show me how". */
+  installTabRef: RefObject<HTMLButtonElement | null>;
+  /**
+   * The iPhone note's "Show me how": switch to installing the app and move
+   * focus to its tab, since the link itself disappears with the note.
+   */
+  showInstall: () => void;
   /** Which device tab is selected (defaults to the detected device). */
   os: InstallOs;
   /** Switch the selected device tab. */
