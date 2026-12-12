@@ -365,7 +365,7 @@
   align-items: flex-start;
 }
 
-/* card tools: save · share · song */
+/* card tools: share · song · source (Save is the folding corner, below) */
 .daily-tools {
   display: flex;
   gap: 6px;
@@ -779,6 +779,7 @@
   --fold: 52px; /* the folded corner, and each gilt corner's box */
   --cut: 0px; /* how much of the card's corner is cut away */
   position: relative;
+  isolation: isolate; /* keeps Save's z-index (below) inside the leaf */
   margin: 0 0 22px;
 }
 .daily-leaf.is-folded {
@@ -903,6 +904,77 @@
   transition: transform var(--t-flip) var(--ease-flip);
 }
 
+/* ---- Save: the corner that folds ----
+   The Save button is a clear box over the card's top right corner, so the
+   whole corner, gilt and all, is what is pressed; it draws only its
+   bookmark. The bookmark sits on the corner's diagonal, inside the gilt,
+   where the turned corner comes to rest: an outline until the passage is
+   saved, then gold on the back of the turned page. It goes with the fold,
+   so it stays top right in Persian and Arabic too. Being outside the card,
+   it is not clipped with the corner, and it paints over the turned page. */
+.daily-save {
+  /* the bookmark's centre, from the corner: the middle of the turned
+     corner (a triangle whose tip is rounded like the card's corner) */
+  --mark: calc(var(--fold) * 0.68);
+  appearance: none;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  /* a 44px square round the bookmark fits inside, and it stops above the
+     prayer's Short/Medium/Long, even on a 320px-wide phone */
+  width: calc(var(--mark) + 24px);
+  height: calc(var(--mark) + 20px);
+  padding: 0;
+  border: 0;
+  border-top-right-radius: var(--radius-panel); /* the card's corner */
+  background: none;
+  color: var(--ink-500);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.daily-save svg {
+  position: absolute;
+  top: calc(var(--mark) - 8px);
+  right: calc(var(--mark) - 8px);
+  width: 16px;
+  height: 16px;
+}
+/* a soft disc round the bookmark on hover, ringed on keyboard focus (sized
+   so the ring stays clear of the gilt's inner curls) */
+.daily-save::before {
+  content: '';
+  position: absolute;
+  top: calc(var(--mark) - 12px);
+  right: calc(var(--mark) - 12px);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: background-color var(--t-fast);
+}
+@media (hover: hover) {
+  .daily-save:hover {
+    color: var(--ink-900);
+  }
+  .daily-save:hover::before {
+    background-color: color-mix(in srgb, var(--ink-900) 7%, transparent);
+  }
+}
+.daily-save:focus-visible {
+  outline: none;
+}
+.daily-save:focus-visible::before {
+  outline: 2px solid var(--ink-900);
+}
+/* saved: the bookmark in gold, on the back of the turned page; it changes
+   with a short fade only when Save is pressed */
+.daily-leaf.is-folded > .daily-save {
+  color: var(--leaf-mark);
+}
+.daily-leaf.is-turning > .daily-save {
+  transition: color var(--t-fast) var(--ease-out);
+}
+
 @media (max-width: 639px) {
   .daily-leaf {
     --fold: 46px;
@@ -917,7 +989,9 @@
   .daily-leaf.is-turning > .daily-card,
   .daily-leaf.is-turning > .daily-fold,
   .daily-leaf.is-turning .daily-fold-front,
-  .daily-leaf.is-turning .daily-fold-back {
+  .daily-leaf.is-turning .daily-fold-back,
+  .daily-leaf.is-turning > .daily-save,
+  .daily-save::before {
     transition: none;
   }
 }
