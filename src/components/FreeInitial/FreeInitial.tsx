@@ -105,7 +105,7 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
           <rect width={SQUARE} height={SQUARE} fill="#fff" />
           <g transform={pen.place} stroke="#000" strokeWidth={pen.halo} strokeLinecap="round" strokeLinejoin="round" fill="none">
             {pen.strokes.map((stroke, i) => (
-              <path key={i} d={stroke.d} transform={stroke.dx ? `translate(${stroke.dx} 0)` : undefined} />
+              <path key={i} d={stroke.d} transform={stroke.dx || stroke.dy ? `translate(${stroke.dx} ${stroke.dy})` : undefined} />
             ))}
             <circle cx={pen.sprig.x + 5} cy={pen.sprig.y - 5} r="12" fill="#000" stroke="none" />
           </g>
@@ -147,7 +147,7 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
       </g>
       <g transform={pen.place}>
         {pen.strokes.map((stroke, i) => (
-          <g key={i} className="free-initial-ink" transform={stroke.dx ? `translate(${stroke.dx} 0)` : undefined} style={{ '--t': `${stroke.delay}s`, '--d': `${stroke.duration}s` } as React.CSSProperties}>
+          <g key={i} className="free-initial-ink" transform={stroke.dx || stroke.dy ? `translate(${stroke.dx} ${stroke.dy})` : undefined} style={{ '--t': `${stroke.delay}s`, '--d': `${stroke.duration}s` } as React.CSSProperties}>
             {pen.nib.map(([dx, dy], j) => (
               <path key={j} d={stroke.d} transform={`translate(${dx} ${dy})`} pathLength={1} />
             ))}
@@ -155,7 +155,7 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
         ))}
         <g className="free-initial-gilt" stroke={`url(#${gold})`}>
           {pen.strokes.map((stroke, i) => (
-            <path key={i} d={stroke.d} transform={stroke.dx ? `translate(${stroke.dx} 0)` : undefined} pathLength={1} style={{ '--t': `${stroke.giltDelay}s`, '--d': `${stroke.giltDuration}s` } as React.CSSProperties} />
+            <path key={i} d={stroke.d} transform={stroke.dx || stroke.dy ? `translate(${stroke.dx} ${stroke.dy})` : undefined} pathLength={1} style={{ '--t': `${stroke.giltDelay}s`, '--d': `${stroke.giltDuration}s` } as React.CSSProperties} />
           ))}
         </g>
         {/* the sprig, leaning out to the top right */}

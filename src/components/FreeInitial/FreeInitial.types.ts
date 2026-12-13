@@ -15,8 +15,9 @@ export interface FreeInitialProps {
 export interface PenStroke {
   /** The nib's centre line (capital height 100, y down). */
   d: string;
-  /** Shift along x (an accent set over its letter). */
+  /** Shift (an accent set over its letter, a sign before it). */
   dx: number;
+  dy: number;
   /** Seconds from the start until the pen touches down. */
   delay: number;
   /** Seconds the stroke takes. */

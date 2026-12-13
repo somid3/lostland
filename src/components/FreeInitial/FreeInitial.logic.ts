@@ -45,7 +45,7 @@ const FRAMES: FrameStyle[] = ['studs', 'curls', 'diamonds', 'leaves'];
 const HALO = 4.5; // clear space round the letter's strokes, square units
 const VINES_AFTER = 0.1; // seconds after the ink settles
 
-type Raw = { d: string; len: number; dx: number };
+type Raw = { d: string; len: number; dx: number; dy?: number };
 type Box = readonly number[];
 
 function nibCopies(): [number, number][] {
@@ -59,26 +59,57 @@ function nibCopies(): [number, number][] {
 }
 const NIB = nibCopies();
 
-/** The letter's strokes (base, then accents), or null if we cannot write it. */
-function rawStrokes(letter: string): { raw: Raw[]; boxes: Box[]; sprig: readonly number[] } | null {
-  const { letters, marks, extra } = FREE_INITIALS;
+const SIGN_GAP = 24; // between an opening sign and the capital
+const STACK = 19; // how far a second accent above sits over the first
+
+/**
+ * The letter's strokes, or null if we cannot write it: any opening signs
+ * (¡ ¿ ‘ “ «) first, just before the capital, then the capital, then its
+ * accents. A Greek accent goes before the capital, at its upper left, as
+ * Greek writes it; a horn (Ư) at its top right; a second accent above sits
+ * over the first.
+ */
+function rawStrokes(text: string): { raw: Raw[]; boxes: Box[]; sprig: readonly number[] } | null {
+  const { letters, marks, extra, signs, alias } = FREE_INITIALS;
+  const chars = [...text];
+  const lead: string[] = [];
+  while (chars.length && chars[0] in signs) lead.push(chars.shift()!);
+  const letter = chars.join('').normalize('NFC');
   const own = extra[letter as keyof typeof extra];
   const nfd = letter.normalize('NFD');
-  const baseKey = (own ? own.base : nfd[0]) as keyof typeof letters;
-  const base = letters[baseKey];
+  const first = own ? own.base : [...nfd][0];
+  if (!first) return null;
+  const key = (first in letters ? first : alias[first as keyof typeof alias]) as keyof typeof letters | undefined;
+  const base = key && letters[key];
   if (!base) return null;
-  const raw: Raw[] = base.strokes.map((s) => ({ ...s, dx: 0 }));
+  const greek = /[\u0370-\u03ff]/.test(first);
+  const raw: Raw[] = [];
   const boxes: Box[] = [base.box];
+  // opening signs, side by side, ending a little before the capital
+  let x = base.box[0] - SIGN_GAP - lead.reduce((sum, ch) => sum + signs[ch as keyof typeof signs].w, 0);
+  for (const ch of lead) {
+    const sign = signs[ch as keyof typeof signs];
+    raw.push(...sign.strokes.map((st) => ({ ...st, dx: x })));
+    boxes.push([sign.box[0] + x, sign.box[1], sign.box[2] + x, sign.box[3]]);
+    x += sign.w;
+  }
+  raw.push(...base.strokes.map((st) => ({ ...st, dx: 0 })));
   if (own) {
-    raw.push(...own.strokes.map((s) => ({ ...s, dx: 0 })));
+    raw.push(...own.strokes.map((st) => ({ ...st, dx: 0 })));
     boxes.push(own.box);
   }
-  // accents last, each over the letter's anchor; one we do not draw is left off
-  for (const ch of own ? '' : nfd.slice(1)) {
-    const mark = marks[ch as keyof typeof marks];
+  // accents last; one we do not draw is left off
+  let above = 0;
+  for (const ch of own ? [] : [...nfd].slice(1)) {
+    const mark = marks[(greek && ch === '\u0301' ? 'tonos' : ch) as keyof typeof marks];
     if (!mark) continue;
-    raw.push(...mark.strokes.map((s) => ({ ...s, dx: base.anchor })));
-    boxes.push([mark.box[0] + base.anchor, mark.box[1], mark.box[2] + base.anchor, mark.box[3]]);
+    let dx: number = base.anchor;
+    let dy = 0;
+    if (mark.place === 'left') dx = base.box[0];
+    else if (mark.place === 'right') dx = base.box[2] - 8;
+    else if (mark.box[3] < 0) dy = -STACK * above++;
+    raw.push(...mark.strokes.map((st) => ({ ...st, dx, dy })));
+    boxes.push([mark.box[0] + dx, mark.box[1] + dy, mark.box[2] + dx, mark.box[3] + dy]);
   }
   return { raw, boxes, sprig: base.sprig };
 }
@@ -99,6 +130,7 @@ export function penLetter(letter: string): PenLetter | null {
     const stroke = {
       d: s.d,
       dx: s.dx,
+      dy: s.dy ?? 0,
       delay: +at.toFixed(3),
       duration: +duration.toFixed(3),
       giltDelay: +gilt.toFixed(3),
@@ -111,7 +143,7 @@ export function penLetter(letter: string): PenLetter | null {
   // the sprig roots just right of the letter's top, leaning out, and past
   // any accent above it
   const [sx, sy] = found.sprig;
-  const above = boxes.slice(1).filter((b) => b[3] < 20);
+  const above = boxes.slice(1).filter((b) => b[3] < 20 && b[2] > found.sprig[0] - 30);
   const clear = Math.max(sx, ...above.map((b) => b[2] + 13));
   const sprig = { x: +clear.toFixed(1), y: sy, at: +gilt.toFixed(3) };
   boxes.push([sprig.x, sprig.y - SPRIG, sprig.x + SPRIG, sprig.y]);

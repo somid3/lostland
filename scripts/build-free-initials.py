@@ -160,6 +160,169 @@ LETTERS = {
     'Z': (72, [
         'M7 2 L67 2 L5 98 L69 98',
     ]),
+    # more Latin letters (Danish, Norwegian, Icelandic)
+    'Æ': (112, [
+        'M54 1 L9 93 Q6 99 0 99',
+        'M54 2 L54 98',
+        'M54 2 L104 2 Q108 3 109 10',
+        'M24 64 L54 64',
+        'M54 49 L94 49',
+        'M54 98 L106 98 Q110 97 111 89',
+    ]),
+    'Þ': (64, [
+        stem(8),
+        'M8 22 L34 22 C55 22 63 32 63 46 C63 62 53 72 32 72 L8 72',
+    ]),
+    # Greek capitals that are not shared with Latin (see ALIAS)
+    'Γ': (60, [
+        stem(8),
+        'M8 2 L54 2 Q58 3 59 10',
+    ]),
+    'Δ': (92, [
+        'M47 1 L6 97',
+        'M47 1 L86 97',
+        'M3 98 L91 98',
+    ]),
+    'Θ': (98, [
+        'M49 2 C21 2 3 24 3 50 C3 78 21 98 49 98',
+        'M49 2 C77 2 95 24 95 50 C95 78 77 98 49 98',
+        'M30 50 L68 50',
+    ]),
+    'Λ': (92, [
+        'M47 1 L9 93 Q6 99 0 99',
+        'M47 1 L84 92 Q87 99 94 98',
+    ]),
+    'Ξ': (72, [
+        'M8 2 L64 2',
+        'M17 50 L55 50',
+        'M5 98 L67 98',
+    ]),
+    'Π': (84, [
+        'M4 2 L80 2',
+        stem(12, top=False),
+        stem(70, top=False),
+    ]),
+    'Σ': (72, [
+        'M66 11 Q65 3 59 2 L6 2 L38 50 L4 98 L61 98 Q66 97 67 88',
+    ]),
+    'Φ': (100, [
+        'M50 2 L50 98',
+        'M50 18 C26 18 10 32 10 50 C10 68 26 82 50 82',
+        'M50 18 C74 18 90 32 90 50 C90 68 74 82 50 82',
+    ]),
+    'Ψ': (96, [
+        'M48 2 L48 98',
+        'M4 5 Q10 1 10 12 L10 30 C10 50 26 62 48 62 C70 62 86 50 86 30 L86 12 Q86 1 92 5',
+    ]),
+    'Ω': (96, [
+        'M4 98 L34 98 C14 86 6 70 6 50 C6 22 25 2 48 2',
+        'M48 2 C71 2 90 22 90 50 C90 70 82 86 62 98 L92 98',
+    ]),
+    # Cyrillic capitals that are not shared with Latin or Greek (see ALIAS)
+    'Б': (68, [
+        stem(8, foot=False),
+        'M8 2 L54 2 Q58 3 59 10',
+        'M8 46 L36 46 C56 46 66 57 66 72 C66 89 53 98 34 98 L8 98',
+    ]),
+    'Д': (96, [
+        'M28 2 C28 46 24 76 12 90',
+        'M28 2 L76 2',
+        'M76 2 L76 90',
+        'M2 90 L92 90',
+        'M4 90 L2 110',
+        'M90 90 L92 110',
+    ]),
+    'Ж': (118, [
+        'M59 2 L59 98',
+        'M6 2 L56 52',
+        'M34 40 L4 98',
+        'M112 2 L62 52',
+        'M84 40 L114 98',
+    ]),
+    'З': (64, [
+        'M6 14 C12 6 22 2 32 2 C48 2 58 10 58 24 C58 38 46 46 30 47',
+        'M30 47 C50 48 62 58 62 73 C62 90 48 98 30 98 C18 98 8 94 2 86',
+    ]),
+    'И': (84, [
+        stem(8, foot=False),
+        'M76 3 L9 98',
+        stem(76),
+    ]),
+    'Л': (80, [
+        'M28 2 C28 50 24 80 4 96',
+        'M28 2 L74 2',
+        stem(74, top=False),
+    ]),
+    'У': (84, [
+        'M3 2 L42 56',
+        'M81 2 L40 84 C34 96 24 100 12 98',
+    ]),
+    'Ц': (90, [
+        stem(8, foot=False),
+        stem(72, foot=False),
+        'M8 98 L82 98 L84 112',
+    ]),
+    'Ч': (76, [
+        'M1 7 Q8 0 8 12 L8 40 C8 54 18 60 34 60 C48 60 60 56 68 50',
+        stem(68),
+    ]),
+    'Ш': (118, [
+        stem(8, foot=False),
+        stem(59, foot=False),
+        stem(110, foot=False),
+        'M8 98 L110 98',
+    ]),
+    'Щ': (124, [
+        stem(8, foot=False),
+        stem(59, foot=False),
+        stem(110, foot=False),
+        'M8 98 L116 98 L118 112',
+    ]),
+    'Я': (72, [
+        stem(64),
+        'M64 2 L38 2 C18 2 11 12 11 26 C11 41 22 51 42 51 L64 51',
+        'M42 51 L8 92 Q4 99 -2 98',
+    ]),
+    'Є': (86, [
+        'M84 24 C77 9 65 2 50 2 C22 2 4 24 4 50 C4 78 24 98 52 98 C67 98 78 91 86 79',
+        'M6 50 L52 50',
+    ]),
+    'Э': (86, [
+        'M2 24 C9 9 21 2 36 2 C64 2 82 24 82 50 C82 78 62 98 34 98 C19 98 8 91 0 79',
+        'M32 50 L80 50',
+    ]),
+    'Ю': (126, [
+        stem(8),
+        'M8 50 L32 50',
+        'M79 2 C56 2 38 24 38 50 C38 78 56 98 79 98',
+        'M79 2 C102 2 120 24 120 50 C120 78 102 98 79 98',
+    ]),
+    'Ґ': (60, [
+        stem(8),
+        'M8 2 L52 2 L52 -16',
+    ]),
+}
+
+# letters drawn exactly like another: Greek and Cyrillic capitals that
+# share a Latin (or Greek) shape
+ALIAS = {
+    'Α': 'A', 'Β': 'B', 'Ε': 'E', 'Ζ': 'Z', 'Η': 'H', 'Ι': 'I', 'Κ': 'K', 'Μ': 'M', 'Ν': 'N', 'Ο': 'O', 'Ρ': 'P',
+    'Τ': 'T', 'Υ': 'Y', 'Χ': 'X',
+    'А': 'A', 'В': 'B', 'Е': 'E', 'К': 'K', 'М': 'M', 'Н': 'H', 'О': 'O', 'Р': 'P', 'С': 'C', 'Т': 'T', 'Х': 'X',
+    'І': 'I', 'Ј': 'J', 'Ѕ': 'S', 'Г': 'Γ', 'П': 'Π', 'Ф': 'Φ',
+}
+
+# opening signs that come before the first letter (Spanish ¡ and ¿, and
+# quotation marks): written by the same pen just before the capital and
+# raised to stand with it, inside the same square, as Spanish typesetters
+# keep the sign with the capital instead of dropping it. Width, strokes.
+SIGNS = {
+    '¡': (16, ['M6 2 L10 9', 'M8 26 L8 80']),
+    '¿': (52, ['M28 2 L32 9', 'M30 26 L30 40 C30 52 10 56 10 70 C10 82 20 90 32 90 C42 90 48 86 52 80']),
+    '‘': (14, ['M13 0 C5 6 3 14 7 22']),
+    '“': (32, ['M13 0 C5 6 3 14 7 22', 'M31 0 C23 6 21 14 25 22']),
+    '«': (40, ['M22 24 L6 44 L22 64', 'M40 24 L24 44 L40 64']),
+    '„': (32, ['M13 0 C5 6 3 14 7 22', 'M31 0 C23 6 21 14 25 22']),
 }
 
 # letters whose accent does not sit over their middle
@@ -178,9 +341,28 @@ MARKS = {
     '̣': ['M-1 112 L1 117'],                                         # dot below
     '̧': ['M0 98 L2 106 C13 106 16 117 5 121 C-1 123 -7 122 -10 119'],  # cedilla
 }
-# letters with no decomposition: a base and extra strokes of their own
+MARKS.update({
+    '\u030C': ['M-15 -27 L0 -10 L15 -27'],                              # caron
+    '\u030B': ['M-15 -11 L-3 -29', 'M5 -11 L17 -29'],                   # double acute
+    '\u0306': ['M-15 -27 C-12 -13 12 -13 15 -27'],                      # breve
+    '\u0326': ['M2 110 C4 114 2 120 -4 124'],                           # comma below
+    '\u031B': ['M0 9 Q14 9 16 -6'],                                     # horn, at the top right
+    'tonos': ['M-14 14 L-2 -6'],                                         # Greek accent, before the capital
+})
+# where a mark goes when not over the letter's anchor
+MARK_PLACE = {'\u031B': 'right', 'tonos': 'left'}
+
+# letters with no decomposition (or drawn otherwise): a base and extra
+# strokes of their own
 EXTRA = {
     'Ø': ('O', ['M88 0 L10 100']),
+    'Đ': ('D', ['M-4 50 L24 50']),
+    'Ð': ('D', ['M-4 50 L24 50']),
+    'Ł': ('L', ['M-4 64 L26 40']),
+    # a caron on a tall letter is a small stroke beside it, like an apostrophe
+    'Ľ': ('L', ['M27 0 C31 6 31 14 25 22']),
+    'Ď': ('D', ['M100 0 C104 6 104 14 98 22']),
+    'Ť': ('T', ['M92 -2 C96 4 96 12 90 20']),
 }
 
 TOKEN = re.compile(r'[MLQC]|-?\d+(?:\.\d+)?')
@@ -259,7 +441,9 @@ data = {
         k: {'w': w, 'anchor': ANCHOR.get(k, w / 2), 'sprig': sprig_at(p), 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)}
         for k, (w, p) in LETTERS.items()
     },
-    'marks': {k: {'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)} for k, p in MARKS.items()},
+    'marks': {k: {'place': MARK_PLACE.get(k, 'top'), 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)} for k, p in MARKS.items()},
+    'signs': {k: {'w': w, 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)} for k, (w, p) in SIGNS.items()},
+    'alias': ALIAS,
     'extra': {k: {'base': b, 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)} for k, (b, p) in EXTRA.items()},
 }
 
@@ -269,11 +453,12 @@ with open(OUT, 'w') as f:
             ' * script, not this file.\n */\n')
     j = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
     f.write(f'export const FREE_INITIALS = {{\n  nib: {NIB},\n  angle: {ANGLE},\n')
-    for group in ('letters', 'marks', 'extra'):
+    for group in ('letters', 'marks', 'extra', 'signs'):
         f.write(f'  {group}: {{\n')
         for k, v in data[group].items():
             f.write(f'    {j(k)}: {j(v)},\n')
         f.write('  },\n')
+    f.write(f'  alias: {j(ALIAS)},\n')
     f.write('} as const;\n')
 print('wrote', os.path.normpath(OUT))
 

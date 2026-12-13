@@ -1,3 +1,5 @@
+import { FREE_INITIALS } from '@/data/free-initials';
+
 /**
  * Illuminated initials — the painted tile that stands in for the first
  * letter of a Daily passage, on the page and in shared pictures and videos
@@ -49,12 +51,31 @@ export function initialStyleFrom(search: string): InitialStyle {
 }
 
 /**
- * The free letter for a paragraph: its first character as a capital with
- * its accents ("élan" → "É", "Ḥusayn" → "Ḥ"), or null when the tile would
- * not have one either. The letter's own drawing decides which accents it
- * can write (FreeInitial falls back to the bare letter).
+ * The free letter for a paragraph: its opening signs (Spanish ¡ and ¿,
+ * quotation marks) and its first letter, as a capital with its accents
+ * ("¡oh" → "¡O", "Ḥusayn" → "Ḥ", "Ἀ"…), when the free letters can draw it:
+ * Latin, Greek or Cyrillic. Null for anything else (other scripts have no
+ * drop capitals of this kind), and then the paragraph is set as it is.
  */
 export function freeLetterOf(para: string): string | null {
-  if (!initialOf(para)) return null;
-  return (/^.\p{M}*/u.exec(para)?.[0] ?? '').normalize('NFC').toUpperCase();
+  const m = FREE_LEAD.exec(para);
+  if (!m) return null;
+  const letter = m[2].normalize('NFC').toUpperCase();
+  const { letters, alias, extra } = FREE_INITIALS;
+  const base = letter in extra ? letter : letter.normalize('NFD')[0];
+  if (!(base in letters || base in alias || base in extra)) return null;
+  return m[1] + letter;
+}
+
+/** Opening signs, then a Latin, Greek or Cyrillic letter with its marks. */
+const FREE_LEAD = /^([¡¿‘“«„]*)([\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}]\p{M}*)/u;
+
+/**
+ * A paragraph split around its free letter: the signs and letter the
+ * drawing replaces, with any space after them, then the words that follow
+ * ("¡Oh Dios!" → ["¡O", "h Dios!"]).
+ */
+export function splitFree(para: string): [string, string] {
+  const lead = new RegExp(FREE_LEAD.source + '\\s*', 'u').exec(para)?.[0] ?? '';
+  return [lead, para.slice(lead.length)];
 }
