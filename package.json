@@ -17,6 +17,7 @@
     "icon": "node scripts/generate-icon.mjs",
     "validate:i18n": "node scripts/validate-i18n.mjs",
     "validate:daily": "node --no-warnings scripts/validate-daily.mjs",
+    "validate:world": "node scripts/validate-world.mjs",
     "test:calendar": "node scripts/test-bahai-calendar.mjs"
   },
   "dependencies": {

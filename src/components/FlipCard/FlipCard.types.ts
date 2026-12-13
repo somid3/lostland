@@ -16,6 +16,17 @@ export interface FlipCardProps {
   /** Play the deal-in entrance animation (card slid off the pile). */
   dealt?: boolean;
   /**
+   * Called once per dealt card when it has landed: when the deal-in ends,
+   * or at once when there is no entrance to wait for (a settled card, or
+   * reduced motion). The play screen uses it to turn the card face-up.
+   */
+  onLanded?: () => void;
+  /**
+   * The card's own number in its deck (1-based), printed small as
+   * "No. N" on the face and on the back. Omitted → no number.
+   */
+  number?: number;
+  /**
    * Rest at the dealt tilt (−3.2°, mirrored in RTL) and straighten while
    * flipped — the FR-12.5 "as it landed" pile/dealt distinction.
    */

@@ -39,8 +39,37 @@ export const LOCALES: LocaleInfo[] = [
 /** The default / fallback locale (FR-17.2, FR-17.4). */
 export const DEFAULT_LOCALE: Locale = 'en';
 
-/** Cookie that remembers the visitor's language across visits (FR-17.2). */
+/**
+ * Cookie holding the language the visitor picked in the language menu
+ * (FR-17.2). Only the menu writes it: opening a page in another language
+ * never changes it. src/proxy.ts sends bare URLs ("/") to this language
+ * and renews the cookie, same value, on each page load.
+ */
 export const LOCALE_COOKIE = 'ff-locale';
+
+/** Lifetime of the cookies above and below, in seconds: one year. */
+export const LOCALE_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
+
+/**
+ * Header on the language menu's own request right after a pick: it asks
+ * the proxy to write the picked cookie again from the server, since
+ * Safari keeps cookies written by scripts for 7 days at most.
+ */
+export const LOCALE_PICK_HEADER = 'x-lostland-pick';
+
+/**
+ * Cookie holding the main language (lowercase BCP 47, e.g. "de", "sw",
+ * "zh-hant") of the country the visitor first came from. Readable by page
+ * scripts: Daily uses it as the reading language until the reader picks
+ * one. Set once and not refreshed, so a trip abroad doesn't change it.
+ */
+export const GEO_LANG_COOKIE = 'lostland-geo-lang';
+
+/**
+ * Cookie holding that country (ISO 3166-1 code), so the site's language
+ * guess stays the same when the visitor travels. Set once; httpOnly.
+ */
+export const GEO_COUNTRY_COOKIE = 'lostland-geo-country';
 
 /* v3 (FR-30.1): the "Calm the shelf" toggle and its CALM_STORAGE_KEY are
    REMOVED — calm is now the permanent resting default and the OS

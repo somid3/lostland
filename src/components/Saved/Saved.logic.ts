@@ -42,7 +42,8 @@ export function useSavedLogic(): SavedLogic {
         source: item.source,
         art: item.art,
         notice: item.notice ?? NOTICE,
-        tint: tintFor(item.kind),
+        // a World story is drawn like a quote
+        tint: tintFor(item.kind === 'prayer' ? 'prayer' : 'quote'),
         ...savedLang(item),
       }),
     closeShare: useCallback(() => setSharing(null), []),

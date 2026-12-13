@@ -127,8 +127,6 @@ export interface Dictionary {
     songParas: string;
     /** The song's paragraphs cannot be matched to this language's. */
     songPart: string;
-    /** Tooltip of the small music mark beside a sung paragraph. */
-    sung: string;
   };
 
   /** Daily's "next Feast" card: countdown, notepad and two email drafts. */
@@ -151,6 +149,69 @@ export interface Dictionary {
     ideasIntro: string;
     hostSubject: string;
     hostBody: string;
+  };
+
+  /**
+   * The World Today — passages from the Bahá’í writings for the events of
+   * our time (/[locale]/world), set in two columns: forces of
+   * disintegration and forces of integration. Also the devotional program
+   * built from them. {date} is a date already written the locale's way.
+   */
+  world: {
+    /** Section name: the page heading and browser title. */
+    title: string;
+    /** The short name in the top bar (tight at 320px). */
+    nav: string;
+    tagline: string;
+    /** Browser titles, and the description of the World page. */
+    metaTitle: string;
+    metaDescription: string;
+    programMetaTitle: string;
+    /** The two columns: aria of the pair, then each column's heading and
+        the plain line under it. */
+    forcesAria: string;
+    disintegration: string;
+    disintegrationNote: string;
+    integration: string;
+    integrationNote: string;
+    /** Aria of an event list. */
+    events: string;
+    /** An ongoing event's dates: "Since {date}" for a month or a year, and
+        for a full date (some languages add an article before a day). */
+    since: string;
+    sinceDay: string;
+    /** A theme or event page: aria of its in-page links, group headings,
+        and each card's label. */
+    jumpAria: string;
+    quotes: string;
+    prayers: string;
+    stories: string;
+    quoteLabel: string;
+    prayerLabel: string;
+    storyLabel: string;
+    /** Card tools and the source link. */
+    addToProgram: string;
+    removeFromProgram: string;
+    openSource: string;
+    excerpt: string;
+    /** Footer: the texts are in English ('' in en), quoted word for word. */
+    englishNote: string;
+    sourceNote: string;
+    /** The program page: passages for a devotional gathering. */
+    program: string;
+    programTagline: string;
+    programEmpty: string;
+    findPassages: string;
+    moveUp: string;
+    moveDown: string;
+    print: string;
+    shareLink: string;
+    linkCopied: string;
+    /** A program opened from someone else's link. */
+    sharedTitle: string;
+    keepShared: string;
+    replaceNote: string;
+    unknownNote: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */
@@ -183,7 +244,7 @@ export interface Dictionary {
     /** Dwell readout when the slider is at 0 (tap to count, no hold). */
     dwellTap: string;
     /** The two sound toggles: "Sound when finished", and "Sound each [Z]
-        repetitions" (the words before and after the inline Z stepper; the
+        mentions" (the words before and after the inline Z stepper; the
         singular after-word when Z is 1) with the stepper's ± arias. */
     finishSoundLabel: string;
     eachSoundBefore: string;
@@ -191,8 +252,11 @@ export interface Dictionary {
     eachSoundAfterOne: string;
     zLess: string;
     zMore: string;
-    /** Haptic toggle (label + small clarifying subline). */
-    hapticLabel: string;
+    /** "Vibrate each [N] mentions", built like the sound row, with a small
+        clarifying subline (not every device can vibrate). */
+    eachVibrateBefore: string;
+    eachVibrateAfter: string;
+    eachVibrateAfterOne: string;
     hapticSub: string;
     /** Ambient soundtrack picker (Off + ten looped tracks; names invariant). */
     trackLabel: string;
@@ -237,6 +301,47 @@ export interface Dictionary {
     srCount: string;
     srMile: string;
     srDone: string;
+  };
+
+  /**
+   * The practice calendar under the counter, headed "Past". Templates use
+   * {reps}/{target} for a day's count, {m} and {s} for a duration, and
+   * {total}/{avg}/{max} for the ready-made durations under a pace chart.
+   * Month, weekday and date names come from Intl, not from here.
+   */
+  history: {
+    /** aria-label of the whole calendar section. */
+    sectionAria: string;
+    /** The small heading above the calendar. */
+    past: string;
+    /** Month and year arrows (aria-labels). */
+    prevYear: string;
+    prevMonth: string;
+    nextMonth: string;
+    nextYear: string;
+    /** The chosen day: "{reps}/{target}", then how it ended. */
+    progress: string;
+    completed: string;
+    notFinished: string;
+    /** Between the parts of the chosen day's line (" · "). fa and ar use
+        "، " instead, since their zero is a dot. */
+    separator: string;
+    /** Shown until a day is chosen. */
+    emptyHint: string;
+    /** Pace chart titles: saying each repetition, the pause before it, and
+        the single combined chart of days recorded before that split. */
+    speechTitle: string;
+    pausesTitle: string;
+    gapsTitle: string;
+    /** Under each chart: "total {total} · avg {avg} · max {max}". */
+    paceCaption: string;
+    /** Durations: "{s}s" (whole or tenths) and "{m}m {s}s". */
+    seconds: string;
+    minutesSeconds: string;
+    /** Legend: the two day marks, then the hint beside them. */
+    legendDone: string;
+    legendPartial: string;
+    legendHint: string;
   };
 
   gallery: {
@@ -358,6 +463,9 @@ export interface Dictionary {
     enlargeLabel: string;
     /** "{deck} deck cover" — poster/gradient alt text. */
     coverAlt: string;
+    /** "No. {n}" — the card's own number in its deck, printed small on
+        both sides of the table card so consecutive draws look different. */
+    cardNumber: string;
   };
 
   reading: {
@@ -373,6 +481,77 @@ export interface Dictionary {
     shuffle: string;
   };
 
+  /**
+   * Music — every recording of the writings set to music that the song
+   * catalog holds (/[locale]/music), with filters. "Music" is the section
+   * name. {n}, {total} and {date} arrive already written the locale's way;
+   * {platform} is a brand name (YouTube, SoundCloud, Spotify).
+   */
+  music: {
+    /** Section name: nav link and page heading. */
+    title: string;
+    metaTitle: string;
+    tagline: string;
+    /** Search box and its label. */
+    search: string;
+    /** Sort control: label and the three orders. */
+    sort: string;
+    sortPopular: string;
+    sortTitle: string;
+    sortLength: string;
+    /** The filter row: its aria; one drop-down's "Clear" and "Done" (the
+        narrow-screen sheet); and "Clear filters" for all of them. */
+    filtersAria: string;
+    clearOne: string;
+    done: string;
+    clear: string;
+    /** Filter group names. */
+    genre: string;
+    voices: string;
+    instruments: string;
+    tempo: string;
+    mood: string;
+    language: string;
+    length: string;
+    text: string;
+    /** Choice for songs whose value nothing written states. */
+    unknown: string;
+    /** Length buckets. */
+    short: string;
+    medium: string;
+    long: string;
+    /** "{n} of {total} songs". */
+    count: string;
+    /** Under the filters: where the sound details come from. */
+    basisNote: string;
+    /** Tooltips of a chip: stated by a page, inferred from one, or measured
+        from the recording's audio. */
+    stated: string;
+    inferred: string;
+    measured: string;
+    /** Empty results. */
+    empty: string;
+    emptyHint: string;
+    /** On a song: how often heard, the text it sings, Daily, listen. */
+    heard: string;
+    sings: string;
+    inDaily: string;
+    listenOn: string;
+    /** The (i) list of where everything about a song came from. */
+    sources: string;
+    srcFoundIn: string;
+    srcRecording: string;
+    srcLyrics: string;
+    srcSound: string;
+    srcText: string;
+    srcLength: string;
+    srcRead: string;
+    srcUnread: string;
+    srcUnknown: string;
+    /** Foot of the page. */
+    foot: string;
+  };
+
   notFound: {
     eyebrow: string;
     title: string;
@@ -381,5 +560,45 @@ export interface Dictionary {
     /** Score noun of the 404 joke card ("Lost: 10"). */
     lostNoun: string;
     backHome: string;
+  };
+
+  /**
+   * "Download source code": the quiet line at the bottom of every page and
+   * the page it opens (/[locale]/source). Commands, web addresses and the
+   * publisher's credit line stay in English, so they are not keys here.
+   * Templates: {node} = "Node.js 20.9", {url} = the local address; both are
+   * set apart as code, left to right, in every language.
+   */
+  source: {
+    /** The line at the bottom of every page. */
+    footerLink: string;
+    /** Browser title and description of the page. */
+    metaTitle: string;
+    metaDescription: string;
+    /** Page heading and the opening line under it. */
+    title: string;
+    intro: string;
+    /** The two buttons: the repository on GitHub, and a ZIP of the code. */
+    github: string;
+    zip: string;
+    /** "Host your own copy": heading, then the steps. */
+    hostTitle: string;
+    /** "Install {node} or newer. It includes npm." */
+    stepNeed: string;
+    stepInstall: string;
+    stepRun: string;
+    /** Under the run commands: "Then open {url} in your browser." */
+    stepOpen: string;
+    stepDeploy: string;
+    /** "What the license allows": heading, three lines, link to its text. */
+    licenseTitle: string;
+    licenseAllows: string;
+    licenseShare: string;
+    licenseExcept: string;
+    licenseLink: string;
+    /** The Bahá'í texts: heading, the line before the credit, the line after. */
+    textsTitle: string;
+    textsBody: string;
+    textsKeep: string;
   };
 }

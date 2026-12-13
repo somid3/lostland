@@ -1,0 +1,165 @@
+/* WorldTopicView — a theme's or an event's page. Prefix: wtopic-
+   Sits in Daily's column (daily-body) with Daily's chips, cards and
+   footer; these rules add the title block, the in-page links, the group
+   headings between rules. Tokens only, so
+   light and dark mode come for free; logical properties mirror for RTL. */
+
+.wtopic-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 26px 0 0;
+}
+[dir='rtl'] .wtopic-back svg {
+  transform: scaleX(-1);
+}
+
+.wtopic-header {
+  margin: 30px 0 0;
+  text-align: center;
+}
+/* the force, above the title: a dot of its column's tone, then its name */
+.wtopic-force {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font: 600 12px var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  text-decoration: none;
+}
+.wtopic-force::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ink-500);
+}
+.wtopic-force-integration::before {
+  background: var(--gold-500);
+}
+.wtopic-force:hover {
+  color: var(--ink-900);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wtopic-force:is(:lang(fa), :lang(ar), :lang(hi)) {
+  letter-spacing: normal;
+  font-size: 13.5px;
+}
+/* an event's theme, above its title */
+.wtopic-theme {
+  display: block;
+  margin-bottom: 10px;
+  font: 600 12px var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  text-decoration: none;
+}
+.wtopic-theme:hover {
+  color: var(--ink-900);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wtopic-title {
+  margin: 0;
+  font: 400 36px/1.2 var(--font-serif);
+  letter-spacing: 0.01em;
+  color: var(--ink-900);
+  text-wrap: balance;
+}
+.wtopic-dates {
+  margin: 12px 0 0;
+  font-size: 15px;
+  color: var(--ink-500);
+}
+/* a theme's events, as chips under its title */
+.wtopic-events {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Quotes · Prayers · Stories */
+.wtopic-jump {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  margin: 22px 0 0;
+  font-size: 13.5px;
+}
+.wtopic-jump a {
+  color: var(--ink-700);
+  text-decoration: underline;
+  text-decoration-color: var(--line-300);
+  text-underline-offset: 4px;
+}
+.wtopic-jump a:hover {
+  color: var(--ink-900);
+  text-decoration-color: currentColor;
+}
+
+.wtopic-group {
+  scroll-margin-top: 12px;
+}
+/* a group's name between two hairlines, like Daily's wordmark */
+.wtopic-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 38px 0 20px;
+  font: 600 12px var(--font-sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  white-space: nowrap;
+}
+/* spaced capitals suit Latin script only; Arabic script and Devanagari
+   letters must stay joined */
+.wtopic-heading:is(:lang(fa), :lang(ar), :lang(hi)),
+.wtopic-theme:is(:lang(fa), :lang(ar), :lang(hi)) {
+  letter-spacing: normal;
+  font-size: 13.5px;
+}
+.wtopic-heading .rule {
+  flex: 1;
+  height: 1px;
+  background: var(--line-300);
+}
+
+.wtopic-foot {
+  margin-top: 40px;
+}
+
+@media (max-width: 639px) {
+  .wtopic-bar {
+    margin-top: 18px;
+  }
+  .wtopic-header {
+    margin-top: 24px;
+  }
+  .wtopic-title {
+    font-size: 29px;
+  }
+  .wtopic-heading {
+    gap: 12px;
+    margin: 32px 0 16px;
+  }
+}
+
+@media print {
+  .wtopic-bar,
+  .wtopic-jump,
+  .wtopic-events {
+    display: none;
+  }
+}

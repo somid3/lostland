@@ -9,6 +9,10 @@
  *
  * Structure note: the deal-in entrance animates a WRAPPER so its keyframes
  * never fight the persistent dealt-tilt transform on .ff-scene (FR-12.5).
+ * The wrapper's animationend is the "landed" signal (see FlipCard.logic).
+ *
+ * Each card can carry its own small number ("No. 12") on BOTH sides, so
+ * cards dealt one after another never look identical.
  *
  * Known ARIA trade-off (documented in implementation-notes.md): trivia
  * cards render a real "Show answer" button inside the role="button" card,
@@ -44,7 +48,10 @@ export const FlipCard = (props: FlipCardProps) => {
     (tilted && flipped ? ' is-straight' : '');
 
   return (
-    <div className={`deal-wrap${dealt ? ' deal-in' : ''}`}>
+    <div
+      className={`deal-wrap${dealt ? ' deal-in' : ''}`}
+      onAnimationEnd={logic.onAnimationEnd}
+    >
       <div className={sceneClass}>
         <div
           className={`ff-card${flipped ? ' is-flipped' : ''}`}
@@ -63,6 +70,13 @@ export const FlipCard = (props: FlipCardProps) => {
               kenBurns="off"
               alt={fillTemplate(locale, dict.card.coverAlt, { deck: deck.name })}
             />
+            {/* the same small number on the back: a new card already looks
+                different while it is still sliding in (decorative) */}
+            {logic.numberText && (
+              <span className="ff-back-number" aria-hidden="true">
+                {logic.numberText}
+              </span>
+            )}
           </div>
 
           {/* content side: the shared grayscale face (FR-3.2, cleaner H-3);
@@ -77,6 +91,7 @@ export const FlipCard = (props: FlipCardProps) => {
               onShowAnswer={onShowAnswer}
               showAnswerLabel={dict.card.showAnswer}
               answerEyebrow={dict.card.answerEyebrow}
+              numberText={logic.numberText}
               interactive={flipped}
             />
           </div>

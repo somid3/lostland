@@ -365,7 +365,7 @@
   align-items: flex-start;
 }
 
-/* card tools: save · share · song */
+/* card tools: share · song · source (Save is the folding corner, below) */
 .daily-tools {
   display: flex;
   gap: 6px;
@@ -674,11 +674,12 @@
   list-style: none;
   text-align: start;
 }
+/* one recording below the other, a gilt hairline between them */
 .daily-song-list li {
   display: grid;
   gap: 2px;
-  padding: 14px 0;
-  border-top: 1px solid var(--line-200);
+  padding: 16px 0;
+  border-top: 1px solid color-mix(in srgb, var(--gold-500) 55%, var(--line-200));
 }
 .daily-song-list li:first-child {
   border-top: 0;
@@ -692,6 +693,11 @@
 .daily-song-title {
   font: italic 400 15.5px/1.4 var(--font-serif);
   color: var(--ink-700);
+}
+.daily-song-genre {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--ink-500);
 }
 .daily-song-links {
   display: flex;
@@ -865,25 +871,6 @@
   line-height: 1.85;
 }
 
-/* a small music mark in the margin beside each paragraph a song sings */
-.daily-text p {
-  position: relative;
-}
-.daily-sung {
-  position: absolute;
-  inset-inline-start: -19px;
-  top: 0.45em;
-  display: flex;
-  width: 12px;
-  height: 12px;
-  color: var(--ink-500);
-  opacity: 0.8;
-  user-select: none;
-}
-.daily-sung svg {
-  width: 12px;
-  height: 12px;
-}
 /* the song list: which part a song sings, and its language if not the text's */
 .daily-song-part {
   font-size: 12.5px;
@@ -897,4 +884,316 @@
   content: " · ";
   font-weight: 400;
   color: var(--ink-500);
+}
+
+.daily-opening .free-initial {
+  float: none;
+  flex: none;
+}
+
+/* ---- the quote and prayer as pages of an old book ----
+   Each card sits in a .daily-leaf with gilt corners (one drawing in
+   public/images/ornaments/corner.svg, used as a mask so the --gold-* tokens
+   colour it in both themes, mirrored into each corner). While the passage is
+   saved, its top right corner is dog-eared: the card's corner is cut away
+   along a fold line, and .daily-fold shows that corner turned over onto the
+   page, its back up, with a soft shadow. The fold stays top right in Persian
+   and Arabic too: the passage is an English, left-to-right page whose
+   illuminated initial opens it at the top left, so its outer corner is the
+   top right, and the fold there balances the initial. Saved shows plain
+   cards; none of this reaches it. */
+.daily-leaf {
+  --fold: 52px; /* the folded corner, and each gilt corner's box */
+  --cut: 0px; /* how much of the card's corner is cut away */
+  position: relative;
+  isolation: isolate; /* keeps Save's z-index (below) inside the leaf */
+  margin: 0 0 22px;
+}
+.daily-leaf.is-folded {
+  --cut: var(--fold);
+}
+.daily-leaf > .daily-card {
+  position: relative;
+  margin: 0;
+  /* the fold line runs from (100% - cut, 0) to (100%, cut); the polygon
+     reaches 24px past the card on every side so its shadow is kept. At
+     cut 0 the line only grazes the rounded corner's outside. */
+  clip-path: polygon(
+    -24px -24px,
+    calc(100% - var(--cut) - 24px) -24px,
+    calc(100% + 24px) calc(var(--cut) + 24px),
+    calc(100% + 24px) calc(100% + 24px),
+    -24px calc(100% + 24px)
+  );
+}
+
+/* gilt corners: drawn for the top left, set on the card's outer corner
+   (over its 1px border) and mirrored for the other three */
+.daily-gilt {
+  position: absolute;
+  width: var(--fold);
+  height: var(--fold);
+  /* gold leaf catching the light: deeper on the curve, brightest round the
+     leaf and the arms (the drawing spans the first half of this sweep) */
+  background: linear-gradient(135deg, var(--gold-700), var(--gold-500) 22%, var(--gold-300) 36%, var(--gold-400) 46%, var(--gold-500) 60%, var(--gold-700));
+  -webkit-mask: url('/images/ornaments/corner.svg') center / 100% 100% no-repeat;
+  mask: url('/images/ornaments/corner.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.daily-gilt--tl {
+  top: -1px;
+  left: -1px;
+}
+.daily-gilt--tr {
+  top: -1px;
+  right: -1px;
+  transform: scaleX(-1);
+}
+.daily-gilt--bl {
+  bottom: -1px;
+  left: -1px;
+  transform: scaleY(-1);
+}
+.daily-gilt--br {
+  bottom: -1px;
+  right: -1px;
+  transform: scale(-1);
+}
+
+/* the dog-ear: a --fold square on the card's corner whose diagonal, from
+   its top left to its bottom right, is the fold line. Its two faces turn
+   over that line together (transform-origin 0 0 lies on it). */
+.daily-fold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--fold);
+  height: var(--fold);
+  perspective: 260px;
+  filter: drop-shadow(-1px 2px 3px transparent);
+  visibility: hidden;
+  pointer-events: none;
+}
+.daily-leaf.is-folded > .daily-fold {
+  visibility: visible;
+  filter: drop-shadow(var(--shadow-fold));
+}
+.daily-fold-front,
+.daily-fold-back {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+/* front: the card's own corner (upper right half), paper, edge and gilt;
+   it turns face down when the page folds */
+.daily-fold-front {
+  border: solid var(--line-200);
+  border-width: 1px 1px 0 0;
+  border-top-right-radius: var(--radius-panel);
+  background: linear-gradient(to bottom left, var(--paper-0) calc(50% - 0.5px), transparent calc(50% + 0.5px)) border-box;
+  transform: rotate3d(1, 1, 0, 0deg);
+}
+/* back: the back of the page, where the corner lands (lower left half),
+   a little darker toward the fold */
+.daily-fold-back {
+  border: solid var(--leaf-edge);
+  border-width: 0 0 1px 1px;
+  border-bottom-left-radius: var(--radius-panel);
+  background: linear-gradient(to top right, var(--leaf-back) 15%, var(--leaf-crease) calc(50% - 0.5px), transparent calc(50% + 0.5px)) border-box;
+  transform: rotate3d(1, 1, 0, 180deg);
+}
+.daily-leaf.is-folded .daily-fold-front {
+  transform: rotate3d(1, 1, 0, -180deg);
+}
+.daily-leaf.is-folded .daily-fold-back {
+  transform: rotate3d(1, 1, 0, 0deg);
+}
+
+/* motion only when Save is pressed (is-turning, Daily.logic): the corner
+   lifts toward the reader and lands face down. Folding cuts the card's
+   corner at once; unfolding gives it back once the corner is home. */
+.daily-leaf.is-turning > .daily-card {
+  transition: clip-path 0s linear var(--t-flip);
+}
+.daily-leaf.is-turning > .daily-fold {
+  transition:
+    visibility 0s linear var(--t-flip),
+    filter var(--t-flip) var(--ease-flip);
+}
+.daily-leaf.is-turning.is-folded > .daily-card,
+.daily-leaf.is-turning.is-folded > .daily-fold {
+  transition-delay: 0s;
+}
+.daily-leaf.is-turning .daily-fold-front,
+.daily-leaf.is-turning .daily-fold-back {
+  transition: transform var(--t-flip) var(--ease-flip);
+}
+
+/* ---- Save: the corner that folds ----
+   The Save button is a clear box over the card's top right corner, so the
+   whole corner, gilt and all, is what is pressed; it draws only its
+   bookmark. The bookmark sits on the corner's diagonal, inside the gilt,
+   where the turned corner comes to rest: an outline until the passage is
+   saved, then gold on the back of the turned page. It goes with the fold,
+   so it stays top right in Persian and Arabic too. Being outside the card,
+   it is not clipped with the corner, and it paints over the turned page. */
+.daily-save {
+  /* the bookmark's centre, from the corner: the middle of the turned
+     corner (a triangle whose tip is rounded like the card's corner) */
+  --mark: calc(var(--fold) * 0.68);
+  appearance: none;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  /* a 44px square round the bookmark fits inside, and it stops above the
+     prayer's Short/Medium/Long, even on a 320px-wide phone */
+  width: calc(var(--mark) + 24px);
+  height: calc(var(--mark) + 20px);
+  padding: 0;
+  border: 0;
+  border-top-right-radius: var(--radius-panel); /* the card's corner */
+  background: none;
+  color: var(--ink-500);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.daily-save svg {
+  position: absolute;
+  top: calc(var(--mark) - 8px);
+  right: calc(var(--mark) - 8px);
+  width: 16px;
+  height: 16px;
+}
+/* a soft disc round the bookmark on hover, ringed on keyboard focus (sized
+   so the ring stays clear of the gilt's inner curls) */
+.daily-save::before {
+  content: '';
+  position: absolute;
+  top: calc(var(--mark) - 12px);
+  right: calc(var(--mark) - 12px);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: background-color var(--t-fast);
+}
+@media (hover: hover) {
+  .daily-save:hover {
+    color: var(--ink-900);
+  }
+  .daily-save:hover::before {
+    background-color: color-mix(in srgb, var(--ink-900) 7%, transparent);
+  }
+}
+.daily-save:focus-visible {
+  outline: none;
+}
+.daily-save:focus-visible::before {
+  outline: 2px solid var(--ink-900);
+}
+/* saved: the bookmark in gold, on the back of the turned page; it changes
+   with a short fade only when Save is pressed */
+.daily-leaf.is-folded > .daily-save {
+  color: var(--leaf-mark);
+}
+.daily-leaf.is-turning > .daily-save {
+  transition: color var(--t-fast) var(--ease-out);
+}
+
+@media (max-width: 639px) {
+  .daily-leaf {
+    --fold: 46px;
+  }
+  /* a little air between the bottom corners and the tools */
+  .daily-leaf > .daily-card {
+    padding-bottom: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* the corner is simply folded or not */
+  .daily-leaf.is-turning > .daily-card,
+  .daily-leaf.is-turning > .daily-fold,
+  .daily-leaf.is-turning .daily-fold-front,
+  .daily-leaf.is-turning .daily-fold-back,
+  .daily-leaf.is-turning > .daily-save,
+  .daily-save::before {
+    transition: none;
+  }
+}
+
+/* ---- the ♪ beside a sung text ----
+   A faint note in the start margin, level with the first line the songs
+   sing. Hovering or focusing it (or a first tap on a touch screen) lights
+   the sung words in soft gold; a click opens the Listen card. It sits in the
+   paragraph it is level with, in the text's start margin: the left for a
+   left-to-right text, the right for Persian, Arabic and other right-to-left
+   ones. */
+.daily-text,
+.daily-text p {
+  position: relative;
+}
+.daily-songmark {
+  position: absolute;
+  top: calc((1.65em - 22px) / 2);
+  inset-inline-start: -28px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-500);
+  opacity: 0.55;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+.daily-songmark svg {
+  width: 11px;
+  height: 11px;
+}
+.daily-songmark:hover,
+.daily-songmark.is-on,
+.daily-songmark:focus-visible {
+  opacity: 1;
+  color: var(--gold-700);
+}
+.daily-songmark:focus-visible {
+  outline: 2px solid var(--gold-500);
+  outline-offset: 1px;
+}
+.daily-sung {
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color var(--t-fast) var(--ease-out);
+}
+.daily-text.is-lit .daily-sung {
+  background: color-mix(in srgb, var(--gold-300) 45%, transparent);
+}
+html[data-theme='dark'] .daily-text.is-lit .daily-sung {
+  background: color-mix(in srgb, var(--gold-500) 32%, transparent);
+}
+html[data-theme='dark'] .daily-songmark:hover,
+html[data-theme='dark'] .daily-songmark.is-on,
+html[data-theme='dark'] .daily-songmark:focus-visible {
+  color: var(--gold-400);
+}
+@media (max-width: 639px) {
+  .daily-songmark {
+    inset-inline-start: -21px;
+    width: 20px;
+    height: 20px;
+    top: calc((1.65em - 20px) / 2);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .daily-songmark,
+  .daily-sung {
+    transition: none;
+  }
 }

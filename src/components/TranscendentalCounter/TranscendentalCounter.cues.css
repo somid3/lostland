@@ -403,6 +403,11 @@ html[data-theme='dark'] .counter-mic.is-on .mic-dot {
   align-items: center;
   gap: 4px 8px;
 }
+/* the "where supported" note under "Vibrate each N mentions": own line */
+.more-label--each .more-sub {
+  flex-basis: 100%;
+  margin-top: 0;
+}
 .zctl--inline {
   gap: 6px;
 }

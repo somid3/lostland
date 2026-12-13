@@ -1,0 +1,17 @@
+# The Docker route for Essentia (optional). Build once, by the owner:
+#   docker build --platform linux/amd64 -t lostland-essentia -f tasks/music-analyzer/Dockerfile.essentia tasks/music-analyzer
+#
+# The official images (mtgupf/essentia-tensorflow on Docker Hub) are retired: their page says they are no longer supported, and the
+# Essentia maintainers say to start from any Python image and install the essentia-tensorflow wheel, which is what this does.
+# PyPI has no Linux arm64 wheel of essentia-tensorflow, so this is an x86-64 image; on an Apple Silicon Mac it runs by emulation.
+# If the container stops with "Illegal instruction" (TensorFlow needs CPU instructions the emulation lacks) use the native route.
+FROM --platform=linux/amd64 python:3.11-slim
+
+RUN pip install --no-cache-dir \
+    numpy==1.26.4 \
+    pyyaml==6.0.2 \
+    six==1.16.0 \
+    essentia-tensorflow==2.1b6.dev1389
+
+# the worker and the models are mounted when it runs (read-only); nothing else is in the image
+WORKDIR /worker

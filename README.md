@@ -1,99 +1,125 @@
-# Feast Cards — v4
+# Lostland
 
-Decks of prompt cards that make the Bahá'í Nineteen Day Feast more fun —
-now **two rooms under one quiet home**:
+[Lostland](https://lostland.com) is a quiet website for Bahá'í devotional life, in seven languages. It has three parts:
 
-- **`/[locale]`** — the HUB: two entry cards (Feast Cards / Transcendental)
-  with a slim cross-section nav + the seven-locale switcher.
-- **`/[locale]/feast-fury`** — the ENTIRE v3 deck experience, relocated
-  verbatim (gallery, 20 game decks + 19 Nineteen-Day-Feast decks, the
-  date-aware This/Next Feast band, play at
-  `/[locale]/feast-fury/deck/[deckId]`). Behavior unchanged.
-- **`/[locale]/transcendental`** — NEW: a reverent devotional counter for
-  the daily 95 **"Alláh-u-Abhá"** — press-and-hold pacing (the number is
-  frozen while held; one count only on release after the full dwell),
-  synthesized Web-Audio dings every Z counts (default 19) + a distinct
-  completion chime at zero, visual cues for every ding, reset,
-  localStorage settings + sessionStorage in-progress count.
+- **Daily** (`/en`, the home page): a quote and a prayer for each day of the Bahá'í year, taken word for word from the Bahá'í Reference Library. Choose a short, medium or long prayer, save passages, share them as a picture or a short video, and find sung versions.
+- **Meditation** (`/en/meditation`): a counter for the daily ninety-five repetitions of "Alláh-u-Abhá", counted at a dwelling pace by pressing and holding, with gentle chimes, optional nature soundtracks and a calendar of past days.
+- **Feast Cards** (`/en/feast-cards`): decks of conversation cards for the Nineteen Day Feast, with a deck for each Bahá'í month.
 
-**Seven languages**: English · Español · فارسی · Português · हिन्दी ·
-العربية · Srpski (Latin), RTL for fa/ar. Grayscale UI; color enters only
-through deck imagery (the counter screen has NO imagery — a pure grayscale
-dark "sanctuary"). OS reduce-motion is honored everywhere (the counter's
-dwell ring goes discrete; ding cues become static highlights).
+The interface is in English, Español, فارسی, Português, हिन्दी, العربية and Srpski (Persian and Arabic read right to left), with light and dark themes. It can be installed as an app and opens offline once visited. There are no accounts and no database: what you save stays on your device.
 
-## Run it
+Lostland is free and open source under the GNU AGPL-3.0 (see [License](#license)). You may download it, change it and host your own copy.
 
-```bash
-npm install          # on the host (macOS) — a Linux-sandbox install breaks sharp
-npm run dev -- -p 3000
-# → http://localhost:3000  (redirects to your language; e.g. /en, /ar, /hi)
-```
+## Get the code
 
-Production check: `npm run build && npm start` (v4 builds **298 static
-pages**: 7 hub + 7 gallery + 273 deck-play + 7 counter + system).
+- Download a ZIP: https://github.com/somid3/lostland/archive/refs/heads/main.zip
+- Or clone it with git. The full history is about 170 MB, so a shallow clone (about 35 MB) is quicker:
 
-Old deck bookmarks survive the restructure: `/[locale]/deck/[id]` and
-v0-era `/deck/[id]` 308/307-redirect to `/[locale]/feast-fury/deck/[id]`
-(middleware — hosting mode A per `architecture-routing.md` §4).
+  ```bash
+  git clone --depth 1 https://github.com/somid3/lostland.git
+  ```
 
-## Verify
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org) 20.9 or newer, which includes npm. The install and the build need an internet connection: npm downloads the packages, and the build fetches one web font (Caveat) from Google Fonts.
+
+In the project folder:
 
 ```bash
-npm run validate:i18n   # 20 game decks fully enforced × 6 locales; feast
-                        # metadata × 7; feast cards EN-first (whitelisted);
-                        # v4 hub/nav/counter chrome keys × 7
-npm run test:calendar   # FR-34.4 anchors: 2026-07-11 → Raḥmat / Kalimát, etc.
-npx tsc --noEmit        # strict typecheck
-node tools/hold-test.mjs         # press-hold machine proof (app on :3000)
-node tools/persistence-test.mjs  # FR-47 storage proof   (app on :3000)
+npm ci
+npm run dev
 ```
 
-## Optional scripts (need OPENAI_API_KEY in the environment; never at runtime)
+Then open http://localhost:3000. It sends you to your language (`/en`, `/fa` …) and reloads as you edit. On Windows, run `npx next dev` instead of `npm run dev`: the `dev` script sets `NODE_ENV` in a way the Windows command prompt does not understand.
+
+To run the production build, as a host would:
 
 ```bash
-npm run videos:preflight  # probe video-API access — exits 0 either way
-npm run videos            # generate + ffmpeg-SEAMLESS-LOOP covers
-npm run covers            # regenerate cover PNGs
-npm run icon              # regenerate the favicon
+npm run build
+npm start
 ```
 
-The counter's two "heavenly dings" are **synthesized with Web Audio at
-runtime** (`src/lib/chime.ts`) — no audio files exist in the repo or the
-bundle, so no key or asset pipeline is involved (Decision D4).
+`npm start` serves on port 3000. To use another port, set `PORT` (`PORT=8080 npm start`) or pass it on (`npm start -- -p 8080`). Opening offline (the service worker in `public/sw.js`) only works in this production mode.
 
-## What's where
+## Put it online
 
-- `src/app/[locale]/…` — the routes: hub (`page.tsx`), the relocated
-  gallery + play under `feast-fury/`, the counter under `transcendental/`,
-  localized 404.
-- `src/components/…` — 21 components, each a 5-file directory
-  (`.tsx` render-only, `.logic.ts`, `.styles.css`, `.types.ts`,
-  `index.ts`). New in v4: `Hub`, `SectionNav` (full / min / fold
-  placements), `TranscendentalCounter` (the whole press-hold machine in
-  `useTranscendentalCounterLogic`).
-- `src/data/` — English base decks/cards; `src/data/i18n/<locale>/` — one
-  translation pack per language.
-- `src/i18n/` — locale registry, per-locale dictionaries (v4 adds the
-  `hub`/`nav`/`counter` blocks), template formatter (locale digits via
-  Intl.NumberFormat).
-- `src/lib/` — domain types, in-memory table (DynamoDB-shaped),
-  repository, play-session reducer, sessionStorage adapter,
-  `bahai-calendar.mjs` (unit-tested), and new in v4: **`routes.ts`**
-  (central path builders — every internal link uses these),
-  **`chime.ts`** (pure Web-Audio milestone + completion bells),
-  **`counter-storage.ts`** (settings ↔ localStorage, in-progress count ↔
-  sessionStorage).
-- `tools/` — developer self-tests (`hold-test.mjs`,
-  `persistence-test.mjs`) that drive the real press-hold gesture with
-  Playwright (borrowed from the orchestrator's screenshot harness).
+Lostland needs a host that runs Next.js as a Node.js server: a small proxy (`src/proxy.ts`) sends each visitor to their language, so a host that only serves static files is not enough. It needs no environment variables, keys or database.
 
-Adding an 8th language is content-only: register it in
-`src/i18n/config.ts`, add `src/i18n/dictionaries/<code>.ts`, drop
-`src/data/i18n/<code>/` (decks.ts + card files + cards/index.ts), add one
-entry in `src/data/i18n/index.ts`, run `npm run validate:i18n`.
+**Vercel**
 
-See `IMPLEMENTATION.md` for the v3→v4 diff (the restructure map, the
-press-hold state machine, how the dings are synthesized, accessibility,
-persistence) and the tester notes (incl. why the harness /flow cannot
-hold a press — and which script does).
+1. Fork https://github.com/somid3/lostland on GitHub, or push your copy to a repository of your own.
+2. In Vercel, choose **Add New → Project** and import that repository. Vercel recognises Next.js; keep the default settings.
+3. Deploy. Each push to the main branch deploys again.
+
+**Any other server**
+
+Install Node.js 20.9 or newer, run `npm ci`, `npm run build` and `npm start`, and put your web server or reverse proxy in front of port 3000.
+
+### If you host a changed copy
+
+The AGPL asks anyone who runs a changed copy for other people to offer them the changed source code (section 13). Every page already ends with a **Download source code** link to `/[locale]/source`. Point that page at your own repository by changing `SOURCE_REPO_URL` (and `SOURCE_BRANCH`, if you deploy another branch) in `src/lib/source-code.ts`.
+
+## Check your changes
+
+```bash
+npx tsc --noEmit         # type check
+npm run lint             # ESLint
+npm run validate:i18n    # every language has every string and card
+npm run test:calendar    # the Bahá'í calendar
+```
+
+## Data scripts
+
+The site's data is already in the repository; these scripts rebuild it.
+
+| Command | What it does |
+|---|---|
+| `npm run daily` | Rebuilds Daily's texts (`public/data/daily/*.json`) from the Bahá'í Reference Library. The first run downloads the eight source pages into `.cache/daily-src/` (ignored by git); delete that folder to fetch fresh copies. `node scripts/build-daily.mjs --report` also prints statistics. |
+| `npm run covers:svg` | Redraws the animated deck covers and Bahá'í month scenes (`public/images/decks/*.svg`) and their list in `src/data/cover-manifest.ts`. |
+| `node scripts/build-slow-scenes.mjs` | Makes the half-speed copies of the month scenes that Daily shows (`public/images/decks/slow/`). Run it after `npm run covers:svg`. |
+| `python3 scripts/build-initials.py <font file>` | Redraws the illuminated first letters (`public/images/initials/`) from a Great Vibes font file. Needs Python with `fonttools` (and `brotli` for a `.woff2` file). |
+| `npm run validate:i18n` | Checks that every language has every string and card. |
+| `npm run test:calendar` | Tests the Bahá'í calendar code (`src/lib/bahai-calendar.mjs`), whose table of dates comes from the Universal House of Justice's list in `reference/`. |
+
+Older scripts, kept for reference:
+
+- `npm run icon` draws the first "FF" app icon. **It overwrites the current Lostland icon (`src/app/icon.png`)**, so don't run it unless you want that.
+- `npm run covers`, `npm run videos:preflight` and `npm run videos` made the earlier painted covers and cover videos with OpenAI's image and video APIs. They need `OPENAI_API_KEY` in the environment and cost money to run, and the site no longer shows their output. Without a key they stop at once.
+
+## Where things are
+
+- `src/app/[locale]/`: the pages. `src/proxy.ts` sends visitors to their language, and old addresses (`/feast-fury`, `/transcendental`, `/deck/…`) to the new ones.
+- `src/components/`: one folder per component, with five files: `.tsx` (rendering), `.logic.ts` (behaviour), `.types.ts`, `.styles.css` and `index.ts`.
+- `src/i18n/`: the languages (`config.ts`), each language's interface strings (`dictionaries/`, typed by `types.ts`) and number formatting.
+- `src/data/`: the Feast Cards decks in English, and their translations in `src/data/i18n/<language>/`.
+- `src/lib/`: routes, the Bahá'í calendar, what is stored on the device, and the source-code links.
+- `public/`: Daily's texts (`data/daily/`), images, soundtracks and the service worker.
+- `scripts/`: the data scripts above. `tools/` holds two older browser tests that need a screenshot tool which is not in this repository.
+- `IMPLEMENTATION.md`, `implementation-notes.md` and `TODO.md` are development notes from earlier versions; some of what they describe has changed since.
+
+## License
+
+**The code** is Copyright © 2026 Lostland and licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only); see [LICENSE](LICENSE). The same goes for everything else in this repository that is not listed below.
+
+**The Bahá'í texts** are not Lostland's, and Lostland claims no rights over them. Daily's quotes and prayers (`public/data/daily/`) come from the [Bahá'í Reference Library](https://www.bahai.org/library/), and `reference/uhj_bahai_dates_172-221.pdf` was published by the Universal House of Justice at bahai.org. They are not under the AGPL. Their publisher's terms of use ([bahai.org/legal](https://www.bahai.org/legal)) ask that:
+
+- every use carries the notice "Copyright © Bahá'í International Community", with credit to the source;
+- any commercial use has permission first (termsofuse@bahai.org);
+- the texts are not used in a way that misrepresents their intent.
+
+Lostland shows that notice under the texts on Daily and on every picture and video it makes for sharing. Keep it in any copy.
+
+**Soundtracks** (`public/soundtracks/`): nature recordings from [Freesound](https://freesound.org), made into five-minute loops. They are not under the AGPL; keep their credits, which are also in `public/soundtracks/CREDITS.txt`.
+
+| File | Freesound sound | By | License |
+|---|---|---|---|
+| `track-01.mp3` | [827530](https://freesound.org/s/827530/) | YevgVerh | [CC0](https://creativecommons.org/publicdomain/zero/1.0/): no conditions |
+| `track-02.mp3` | [851641](https://freesound.org/s/851641/) | JanRou | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit the author; no commercial use |
+| `track-03.mp3` | [482049](https://freesound.org/s/482049/) | GregorQuendel | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit the author |
+| `track-04.mp3` | [656124](https://freesound.org/s/656124/) | ItsTheGoodstuff | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit the author |
+| `track-05.mp3` | [863743](https://freesound.org/s/863743/) | mickie_southpaw | [CC0](https://creativecommons.org/publicdomain/zero/1.0/): no conditions |
+| `track-06.mp3` | [863788](https://freesound.org/s/863788/) | Valerie-Vivegnis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/): no conditions |
+
+**Fonts**: the Feast notes use [Caveat](https://fonts.google.com/specimen/Caveat), which the build downloads from Google Fonts, and the illuminated letters are drawn from [Great Vibes](https://fonts.google.com/specimen/Great+Vibes). Both are under the SIL Open Font License 1.1. Everything else uses the fonts already on the visitor's device.
+
+**Browser logos** (`public/images/browsers/`): each is a trademark of the company that makes that browser (Chrome: Google; Safari: Apple), shown only to label the steps for that browser. They are not under the AGPL.

@@ -329,7 +329,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             />
           </div>
 
-          {/* the milestone bell: "Sound each [− 19 +] repetitions" — the
+          {/* the milestone bell: "Sound each [− 19 +] mentions" — the
               stepper sits inside the sentence; Z also paces the visual cue */}
           <div className="more-row">
             <span className="more-label more-label--each">
@@ -417,9 +417,31 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             </div>
           )}
 
+            {/* the vibration: "Vibrate each [− 19 +] mentions", built like the
+                bell's row with its own N; off stills every vibration */}
             <div className="more-row">
-              <span className="more-label">
-                {dict.counter.hapticLabel}
+              <span className="more-label more-label--each">
+                <span>{dict.counter.eachVibrateBefore}</span>
+                <span className="zctl zctl--inline">
+                  <button
+                    type="button"
+                    aria-label={dict.counter.zLess}
+                    disabled={settings.hapticInterval <= Z_MIN}
+                    onClick={() => logic.stepHaptic(-1)}
+                  >
+                    −
+                  </button>
+                  <span className="zval">{logic.hapticReadout}</span>
+                  <button
+                    type="button"
+                    aria-label={dict.counter.zMore}
+                    disabled={settings.hapticInterval >= Z_MAX}
+                    onClick={() => logic.stepHaptic(1)}
+                  >
+                    +
+                  </button>
+                </span>
+                <span>{logic.hapticUnit}</span>
                 <span className="more-sub">{dict.counter.hapticSub}</span>
               </span>
               <button
@@ -427,7 +449,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
                 className="toggle"
                 role="switch"
                 aria-checked={settings.hapticOn}
-                aria-label={dict.counter.hapticLabel}
+                aria-label={`${dict.counter.eachVibrateBefore} ${logic.hapticReadout} ${logic.hapticUnit}`}
                 onClick={logic.toggleHaptic}
               />
             </div>

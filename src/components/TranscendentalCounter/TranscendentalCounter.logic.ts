@@ -384,6 +384,10 @@ export function useTranscendentalCounterLogic(
 
     const completed = t - next;
 
+    // "Vibrate each N mentions": its own N, apart from the bell's Z (the
+    // end of the run has its own longer buzz below).
+    if (next > 0 && completed % settingsRef.current.hapticInterval === 0) vibrate(20);
+
     // Daily practice history (localStorage): reps only grow; the total time is
     // recorded ONLY on a completion whose run start we captured (a run resumed
     // across sessions has no single duration). Unfinished days keep reps but
@@ -418,7 +422,6 @@ export function useTranscendentalCounterLogic(
     } else if (z > 0 && completed % z === 0) {
       if (settingsRef.current.stepSound) playMilestone();
       fireCue('milestone');
-      vibrate(20);
       // milestone + the new remaining count, both announced (§4.3)
       setLiveMessage(
         `${fillTemplate(locale, dict.counter.srMile, { k: completed })} — ${fillTemplate(
@@ -637,7 +640,7 @@ export function useTranscendentalCounterLogic(
     [applySettings],
   );
 
-  /** Z stepper, 1–19 (Decision D2): the N of "Sound each N repetitions". */
+  /** Z stepper, 1–19 (Decision D2): the N of "Sound each N mentions". */
   const stepZ = useCallback(
     (delta: number) => {
       applySettings({
@@ -653,6 +656,15 @@ export function useTranscendentalCounterLogic(
   );
   const toggleStepSound = useCallback(
     () => applySettings({ stepSound: !settingsRef.current.stepSound }),
+    [applySettings],
+  );
+  /** The N of "Vibrate each N mentions", 1–19. */
+  const stepHaptic = useCallback(
+    (delta: number) => {
+      applySettings({
+        hapticInterval: clamp(settingsRef.current.hapticInterval + delta, Z_MIN, Z_MAX),
+      });
+    },
     [applySettings],
   );
   const toggleHaptic = useCallback(
@@ -953,6 +965,11 @@ export function useTranscendentalCounterLogic(
         : fillTemplate(locale, dict.counter.dwellValue, { s: settings.dwellSec }),
     zReadout: formatNumber(locale, settings.zInterval),
     zUnit: settings.zInterval === 1 ? dict.counter.eachSoundAfterOne : dict.counter.eachSoundAfter,
+    hapticReadout: formatNumber(locale, settings.hapticInterval),
+    hapticUnit:
+      settings.hapticInterval === 1
+        ? dict.counter.eachVibrateAfterOne
+        : dict.counter.eachVibrateAfter,
     quickChips: QUICK_TARGETS.map((value) => ({
       value,
       label: formatNumber(locale, value),
@@ -978,6 +995,7 @@ export function useTranscendentalCounterLogic(
     setTarget,
     setDwell,
     stepZ,
+    stepHaptic,
     toggleFinishSound,
     toggleStepSound,
     toggleHaptic,

@@ -22,3 +22,15 @@
   letter-spacing: 0.06em;
   text-transform: none;
 }
+
+/* a passage saved from World links to its place in the source */
+.saved-source {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line-300);
+  text-underline-offset: 3px;
+}
+.saved-source:hover {
+  color: var(--ink-900);
+  text-decoration-color: currentColor;
+}

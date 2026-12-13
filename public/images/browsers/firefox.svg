@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.4 2.4 44 44">
+  <!-- Firefox's fox round the globe, marking the Firefox steps of the footer. -->
+  <defs>
+    <linearGradient id="fx-body" x1="0.85" y1="0.05" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#ffbd3b"/>
+      <stop offset="0.45" stop-color="#ff6d3a"/>
+      <stop offset="1" stop-color="#ec2a6b"/>
+    </linearGradient>
+    <linearGradient id="fx-tail" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#fff04a"/>
+      <stop offset="1" stop-color="#ffb33b"/>
+    </linearGradient>
+    <linearGradient id="fx-globe" x1="0.3" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#a35bff"/>
+      <stop offset="1" stop-color="#4b4be6"/>
+    </linearGradient>
+  </defs>
+  <!-- body: an ear at the top left, then round the bottom -->
+  <path fill="url(#fx-body)" d="M12 5.5 7.4 17.6A19 19 0 1 0 41.2 18.5L34 22.5 22 15.4 17.4 11.6z"/>
+  <!-- tail: a flame rising at the top right -->
+  <path fill="url(#fx-tail)" d="M32.2 3.2C38.9 7.6 43.8 14.6 43.4 24.4 43 30 40.5 33.8 37.4 36.3 39.4 29.6 37.4 22.6 31.2 19.6 34.6 15.2 35.2 8.9 32.2 3.2z"/>
+  <!-- the globe -->
+  <circle cx="24.6" cy="25.6" r="11" fill="url(#fx-globe)"/>
+</svg>

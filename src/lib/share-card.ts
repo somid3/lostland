@@ -3,11 +3,15 @@
  * entirely in the browser: the month's pastel scene on top, the words on a
  * paper panel beneath, with author, source and the required notice.
  * Nothing is uploaded; the result goes to the phone's own share sheet.
+ * Its paper and ink follow the light or dark mode the visitor is in
+ * (lib/share-theme); the month's scene keeps its own colours, as on the page.
  */
 
 import { initialOf, initialSrc, splitInitial } from './initials';
 import type { InitialTint } from './initials';
 import { drawSceneMotion } from './scene-motion';
+import { sharePalette } from './share-theme';
+import type { SharePalette } from './share-theme';
 
 export interface ShareContent {
   text: string;
@@ -56,9 +60,6 @@ function serifFor(lang: string | undefined): string {
   return BY_LANGUAGE[base] ? SCRIPT_SERIF[BY_LANGUAGE[base]] : SERIF;
 }
 const SANS = '-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
-const PAPER = '#fffdf8';
-const INK = '#2f3550';
-const SOFT = '#7b8098';
 /** The loop phase used for the still picture (mid-motion looks fuller). */
 const STILL = 0.37;
 
@@ -193,8 +194,12 @@ export interface ShareCard {
   draw: (phase: number) => void;
 }
 
-/** Lay the card out once; `draw` can then repaint it for each video frame. */
-export async function createShareCard(content: ShareContent): Promise<ShareCard> {
+/**
+ * Lay the card out once; `draw` can then repaint it for each video frame.
+ * The palette defaults to the mode on screen now.
+ */
+export async function createShareCard(content: ShareContent, palette: SharePalette = sharePalette()): Promise<ShareCard> {
+  const { paper: PAPER, ink: INK, soft: SOFT, mark: MARK } = palette;
   const art = content.art ? await loadSvg(content.art, 900, 1440) : null;
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d') as CanvasRenderingContext2D;
@@ -264,7 +269,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
     ctx.fill();
 
     // opening quotation mark
-    ctx.fillStyle = '#e6d9c8';
+    ctx.fillStyle = MARK;
     ctx.textAlign = 'center';
     ctx.font = `170px ${SERIF}`;
     ctx.fillText('“', W / 2, BAND + 132);
@@ -272,7 +277,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
     // the illuminated first letter, with the soft shadow it has on Daily
     if (tile && passage.tile) {
       ctx.save();
-      ctx.shadowColor = 'rgba(47, 53, 80, 0.22)';
+      ctx.shadowColor = palette.shadow;
       ctx.shadowBlur = Math.round(size * 0.22);
       ctx.shadowOffsetY = Math.round(size * 0.05);
       ctx.drawImage(tile, PAD, top + passage.tile.y, passage.tile.edge, passage.tile.edge);
@@ -290,7 +295,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
 
     // citation, at the end of the lines (the left, in a right-to-left language)
     y += 22;
-    ctx.fillStyle = '#e6d9c8';
+    ctx.fillStyle = MARK;
     ctx.fillRect(rtl ? PAD : W - PAD - 120, y - size, 120, 3);
     ctx.textAlign = rtl ? 'left' : 'right';
     const end = rtl ? PAD : W - PAD;

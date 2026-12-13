@@ -1,12 +1,12 @@
 """
 Daily — illuminated initials (the decorated first letter of each text).
 
-    python3 scripts/build-initials.py <path to a Great Vibes font file>
+    python3 scripts/build-initials.py <path to a Cinzel Bold font file>
 
 Writes one small SVG tile per capital letter and colourway to
 public/images/initials/<letter>-<rose|blue>.svg: a jewel-coloured square
 with a gold rule, corner studs and a faint vine, and the letter itself as
-an outline taken from Great Vibes (SIL Open Font License), so the tiles
+an outline taken from Cinzel Bold (SIL Open Font License), a plain upright Roman capital that anyone can read, so the tiles
 need no font at runtime. Needs fontTools (and brotli for .woff2).
 Abstract ornament only — no figures or symbols.
 """
@@ -19,7 +19,7 @@ from fontTools.ttLib import TTFont
 OUT = os.path.join(os.path.dirname(__file__), '..', 'public', 'images', 'initials')
 SIZE = 120  # tile viewBox
 BOX = 68    # the letter is fitted inside a BOX x BOX square
-WEIGHT = 2.6  # extra stroke (tile units) that thickens the thin script letter
+WEIGHT = 0.8  # a little extra stroke (tile units) so the letter holds up at small sizes
 WAYS = {
     'rose': ('#b5423c', '#8f2a2c'),
     'blue': ('#3f6db3', '#284c8c'),
@@ -31,28 +31,36 @@ font = TTFont(sys.argv[1])
 glyphs = font.getGlyphSet()
 cmap = font.getBestCmap()
 
-# Great Vibes' capital I reads as a J, so that tile carries a hand-drawn I:
-# a slanted stem with a swept bar at top and foot.
-HAND_DRAWN = {
-    'I': f'''<g fill="none" stroke="{CREAM}" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M65 37C62 50 59 68 56 84" stroke-width="6.5"/>
-    <path d="M46 39C51 33 59 33 66 36C73 39 79 38 84 33" stroke-width="4.6"/>
-    <path d="M37 87C42 82 49 82 56 85C63 88 69 88 74 83" stroke-width="4.6"/>
-  </g>''',
+# Accented capitals, drawn from Cinzel's own precomposed glyphs so the
+# accent is part of the letter. File stems are URL-safe; keep this list in
+# step with ACCENTED in src/lib/initials.ts. Every letter is set at the same
+# capital height, so É is as big as E; only an accent that would push the
+# glyph out of the box (Á, Å) or a wide letter (M, W) makes it a little smaller.
+ACCENTED = {
+    'Á': 'a-acute', 'É': 'e-acute', 'Í': 'i-acute', 'Ó': 'o-acute', 'Ú': 'u-acute', 'Ñ': 'n-tilde', 'Ü': 'u-diaeresis',
+    'À': 'a-grave', 'È': 'e-grave', 'Ò': 'o-grave', 'Ç': 'c-cedilla',
+    'Â': 'a-circumflex', 'Ê': 'e-circumflex', 'Ô': 'o-circumflex',
+    'Ã': 'a-tilde', 'Õ': 'o-tilde', 'Ä': 'a-diaeresis', 'Ö': 'o-diaeresis', 'Å': 'a-ring', 'Ø': 'o-stroke',
 }
+LETTERS = {c: c.lower() for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'}
+LETTERS.update(ACCENTED)
 
-for letter in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
+cb = BoundsPen(glyphs)
+glyphs[cmap[ord('E')]].draw(cb)
+CAP = 56 / (cb.bounds[3] - cb.bounds[1])  # scale that gives a capital height of 56 tile units
+
+for letter, stem in LETTERS.items():
     glyph = glyphs[cmap[ord(letter)]]
     bounds = BoundsPen(glyphs)
     glyph.draw(bounds)
     x0, y0, x1, y1 = bounds.bounds
     pen = SVGPathPen(glyphs)
     glyph.draw(pen)
-    scale = BOX / max(x1 - x0, y1 - y0)
+    scale = min(CAP, BOX / max(x1 - x0, y1 - y0))
     # centre the letter; font y runs up, SVG y runs down
     tx = SIZE / 2 - (x0 + x1) / 2 * scale
     ty = SIZE / 2 + (y0 + y1) / 2 * scale
-    letter_svg = HAND_DRAWN.get(letter) or (
+    letter_svg = (
         f'<path transform="translate({tx:.2f} {ty:.2f}) scale({scale:.5f} {-scale:.5f})" fill="{CREAM}" '
         f'stroke="{CREAM}" stroke-width="{WEIGHT / scale:.1f}" stroke-linejoin="round" d="{pen.getCommands()}"/>'
     )
@@ -74,6 +82,6 @@ for letter in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
   {letter_svg}
 </svg>
 '''
-        with open(os.path.join(OUT, f'{letter.lower()}-{way}.svg'), 'w') as f:
+        with open(os.path.join(OUT, f'{stem}-{way}.svg'), 'w') as f:
             f.write(svg)
-print('wrote', 26 * len(WAYS), 'tiles')
+print('wrote', len(LETTERS) * len(WAYS), 'tiles')

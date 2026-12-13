@@ -8,7 +8,7 @@
  * current one marked active, built from the central route helpers so the
  * nav can never drift from the real route tree (FR-40.2).
  */
-import { dailyHref, feastCardsHref, meditationHref } from '@/lib/routes';
+import { dailyHref, feastCardsHref, meditationHref, musicHref, worldHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 import type { SectionId, SectionLink } from './SectionNav.types';
@@ -31,6 +31,12 @@ export function sectionLinks(
       isActive: active === 'daily',
     },
     {
+      id: 'world',
+      label: dict.world.nav,
+      href: worldHref(locale),
+      isActive: active === 'world',
+    },
+    {
       id: 'feast-cards',
       label: dict.hub.ffTitle,
       href: feastCardsHref(locale),
@@ -41,6 +47,12 @@ export function sectionLinks(
       label: dict.hub.trTitle,
       href: meditationHref(locale),
       isActive: active === 'meditation',
+    },
+    {
+      id: 'music',
+      label: dict.music.title,
+      href: musicHref(locale),
+      isActive: active === 'music',
     },
   ];
 }

@@ -1,4 +1,4 @@
-Lostland — Transcendental soundtracks
+Lostland — Meditation soundtracks
 Source recordings from Freesound.org, processed into 5:00 seamless loops.
 
 01 Ocean Coast    — Freesound 827530 by yevgverh
@@ -8,4 +8,23 @@ Source recordings from Freesound.org, processed into 5:00 seamless loops.
 05 Frog Pond      — Freesound 863743 by mickie_southpaw
 06 Morning Calm   — Freesound 863788 by Valerie-Vivegnis
 
-Verify each sound's license on its Freesound page; CC-BY sounds require this credit.
+Licenses, as each sound's Freesound page stated them on 2026-12-11
+(sound page: https://freesound.org/s/<number>/):
+
+01  827530  "Ocean_coast_04_092025_0659AM" by YevgVerh
+    CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+02  851641  "Wind and Water Ulstrup Å at Ørnbjerg Mølle an April Afternoon 2026" by JanRou
+    CC BY-NC 4.0 — https://creativecommons.org/licenses/by-nc/4.0/
+    (credit required; no commercial use)
+03  482049  "Water Stream - 09.wav" by GregorQuendel
+    CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (credit required)
+04  656124  "Nature Ambiance.wav" by ItsTheGoodstuff
+    CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (credit required)
+05  863743  "Frogs - traffic" by mickie_southpaw
+    CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+06  863788  "26.06.28- 40 minutes - Storm, rain and thunder" by Valerie-Vivegnis
+    CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Changes: each recording was cut and processed into a 5-minute seamless loop.
+These sounds are not under Lostland's AGPL-3.0 license; keep this credit
+with them in any copy.

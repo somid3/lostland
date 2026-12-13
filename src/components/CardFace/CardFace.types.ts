@@ -21,6 +21,11 @@ export interface CardFaceProps {
   /** Localized "ANSWER" eyebrow above the revealed text. */
   answerEyebrow?: string;
   /**
+   * The card's own number, pre-formatted and localized ("No. 12" / «شمارهٔ ۱۲»),
+   * printed small in the bottom inline-start corner. Omitted → no number.
+   */
+  numberText?: string;
+  /**
    * False while the face is on the hidden side of a face-down card: the
    * whole face is aria-hidden and its button leaves the tab order (FR-3.3).
    */

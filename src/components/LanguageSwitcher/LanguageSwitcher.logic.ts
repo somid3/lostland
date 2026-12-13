@@ -15,7 +15,13 @@
  */
 import { useCallback, useEffect, useMemo, useRef } from 'react';
 import { usePathname } from 'next/navigation';
-import { LOCALE_COOKIE, LOCALES, isLocale } from '@/i18n/config';
+import {
+  LOCALE_COOKIE,
+  LOCALE_COOKIE_MAX_AGE,
+  LOCALE_PICK_HEADER,
+  LOCALES,
+  isLocale,
+} from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
 
 /** At this many entries the popover scrolls instead of growing (§4). */
@@ -60,24 +66,39 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
     [pathname],
   );
 
-  /** Persist the choice + close the popover before navigation (FR-17.2). */
-  const onPick = useCallback((code: Locale) => {
-    // Middleware reads this cookie on future visits.
-    document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=31536000;samesite=lax`;
+  /**
+   * Save the pick + close the popover before navigation (FR-17.2). This is
+   * the only place a language is saved: opening a page in another language
+   * never changes it. The proxy sends bare "/" here on later visits.
+   */
+  const onPick = useCallback((code: Locale, href: string) => {
+    document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${LOCALE_COOKIE_MAX_AGE};samesite=lax`;
+    // Safari keeps a cookie written by a script for 7 days at most. This
+    // quiet request lets the proxy write the same pick from the server,
+    // where it lasts the full year.
+    fetch(href, {
+      method: 'HEAD',
+      headers: { [LOCALE_PICK_HEADER]: '1' },
+      cache: 'no-store',
+      keepalive: true,
+    }).catch(() => {});
     if (detailsRef.current) detailsRef.current.open = false;
   }, []);
 
   // Derive the full menu once per path/locale change; handlers pre-bound.
   const items = useMemo<LanguageMenuItem[]>(
     () =>
-      LOCALES.map((info) => ({
-        code: info.code,
-        label: info.label,
-        dir: info.dir,
-        href: hrefFor(info.code),
-        isCurrent: info.code === currentLocale,
-        onPick: () => onPick(info.code), // bound HERE, not in the TSX (R-2)
-      })),
+      LOCALES.map((info) => {
+        const href = hrefFor(info.code);
+        return {
+          code: info.code,
+          label: info.label,
+          dir: info.dir,
+          href,
+          isCurrent: info.code === currentLocale,
+          onPick: () => onPick(info.code, href), // bound HERE, not in the TSX (R-2)
+        };
+      }),
     [currentLocale, hrefFor, onPick],
   );
 

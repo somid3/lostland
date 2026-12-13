@@ -2,8 +2,9 @@
 
 /**
  * Bookmarks — passages the visitor saved for later (Daily quotes, prayers,
- * or a selected part of one). Kept on this device only (localStorage), like
- * every other Lostland preference; nothing is sent anywhere.
+ * or a selected part of one; World quotes, prayers and stories). Kept on
+ * this device only (localStorage), like every other Lostland preference;
+ * nothing is sent anywhere.
  */
 import { useCallback, useEffect, useState } from 'react';
 
@@ -13,18 +14,22 @@ export interface Bookmark {
   text: string;
   author: string;
   source: string;
-  kind: 'quote' | 'prayer';
-  /** True when only part of the text was selected. */
+  /** 'story' comes only from World. */
+  kind: 'quote' | 'prayer' | 'story';
+  /** True when only part of the text was selected (or, from World, when
+   *  the passage is an excerpt of its paragraph). */
   partial: boolean;
   /** The month scene shown with it (used again when sharing). */
   art: string | null;
-  /** e.g. "11 Qawl 183 B.E." — the day it was read. */
+  /** e.g. "11 Qawl 183 B.E." — the day it was read ('' from World). */
   dateLabel: string;
   /** The language it was read in (BCP 47). Unset in passages saved before
    *  Daily had other languages: those are English. */
   lang?: string;
   /** The small print its shared picture carries (its source's notice). */
   notice?: string;
+  /** World only: the passage's place in its source, linked from Saved. */
+  url?: string;
   savedAt: number;
 }
 

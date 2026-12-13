@@ -15,7 +15,7 @@
  * per reading language (public/data/daily/<lang>/). The reading language
  * is chosen apart from the site's (lib/daily-reading.ts).
  */
-import { useCallback, useEffect, useRef, useState, useMemo } from 'react';
+import { useCallback, useEffect, useRef, useState, useMemo, useSyncExternalStore } from 'react';
 import { DAILY_LANGUAGES, dailyLanguage, dirOf } from '@/data/daily-languages';
 import type { DailyCredit, DailyLanguage } from '@/data/daily-languages';
 import { FEAST_DECKS } from '@/data/feast-decks';
@@ -25,7 +25,8 @@ import { useBookmarks } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
 import type { SongMatch } from '@/lib/daily-texts';
-import { tintFor } from '@/lib/initials';
+import { INITIAL_STYLE, initialStyleFrom, tintFor } from '@/lib/initials';
+import type { InitialStyle } from '@/lib/initials';
 import { playSceneMotion } from '@/lib/scene-motion';
 import type { ShareContent } from '@/lib/share-card';
 import type { BahaiDay, DailyDay, DailyFile, DailyPair, DailyProps, DailyText, PrayerLength } from './Daily.types';
@@ -74,16 +75,34 @@ export interface DailyLogic {
   larger: () => void;
   /** The songs of the card's text (its own language first), if any. */
   songFor: (kind: Kind) => SongMatch[] | null;
-  /** Paragraphs of the card's text a song sings (0-based): a music mark goes beside each. */
+  /** Paragraphs of the card's text a song sings (0-based): the ♪ lights them. */
   sungMarks: (kind: Kind) => Set<number>;
   /** The card whose floating song player is open, if any. */
   songOpen: Kind | null;
   openSong: (kind: Kind) => void;
   closeSong: () => void;
+  /** True while the card's sung words are highlighted: its ♪ is hovered or
+   *  focused, tapped once on a touch screen, or its Listen card is open. */
+  isSongLit: (kind: Kind) => boolean;
+  /** Hover (or keyboard focus) on the card's ♪ lights the words; leaving
+   *  puts the light out unless a tap or the Listen card holds it. */
+  lightSong: (kind: Kind) => void;
+  dimSong: (kind: Kind) => void;
+  /** A click on the ♪. With a mouse or the keyboard it opens the Listen
+   *  card; on a touch screen the first tap lights the words and a second
+   *  tap opens it. */
+  tapSong: (kind: Kind, touch: boolean) => void;
+  /** How the first letter is drawn: the free letter a pen writes (the
+   *  default), or the painted tile (?initial=tile in the address). */
+  initialStyle: InitialStyle;
   /** Bookmarks. */
   savedCount: number;
   isSaved: (kind: Kind) => boolean;
   toggleSaved: (kind: Kind) => void;
+  /** True for the card whose Save was just pressed: only its folded corner
+   *  turns over in motion. A card that loads saved, or another day or prayer
+   *  length shown in its place, is folded (or not) at once. */
+  isTurning: (kind: Kind) => boolean;
   /** Selection toolbar. */
   selection: SelectionBar | null;
   saveSelection: () => void;
@@ -139,6 +158,12 @@ function labelFor(date: BahaiDay): string {
 
 const whole = (text: DailyText) => text.paras.join('\n\n');
 
+/* the initial's style is read from the address once the page is in the
+   browser; the prebuilt page (and the first render) shows the default */
+const noSubscribe = () => () => {};
+const styleInAddress = () => initialStyleFrom(window.location.search);
+const defaultStyle = () => INITIAL_STYLE;
+
 export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [state, setState] = useState<DailyState>({ kind: 'loading' });
   // unknown until mounted: the visitor's choice and country live on the device
@@ -153,11 +178,33 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   const [tipsOpen, setTipsOpen] = useState(false);
   const [songOpen, setSongOpen] = useState<Kind | null>(null);
-  useEffect(() => setSongOpen(null), [offset]); // a new day closes the player
+  // the ♪'s highlight: lit by hover or focus, or held by a first tap
+  const [songLit, setSongLit] = useState<Kind | null>(null);
+  const [songHeld, setSongHeld] = useState<Kind | null>(null);
+  useEffect(() => {
+    // a new day closes the player and puts the light out
+    setSongOpen(null);
+    setSongLit(null);
+    setSongHeld(null);
+  }, [offset]);
+  useEffect(() => {
+    // a tap anywhere but on a ♪ lets go of the held light (iOS does not
+    // blur a button when the page is tapped)
+    if (!songHeld) return;
+    const onDown = (e: PointerEvent) => {
+      if ((e.target as Element | null)?.closest?.('.daily-songmark')) return;
+      setSongHeld(null);
+      setSongLit(null);
+    };
+    document.addEventListener('pointerdown', onDown);
+    return () => document.removeEventListener('pointerdown', onDown);
+  }, [songHeld]);
   const [sourceOpen, setSourceOpen] = useState<Kind | null>(null);
   const [picked, setPicked] = useState<PrayerLength | null>(null);
   useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
   const bookmarks = useBookmarks();
+  const [turning, setTurning] = useState<Kind | null>(null);
+  const initialStyle = useSyncExternalStore(noSubscribe, styleInAddress, defaultStyle);
   const hideTimer = useRef<number | undefined>(undefined);
 
   /* ---- the day's texts, in the reading language ---- */
@@ -263,7 +310,15 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const isSaved = (kind: Kind) =>
     !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
   const toggleSaved = (kind: Kind) => {
-    if (ready) bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
+    if (!ready) return;
+    setTurning(kind);
+    bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
+  };
+  /* another day's cards arrive at rest, already folded or not (a new prayer
+     length does the same, in setPrayerLength) */
+  const browse = (next: (o: number) => number) => {
+    setTurning(null);
+    setOffset(next);
   };
   const shareText = (kind: Kind, text: string) => {
     if (!ready) return;
@@ -308,6 +363,8 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       if (e.key !== 'Escape') return;
       setTipsOpen(false);
       setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
@@ -324,13 +381,18 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     art,
     motionRef,
     offset,
-    goPrev: () => setOffset((o) => o - 1),
-    goNext: () => setOffset((o) => o + 1),
-    goToday: () => setOffset(0),
+    goPrev: () => browse((o) => o - 1),
+    goNext: () => browse((o) => o + 1),
+    goToday: () => browse(() => 0),
     readLang,
     setReadLang: (code) => {
       saveReadingLanguage(code);
       setReadLang(code);
+      // the texts in another language arrive at rest, with nothing lit or open
+      setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
+      setTurning(null);
     },
     creditFor: (kind) => (ready ? creditOf(ready.pair[kind], ready.lang) : null),
     siteLink: (ready && dailyLanguage(ready.lang)?.siteLink) || null,
@@ -344,15 +406,40 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setPicked(length);
       setSourceOpen(null);
       setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
+      setTurning(null);
     },
     songFor: (kind) => (songs[kind].length ? songs[kind] : null),
     sungMarks: (kind) => new Set(songs[kind].flatMap((m) => m.marks)),
     songOpen,
     openSong: setSongOpen,
-    closeSong: () => setSongOpen(null),
+    closeSong: () => {
+      setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
+    },
+    isSongLit: (kind) => songLit === kind || songOpen === kind,
+    lightSong: (kind) => setSongLit(kind),
+    dimSong: (kind) => {
+      if (songHeld === kind || songOpen === kind) return;
+      setSongLit((lit) => (lit === kind ? null : lit));
+    },
+    tapSong: (kind, touch) => {
+      if (touch && songHeld !== kind) {
+        setSongHeld(kind);
+        setSongLit(kind);
+        return;
+      }
+      setSongHeld(null);
+      setSongLit(kind);
+      setSongOpen(kind);
+    },
+    initialStyle,
     savedCount: bookmarks.items.length,
     isSaved,
     toggleSaved,
+    isTurning: (kind) => turning === kind,
     selection,
     saveSelection: () => {
       if (selection && ready) bookmarks.toggle(entry(selection.kind, selection.text, true));

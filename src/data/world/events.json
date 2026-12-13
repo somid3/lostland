@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "war-in-ukraine",
+    "theme": "war-and-peace",
+    "force": "disintegration",
+    "title": {
+      "en": "War in Ukraine",
+      "es": "Guerra en Ucrania",
+      "fa": "جنگ اوکراین",
+      "pt": "Guerra na Ucrânia",
+      "hi": "यूक्रेन में युद्ध",
+      "ar": "الحرب في أوكرانيا",
+      "sr": "Rat u Ukrajini"
+    },
+    "from": "2022-02-24"
+  },
+  {
+    "slug": "iran-war",
+    "theme": "war-and-peace",
+    "force": "disintegration",
+    "title": {
+      "en": "Iran war",
+      "es": "Guerra de Irán",
+      "fa": "جنگ ایران",
+      "pt": "Guerra do Irã",
+      "hi": "ईरान युद्ध",
+      "ar": "حرب إيران",
+      "sr": "Rat u Iranu"
+    },
+    "from": "2026-02-28"
+  },
+  {
+    "slug": "el-nino-2026-2027",
+    "theme": "natural-disasters",
+    "force": "disintegration",
+    "title": {
+      "en": "El Niño 2026–2027",
+      "es": "El Niño 2026–2027",
+      "fa": "ال‌نینو ۲۰۲۶–۲۰۲۷",
+      "pt": "El Niño 2026–2027",
+      "hi": "एल नीनो 2026–2027",
+      "ar": "ظاهرة إل نينيو ٢٠٢٦–٢٠٢٧",
+      "sr": "El Ninjo 2026–2027"
+    },
+    "from": "2026-06-11"
+  },
+  {
+    "slug": "us-tornadoes-2026",
+    "theme": "natural-disasters",
+    "force": "disintegration",
+    "title": {
+      "en": "Tornadoes in the United States",
+      "es": "Tornados en Estados Unidos",
+      "fa": "گردبادهای ایالات متحده",
+      "pt": "Tornados nos Estados Unidos",
+      "hi": "संयुक्त राज्य अमेरिका में बवंडर",
+      "ar": "الأعاصير القمعية في الولايات المتحدة",
+      "sr": "Tornada u Sjedinjenim Američkim Državama"
+    },
+    "from": "2026-03",
+    "to": "2026-12"
+  },
+  {
+    "slug": "persecution-of-bahais-in-iran",
+    "theme": "persecution-and-injustice",
+    "force": "disintegration",
+    "title": {
+      "en": "Persecution of the Bahá’ís in Iran",
+      "es": "Persecución de los bahá’ís en Irán",
+      "fa": "آزار بهائیان در ایران",
+      "pt": "Perseguição aos bahá’ís no Irã",
+      "hi": "ईरान में बहाइयों का उत्पीड़न",
+      "ar": "اضطهاد البهائيين في إيران",
+      "sr": "Progon bahaija u Iranu"
+    },
+    "from": "1979"
+  }
+]

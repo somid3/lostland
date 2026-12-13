@@ -1,0 +1,13 @@
+/* WorldProgramChip — the link to the program. Prefix: wchip-
+   The chip itself is Daily's (daily-chip and its daily-count badge). */
+
+.wchip {
+  flex: none;
+}
+
+/* the program is not printed with a link to itself */
+@media print {
+  .wchip {
+    display: none;
+  }
+}

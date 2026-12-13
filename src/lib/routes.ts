@@ -48,3 +48,31 @@ export function savedHref(locale: Locale): string {
 export function suggestSongHref(locale: Locale): string {
   return `/${locale}/suggest-song`;
 }
+
+/** World — passages from the Bahá’í writings for lasting world events. */
+export function worldHref(locale: Locale): string {
+  return `/${locale}/world`;
+}
+
+/** A World theme or event page (the two share /world/[slug]). */
+export function worldTopicHref(locale: Locale, slug: string): string {
+  return `/${locale}/world/${slug}`;
+}
+
+/** The devotional program built from World passages. Given passage ids, the
+ *  link carries that program itself ("?p=w-q1.w-p2"), for sharing. */
+export function worldProgramHref(locale: Locale, ids: readonly string[] = []): string {
+  return `/${locale}/world/program${ids.length ? `?p=${ids.join('.')}` : ''}`;
+}
+
+/** "Download source code" — how to get Lostland's code and host a copy.
+ *  Linked from the quiet line at the bottom of every page. */
+export function sourceHref(locale: Locale): string {
+  return `/${locale}/source`;
+}
+
+/** Music — every recording of the writings set to music in the song
+ *  catalog, with filters kept in the address (?genre=folk&lang=es …). */
+export function musicHref(locale: Locale): string {
+  return `/${locale}/music`;
+}
