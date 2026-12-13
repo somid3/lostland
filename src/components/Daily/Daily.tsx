@@ -9,10 +9,13 @@
  * notice the Bahá'í Reference Library's terms of use require.
  */
 import Link from 'next/link';
+import { useRef } from 'react';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
+import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
+import type { Locale } from '@/i18n/config';
 import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
@@ -44,14 +47,18 @@ interface CardProps {
   text: DailyText;
   logic: DailyLogic;
   dict: ReturnType<typeof getDictionary>['daily'];
+  locale: Locale;
 }
 
 /** The card's gilt corners: one drawing, mirrored into each corner. */
 const GILT = ['tl', 'tr', 'bl', 'br'] as const;
 
-const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
+const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
   const saved = logic.isSaved(kind);
   const song = logic.songFor(kind);
+  const lit = !!song && logic.isSongLit(kind);
+  // how the ♪ was last pressed: touch and pen take two taps to open
+  const pointer = useRef('');
   const sourceOpen = logic.sourceOpen === kind;
   return (
     // a page of an old book: gilt corners, and its top right corner dog-eared
@@ -78,10 +85,41 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
             “
           </span>
         )}
-        <div className="daily-text" lang="en" dir="ltr" data-daily-text={kind}>
+        <div className={`daily-text${lit ? ' is-lit' : ''}`} lang="en" dir="ltr" data-daily-text={kind}>
+          {/* a small ♪ in the margin beside the first line a song sings:
+              hover (or focus) lights the sung words, a click opens the
+              Listen card; on a touch screen the first tap lights them and
+              the second opens it */}
+          {song && (
+            <button
+              type="button"
+              className={`daily-songmark${lit ? ' is-on' : ''}`}
+              lang={locale}
+              aria-haspopup="dialog"
+              aria-label={`${dict.listen}: ${song.map((rec) => rec.title).join(', ')}`}
+              title={dict.listen}
+              onPointerEnter={(e) => e.pointerType === 'mouse' && logic.lightSong(kind)}
+              onPointerLeave={(e) => e.pointerType === 'mouse' && logic.dimSong(kind)}
+              onPointerDown={(e) => (pointer.current = e.pointerType)}
+              onFocus={(e) => e.currentTarget.matches(':focus-visible') && logic.lightSong(kind)}
+              onBlur={() => logic.dimSong(kind)}
+              onClick={(e) => {
+                const touch = e.detail !== 0 && (pointer.current === 'touch' || pointer.current === 'pen');
+                pointer.current = '';
+                logic.tapSong(kind, touch);
+              }}
+            >
+              <Icon d={ICON.song} />
+            </button>
+          )}
           {text.paras.map((para, i) => {
             const initial = i === 0 ? initialOf(para) : null;
-            if (!initial) return <p key={i}>{para}</p>;
+            if (!initial)
+              return (
+                <p key={i}>
+                  <span className="daily-sung">{para}</span>
+                </p>
+              );
             // the letter (and a space after a one-letter word like "O") stays
             // in the text, unseen, for copy and share
             const [lead, rest] = splitInitial(para);
@@ -91,7 +129,7 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
                 {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
                 <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
                 <span className="daily-initial-letter">{lead}</span>
-                {rest}
+                <span className="daily-sung">{rest}</span>
               </p>
             );
           })}
@@ -252,8 +290,8 @@ export const Daily = (props: DailyProps) => {
 
       {logic.pair ? (
         <>
-          <TextCard kind="quote" label={dict.quoteLabel} text={logic.pair.quote} logic={logic} dict={dict} />
-          <TextCard kind="prayer" label={dict.prayerLabel} text={logic.pair.prayer} logic={logic} dict={dict} />
+          <TextCard kind="quote" label={dict.quoteLabel} text={logic.pair.quote} logic={logic} dict={dict} locale={props.locale} />
+          <TextCard kind="prayer" label={dict.prayerLabel} text={logic.pair.prayer} logic={logic} dict={dict} locale={props.locale} />
         </>
       ) : (
         <div className="daily-card daily-card--empty" aria-hidden="true" />
@@ -273,8 +311,10 @@ export const Daily = (props: DailyProps) => {
         <p lang="en">Copyright © Bahá’í International Community</p>
       </footer>
 
-      {/* music note — a floating list of the sung versions: artist, song
-          name, and a link to each service that has it. Nothing is embedded. */}
+      {/* music note — a floating list of the sung versions, one below the
+          other with a rule between them: artist, song name, its genre where
+          Apple Music gives one, and a link to each service that has it.
+          Nothing is embedded. */}
       {openSong && (
         <div className="daily-tips-scrim" onClick={logic.closeSong}>
           <div className="daily-tips daily-song" role="dialog" aria-modal="true" aria-labelledby="daily-song-title" onClick={(e) => e.stopPropagation()}>
@@ -284,6 +324,7 @@ export const Daily = (props: DailyProps) => {
                 <li key={`${rec.artist}|${rec.title}`}>
                   <span className="daily-song-artist">{rec.artist}</span>
                   <span className="daily-song-title">{rec.title}</span>
+                  {rec.genre && <span className="daily-song-genre">{genreName(rec.genre, props.locale)}</span>}
                   <span className="daily-song-links">
                     {PLAYERS.filter((id) => rec[id]).map((id) => (
                       <a key={id} href={rec[id]} target="_blank" rel="noopener noreferrer">

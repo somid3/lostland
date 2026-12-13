@@ -661,11 +661,12 @@
   list-style: none;
   text-align: start;
 }
+/* one recording below the other, a gilt hairline between them */
 .daily-song-list li {
   display: grid;
   gap: 2px;
-  padding: 14px 0;
-  border-top: 1px solid var(--line-200);
+  padding: 16px 0;
+  border-top: 1px solid color-mix(in srgb, var(--gold-500) 55%, var(--line-200));
 }
 .daily-song-list li:first-child {
   border-top: 0;
@@ -679,6 +680,11 @@
 .daily-song-title {
   font: italic 400 15.5px/1.4 var(--font-serif);
   color: var(--ink-700);
+}
+.daily-song-genre {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--ink-500);
 }
 .daily-song-links {
   display: flex;
@@ -918,6 +924,78 @@
   .daily-leaf.is-turning > .daily-fold,
   .daily-leaf.is-turning .daily-fold-front,
   .daily-leaf.is-turning .daily-fold-back {
+    transition: none;
+  }
+}
+
+/* ---- the ♪ beside a sung text ----
+   A faint note in the start margin, level with the first line the songs
+   sing. Hovering or focusing it (or a first tap on a touch screen) lights
+   the sung words in soft gold; a click opens the Listen card. The text is
+   always English (LTR), so the note sits in the left margin. */
+.daily-text {
+  position: relative;
+}
+.daily-songmark {
+  position: absolute;
+  top: calc((1.65em - 22px) / 2);
+  left: -28px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-500);
+  opacity: 0.55;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+.daily-songmark svg {
+  width: 11px;
+  height: 11px;
+}
+.daily-songmark:hover,
+.daily-songmark.is-on,
+.daily-songmark:focus-visible {
+  opacity: 1;
+  color: var(--gold-700);
+}
+.daily-songmark:focus-visible {
+  outline: 2px solid var(--gold-500);
+  outline-offset: 1px;
+}
+.daily-sung {
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color var(--t-fast) var(--ease-out);
+}
+.daily-text.is-lit .daily-sung {
+  background: color-mix(in srgb, var(--gold-300) 45%, transparent);
+}
+html[data-theme='dark'] .daily-text.is-lit .daily-sung {
+  background: color-mix(in srgb, var(--gold-500) 32%, transparent);
+}
+html[data-theme='dark'] .daily-songmark:hover,
+html[data-theme='dark'] .daily-songmark.is-on,
+html[data-theme='dark'] .daily-songmark:focus-visible {
+  color: var(--gold-400);
+}
+@media (max-width: 639px) {
+  .daily-songmark {
+    left: -21px;
+    width: 20px;
+    height: 20px;
+    top: calc((1.65em - 20px) / 2);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .daily-songmark,
+  .daily-sung {
     transition: none;
   }
 }
