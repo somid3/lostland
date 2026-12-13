@@ -12,163 +12,16 @@
  * seamlessly (p = 0 and p = 1 draw the same frame), so the recorded video
  * repeats without a jump. Abstract light, weather and nature only — no
  * figures, symbols or text, like the scenes themselves.
+ *
+ * Each month also has a night layer (lib/scene-motion-night.ts) for the
+ * night scene shown in dark mode: a night scene path (…/night/feast-*.svg)
+ * picks it, and the hero cross-fades between the two when the mode flips.
+ * The drawing pieces live in lib/scene-motion-kit.ts.
  */
+import { NIGHT_EFFECTS } from './scene-motion-night';
+import { isNightArt, nightArt } from './scene-mode';
+import { GOLD, PASTELS, TAU, WHITE, bird, dot, drifting, edge, falling, fr, glow, heart, petal, rays, rising, rnd, shootingStar, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
 
-type Ctx = CanvasRenderingContext2D;
-/** Draw into the rectangle (0,0)–(w,h); u is the size unit (w / 1080). */
-type Effect = (c: Ctx, w: number, h: number, p: number, u: number) => void;
-
-const TAU = Math.PI * 2;
-const fr = (x: number) => x - Math.floor(x);
-/** Deterministic "random" in [0,1) for particle i (salt picks the stream). */
-const rnd = (i: number, salt = 0) => fr(Math.sin(i * 127.1 + salt * 311.7 + 1.3) * 43758.5453);
-/** Fade in and out at the two ends of a particle's life t in [0,1). */
-const edge = (t: number, k = 0.15) => Math.max(0, Math.min(1, t / k, (1 - t) / k));
-const wave = (x: number) => Math.sin(x * TAU);
-
-const WHITE = '255,255,255';
-const GOLD = '255,224,138';
-const PASTELS = ['243,159,189', '154,134,220', '95,192,180', '231,182,74', '143,193,240', '239,143,134'];
-
-function dot(c: Ctx, x: number, y: number, r: number, rgb: string, a: number) {
-  c.fillStyle = `rgba(${rgb},${a})`;
-  c.beginPath();
-  c.arc(x, y, r, 0, TAU);
-  c.fill();
-}
-
-function glow(c: Ctx, x: number, y: number, r: number, rgb: string, a: number) {
-  const g = c.createRadialGradient(x, y, 0, x, y, r);
-  g.addColorStop(0, `rgba(${rgb},${a})`);
-  g.addColorStop(0.35, `rgba(${rgb},${a * 0.45})`);
-  g.addColorStop(1, `rgba(${rgb},0)`);
-  c.fillStyle = g;
-  c.fillRect(x - r, y - r, r * 2, r * 2);
-}
-
-/** A fan of soft light rays around (cx, cy). */
-function rays(c: Ctx, cx: number, cy: number, len: number, n: number, rot: number, rgb: string, a: number, from = 0, to = TAU) {
-  const g = c.createRadialGradient(cx, cy, 0, cx, cy, len);
-  g.addColorStop(0, `rgba(${rgb},${a})`);
-  g.addColorStop(1, `rgba(${rgb},0)`);
-  c.fillStyle = g;
-  const step = TAU / n;
-  for (let i = 0; i < n; i++) {
-    const ang = rot + i * step;
-    const mid = fr(ang / TAU) * TAU;
-    if (mid < from || mid > to) continue;
-    c.beginPath();
-    c.moveTo(cx, cy);
-    c.arc(cx, cy, len, ang - step * 0.2, ang + step * 0.2);
-    c.fill();
-  }
-}
-
-/** A four-point twinkle. */
-function spark(c: Ctx, x: number, y: number, r: number, rgb: string, a: number) {
-  c.fillStyle = `rgba(${rgb},${a})`;
-  c.beginPath();
-  c.moveTo(x, y - r);
-  c.quadraticCurveTo(x + r * 0.16, y - r * 0.16, x + r, y);
-  c.quadraticCurveTo(x + r * 0.16, y + r * 0.16, x, y + r);
-  c.quadraticCurveTo(x - r * 0.16, y + r * 0.16, x - r, y);
-  c.quadraticCurveTo(x - r * 0.16, y - r * 0.16, x, y - r);
-  c.fill();
-}
-
-/** A small bird seen from afar: two wing strokes; flap in [-1, 1]. */
-function bird(c: Ctx, x: number, y: number, s: number, flap: number, rgb: string, a: number) {
-  c.strokeStyle = `rgba(${rgb},${a})`;
-  c.lineWidth = Math.max(1, s * 0.16);
-  c.lineCap = 'round';
-  const tip = -s * (0.15 + 0.4 * flap);
-  c.beginPath();
-  c.moveTo(x - s, y + tip);
-  c.quadraticCurveTo(x - s * 0.45, y - s * 0.45, x, y);
-  c.quadraticCurveTo(x + s * 0.45, y - s * 0.45, x + s, y + tip);
-  c.stroke();
-}
-
-function cloud(c: Ctx, x: number, y: number, s: number, a: number) {
-  c.fillStyle = `rgba(${WHITE},${a})`;
-  for (const [dx, dy, rx, ry] of [[0, 0, 34, 13], [-16, -9, 16, 12], [8, -13, 20, 15], [26, -5, 14, 10]]) {
-    c.beginPath();
-    c.ellipse(x + dx * s, y + dy * s, rx * s, ry * s, 0, 0, TAU);
-    c.fill();
-  }
-}
-
-/** A petal / leaf: a turning ellipse. */
-function petal(c: Ctx, x: number, y: number, s: number, rot: number, rgb: string, a: number) {
-  c.fillStyle = `rgba(${rgb},${a})`;
-  c.beginPath();
-  c.ellipse(x, y, s, s * 0.5 * (0.35 + 0.65 * Math.abs(Math.cos(rot * 1.7))), rot, 0, TAU);
-  c.fill();
-}
-
-/** Things falling with a sway: petals, leaves, snow. */
-function falling(c: Ctx, w: number, h: number, p: number, u: number, n: number, each: (x: number, y: number, i: number, a: number) => void, speed = 1) {
-  for (let i = 0; i < n; i++) {
-    const o = rnd(i, 1);
-    const t = fr(p * (speed + (i % 2)) + o);
-    const x = rnd(i, 2) * w * 1.1 - w * 0.05 + wave(p * 2 + o) * 34 * u + t * 50 * u;
-    each(x, -24 * u + t * (h + 48 * u), i, edge(t, 0.1));
-  }
-}
-
-/** Things rising with a sway: motes, fireflies, bubbles. */
-function rising(c: Ctx, w: number, h: number, p: number, u: number, n: number, each: (x: number, y: number, i: number, a: number, t: number) => void) {
-  for (let i = 0; i < n; i++) {
-    const o = rnd(i, 3);
-    const t = fr(p * (1 + (i % 2)) + o);
-    const x = rnd(i, 4) * w + wave(p * 2 + o) * 26 * u;
-    each(x, h + 20 * u - t * (h + 40 * u), i, edge(t), t);
-  }
-}
-
-/** Stars that twinkle in place. */
-function twinkles(c: Ctx, w: number, h: number, p: number, u: number, n: number, rgbOf: (i: number) => string, top = 0.7) {
-  for (let i = 0; i < n; i++) {
-    const tw = 0.5 + 0.5 * wave(p * (1 + (i % 3)) + rnd(i, 5));
-    spark(c, rnd(i, 6) * w, rnd(i, 7) * h * top, (6 + 12 * tw) * u * (0.7 + rnd(i, 8)), rgbOf(i), 0.2 + 0.75 * tw);
-  }
-}
-
-function shootingStar(c: Ctx, w: number, h: number, p: number, u: number, at: number, x0: number, y0: number) {
-  const t = fr(p - at) / 0.22;
-  if (t >= 1) return;
-  const x = w * (x0 + 0.5 * t);
-  const y = h * (y0 + 0.42 * t);
-  const tail = c.createLinearGradient(x, y, x - 150 * u, y - 70 * u);
-  tail.addColorStop(0, `rgba(${WHITE},${0.9 * edge(t, 0.2)})`);
-  tail.addColorStop(1, `rgba(${WHITE},0)`);
-  c.strokeStyle = tail;
-  c.lineWidth = 4 * u;
-  c.lineCap = 'round';
-  c.beginPath();
-  c.moveTo(x, y);
-  c.lineTo(x - 150 * u, y - 70 * u);
-  c.stroke();
-  glow(c, x, y, 16 * u, WHITE, edge(t, 0.2));
-}
-
-/** Clouds or mist sliding across. */
-function drifting(c: Ctx, w: number, h: number, p: number, u: number, n: number, y0: number, y1: number, size: number, a: number) {
-  for (let i = 0; i < n; i++) {
-    const t = fr(p + rnd(i, 9));
-    const s = size * u * (0.8 + rnd(i, 10) * 0.9);
-    cloud(c, -60 * s + t * (w + 120 * s), h * (y0 + (y1 - y0) * rnd(i, 11)), s, a * edge(t, 0.12));
-  }
-}
-
-function heart(c: Ctx, x: number, y: number, s: number, rgb: string, a: number) {
-  c.fillStyle = `rgba(${rgb},${a})`;
-  c.beginPath();
-  c.moveTo(x, y + s * 0.6);
-  c.bezierCurveTo(x - s * 0.9, y - s * 0.1, x - s * 0.6, y - s * 0.8, x, y - s * 0.3);
-  c.bezierCurveTo(x + s * 0.6, y - s * 0.8, x + s * 0.9, y - s * 0.1, x, y + s * 0.6);
-  c.fill();
-}
 
 /** The gentle default (game decks, unknown art): twinkles and rising hearts. */
 const fallback: Effect = (c, w, h, p, u) => {
@@ -438,7 +291,8 @@ const MONTH_SLUGS = ['baha', 'jalal', 'jamal', 'azamat', 'nur', 'rahmat', 'kalim
 
 function effectFor(art: string | null): Effect {
   const slug = art?.match(/feast-([a-z]+)\.svg/)?.[1];
-  return EFFECTS[slug ? MONTH_SLUGS.indexOf(slug) : -1] ?? fallback;
+  const i = slug ? MONTH_SLUGS.indexOf(slug) : -1;
+  return (isNightArt(art) ? NIGHT_EFFECTS[i] : EFFECTS[i]) ?? fallback;
 }
 
 /** Draw the moving layer for a scene image at loop phase p (0…1). */
@@ -448,15 +302,31 @@ export function drawSceneMotion(ctx: Ctx, art: string | null, w: number, h: numb
   ctx.restore();
 }
 
+/** How long the day and night layers take to trade places (as the hero's pictures do). */
+const FADE_MS = 600;
+
 /**
  * Play a scene's moving layer on a canvas laid over the picture. Returns
  * the stop function. Draws nothing under prefers-reduced-motion.
+ *
+ * With `isNight`, the day and night layers of a month scene cross-fade
+ * whenever its answer changes (the visitor switched light / dark mode).
  */
-export function playSceneMotion(canvas: HTMLCanvasElement, art: string | null, periodMs = 36000): () => void {
+export function playSceneMotion(canvas: HTMLCanvasElement, art: string | null, periodMs = 36000, isNight?: () => boolean): () => void {
   const ctx = canvas.getContext('2d');
   if (!ctx || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
+  const day = art ? art.replace('/night/', '/') : null;
+  const night = day ? nightArt(day) : null;
+  let mix = isNight ? (isNight() ? 1 : 0) : isNightArt(art) ? 1 : 0; // 0 = day layer, 1 = night layer
+  let last = 0;
   let raf = 0;
   const frame = (now: number) => {
+    if (isNight) {
+      const target = isNight() ? 1 : 0;
+      const step = last ? (now - last) / FADE_MS : 1;
+      mix = target > mix ? Math.min(target, mix + step) : Math.max(target, mix - step);
+    }
+    last = now;
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
     const w = Math.round(canvas.clientWidth * ratio);
     const h = Math.round(canvas.clientHeight * ratio);
@@ -466,7 +336,16 @@ export function playSceneMotion(canvas: HTMLCanvasElement, art: string | null, p
         canvas.height = h;
       }
       ctx.clearRect(0, 0, w, h);
-      drawSceneMotion(ctx, art, w, h, now / periodMs);
+      const phase = now / periodMs;
+      if (mix < 1) {
+        ctx.globalAlpha = 1 - mix;
+        drawSceneMotion(ctx, day, w, h, phase);
+      }
+      if (mix > 0) {
+        ctx.globalAlpha = mix;
+        drawSceneMotion(ctx, night, w, h, phase);
+      }
+      ctx.globalAlpha = 1;
     }
     raf = requestAnimationFrame(frame);
   };

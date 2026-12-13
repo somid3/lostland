@@ -348,11 +348,20 @@ export const Daily = (props: DailyProps) => {
           Feast Cards deck — no figures, symbols or text), with the date
           resting on it and a day-browsing arrow on either side. */}
       <div className={`daily-hero${logic.art ? ' is-ready' : ''}`}>
-        {logic.art && (
-          // the half-speed copy of the scene (scripts/build-slow-scenes.mjs)
+        {/* the day scene in light mode, the night scene in dark mode; when the
+            mode flips the other one fades in over it (Daily.styles.css) */}
+        {logic.scenes.map((scene) => (
           // eslint-disable-next-line @next/next/no-img-element -- animated SVG
-          <img key={logic.art} className="daily-hero-art" src={logic.art.replace('/decks/', '/decks/slow/')} alt="" aria-hidden="true" />
-        )}
+          <img
+            key={scene.src}
+            className={`daily-hero-art${scene.on ? ' is-on' : ''}${scene.loaded ? ' is-loaded' : ''}`}
+            src={scene.src}
+            alt=""
+            aria-hidden="true"
+            data-mode={scene.mode}
+            onLoad={() => logic.sceneLoaded(scene.src)}
+          />
+        ))}
         <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
         <div className="daily-dateline">
           <button type="button" className="daily-nav daily-nav--prev" aria-label={dict.prevDay} onClick={logic.goPrev}>

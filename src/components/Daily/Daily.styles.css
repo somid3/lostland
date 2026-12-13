@@ -260,10 +260,30 @@
   width: 100%;
   height: 100%;
   object-fit: cover; /* the SVG itself slices to fill (xMidYMid slice) */
-  animation: daily-fade 600ms var(--ease-out) both;
+  /* hidden until loaded, so the wrong scene never shows */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0s 600ms, visibility 0s 600ms;
+}
+.daily-hero-art.is-loaded {
+  opacity: 1;
+  visibility: visible;
+}
+/* the scene for the mode on screen lies on top and fades in (600ms) … */
+.daily-hero-art.is-on {
+  z-index: 1;
+}
+.daily-hero-art.is-on.is-loaded {
+  transition: opacity 600ms var(--ease-out);
+}
+/* … and the other one, beneath it, steps away once that fade is done */
+.daily-hero:has(.daily-hero-art.is-on.is-loaded) .daily-hero-art:not(.is-on) {
+  opacity: 0;
+  visibility: hidden;
 }
 .daily-hero-fx {
   position: absolute;
+  z-index: 2;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -279,6 +299,7 @@
    when the date between them gets longer or shorter */
 .daily-dateline {
   position: relative;
+  z-index: 3;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -633,8 +654,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .daily-hero-art {
-    animation: none;
+  .daily-hero-art,
+  .daily-hero-art.is-loaded.is-on {
+    transition: none;
   }
 }
 

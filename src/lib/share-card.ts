@@ -10,6 +10,7 @@
 import { initialOf, initialSrc, splitInitial } from './initials';
 import type { InitialTint } from './initials';
 import { drawSceneMotion } from './scene-motion';
+import { modeOf, sceneArt } from './scene-mode';
 import { sharePalette } from './share-theme';
 import type { SharePalette } from './share-theme';
 
@@ -17,8 +18,13 @@ export interface ShareContent {
   text: string;
   author: string;
   source: string;
-  /** Scene image URL (a deck cover SVG); null → a plain pastel sky. */
+  /**
+   * Scene image URL (a deck cover SVG); null → a plain pastel sky. A month
+   * scene is drawn by night in dark mode (lib/scene-mode.ts), as on Daily.
+   */
   art: string | null;
+  /** Keep the day scene in both modes: Feast Cards show their covers by day, so their shares do too. */
+  dayScene?: boolean;
   /** Small print under the citation, e.g. the copyright notice. */
   notice: string;
   /** Colour of the illuminated first letter, as on Daily; none → plain text. */
@@ -200,7 +206,9 @@ export interface ShareCard {
  */
 export async function createShareCard(content: ShareContent, palette: SharePalette = sharePalette()): Promise<ShareCard> {
   const { paper: PAPER, ink: INK, soft: SOFT, mark: MARK } = palette;
-  const art = content.art ? await loadSvg(content.art, 900, 1440) : null;
+  // the month scene by day in light mode, by night in dark mode, as on the page
+  const scene = content.art ? sceneArt(content.art, content.dayScene ? 'day' : modeOf(palette.theme)) : null;
+  const art = scene ? await loadSvg(scene, 900, 1440) : null;
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d') as CanvasRenderingContext2D;
 
@@ -256,7 +264,7 @@ export async function createShareCard(content: ShareContent, palette: SharePalet
       ctx.fillRect(0, 0, W, BAND);
     }
     // the month's own moving layer (the same one that plays on Daily)
-    drawSceneMotion(ctx, content.art, W, BAND, phase);
+    drawSceneMotion(ctx, scene, W, BAND, phase);
     ctx.restore();
 
     // paper rises over the scene in a soft curve

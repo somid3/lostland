@@ -86,18 +86,94 @@ const THEMES = {
 /** The theme of the scene currently being drawn (set by the write loop). */
 let T = THEMES.sky;
 
+/* ---------- night: the Feast scenes for Daily's dark mode ----------
+ * Each month scene is drawn a second time with NIGHT on and written to
+ * public/images/decks/night/. The kit swaps what the night changes (the sun
+ * becomes a full moon, drifting clouds become small drifting star clusters,
+ * birds go to roost, butterflies become fireflies), a star field is laid
+ * over the sky, and then every colour in the file is passed through
+ * moonlit(): darker, quieter and a little bluer. Colours wrapped in lit()
+ * are light sources (moon, lanterns, lit windows, stars) and the night sky
+ * itself; they keep their exact value. */
+let NIGHT = false;
+/** The scene keeps its (faint) clouds at night: weather is its subject. */
+let KEEP_CLOUDS = false;
+
+const full = (hex) => (hex.length === 4 ? `#${hex[1]}${hex[1]}${hex[2]}${hex[2]}${hex[3]}${hex[3]}` : hex).toLowerCase();
+/** A light source: unchanged by day, and left alone by the moonlight pass at night. */
+const lit = (hex) => (NIGHT ? `@${full(hex).slice(1)}` : hex);
+const rgbOf = (hex) => [1, 3, 5].map((i) => parseInt(full(hex).slice(i, i + 2), 16) / 255);
+const hexOf = (rgb) => `#${rgb.map((v) => Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16).padStart(2, '0')).join('')}`;
+const mix = (a, b, k) => {
+  const [x, y] = [rgbOf(a), rgbOf(b)];
+  return hexOf(x.map((v, i) => v + (y[i] - v) * k));
+};
+
+/** Day colour → its moonlit self: lower and softer, then washed with night blue (never through red). */
+function moonlit(hex) {
+  const [r, g, b] = rgbOf(hex);
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  let h = 0;
+  let s = 0;
+  const l = (max + min) / 2;
+  if (max !== min) {
+    const dd = max - min;
+    s = l > 0.5 ? dd / (2 - max - min) : dd / (max + min);
+    h = max === r ? (g - b) / dd + (g < b ? 6 : 0) : max === g ? (b - r) / dd + 2 : (r - g) / dd + 4;
+    h /= 6;
+  }
+  s *= 0.5;
+  const L = 0.12 + l * 0.56;
+  const q = L < 0.5 ? L * (1 + s) : L + s - L * s;
+  const p = 2 * L - q;
+  const ch = (t) => {
+    t = (t + 1) % 1;
+    return t < 1 / 6 ? p + (q - p) * 6 * t : t < 1 / 2 ? q : t < 2 / 3 ? p + (q - p) * (2 / 3 - t) * 6 : p;
+  };
+  return mix(hexOf([ch(h + 1 / 3), ch(h), ch(h - 1 / 3)]), '#2b3266', 0.3);
+}
+
+/** Recolour a whole night file; lit() colours come back untouched. */
+const moonlight = (svg) =>
+  svg.replace(/#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-zA-Z])/g, (m) => moonlit(m)).replace(/@([0-9a-f]{6})/g, '#$1');
+
+/** A star's colour: the day hue, mostly white, and lit. */
+const starlight = (c) => lit(mix(full(c), '#ffffff', 0.6));
+
+/** Night skies: deep blue-violet, each keeping a breath of its day theme at the horizon. */
+const NIGHT_SKY = {
+  sky: ['#11142e', '#1d2350', '#2f3a6c'],
+  meadow: ['#10152c', '#1c264b', '#2b3c62'],
+  peach: ['#13132e', '#22224f', '#3d3463'],
+  butter: ['#12142d', '#20244c', '#3a3a62'],
+  mint: ['#0f152c', '#1a284b', '#25415f'],
+  lilac: ['#13122f', '#221f52', '#352f6c'],
+  rose: ['#14122f', '#25204f', '#3f3166'],
+  dawn: ['#13122e', '#251f50', '#43345f'],
+  night: ['#0f1029', '#1b1b47', '#2e2b63'],
+};
+
+/** Night halos: moonlight is softer and cooler than the sun; lamps glow warm. */
+const NIGHT_GLOWS = `<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="@e6e4ff" stop-opacity="0.55"/><stop offset="0.45" stop-color="@d8d6ff" stop-opacity="0.22"/><stop offset="1" stop-color="@d8d6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="@ffe9a8" stop-opacity="0.9"/><stop offset="1" stop-color="@ffd77a" stop-opacity="0"/>
+    </radialGradient>`;
+
 /* ---------- shared defs + animation sheet ---------- */
 const defs = () => `
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${T.sky[0]}"/><stop offset="0.55" stop-color="${T.sky[1]}"/><stop offset="1" stop-color="${T.sky[2]}"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    ${NIGHT ? NIGHT_GLOWS : `<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </radialGradient>
+    </radialGradient>`}
     <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${T.far[0]}"/><stop offset="1" stop-color="${T.far[1]}"/></linearGradient>
     <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${T.near[0]}"/><stop offset="1" stop-color="${T.near[1]}"/></linearGradient>
     <g id="cloud"><ellipse rx="34" ry="13"/><ellipse cx="-16" cy="-9" rx="16" ry="12"/><ellipse cx="8" cy="-13" rx="20" ry="15"/><ellipse cx="26" cy="-5" rx="14" ry="10"/></g>
@@ -174,17 +250,43 @@ const defs = () => `
 const use = (id, attrs = '') => `<use xlink:href="#${id}" href="#${id}" ${attrs}/>`;
 const d = (s) => `style="animation-delay:${-s}s"`;
 
+/** The full moon's face: a pale disc with two soft seas. */
+const moonDisc = (x, y, r) =>
+  `<circle cx="${x}" cy="${y}" r="${r}" fill="${lit('#f3efdc')}"/><circle cx="${x - r * 0.32}" cy="${y - r * 0.18}" r="${r * 0.26}" fill="${lit('#e2dcc4')}"/><circle cx="${x + r * 0.28}" cy="${y + r * 0.26}" r="${r * 0.17}" fill="${lit('#e2dcc4')}"/><circle cx="${x + r * 0.2}" cy="${y - r * 0.36}" r="${r * 0.1}" fill="${lit('#e8e2cb')}"/>`;
+
+/** At night the sun's place is taken by a full moon in a soft halo. */
+const moon = (x, y, r = 26) => `<circle class="pulse" cx="${x}" cy="${y}" r="${r * 2.6}" fill="url(#halo)"/>${moonDisc(x, y, r)}`;
+
+/** A young crescent, for night skies that had no sun to swap. */
+const crescent = (x, y, r = 18) =>
+  `<circle class="pulse" cx="${x}" cy="${y}" r="${r * 2.6}" fill="url(#halo)"/><path d="M${x} ${y - r} a${r} ${r} 0 1 0 ${r * 0.82} ${r * 1.56} a${r * 0.82} ${r * 0.82} 0 0 1 ${-r * 0.82} ${-r * 1.56}Z" fill="${lit('#f3e6b4')}"/>`;
+
+/** A firefly: a warm point in its own small glow, floating. */
+const firefly = (x, y, delay = 0) =>
+  `<g transform="translate(${x} ${y})"><g class="float" ${d(delay)}><circle class="pulse" ${d(delay * 0.7)} r="8" fill="url(#glow)"/><circle r="1.9" fill="${lit('#fff4c2')}"/></g></g>`;
+
 const sun = (x, y, r = 26, fill = W) =>
+  NIGHT ? moon(x, y, r) :
   `<circle class="pulse" cx="${x}" cy="${y}" r="${r * 2.7}" fill="url(#halo)"/><circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`;
 
 /** Sparkles: [x, y, delay?, scale?, colour?] — colour defaults to white. */
 const sparks = (pts) =>
   pts
-    .map(([x, y, delay = 0, s = 1, c = W]) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${c}">${use('spark', `class="twinkle" ${d(delay)}`)}</g>`)
+    .map(([x, y, delay = 0, s = 1, c = W]) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${NIGHT ? starlight(c) : c}">${use('spark', `class="twinkle" ${d(delay)}`)}</g>`)
     .join('');
 
+/** At night a drifting cloud becomes a small cluster of stars, swaying slowly where the cloud was. */
+const starCluster = ([y, s, delay, slow]) => {
+  const at = s * (-110 + 520 * ((delay / (slow ? 64 : 46)) % 1));
+  const x = 24 + ((((at - 24) % 252) + 252) % 252);
+  return `<g transform="translate(${x.toFixed(1)} ${y})"><g class="waft" ${d(delay)}>${[[0, 0, 1.9], [-22 * s, 9 * s, 1.3], [19 * s, -8 * s, 1.5], [6 * s, 14 * s, 1]]
+    .map(([dx, dy, r], i) => `<circle class="twinkle" ${d(delay + i * 1.1)} cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="${r}" fill="${lit('#fbf8ea')}"/>`)
+    .join('')}</g></g>`;
+};
+
 const clouds = (list) =>
-  `<g fill="${W}" opacity="0.92">${list
+  NIGHT && !KEEP_CLOUDS ? list.map(starCluster).join('') :
+  `<g fill="${NIGHT ? lit('#7c82b4') : W}" opacity="${NIGHT ? 0.5 : 0.92}">${list
     .map(([y, s, delay, slow]) => `<g transform="translate(0 ${y}) scale(${s})">${use('cloud', `class="drift${slow ? ' slow' : ''}" ${d(delay)}`)}</g>`)
     .join('')}</g>`;
 
@@ -673,10 +775,15 @@ const scenes = {
  * (data/feast-decks.ts): no Figures (so no friend mascots), no sacred
  * symbols, no text. Each is a peaceful nature scene for its attribute. */
 const birdie = (x, y, s, delay, c = PLUM) =>
+  NIGHT ? '' : // birds have gone to roost
   `<g transform="translate(0 ${y}) scale(${s})"><g class="drift" ${d(delay)}><path d="M${x - 9} 0 Q${x - 4} -8 ${x} 0 Q${x + 4} -8 ${x + 9} 0" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round"/></g></g>`;
 
 const stars = (pts) =>
-  pts.map(([x, y, delay = 0, r = 1.8, c = W]) => `<circle class="twinkle" ${d(delay)} cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`).join('');
+  pts.map(([x, y, delay = 0, r = 1.8, c = W]) => `<circle class="twinkle" ${d(delay)} cx="${x}" cy="${y}" r="${r}" fill="${NIGHT ? starlight(c) : c}"/>`).join('');
+
+/** The night's own star field over the sky (drawn before the scene, so hills and peaks hide it). */
+const starField = (n, yMax, seed) =>
+  stars(scatter(n, seed, [6, 294], [8, yMax]).map(([x, y, dl, r]) => [x.toFixed(1), y.toFixed(1), dl * 1.5, 0.7 + r * 1.1]));
 
 /** Deterministic scatter so regenerating never reshuffles a cover. */
 const scatter = (n, seed, [x0, x1], [y0, y1]) => {
@@ -702,10 +809,11 @@ const bloom = (x, baseY, h, c, mid, delay, r = 13) => {
 };
 
 const butterfly = (x, y, c1, c2, delay = 0) =>
+  NIGHT ? firefly(x, y, delay) :
   `<g transform="translate(${x} ${y})"><g class="float" ${d(delay)}><g class="flap"><ellipse cx="-7" cy="-3" rx="7" ry="9" fill="${c1}"/><ellipse cx="7" cy="-3" rx="7" ry="9" fill="${c1}"/><ellipse cx="-5" cy="7" rx="4.5" ry="5.5" fill="${c2}"/><ellipse cx="5" cy="7" rx="4.5" ry="5.5" fill="${c2}"/></g><rect x="-1.1" y="-7" width="2.2" height="16" rx="1.1" fill="${INK}"/></g></g>`;
 
 const risingSparks = (list, y) =>
-  list.map(([x, delay, s, c]) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${c}">${use('spark', `class="rise" ${d(delay)}`)}</g>`).join('');
+  list.map(([x, delay, s, c]) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${NIGHT ? starlight(c) : c}">${use('spark', `class="rise" ${d(delay)}`)}</g>`).join('');
 
 const ripples = (cx, cy, rx, ry, n = 3, period = 4, stroke = W) =>
   Array.from({ length: n }, (_, i) => `<ellipse class="ripple" ${d((i * period) / n)} cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="${stroke}" stroke-width="2.4"/>`).join('');
@@ -723,13 +831,13 @@ const feastScenes = {
     theme: 'dawn',
     title: 'Splendour — a great soft sun rising over the hills at the dawn of the year',
     body: () => {
-      const rays = Array.from({ length: 16 }, (_, i) => `<path d="M0 -76 V-${i % 2 ? 104 : 124}" stroke="${i % 2 ? GOLD : BUTTER2}" transform="rotate(${i * 22.5})"/>`).join('');
+      const rays = Array.from({ length: 16 }, (_, i) => `<path d="M0 -76 V-${i % 2 ? 104 : 124}" stroke="${NIGHT ? lit('#efe8cc') : i % 2 ? GOLD : BUTTER2}" transform="rotate(${i * 22.5})"/>`).join('');
       return `
       ${sparks([[40, 60, 0, 1, GOLD], [110, 34, 1.4], [262, 56, 2.2, 1, ROSE2], [256, 150, 0.6]])}
       ${clouds([[110, 0.8, 10], [62, 0.6, 36, 1]])}
       <circle class="pulse" cx="150" cy="286" r="170" fill="url(#halo)"/>
-      <g transform="translate(150 286)"><g class="spin slow" stroke-width="5" stroke-linecap="round" opacity="0.85">${rays}<circle r="124" fill="none"/></g></g>
-      <circle cx="150" cy="286" r="64" fill="${BUTTER2}"/><circle cx="150" cy="286" r="50" fill="${LEMON}" opacity="0.9"/>
+      <g transform="translate(150 286)"><g class="spin slow" stroke-width="${NIGHT ? 2.5 : 5}" stroke-linecap="round" opacity="${NIGHT ? 0.28 : 0.85}">${rays}<circle r="124" fill="none"/></g></g>
+      ${NIGHT ? moonDisc(150, 286, 60) : `<circle cx="150" cy="286" r="64" fill="${BUTTER2}"/><circle cx="150" cy="286" r="50" fill="${LEMON}" opacity="0.9"/>`}
       ${risingSparks([[112, 0, 1.2, GOLD], [150, 2.4, 1.5, W], [190, 4.4, 1.1, BUTTER2]], 240)}
       ${hills()}
       ${birdie(0, 150, 1, 6)}${birdie(30, 182, 0.8, 20)}${birdie(-20, 128, 0.7, 32)}
@@ -759,8 +867,8 @@ const feastScenes = {
       return `
       ${sparks([[36, 70, 0, 1, GOLD], [262, 64, 1.4], [40, 200, 2.2, 1, CORAL], [262, 214, 0.6]])}
       <circle class="pulse" cx="150" cy="132" r="124" fill="url(#halo)"/>
-      <g transform="translate(150 132)"><g class="spin slow" stroke="${BUTTER2}" stroke-width="5" stroke-linecap="round">${rays}<circle r="104" fill="none" stroke="none"/></g></g>
-      <circle cx="150" cy="132" r="42" fill="${BUTTER2}"/><circle cx="150" cy="132" r="31" fill="${LEMON}" opacity="0.9"/>
+      <g transform="translate(150 132)"><g class="spin slow" stroke="${NIGHT ? lit('#efe8cc') : BUTTER2}" stroke-width="${NIGHT ? 2.5 : 5}" stroke-linecap="round"${NIGHT ? ' opacity="0.3"' : ''}>${rays}<circle r="104" fill="none" stroke="none"/></g></g>
+      ${NIGHT ? moonDisc(150, 132, 38) : `<circle cx="150" cy="132" r="42" fill="${BUTTER2}"/><circle cx="150" cy="132" r="31" fill="${LEMON}" opacity="0.9"/>`}
       ${clouds([[226, 0.9, 14], [256, 0.6, 40, 1]])}
       ${hills()}
       <path d="M0 400 Q150 376 300 400 V480 H0Z" fill="${BUTTER}"/>
@@ -782,7 +890,7 @@ const feastScenes = {
         .map(([x, y, dl], i) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><ellipse class="fall" ${d(dl * 2)} rx="4" ry="2.6" fill="${i % 2 ? ROSE2 : W}"/></g>`)
         .join('');
       return `
-      ${sparks([[40, 60, 0, 1, GOLD], [262, 70, 1.4], [36, 300, 2.2, 1, PLUM]])}
+      ${sparks([[40, 60, 0, 1, GOLD], [262, 70, 1.4], [36, 300, 2.2, 1, PLUM]])}${NIGHT ? crescent(232, 112, 17) : ''}
       ${clouds([[90, 0.8, 18], [300, 0.6, 44, 1]])}${hills()}
       <g class="sway" style="animation-duration:12s">
         <path d="M150 410 C146 350 156 300 150 236" stroke="${WOOD2}" stroke-width="12" stroke-linecap="round" fill="none"/>
@@ -797,6 +905,7 @@ const feastScenes = {
 
   'feast-azamat': {
     theme: 'lilac',
+    night: { keepClouds: true },
     title: 'Grandeur — vast snowy mountains with a belt of clouds and a soaring bird',
     body: () => `
       ${sun(70, 84, 18, LEMON)}${sparks([[250, 50, 0, 1, GOLD], [200, 30, 1.4], [270, 120, 2.2, 1, ROSE2]])}
@@ -811,10 +920,11 @@ const feastScenes = {
 
   'feast-nur': {
     theme: 'night',
+    night: { stars: 0 },
     title: 'Light — a warm lantern glowing on a hill as fireflies rise into the night',
     body: () => {
       const flies = scatter(12, 5, [30, 270], [330, 450])
-        .map(([x, y, dl]) => `<circle class="rise" ${d(dl * 1.7)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.8" fill="${BUTTER2}"/>`)
+        .map(([x, y, dl]) => `<circle class="rise" ${d(dl * 1.7)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.8" fill="${lit(BUTTER2)}"/>`)
         .join('');
       return `
       ${stars(scatter(22, 3, [10, 290], [20, 230]).map(([x, y, dl, r]) => [x.toFixed(1), y.toFixed(1), dl, 1 + r * 1.4]))}
@@ -827,9 +937,9 @@ const feastScenes = {
         <path d="M0 0 V20" stroke="${INK}" stroke-width="2"/>
         <circle class="pulse" cy="60" r="44" fill="url(#glow)"/>
         <path d="M-22 26 H22 L14 18 H-14Z" fill="${WOOD2}"/>
-        <rect x="-20" y="26" width="40" height="58" rx="10" fill="${GOLD}"/>
-        <rect x="-14" y="32" width="28" height="46" rx="7" fill="${LEMON}"/>
-        <ellipse class="pop" cy="58" rx="6" ry="11" fill="${BUTTER2}"/>
+        <rect x="-20" y="26" width="40" height="58" rx="10" fill="${lit(GOLD)}"/>
+        <rect x="-14" y="32" width="28" height="46" rx="7" fill="${lit(LEMON)}"/>
+        <ellipse class="pop" cy="58" rx="6" ry="11" fill="${lit(BUTTER2)}"/>
         <rect x="-16" y="84" width="32" height="7" rx="3" fill="${WOOD2}"/>
       </g></g>
       ${flies}
@@ -839,20 +949,21 @@ const feastScenes = {
 
   'feast-rahmat': {
     theme: 'mint',
+    night: { stars: [12, 120] },
     title: 'Mercy — a gentle rain from a soft cloud, a rainbow, and seedlings waking below',
     body: () => {
       const bow = [[150, CORAL], [138, PEACH2], [126, BUTTER2], [114, SAGE2], [102, B4], [90, LAV2]]
-        .map(([r, c]) => `<path d="M${150 - r} 340 A${r} ${r} 0 0 1 ${150 + r} 340" fill="none" stroke="${c}" stroke-width="12.5" opacity="0.6"/>`)
+        .map(([r, c]) => `<path d="M${150 - r} 340 A${r} ${r} 0 0 1 ${150 + r} 340" fill="none" stroke="${c}" stroke-width="12.5" opacity="${NIGHT ? 0.32 : 0.6}"/>`)
         .join('');
       const rain = scatter(18, 11, [70, 236], [170, 190])
-        .map(([x, y, dl]) => `<path class="rain" ${d(dl * 0.45)} d="M${x.toFixed(1)} ${y.toFixed(1)} v12" stroke="${B5}" stroke-width="3" stroke-linecap="round"/>`)
+        .map(([x, y, dl]) => `<path class="rain" ${d(dl * 0.45)} d="M${x.toFixed(1)} ${y.toFixed(1)} v12" stroke="${NIGHT ? lit('#aebbe6') : B5}" stroke-width="3" stroke-linecap="round"/>`)
         .join('');
       const sprout = (x, y, delay) =>
         `<g transform="translate(${x} ${y})"><g class="sway" ${d(delay)}><path d="M0 0 V-16" stroke="${STEM}" stroke-width="2.6" stroke-linecap="round"/><path d="M0 -14 Q-12 -22 -13 -10 Q-6 -8 0 -14Z" fill="${SAGE2}"/><path d="M0 -14 Q12 -21 12 -9 Q5 -8 0 -14Z" fill="${LEAF}"/></g></g>`;
       return `
       ${sparks([[34, 70, 0, 1, GOLD], [264, 80, 1.4, 1, ROSE2]])}
       ${bow}
-      <g fill="${W}"><g transform="translate(150 140) scale(2.5)">${use('cloud')}</g><g transform="translate(84 170) scale(1.3)">${use('cloud')}</g><g transform="translate(222 172) scale(1.2)">${use('cloud')}</g></g>
+      <g fill="${NIGHT ? lit('#5f6696') : W}"><g transform="translate(150 140) scale(2.5)">${use('cloud')}</g><g transform="translate(84 170) scale(1.3)">${use('cloud')}</g><g transform="translate(222 172) scale(1.2)">${use('cloud')}</g></g>
       ${rain}
       ${hills()}
       ${ripples(108, 444, 20, 5, 3, 4)}${ripples(204, 456, 18, 4.5, 3, 4)}
@@ -877,6 +988,7 @@ const feastScenes = {
       <ellipse cx="150" cy="412" rx="134" ry="48" fill="${B5}"/>
       <ellipse cx="150" cy="406" rx="124" ry="40" fill="${B4}"/>
       <ellipse cx="112" cy="392" rx="40" ry="6" fill="${W}" opacity="0.35"/>
+      ${NIGHT ? `<ellipse class="twinkle" cx="214" cy="396" rx="16" ry="2.6" fill="${lit('#efe9cf')}" opacity="0.7"/><ellipse class="twinkle" ${d(1.6)} cx="222" cy="404" rx="9" ry="1.8" fill="${lit('#efe9cf')}" opacity="0.6"/>` : ''}
       ${ripples(150, 404, 34, 10, 3, 4)}
       <g transform="translate(150 300)"><path class="drop" d="M0 0 Q-7 11 0 15 Q7 11 0 0Z" fill="${B6}"/></g>
       ${pad(62, 420, 1.1, 20, true)}${pad(232, 414, 1, -150, false)}${pad(204, 436, 0.8, 60, true)}${pad(96, 440, 0.75, -40, false)}
@@ -905,7 +1017,7 @@ const feastScenes = {
       ${sun(56, 80, 20, LEMON)}${sparks([[250, 60, 0, 1, GOLD], [270, 150, 1.4], [30, 170, 2.2, 1, ROSE2]])}
       ${clouds([[120, 0.8, 22], [64, 0.6, 44, 1]])}${hills()}
       <circle class="pulse" cx="150" cy="250" r="140" fill="url(#halo)"/>
-      <g transform="translate(150 250)"><g class="spin slow"><circle r="118" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/></g></g>
+      <g transform="translate(150 250)"><g class="spin slow"><circle r="118" fill="none" stroke="${lit(GOLD)}" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/></g></g>
       <path d="M150 430 V300" stroke="${WOOD2}" stroke-width="13" stroke-linecap="round"/>
       <path d="M150 340 L126 312 M150 328 L178 300" stroke="${WOOD2}" stroke-width="7" stroke-linecap="round"/>
       <g class="sway" style="animation-duration:11s"><circle cx="150" cy="236" r="80" fill="${LEAF}"/><circle cx="150" cy="232" r="68" fill="${SAGE2}"/><ellipse cx="124" cy="204" rx="26" ry="16" fill="${W}" opacity="0.3"/>${fruit}</g>
@@ -915,6 +1027,7 @@ const feastScenes = {
 
   'feast-asma': {
     theme: 'night',
+    night: { stars: 0 },
     title: 'Names — a sky of many coloured stars, constellations quietly tracing themselves',
     body: () => {
       const hues = [W, BUTTER2, ROSE2, MINT2, W, LAV, PEACH];
@@ -926,16 +1039,16 @@ const feastScenes = {
       ];
       const nodes = [[40, 90], [78, 70], [112, 96], [104, 140], [66, 150], [180, 60], [214, 84], [256, 70], [268, 116], [120, 220], [158, 200], [196, 226], [232, 210]];
       return `
-      <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f86d6"/><stop offset="0.6" stop-color="#ab9fe6"/><stop offset="1" stop-color="#c9bff2"/></linearGradient>
+      <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${NIGHT ? lit('#0e0f2a') : '#8f86d6'}"/><stop offset="0.6" stop-color="${NIGHT ? lit('#1d1c4a') : '#ab9fe6'}"/><stop offset="1" stop-color="${NIGHT ? lit('#322e66') : '#c9bff2'}"/></linearGradient>
       <rect width="300" height="480" fill="url(#deep)"/>
       <circle class="pulse" cx="232" cy="300" r="70" fill="url(#halo)" opacity="0.5"/>
       ${stars(field)}
-      ${lines.map((p, i) => `<path class="draw" ${d(-i * 1.6)} pathLength="100" d="${p}" fill="none" stroke="${LEMON}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="100" opacity="0.85"/>`).join('')}
+      ${lines.map((p, i) => `<path class="draw" ${d(-i * 1.6)} pathLength="100" d="${p}" fill="none" stroke="${lit(LEMON)}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="100" opacity="${NIGHT ? 0.6 : 0.85}"/>`).join('')}
       ${sparks(nodes.map(([x, y], i) => [x, y, i * 0.37, 1.1, [BUTTER2, W, ROSE2, MINT2][i % 4]]))}
-      <path class="shoot" d="M260 30 L150 80" fill="none" stroke="${W}" stroke-width="3" stroke-linecap="round"/>
+      <path class="shoot" d="M260 30 L150 80" fill="none" stroke="${lit(W)}" stroke-width="3" stroke-linecap="round"/>
       ${hills()}
       ${pine(36, 440, 64, PLUM, 0)}${pine(62, 450, 46, LAV2, 2)}${pine(242, 446, 56, PLUM, 1)}${pine(270, 452, 42, LAV2, 3)}
-      ${scatter(8, 17, [90, 220], [360, 450]).map(([x, y, dl]) => `<circle class="twinkle" ${d(dl)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.4" fill="${BUTTER2}"/>`).join('')}`;
+      ${scatter(8, 17, [90, 220], [360, 450]).map(([x, y, dl]) => `<circle class="twinkle" ${d(dl)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.4" fill="${lit(BUTTER2)}"/>`).join('')}`;
     },
   },
 
@@ -971,9 +1084,9 @@ const feastScenes = {
         .join('');
       const grass = Array.from({ length: 14 }, (_, i) => `<g transform="translate(${10 + i * 21} 480)"><g class="sway" ${d(i * 0.3)}><path d="M0 0 Q-4 -18 2 -30" stroke="${LEAF}" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M5 0 Q8 -14 4 -22" stroke="${SAGE2}" stroke-width="3" stroke-linecap="round" fill="none"/></g></g>`).join('');
       return `
-      ${sparks([[40, 50, 0, 1, GOLD], [250, 40, 1.4, 1, ROSE2]])}
+      ${sparks([[40, 50, 0, 1, GOLD], [250, 40, 1.4, 1, ROSE2]])}${NIGHT ? crescent(244, 96, 15) : ''}
       ${clouds([[100, 0.9, 8], [60, 0.6, 30, 1], [180, 0.7, 20]])}
-      <g fill="none" stroke="${W}" stroke-width="3" stroke-linecap="round" opacity="0.9">
+      <g fill="none" stroke="${W}" stroke-width="3" stroke-linecap="round" opacity="${NIGHT ? 0.5 : 0.9}">
         <path class="draw" pathLength="100" d="M10 140 Q70 120 120 140 T210 134 q22 -4 16 -20 q-8 -10 -18 0"/>
         <path class="draw" ${d(-2.4)} pathLength="100" d="M40 230 Q100 214 150 232 T260 226"/>
         <path class="draw" ${d(-4.2)} pathLength="100" d="M120 60 Q170 44 220 60 q20 6 14 -10"/>
@@ -988,7 +1101,7 @@ const feastScenes = {
       <path d="M176 414 L186 290 H214 L224 414Z" fill="${W}"/>
       <path d="M186 290 Q200 262 214 290Z" fill="${CORAL}"/>
       <rect x="192" y="380" width="16" height="34" rx="8" fill="${WOOD2}"/>
-      <circle cx="200" cy="330" r="7" fill="${B3}"/>
+      ${NIGHT ? `<circle class="pulse" cx="200" cy="330" r="22" fill="url(#glow)"/><circle cx="200" cy="330" r="7" fill="${lit(BUTTER2)}"/>` : `<circle cx="200" cy="330" r="7" fill="${B3}"/>`}
       <g transform="translate(200 288)"><g class="spin" style="animation-duration:9s">${sails}<circle r="7" fill="${INK}"/></g></g>
       ${grass}`;
     },
@@ -996,6 +1109,7 @@ const feastScenes = {
 
   'feast-ilm': {
     theme: 'mint',
+    night: { stars: [10, 110] },
     title: 'Knowledge — beneath the waves, light reaching into the deep among fish, kelp and coral',
     body: () => {
       const fish = (x, y, s, c, delay, flip = false) =>
@@ -1006,10 +1120,10 @@ const feastScenes = {
         .map(([x, y, dl, r]) => `<circle class="rise" ${d(dl * 1.6)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(3 + r * 4).toFixed(1)}" fill="none" stroke="${W}" stroke-width="2"/>`)
         .join('');
       return `
-      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdeedf"/><stop offset="0.5" stop-color="#8fd0d6"/><stop offset="1" stop-color="#63a8c8"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${NIGHT ? lit('#2c4a6a') : '#bdeedf'}"/><stop offset="0.5" stop-color="${NIGHT ? lit('#1f3658') : '#8fd0d6'}"/><stop offset="1" stop-color="${NIGHT ? lit('#152645') : '#63a8c8'}"/></linearGradient>
       ${sun(226, 54, 20, LEMON)}${clouds([[70, 0.6, 20, 1]])}
       <rect y="120" width="300" height="360" fill="url(#sea)"/>
-      ${waveBand(124, 6, '#bdeedf', 22, 0, 60)}
+      ${waveBand(124, 6, NIGHT ? lit('#2c4a6a') : '#bdeedf', 22, 0, 60)}
       <g class="beam" fill="${W}"><path d="M70 126 L110 126 L60 470 L0 470Z" opacity="0.35"/><path d="M170 126 L196 126 L230 470 L170 470Z" opacity="0.3"/></g>
       <path d="M0 444 Q80 424 160 442 T300 436 V480 H0Z" fill="${BUTTER}"/>
       ${kelp(30, 170, LEAF, 0)}${kelp(52, 120, SAGE2, 2)}${kelp(258, 150, LEAF, 1)}${kelp(280, 110, TEAL2, 3)}
@@ -1034,6 +1148,7 @@ const feastScenes = {
       ${waveBand(252, 4, B3, 30, 0, 40)}
       ${waveBand(292, 12, TEAL, 18, 2, 80, true)}
       ${waveBand(344, 22, TEAL2, 12, 5, 120, true)}
+      ${NIGHT ? [[218, 262, 22], [212, 276, 16], [224, 300, 26], [214, 318, 14], [220, 360, 30], [210, 384, 18]].map(([x, y, w], i) => `<ellipse class="twinkle" ${d(i * 0.9)} cx="${x}" cy="${y}" rx="${w}" ry="1.8" fill="${lit('#efe9cf')}" opacity="0.65"/>`).join('') : ''}
       ${spray}
       ${waveBand(410, 16, MINT2, 9, 1, 120, true)}
       <path d="M0 452 Q150 432 300 456 V480 H0Z" fill="${BUTTER}"/>
@@ -1077,7 +1192,7 @@ const feastScenes = {
       const mist = (y, w, o, delay) =>
         `<g class="waft" ${d(delay)}><ellipse cx="150" cy="${y}" rx="${w}" ry="14" fill="${W}" opacity="${o}"/><ellipse cx="60" cy="${y + 6}" rx="${w * 0.5}" ry="10" fill="${W}" opacity="${o}"/><ellipse cx="250" cy="${y - 4}" rx="${w * 0.45}" ry="10" fill="${W}" opacity="${o}"/></g>`;
       return `
-      <circle class="pulse" cx="214" cy="98" r="70" fill="url(#halo)"/><circle cx="214" cy="98" r="26" fill="${W}"/><circle cx="206" cy="92" r="5" fill="${LAV}"/><circle cx="222" cy="106" r="3.4" fill="${LAV}"/>
+      <circle class="pulse" cx="214" cy="98" r="70" fill="url(#halo)"/><circle cx="214" cy="98" r="26" fill="${lit(NIGHT ? '#f3efdc' : W)}"/><circle cx="206" cy="92" r="5" fill="${lit(NIGHT ? '#e2dcc4' : LAV)}"/><circle cx="222" cy="106" r="3.4" fill="${lit(NIGHT ? '#e2dcc4' : LAV)}"/>
       ${stars([[40, 50, 0], [90, 90, 1.2], [150, 40, 2.4], [262, 170, 0.6], [30, 160, 3]])}
       <path d="M0 250 Q80 220 160 246 T300 236 V480 H0Z" fill="#cbbff4"/>
       ${pine(200, 246, 38, LAV2, 0)}${pine(222, 240, 30, LAV2, 2)}
@@ -1086,23 +1201,24 @@ const feastScenes = {
       ${pine(40, 300, 52, PLUM, 1)}${pine(66, 296, 40, PLUM, 3)}${pine(270, 292, 46, PLUM, 2)}
       ${mist(304, 160, 0.55, 5)}
       <path d="M0 364 Q120 334 220 360 T300 356 V480 H0Z" fill="#9180da"/>
-      <path class="march" d="M150 480 Q120 440 160 410 Q204 380 170 350 Q140 326 176 300 Q200 284 186 262" fill="none" stroke="${LEMON}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+      <path class="march" d="M150 480 Q120 440 160 410 Q204 380 170 350 Q140 326 176 300 Q200 284 186 262" fill="none" stroke="${lit(LEMON)}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"${NIGHT ? ' opacity="0.75"' : ''}/>
       ${mist(370, 170, 0.5, 9)}
       <path d="M0 430 Q150 404 300 432 V480 H0Z" fill="${PLUM}" opacity="0.6"/>
-      ${scatter(9, 53, [30, 270], [270, 440]).map(([x, y, dl]) => `<circle class="twinkle" ${d(dl)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="${BUTTER2}"/>`).join('')}`;
+      ${scatter(9, 53, [30, 270], [270, 440]).map(([x, y, dl]) => `<circle class="twinkle" ${d(dl)} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="${lit(BUTTER2)}"/>`).join('')}`;
     },
   },
 
   'feast-sharaf': {
     theme: 'night',
+    night: { stars: 0 },
     title: 'Honour — a lighthouse on the rocks sweeping its gentle beam across a night sea',
     body: () => {
       const hw = (y) => 9 + ((y - 210) / 150) * 9;
       const band = (y0, y1) => `<path d="M${196 - hw(y0)} ${y0} H${196 + hw(y0)} L${196 + hw(y1)} ${y1} H${196 - hw(y1)}Z" fill="${CORAL}"/>`;
       return `
       ${stars(scatter(24, 61, [6, 294], [10, 250]).map(([x, y, dl, r]) => [x.toFixed(1), y.toFixed(1), dl, 1 + r * 1.3]))}
-      <path d="M60 60 a22 22 0 1 0 18 34 a18 18 0 0 1 -18 -34Z" fill="${BUTTER2}"/>
-      <g class="sweep" style="transform-origin:196px 201px"><path d="M196 201 L-10 150 L-10 252Z" fill="${LEMON}" opacity="0.42"/></g>
+      <path d="M60 60 a22 22 0 1 0 18 34 a18 18 0 0 1 -18 -34Z" fill="${lit(BUTTER2)}"/>
+      <g class="sweep" style="transform-origin:196px 201px"><path d="M196 201 L-10 150 L-10 252Z" fill="${lit(LEMON)}" opacity="${NIGHT ? 0.3 : 0.42}"/></g>
       <circle class="pulse" cx="196" cy="201" r="48" fill="url(#halo)"/>
       <rect y="330" width="300" height="150" fill="#8f9fe2"/>
       ${waveBand(334, 4, '#a7b4ec', 26, 0, 40)}
@@ -1110,7 +1226,7 @@ const feastScenes = {
       <path d="M136 372 Q150 336 190 342 Q240 330 270 352 Q300 360 310 380 V420 H130Z" fill="${PLUM}"/>
       <path d="M180 360 L186 210 H206 L212 360Z" fill="${W}"/>
       ${band(238, 262)}${band(292, 316)}
-      <rect x="182" y="190" width="28" height="22" rx="3" fill="${LEMON}"/>
+      <rect x="182" y="190" width="28" height="22" rx="3" fill="${lit(LEMON)}"/>${NIGHT ? `<rect x="192" y="270" width="8" height="13" rx="4" fill="${lit(BUTTER2)}"/>` : ''}
       <path d="M178 192 L196 170 L214 192Z" fill="${CORAL}"/>
       <rect x="178" y="210" width="36" height="5" rx="2" fill="${INK}" opacity="0.6"/>
       <rect x="191" y="330" width="10" height="20" rx="5" fill="${WOOD2}"/>
@@ -1121,16 +1237,17 @@ const feastScenes = {
 
   'feast-sultan': {
     theme: 'rose',
+    night: { keepClouds: true },
     title: 'Sovereignty — one quiet summit rising above a sea of clouds, crowned by soft light',
     body: () => `
       ${stars([[30, 40, 0, 1.6], [90, 70, 1.4, 1.4], [260, 40, 2.4, 1.8], [230, 90, 0.6, 1.2], [50, 140, 3, 1.4]])}
       <circle class="pulse" cx="150" cy="118" r="120" fill="url(#halo)"/>
-      <g transform="translate(150 96) scale(2.4)" fill="${GOLD}">${use('spark', `class="twinkle" style="animation-duration:6s"`)}</g>
+      <g transform="translate(150 96) scale(2.4)" fill="${lit(GOLD)}">${use('spark', `class="twinkle" style="animation-duration:6s"`)}</g>
       ${mountains(420, [[150, 290, 150]], LAV2)}
       <path d="M150 130 L300 420 H186 Q190 300 150 130Z" fill="${PLUM}" opacity="0.3"/>
       ${mountains(420, [[30, 170, 100], [276, 150, 90]], PLUM, false)}
       ${clouds([[312, 1.3, 4], [340, 1, 24, 1], [290, 0.8, 14], [356, 1.2, 40]])}
-      <path d="M0 360 Q20 340 44 352 Q66 330 96 348 Q126 332 150 350 Q176 330 206 348 Q236 332 258 350 Q282 336 300 352 V480 H0Z" fill="${W}" opacity="0.95"/>
+      <path d="M0 360 Q20 340 44 352 Q66 330 96 348 Q126 332 150 350 Q176 330 206 348 Q236 332 258 350 Q282 336 300 352 V480 H0Z" fill="${NIGHT ? lit('#6a70a2') : W}" opacity="0.95"/>
       <path d="M0 420 Q60 404 120 418 T240 414 T300 418 V480 H0Z" fill="${ROSE}" opacity="0.8"/>
       ${birdie(0, 210, 1.2, 10, PLUM)}${birdie(26, 236, 0.8, 30, PLUM)}`,
   },
@@ -1149,26 +1266,27 @@ const feastScenes = {
         .join('');
       return `
       <circle class="pulse" cx="150" cy="250" r="110" fill="url(#halo)"/>
-      <circle cx="150" cy="252" r="26" fill="${BUTTER2}"/>
+      ${NIGHT ? moonDisc(150, 252, 24) : `<circle cx="150" cy="252" r="26" fill="${BUTTER2}"/>`}
       ${sparks([[40, 80, 0, 1, GOLD], [262, 70, 1.4], [200, 150, 2.2, 1, ROSE2]])}
       ${clouds([[120, 0.9, 12], [70, 0.6, 38, 1], [170, 0.7, 24]])}
       ${bands}${rows}
       <path d="M144 262 Q170 290 140 312 Q100 340 150 372 Q210 410 160 444 Q130 466 150 490 H230 Q200 462 230 440 Q270 400 196 370 Q150 344 172 316 Q190 290 152 262Z" fill="${B3}"/>
       <path class="march" d="M148 270 Q170 292 146 312 Q112 340 160 372 Q214 408 178 444 Q160 466 186 490" fill="none" stroke="${W}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="8 20"/>
-      ${roundTree(40, 326, 0.8, LEAF, SAGE, 0)}${roundTree(70, 330, 0.6, TEAL, MINT, 2)}${roundTree(254, 340, 0.9, LEAF, SAGE, 1)}${roundTree(30, 440, 1.2, TEAL, MINT, 3)}${roundTree(274, 456, 1.1, LEAF, SAGE, 4)}
+      ${NIGHT ? `<g transform="translate(96 352)"><path d="M-14 0 V-16 L0 -28 L14 -16 V0Z" fill="${W}"/><path d="M-17 -15 L0 -30 L17 -15" stroke="${CORAL}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle class="pulse" cy="-9" r="14" fill="url(#glow)"/><rect x="-4" y="-14" width="8" height="8" rx="1.5" fill="${lit(BUTTER2)}"/></g>` : ''}${roundTree(40, 326, 0.8, LEAF, SAGE, 0)}${roundTree(70, 330, 0.6, TEAL, MINT, 2)}${roundTree(254, 340, 0.9, LEAF, SAGE, 1)}${roundTree(30, 440, 1.2, TEAL, MINT, 3)}${roundTree(274, 456, 1.1, LEAF, SAGE, 4)}
       ${birdie(0, 190, 1, 8, PLUM)}${birdie(24, 212, 0.8, 28, PLUM)}`;
     },
   },
 
   'feast-ala': {
     theme: 'night',
+    night: { stars: 0 },
     title: 'Loftiness — still snowy peaks under a crescent moon, mirrored in a quiet lake before dawn',
     body: () => `
       ${stars(scatter(30, 71, [6, 294], [10, 220]).map(([x, y, dl, r]) => [x.toFixed(1), y.toFixed(1), dl, 1 + r * 1.4]))}
       <ellipse cx="150" cy="330" rx="230" ry="70" fill="${PEACH}" opacity="0.55"/>
       <ellipse cx="150" cy="336" rx="150" ry="36" fill="${BUTTER}" opacity="0.55"/>
       <circle class="pulse" cx="84" cy="100" r="64" fill="url(#halo)"/>
-      <path d="M84 70 a32 32 0 1 0 26 50 a26 26 0 0 1 -26 -50Z" fill="${BUTTER2}"/>
+      <path d="M84 70 a32 32 0 1 0 26 50 a26 26 0 0 1 -26 -50Z" fill="${lit(BUTTER2)}"/>
       ${mountains(334, [[150, 210, 120], [46, 150, 100], [260, 170, 100]], LAV2)}
       ${mountains(334, [[100, 96, 80], [212, 110, 90]], PLUM, false)}
       <clipPath id="lake"><rect y="334" width="300" height="90"/></clipPath>
@@ -1230,6 +1348,30 @@ for (const [id, scene] of Object.entries(scenes)) {
   console.log(`✓ ${id}.svg  [${scene.theme}]  (${(svg.length / 1024).toFixed(1)} kB)`);
 }
 console.log(`\n${Object.keys(scenes).length} covers written to public/images/decks/`);
+
+/* ---------- night pass: the Feast scenes again, for Daily's dark mode ---------- */
+const NIGHT_OUT = join(OUT, 'night');
+mkdirSync(NIGHT_OUT, { recursive: true });
+NIGHT = true;
+let seed = 101;
+for (const [id, scene] of Object.entries(feastScenes)) {
+  const opts = scene.night ?? {};
+  KEEP_CLOUDS = !!opts.keepClouds;
+  const day = THEMES[scene.theme] ?? THEMES.sky;
+  // the sky is the night's own; hills and everything else pass through moonlight
+  T = { ...day, sky: NIGHT_SKY[scene.theme].map(lit) };
+  const [n, yMax] = opts.stars === 0 ? [0, 0] : (opts.stars ?? [26, 250]);
+  const svg = moonlight(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 480" preserveAspectRatio="xMidYMid slice">
+  <!-- ${id} at night — ${scene.title}, by moonlight. Generated by scripts/build-svg-covers.mjs; edit the scene there. -->${defs()}
+  <rect width="300" height="480" fill="url(#sky)"/>${n ? starField(n, yMax, (seed += 7)) : ''}${scene.body()}
+</svg>
+`)
+    .replace(/\n\s*\n/g, '\n');
+  writeFileSync(join(NIGHT_OUT, `${id}.svg`), svg);
+  console.log(`✓ night/${id}.svg  (${(svg.length / 1024).toFixed(1)} kB)`);
+}
+NIGHT = false;
+KEEP_CLOUDS = false;
 
 /* ---------- manifest ----------
  * DeckCover only paints art for deckIds in data/cover-manifest.ts; every

@@ -28,6 +28,7 @@ import type { SongMatch } from '@/lib/daily-texts';
 import { INITIAL_STYLE, initialStyleFrom, tintFor } from '@/lib/initials';
 import type { InitialStyle } from '@/lib/initials';
 import { playSceneMotion } from '@/lib/scene-motion';
+import { currentSceneMode, sceneArt, useSceneMode, type SceneMode } from '@/lib/scene-mode';
 import type { ShareContent } from '@/lib/share-card';
 import type { BahaiDay, DailyDay, DailyFile, DailyPair, DailyProps, DailyText, PrayerLength } from './Daily.types';
 
@@ -55,6 +56,14 @@ export interface DailyLogic {
   art: string | null;
   /** The canvas over the scene that carries the month's moving layer. */
   motionRef: React.RefObject<HTMLCanvasElement | null>;
+  /**
+   * The hero's pictures: the scene for the mode on screen (day in light
+   * mode, night in dark mode) and, once the page has settled or the mode
+   * has flipped, the other one beneath it, so a switch can cross-fade.
+   */
+  scenes: { mode: SceneMode; src: string; on: boolean; loaded: boolean }[];
+  /** A hero picture has finished loading. */
+  sceneLoaded: (src: string) => void;
   /** Day browsing: 0 = today, −1 = yesterday … */
   offset: number;
   goPrev: () => void;
@@ -271,11 +280,39 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const bahaiLabel = ready ? labelFor(ready.date) : null;
   const art = ready ? artFor(ready.date) : null;
 
+  /* ---- the scene by day or by night, following light / dark mode (lib/scene-mode.ts) ---- */
+  const sceneMode = useSceneMode();
+  // the other mode's picture waits until this one is shown and the page is idle,
+  // or until the visitor flips the mode (then it is needed at once)
+  const [bothModes, setBothModes] = useState(false);
+  const [modeSeen, setModeSeen] = useState(sceneMode);
+  if (modeSeen !== sceneMode) {
+    setModeSeen(sceneMode);
+    setBothModes(true);
+  }
+  const [loadedScenes, setLoadedScenes] = useState<string[]>([]);
+  const sceneLoaded = useCallback((src: string) => {
+    setLoadedScenes((list) => (list.includes(src) ? list : [...list, src]));
+    const later = window.requestIdleCallback ?? ((fn: () => void) => window.setTimeout(fn, 1500));
+    later(() => setBothModes(true));
+  }, []);
+  // the half-speed copy of the scene (scripts/build-slow-scenes.mjs)
+  const slowArt = art ? art.replace('/decks/', '/decks/slow/') : null;
+  const scenes = slowArt
+    ? (['day', 'night'] as const)
+        .filter((mode) => mode === sceneMode || bothModes)
+        .map((mode) => {
+          const src = sceneArt(slowArt, mode);
+          return { mode, src, on: mode === sceneMode, loaded: loadedScenes.includes(src) };
+        })
+    : [];
+
   /* ---- the month's moving layer over the scene (lib/scene-motion.ts) ---- */
   const motionRef = useRef<HTMLCanvasElement | null>(null);
   useEffect(() => {
     if (!art || !motionRef.current) return;
-    return playSceneMotion(motionRef.current, art);
+    // the day and night layers cross-fade with the pictures when the mode flips
+    return playSceneMotion(motionRef.current, art, undefined, () => currentSceneMode() === 'night');
   }, [art]);
 
   /* ---- text size (remembered on this device) ---- */
@@ -380,6 +417,8 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     bahaiLabel,
     art,
     motionRef,
+    scenes,
+    sceneLoaded,
     offset,
     goPrev: () => browse((o) => o - 1),
     goNext: () => browse((o) => o + 1),
