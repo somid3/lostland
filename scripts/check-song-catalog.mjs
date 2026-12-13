@@ -163,7 +163,7 @@ for (const [key, t] of Object.entries(texts)) {
   } else {
     if (t.libraryFrom === 0 && (t.daily ?? []).length) err(w, 'libraryFrom 0 says Daily does not hold this text, yet it has "daily" names');
     if (t.libraryFrom > 0 && !(t.daily ?? []).length) err(w, 'libraryFrom above 0 completes a text Daily holds in part, so it needs "daily"');
-    if (!/^https:\/\/www\.bahai\.org\/library\/authoritative-texts\//.test(t.url ?? '')) err(w, 'a text read from the library must come from a page of https://www.bahai.org/library/authoritative-texts/');
+    if (!/^https:\/\/www\.bahai\.org\/(?:[a-z]{2}\/)?library\/authoritative-texts\//.test(t.url ?? '')) err(w, 'a text read from the library must come from a page of https://www.bahai.org/library/authoritative-texts/ (or the same under a language: https://www.bahai.org/fa/library/authoritative-texts/)');
     if (!/^\d+$/.test(t.at ?? '')) err(w, 'a text read from the library needs "at": the library\'s id of its first paragraph (https://www.bahai.org/r/<at> opens it)');
     if ((t.paras ?? []).slice(t.libraryFrom).some((p) => p === null)) err(w, 'every paragraph read from the library must be held');
   }

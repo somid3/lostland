@@ -1,5 +1,5 @@
 """Offline tests of the counting tools (no network, no cache needed):  python3 scripts/song-catalog/test_tools.py"""
-import copy, contextlib, importlib.util, io, json, os, shutil, sys, tempfile, unittest
+import copy, contextlib, importlib.util, io, json, os, re, shutil, sys, tempfile, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -283,6 +283,32 @@ class Library(unittest.TestCase):
     def test_a_page_read_for_words_matches_on_letters_only(self):
         self.assertEqual(library.letters('Bah\u00e1\u2019u\u2019ll\u00e1h, the "Glory"!'), library.letters("Bah\u00e1'u'll\u00e1h the Glory"))
 
+    PERSIAN = (
+        '<p class="c">\u06f9</p>'
+        '<p class="dd"><a class="sf" id="111"></a>\u0627\u0645\u0629 \u200c\u0627\u0644\u0644\u0651\u0647 \u0631\u0648\u062d\u06cc\u0651\u0647</p>'
+        '<p class="zd"><a class="sf" id="247462484"></a>\u0627\u06cc \u062e\u062f\u0627\u0648\u0646\u062f \u0645\u0647\u0631\u0628\u0627\u0646<sup><a href="#n1">1</a></sup> \u0627\u06cc\u0646 \u062f\u0644 \u0631\u0627 \u0639 \u0639</p>')
+
+    def test_a_persian_page_is_read_like_any_other(self):
+        ps = library.paragraphs(self.PERSIAN)
+        self.assertEqual(ps[2]['t'], '\u0627\u06cc \u062e\u062f\u0627\u0648\u0646\u062f \u0645\u0647\u0631\u0628\u0627\u0646 \u0627\u06cc\u0646 \u062f\u0644 \u0631\u0627 \u0639 \u0639')
+        self.assertEqual((ps[2]['id'], ps[2]['cls']), ('247462484', 'zd'))
+        self.assertEqual(library.numbered_sections(self.PERSIAN), [])      # no numbered sections: a prayer is cut by its first words
+
+    def test_letters_of_arabic_script_ignore_vowel_signs_and_variant_forms_but_keep_the_words(self):
+        L = library.letters
+        self.assertEqual(L('\u062a\u0639\u0644\u0651\u0642\u06cc'), L('\u062a\u0639\u0644\u0642\u06cc'))             # a shadda is not a letter
+        self.assertEqual(L('\u0627\u0644\u0644\u0651\u0670\u0647'), L('\u0627\u0644\u0644\u0647'))                    # nor is a dagger alif
+        self.assertEqual(L('\u0628\u0647\u0622\u0621'), L('\u0628\u0647\u0627\u0621'))                          # alif with madda is an alif
+        self.assertEqual(L('\u0643\u0631\u064a\u0645 \u064a'), L('\u06a9\u0631\u06cc\u0645 \u06cc'))               # Arabic kaf and yeh are the Persian ones
+        self.assertEqual(L('\u0645\u0640\u0647\u0631\u200c\u0628\u0627\u0646'), L('\u0645\u0647\u0631\u0628\u0627\u0646'))       # tatweel and the zero-width joiner are not letters
+        self.assertEqual(L('\u0639 \u0639 \u06f9'), L('\u0639\u0639\u06f9'))
+        self.assertNotEqual(L('\u0641\u0627\u0631\u063a \u0641\u0631\u0645\u0627'), L('\u0641\u0627\u0631\u063a \u0646\u0645\u0627'))   # a different word is a different text
+        self.assertTrue(L('\u0627\u06cc \u062e\u062f\u0627\u0648\u0646\u062f'))                            # (before, Persian had no letters at all)
+
+    def test_letters_of_latin_text_are_what_they_always_were(self):
+        for s in ('Bah\u00e1\u2019u\u2019ll\u00e1h, the "Glory"!', 'O Thou Who art 1-2-3\u2026', '\u1e62a\u1e25\u00ed\u1e25 \u2018Abdu\u2019l-Bah\u00e1', ''):
+            self.assertEqual(library.letters(s), re.sub(r'[^a-z0-9]', '', re.sub(r'[\u2019\u2018\u02bc`]', "'", s).lower().replace("'", '')))
+
 
 class LibraryTexts(unittest.TestCase):
     def lib(self, key, paras, at='900'):
@@ -294,6 +320,15 @@ class LibraryTexts(unittest.TestCase):
         self.assertEqual(merge_library(corpus, self.lib('en:gleanings/43', ['a', 'b'])), (1, 0))
         self.assertEqual(corpus['en:gleanings/43']['libraryFrom'], 0)
         self.assertEqual(corpus['en:gleanings/43']['src']['at'], '900')
+
+    def test_a_persian_or_arabic_passage_is_a_library_text_like_any_other(self):
+        corpus = {}
+        lib = {**self.lib('fa:additional-tablets-talks-abdul-baha/247462484', ['\u0627\u06cc \u062e\u062f\u0627\u0648\u0646\u062f'], at='247462484'),
+               **self.lib('ar:additional-tablets-bahaullah/578536605', ['\u0647\u0648 \u0627\u0644\u0633\u0651\u0644\u0637\u0627\u0646'], at='578536605')}
+        self.assertEqual(merge_library(corpus, lib), (2, 0))
+        t = corpus['fa:additional-tablets-talks-abdul-baha/247462484']
+        self.assertEqual((t['yearLang'], t['libraryFrom'], t['kind'], t['src']['at']), ('fa', 0, 'library', '247462484'))
+        self.assertEqual(corpus['ar:additional-tablets-bahaullah/578536605']['yearLang'], 'ar')
 
     def test_the_first_paragraphs_daily_holds_stay_daily_and_the_library_adds_the_rest(self):
         corpus = {'en:gleanings/7': {'paras': ['Verily I say, this is the Day.'], 'src': {'url': 'daily', 'fetched': '2026-12-03'}, 'cr': None}}

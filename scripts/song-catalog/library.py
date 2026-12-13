@@ -276,8 +276,17 @@ def bab_units(html):
     return {**early, **quotes, **prayers}
 
 
+ARABIC_SCRIPT_MARKS = re.compile('[ؐ-ًؚ-ٰٟۖ-ۭـ‌-‏]')   # vowel signs, Quranic marks, tatweel, joiners
+ARABIC_SCRIPT_FORMS = str.maketrans({'ي': 'ی', 'ك': 'ک', 'ى': 'ی', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ۀ': 'ه', 'ؤ': 'و', 'ئ': 'ی'})
+
+
 def letters(s):
-    return re.sub(r'[^a-z0-9]', '', re.sub(r'[’‘ʼ`]', "'", s).lower().replace("'", ''))
+    """The letters of a string alone, lower case, so two spellings of the same words compare equal. Latin text: a-z and 0-9 only, as it
+    always was. Arabic script (Persian, Arabic): the letters and digits too, with the vowel signs, tatweel and joiners dropped and the
+    variant forms of a letter (ي ك ى, hamza and madda on alif, ة ۀ) folded to one, as catalog_lib.fold does."""
+    s = re.sub(r'[’‘ʼ`]', "'", s).lower().replace("'", '')
+    s = ARABIC_SCRIPT_MARKS.sub('', s).translate(ARABIC_SCRIPT_FORMS)
+    return re.sub('[^a-z0-9ء-ؿف-يٮ-ۓەۺ-ۿ٠-٩۰-۹]', '', s)
 
 
 def attributed_prayers(html):

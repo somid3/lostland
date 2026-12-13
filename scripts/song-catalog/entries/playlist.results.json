@@ -32,7 +32,7 @@
   "outcome": "record",
   "record": "ezzatollah-rohani-seissan-tablet-of-ahmad",
   "texts": [
-   "fa:bahai-prayers/special-1"
+   "ar:additional-tablets-bahaullah/578536605"
   ]
  },
  {
@@ -234,7 +234,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=-_7AmMR3v0w",
   "outcome": "text-not-held",
-  "why": "'Munajat-i-Liqa' (Hezar Ava Band, Persian, a prayer of 'Abdu'l-Bahá); Daily does not hold it"
+  "why": "'Munajat-i-Liqa' (Hezar Ava Band, Persian, a prayer of ‘Abdu’l-Bahá that the page says is read as a visitation text): the page prints no words to look up, and no page of the library was found that gives the prayer this name (the Persian pages of the library were searched 2026-12-13), so the text is not identified"
  },
  {
   "n": 22,
@@ -306,7 +306,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=bzGPwBevxV0",
   "outcome": "unmatched",
-  "why": "Titled \"لوح مبارک احمد\" (Tablet of Ahmad, 12:24), but the page prints a different Persian prayer (\"O Lord! The sincere friends are afflicted...\"); title and page disagree, so which text is sung is not settled"
+  "why": "Titled \"لوح مبارک احمد\" (Tablet of Ahmad, 12:24), but the page prints a different Persian prayer (\"O Lord! The sincere friends are afflicted…\", signed بندهء آستانش شوقی, the servant of His Threshold, Shoghi), which is not in the library's Persian pages (Shoghi Effendi's letters there are eight long ones); title and page disagree, so which text is sung is not settled, though the Arabic Tablet of Ahmad is now held"
  },
  {
   "n": 28,
@@ -358,8 +358,11 @@
   "views": 275037,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=vo1M0C_sgm4",
-  "outcome": "text-not-held",
-  "why": "Persian prayer of 'Abdu'l-Bahá ('O compassionate Lord, free this heart from every attachment'); not in Daily's Persian texts"
+  "outcome": "record",
+  "record": "ezzatollah-rohani-seissan-o-kind-lord-free-this-heart",
+  "texts": [
+   "fa:additional-tablets-talks-abdul-baha/247462484"
+  ]
  },
  {
   "n": 33,
@@ -496,8 +499,11 @@
   "views": 214396,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=vube4kLTvmY",
-  "outcome": "text-not-held",
-  "why": "Persian prayer 'ای خدای پرعطای ذوالمنن' (O bountiful God), sung by AusPersian; not in Daily's Persian texts"
+  "outcome": "record",
+  "record": "auspersian-o-bountiful-god",
+  "texts": [
+   "fa:additional-tablets-talks-abdul-baha/640088455"
+  ]
  },
  {
   "n": 45,
@@ -2004,8 +2010,11 @@
   "views": 17725,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=CFEZ8w0K4R4",
-  "outcome": "text-not-held",
-  "why": "'Inexistência' (Marcos Gardinalli, in Portuguese): 'Abdu'l-Bahá's words ('Libertai-vos deste mundo... a inexistência'), printed on the page with chords; not in Daily's Portuguese texts"
+  "outcome": "record",
+  "record": "marcos-gardinalli-inexistencia",
+  "texts": [
+   "pt:selections-abdul-baha/36"
+  ]
  },
  {
   "n": 179,
@@ -2387,7 +2396,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=U0GkRDIUjqI",
   "outcome": "text-not-held",
-  "why": "'Doaye Ayyame Siyam' (Bahai Glory): the Persian prayer for the days of the Fast; not in Daily's Persian texts"
+  "why": "'Doaye Ayyame Siyam' (Bahai Glory): a prayer for the days of the Fast; the library holds several prayers for the Fast and the page, which has no words, names none, so which one is sung is not settled"
  },
  {
   "n": 213,
@@ -2818,7 +2827,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=QAV8pTjiC5k",
   "outcome": "text-not-held",
-  "why": "Persian prayer of 'Abdu'l-Bahá ('O Merciful, O Compassionate: grant a heart like a polished mirror...'), printed on the page; not in Daily's Persian texts"
+  "why": "Persian prayer of ‘Abdu’l-Bahá (\"O Merciful, O Compassionate: grant a heart like a polished mirror…\"), printed on the page; it is not in the Persian pages of the library that were searched (all of ‘Abdu’l-Bahá’s Additional Tablets and Talks, 2026-12-13)"
  },
  {
   "n": 251,

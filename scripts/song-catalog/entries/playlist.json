@@ -39,14 +39,14 @@
   "id": "ezzatollah-rohani-seissan-tablet-of-ahmad",
   "title": "لوح مبارک احمد",
   "artist": "Ezzatollah Rohani Seissan",
-  "lang": "fa",
+  "lang": "ar",
   "flags": [
-   "match-from-title",
-   "text-not-held"
+   "match-from-title"
   ],
   "confidence": "high",
+  "notes": "The Tablet of Ahmad was revealed in Arabic; YouTube's automatic captions of this recording are in Arabic too.",
   "force_not_verified": true,
-  "why_not": "The page has only the title (لوح مبارک احمد, \"the blessed Tablet of Ahmad\") and no words. The recording is in Persian; no official Persian text of the Tablet of Ahmad is held, so the sung words were not compared.",
+  "why_not": "The page has only the title (لوح مبارک احمد, \"the blessed Tablet of Ahmad\") and no words, so the sung words were not compared with the Arabic original.",
   "links": [
    [
     "youtube",
@@ -55,8 +55,8 @@
   ],
   "texts": [
    [
-    "fa",
-    "bahai-prayers/special-1",
+    "ar",
+    "additional-tablets-bahaullah/578536605",
     null
    ]
   ],
@@ -440,6 +440,35 @@
   ]
  },
  {
+  "id": "ezzatollah-rohani-seissan-o-kind-lord-free-this-heart",
+  "title": "این دل را از هر تعلقی فارغ فرما",
+  "artist": "Ezzatollah Rohani Seissan",
+  "lang": "fa",
+  "notes": "The page prints only the first sentence of the prayer, and in one word differently from the official text (فارغ فرما where the library has فارغ نما); the rest of the words are not shown, so how much of the prayer is sung is not known. The official English translation is in Additional Prayers Revealed by ‘Abdu’l-Bahá (\"O Thou kind Lord! Sanctify my heart from all attachment\").",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=vo1M0C_sgm4"
+   ]
+  ],
+  "texts": [
+   [
+    "fa",
+    "additional-tablets-talks-abdul-baha/247462484",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 32",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 32",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "jysep-goodna-at-all-times",
   "title": "At All Times",
   "artist": "JYSEP Goodna",
@@ -621,6 +650,47 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 39",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "auspersian-o-bountiful-god",
+  "title": "ای خدای پرعطای ذوالمنن",
+  "artist": "AusPersian",
+  "lang": "fa",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "high",
+  "notes": "The page credits no performer; its tags include Sanbol Taefi (سنبل طائفی).",
+  "force_not_verified": true,
+  "why_not": "The page's description has only the title and the address of a website, no words; the sung words were not compared with the text.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=vube4kLTvmY",
+    "shows": "The title is the first half-line of the poem, and the uploader's tags quote the next two, in order: \"واقف جان و دل واسرار من\" and \"در سحرها مونس جانم تویی\" (the official text spells them with a space between the words: دل و اسرار, ذو المنن)."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=vube4kLTvmY"
+   ]
+  ],
+  "texts": [
+   [
+    "fa",
+    "additional-tablets-talks-abdul-baha/640088455",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 44",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 44",
     "read": "2026-12-12"
    }
   ]
@@ -2367,6 +2437,48 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 177",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "marcos-gardinalli-inexistencia",
+  "title": "Inexistência",
+  "artist": "Marcos Gardinalli",
+  "lang": "pt",
+  "flags": [
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "Sung in Portuguese; the page prints the Portuguese words with chords, which are not from an official source, and the catalog holds no Portuguese text of this passage, so the sung words were not compared.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=CFEZ8w0K4R4",
+    "shows": "The page prints the Portuguese words with chords and credits them (\"Letra: Palavras de 'Abdu'l-Bahá\"): \"Libertai-vos deste mundo / E a cada etapa almejai a inexistência / Pois quando regressa ao sol o raio é obliterado / E quando a gota chega ao mar desaparece / E quem ama verdadeiramente rende a alma\". They render Selections from the Writings of ‘Abdu’l-Bahá no. 36, paragraph 4 (\"Release yourselves from this world’s life, and at every stage long ye for nonexistence; for when the ray returneth to the sun, it is wiped out, and when the drop cometh to the sea, it vanisheth, and when the true lover findeth his Beloved, he yieldeth up his soul\"); identified by comparing the meaning with the English text, not by an exact match."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=CFEZ8w0K4R4"
+   ]
+  ],
+  "texts": [
+   [
+    "pt",
+    "selections-abdul-baha/36",
+    [
+     3
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 178",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 178",
     "read": "2026-12-12"
    }
   ]
