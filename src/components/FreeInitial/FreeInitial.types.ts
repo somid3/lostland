@@ -20,6 +20,9 @@ export interface PenStroke {
   delay: number;
   /** Seconds the stroke takes. */
   duration: number;
+  /** The gold line laid down its middle once the ink is dry: start, length (s). */
+  giltDelay: number;
+  giltDuration: number;
 }
 
 /** A letter ready to draw. */
@@ -31,4 +34,6 @@ export interface PenLetter {
   nib: [number, number][];
   /** When the ink settles (the strokes thicken): seconds from the start. */
   inkAt: number;
+  /** The gold sprig beside the letter (the page corners' leaf): where, and when it shows. */
+  sprig: { x: number; y: number; at: number };
 }

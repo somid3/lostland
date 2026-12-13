@@ -16,7 +16,8 @@ broad and a horizontal thin, as real ink does (src/components/FreeInitial).
 Coordinates: capital height 100, the top of a capital at y=0 and the
 baseline at y=100 (y runs down); accents above y=0, a cedilla below 100.
 Accents are drawn around x=0 and set over each letter's ANCHOR (its middle
-unless given). With a file name, also renders every letter and accent to a
+unless given). Each letter also says where its small gold sprig (the leaf
+of the cards' gilt corners) roots: just right of its top. With a file name, also renders every letter and accent to a
 contact sheet (needs Pillow) for checking the shapes.
 """
 import json
@@ -240,6 +241,13 @@ def bounds(paths, dx=0):
     return [min(xs), min(ys), max(xs), max(ys)]
 
 
+def sprig_at(paths):
+    """Where the gold sprig roots: just right of the ink across the top
+    quarter of the letter, a little above the capital line."""
+    top = max(p[0] for d in paths for p in samples(d) if p[1] < 25)
+    return [round(top + NIB / 2 + 5, 1), -3]
+
+
 def stroke_list(paths):
     return [{'d': d, 'len': round(length(d), 1)} for d in paths]
 
@@ -248,7 +256,7 @@ data = {
     'nib': NIB,
     'angle': ANGLE,
     'letters': {
-        k: {'w': w, 'anchor': ANCHOR.get(k, w / 2), 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)}
+        k: {'w': w, 'anchor': ANCHOR.get(k, w / 2), 'sprig': sprig_at(p), 'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)}
         for k, (w, p) in LETTERS.items()
     },
     'marks': {k: {'box': [round(v, 1) for v in bounds(p)], 'strokes': stroke_list(p)} for k, p in MARKS.items()},
@@ -302,10 +310,17 @@ if len(sys.argv) > 1:
         w, strokes = LETTERS[base]
         draw.line([(ox - 10, oy), (ox + 130 * S, oy)], fill=(220, 210, 200))
         draw.line([(ox - 10, oy + 100 * S), (ox + 130 * S, oy + 100 * S)], fill=(220, 210, 200))
-        for d in strokes + extra:
-            pen(d, ox, oy)
+        drawn = [(d, 0) for d in strokes + extra] + [(d, ANCHOR.get(base, w / 2)) for m in marks for d in MARKS[m]]
+        for d, dx in drawn:
+            pen(d, ox, oy, dx)
+        for d, dx in drawn:  # the gold line down each stroke
+            pts = [(ox + (px + dx) * S, oy + py * S) for px, py in samples(d, 96)]
+            draw.line(pts, fill=(205, 160, 70), width=max(1, round(1.7 * S)))
+        sx, sy = sprig_at(strokes)  # the sprig, as a dot, past any accent (as FreeInitial.logic does)
         for m in marks:
-            for d in MARKS[m]:
-                pen(d, ox, oy, ANCHOR.get(base, w / 2))
+            b = bounds(MARKS[m], ANCHOR.get(base, w / 2))
+            if b[3] < 20:
+                sx = max(sx, b[2] + 13)
+        draw.ellipse([ox + (sx - 4) * S, oy + (sy - 8) * S, ox + (sx + 4) * S, oy + sy * S], fill=(205, 160, 70))
     img.save(sys.argv[1])
     print('preview', sys.argv[1])

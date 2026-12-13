@@ -19,12 +19,12 @@
   --free-ink: #2e5ea8;
 }
 html[data-theme='dark'] .free-initial {
-  --free-ink: #ec8a80;
+  --free-ink: #d9736a; /* deep enough for the gold line to show */
 }
 html[data-theme='dark'] .free-initial--blue {
-  --free-ink: #8db0f2;
+  --free-ink: #7099e2;
 }
-.free-initial path {
+.free-initial-ink path {
   fill: none;
   stroke: var(--free-ink);
   stroke-width: 3.2;
@@ -37,6 +37,8 @@ html[data-theme='dark'] .free-initial--blue {
   animation:
     free-initial-write var(--d) cubic-bezier(0.45, 0.05, 0.4, 1) var(--t) both,
     free-initial-ink 0.5s ease-out var(--ink-at) both;
+  /* the page holds the pen, the paper blank, until the letter is on screen */
+  animation-play-state: paused;
 }
 @keyframes free-initial-write {
   from {
@@ -48,8 +50,38 @@ html[data-theme='dark'] .free-initial--blue {
     stroke-width: 1.9;
   }
 }
+/* the gilding: a thin gold line run down the middle of each stroke once
+   the ink is dry, then the sprig opens */
+.free-initial-gilt path {
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  animation: free-initial-write var(--d) linear var(--t) both;
+  animation-play-state: paused;
+}
+.free-initial-sprig {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: free-initial-sprig 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) var(--sprig-at) both;
+  animation-play-state: paused;
+}
+@keyframes free-initial-sprig {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+}
+.free-initial.is-writing .free-initial-ink path,
+.free-initial.is-writing .free-initial-gilt path,
+.free-initial.is-writing .free-initial-sprig {
+  animation-play-state: running;
+}
 @media (prefers-reduced-motion: reduce) {
-  .free-initial path {
+  .free-initial-ink path,
+  .free-initial-gilt path,
+  .free-initial-sprig {
     animation: none;
   }
 }
