@@ -8,12 +8,20 @@
  * in writing order at an even pen speed with a short lift between them,
  * the whole letter in 1.2–2 s; then the ink settles, a gilder runs a thin
  * gold line down the middle of each stroke, and a small gold sprig (the
- * leaf of the cards' gilt corners) opens at the letter's top right. The pen waits until
- * the letter has scrolled into view (useWriteWhenSeen).
+ * leaf of the cards' gilt corners) opens at the letter's top right.
+ *
+ * Every letter sits in the same square, three lines of text tall, framed
+ * by a very light gold rule with a small ornament of its own (one of four,
+ * picked by the letter) that is traced in while the letter is gilded. A
+ * letter keeps one size and position (capital 100 of the square's 160,
+ * centred) unless it is too wide or carries an accent that would not fit:
+ * then it is scaled down just enough to stay inside the frame.
+ *
+ * The pen waits until the letter has scrolled into view (useWriteWhenSeen).
  */
 import { useEffect, useRef, useState } from 'react';
 import { FREE_INITIALS } from '@/data/free-initials';
-import type { PenLetter, PenStroke } from './FreeInitial.types';
+import type { FrameStyle, PenLetter, PenStroke } from './FreeInitial.types';
 
 const SPEED = 240; // capital-height units a second
 const LIFT = 0.12; // seconds between strokes
@@ -24,6 +32,11 @@ const PAD = FREE_INITIALS.nib / 2 + 3; // room for the nib past the centre lines
 const GILT_START = 0.15; // seconds after the ink settles
 const GILT_PACE = 0.4; // the gilder's time per stroke, as a share of the pen's
 const SPRIG = 15; // the sprig's reach from its root, units (drawn at scale 3)
+/** The square, in its own units: the letter's capital is 100 of its 160. */
+export const SQUARE = 160;
+const INSIDE = 10; // the letter keeps this far inside the square's edge
+const FRAME_TIME = 0.9; // seconds the gold rule takes to go round
+const FRAMES: FrameStyle[] = ['studs', 'curls', 'diamonds', 'leaves'];
 
 type Raw = { d: string; len: number; dx: number };
 type Box = readonly number[];
@@ -99,12 +112,25 @@ export function penLetter(letter: string): PenLetter | null {
   const y0 = Math.min(0, ...boxes.map((b) => b[1])) - PAD;
   const x1 = Math.max(...boxes.map((b) => b[2])) + PAD;
   const y1 = Math.max(100, ...boxes.map((b) => b[3])) + PAD;
+  // into the square: the capital centred at full size, unless the ink
+  // (accents and sprig included) needs it smaller to stay inside
+  const room = SQUARE - 2 * INSIDE;
+  const size = Math.min(1, room / (x1 - x0), room / (y1 - y0));
+  const base = boxes[0];
+  const fit = (want: number, lo: number, hi: number) => Math.min(SQUARE - INSIDE - hi * size, Math.max(INSIDE - lo * size, want));
+  const tx = fit(SQUARE / 2 - ((base[0] + base[2]) / 2) * size, x0, x1);
+  const ty = fit(SQUARE / 2 - 50 * size, y0, y1);
+  const frameAt = inkAt + GILT_START;
   return {
     strokes,
     box: [+x0.toFixed(1), +y0.toFixed(1), +(x1 - x0).toFixed(1), +(y1 - y0).toFixed(1)],
+    place: `translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${size.toFixed(4)})`,
     nib: NIB,
     inkAt: +inkAt.toFixed(3),
     sprig,
+    frame: FRAMES[letter.normalize('NFD').charCodeAt(0) % FRAMES.length],
+    frameAt: +frameAt.toFixed(3),
+    ornamentAt: +(frameAt + FRAME_TIME * 0.7).toFixed(3),
   };
 }
 

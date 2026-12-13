@@ -25,15 +25,24 @@ export interface PenStroke {
   giltDuration: number;
 }
 
+/** The ornament on the square's light gold frame. */
+export type FrameStyle = 'studs' | 'curls' | 'diamonds' | 'leaves';
+
 /** A letter ready to draw. */
 export interface PenLetter {
   strokes: PenStroke[];
-  /** viewBox: x, y, width, height. */
+  /** The ink's bounds in the letter's own units: x, y, width, height. */
   box: [number, number, number, number];
+  /** SVG transform that sets the letter in the square. */
+  place: string;
   /** Copies of each stroke, side by side along the nib's edge: [dx, dy]. */
   nib: [number, number][];
   /** When the ink settles (the strokes thicken): seconds from the start. */
   inkAt: number;
   /** The gold sprig beside the letter (the page corners' leaf): where, and when it shows. */
   sprig: { x: number; y: number; at: number };
+  /** The frame's ornament, when its rule starts round, and when the ornament shows (s). */
+  frame: FrameStyle;
+  frameAt: number;
+  ornamentAt: number;
 }

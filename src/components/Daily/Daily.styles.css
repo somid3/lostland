@@ -772,8 +772,6 @@
 .daily-opening .free-initial {
   float: none;
   flex: none;
-  margin-top: calc(var(--vy) * var(--u));
-  margin-bottom: calc((100 - var(--vh) - var(--vy)) * var(--u));
 }
 
 /* ---- the quote and prayer as pages of an old book ----

@@ -1,15 +1,15 @@
-/* the free illuminated initial: a drop cap with no tile, its capital as
-   tall as three lines of text (about 3x the tile's letter), written by a
-   broad pen in the quote's rose or the prayer's blue */
+/* the free illuminated initial: a drop cap with no tile. Every letter
+   stands in the same square, exactly three lines of text tall (the text
+   is set at line-height 1.65), framed by a very light gold rule; its
+   capital is 100 of the square's 160 units, about 3x the tile's letter.
+   Written by a broad pen in the quote's rose or the prayer's blue. */
 .free-initial {
-  --free-cap: 4em; /* capital height: three lines at line-height 1.65 */
-  --u: calc(var(--free-cap) / 100);
+  /* a hair under three lines, so rounding never pushes a fourth line aside */
+  --free-side: calc(3 * 1.65em - 0.5px);
   float: left;
-  width: calc(var(--vw) * var(--u));
-  height: calc(var(--vh) * var(--u));
-  /* the capital's top (y=0) meets the top of the first line's capitals;
-     room above it for an accent hangs into the space over the paragraph */
-  margin: calc(var(--vy) * var(--u) + 0.36em) 0.22em 0 calc(-0.1 * var(--free-cap));
+  width: var(--free-side);
+  height: var(--free-side);
+  margin: 0 0.55em 0 0;
   overflow: visible;
   pointer-events: none;
   user-select: none;
@@ -50,6 +50,37 @@ html[data-theme='dark'] .free-initial--blue {
     stroke-width: 1.9;
   }
 }
+/* the frame: a very light gold rule traced round the square while the
+   letter is gilded, then its ornament shows */
+.free-initial-frame {
+  opacity: 0.7;
+}
+.free-initial-rule,
+.free-initial-fine {
+  fill: none;
+  stroke-width: 0.8;
+}
+.free-initial-fine {
+  stroke-width: 0.6;
+}
+.free-initial-ornament circle,
+.free-initial-ornament path:not(.free-initial-fine) {
+  stroke: none;
+}
+.free-initial-rule {
+  stroke-dasharray: 1 2;
+  animation: free-initial-write 0.9s ease-in-out var(--frame-at) both;
+  animation-play-state: paused;
+}
+.free-initial-ornament {
+  animation: free-initial-show 0.7s ease-out var(--ornament-at) both;
+  animation-play-state: paused;
+}
+@keyframes free-initial-show {
+  from {
+    opacity: 0;
+  }
+}
 /* the gilding: a thin gold line run down the middle of each stroke once
    the ink is dry, then the sprig opens */
 .free-initial-gilt path {
@@ -75,13 +106,17 @@ html[data-theme='dark'] .free-initial--blue {
 }
 .free-initial.is-writing .free-initial-ink path,
 .free-initial.is-writing .free-initial-gilt path,
-.free-initial.is-writing .free-initial-sprig {
+.free-initial.is-writing .free-initial-sprig,
+.free-initial.is-writing .free-initial-rule,
+.free-initial.is-writing .free-initial-ornament {
   animation-play-state: running;
 }
 @media (prefers-reduced-motion: reduce) {
   .free-initial-ink path,
   .free-initial-gilt path,
-  .free-initial-sprig {
+  .free-initial-sprig,
+  .free-initial-rule,
+  .free-initial-ornament {
     animation: none;
   }
 }
