@@ -4,7 +4,7 @@
 import type { Locale } from '@/i18n/config';
 
 /** The navigable places; drives the active pill + hrefs. */
-export type SectionId = 'hub' | 'feast-cards' | 'meditation' | 'daily' | 'world';
+export type SectionId = 'hub' | 'feast-cards' | 'meditation' | 'daily' | 'world' | 'music';
 
 /**
  * The three chrome placements (design-spec-v4 §1.2):

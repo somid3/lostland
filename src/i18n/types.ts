@@ -470,6 +470,77 @@ export interface Dictionary {
     shuffle: string;
   };
 
+  /**
+   * Music — every recording of the writings set to music that the song
+   * catalog holds (/[locale]/music), with filters. "Music" is the section
+   * name. {n}, {total} and {date} arrive already written the locale's way;
+   * {platform} is a brand name (YouTube, SoundCloud, Spotify).
+   */
+  music: {
+    /** Section name: nav link and page heading. */
+    title: string;
+    metaTitle: string;
+    tagline: string;
+    /** Search box and its label. */
+    search: string;
+    /** Sort control: label and the three orders. */
+    sort: string;
+    sortPopular: string;
+    sortTitle: string;
+    sortLength: string;
+    /** The filter row: its aria; one drop-down's "Clear" and "Done" (the
+        narrow-screen sheet); and "Clear filters" for all of them. */
+    filtersAria: string;
+    clearOne: string;
+    done: string;
+    clear: string;
+    /** Filter group names. */
+    genre: string;
+    voices: string;
+    instruments: string;
+    tempo: string;
+    mood: string;
+    language: string;
+    length: string;
+    text: string;
+    /** Choice for songs whose value nothing written states. */
+    unknown: string;
+    /** Length buckets. */
+    short: string;
+    medium: string;
+    long: string;
+    /** "{n} of {total} songs". */
+    count: string;
+    /** Under the filters: where the sound details come from. */
+    basisNote: string;
+    /** Tooltips of a chip: stated by a page, inferred from one, or measured
+        from the recording's audio. */
+    stated: string;
+    inferred: string;
+    measured: string;
+    /** Empty results. */
+    empty: string;
+    emptyHint: string;
+    /** On a song: how often heard, the text it sings, Daily, listen. */
+    heard: string;
+    sings: string;
+    inDaily: string;
+    listenOn: string;
+    /** The (i) list of where everything about a song came from. */
+    sources: string;
+    srcFoundIn: string;
+    srcRecording: string;
+    srcLyrics: string;
+    srcSound: string;
+    srcText: string;
+    srcLength: string;
+    srcRead: string;
+    srcUnread: string;
+    srcUnknown: string;
+    /** Foot of the page. */
+    foot: string;
+  };
+
   notFound: {
     eyebrow: string;
     title: string;

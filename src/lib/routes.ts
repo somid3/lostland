@@ -70,3 +70,9 @@ export function worldProgramHref(locale: Locale, ids: readonly string[] = []): s
 export function sourceHref(locale: Locale): string {
   return `/${locale}/source`;
 }
+
+/** Music — every recording of the writings set to music in the song
+ *  catalog, with filters kept in the address (?genre=folk&lang=es …). */
+export function musicHref(locale: Locale): string {
+  return `/${locale}/music`;
+}
