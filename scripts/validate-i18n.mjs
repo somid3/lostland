@@ -74,6 +74,9 @@ const CHROME_KEYS = [
   'trDesc',
   'homeAria',
   'sectionsAria',
+  // "Download source code": the line on every page, and its page:
+  'footerLink',
+  'licenseShare',
   // v4 counter block (FR-42..46/48.1) — spot keys across the section:
   'targetLabel',
   'dwellValue',

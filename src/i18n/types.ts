@@ -479,4 +479,44 @@ export interface Dictionary {
     lostNoun: string;
     backHome: string;
   };
+
+  /**
+   * "Download source code": the quiet line at the bottom of every page and
+   * the page it opens (/[locale]/source). Commands, web addresses and the
+   * publisher's credit line stay in English, so they are not keys here.
+   * Templates: {node} = "Node.js 20.9", {url} = the local address; both are
+   * set apart as code, left to right, in every language.
+   */
+  source: {
+    /** The line at the bottom of every page. */
+    footerLink: string;
+    /** Browser title and description of the page. */
+    metaTitle: string;
+    metaDescription: string;
+    /** Page heading and the opening line under it. */
+    title: string;
+    intro: string;
+    /** The two buttons: the repository on GitHub, and a ZIP of the code. */
+    github: string;
+    zip: string;
+    /** "Host your own copy": heading, then the steps. */
+    hostTitle: string;
+    /** "Install {node} or newer. It includes npm." */
+    stepNeed: string;
+    stepInstall: string;
+    stepRun: string;
+    /** Under the run commands: "Then open {url} in your browser." */
+    stepOpen: string;
+    stepDeploy: string;
+    /** "What the license allows": heading, three lines, link to its text. */
+    licenseTitle: string;
+    licenseAllows: string;
+    licenseShare: string;
+    licenseExcept: string;
+    licenseLink: string;
+    /** The Bahá'í texts: heading, the line before the credit, the line after. */
+    textsTitle: string;
+    textsBody: string;
+    textsKeep: string;
+  };
 }

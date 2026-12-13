@@ -64,3 +64,9 @@ export function worldTopicHref(locale: Locale, slug: string): string {
 export function worldProgramHref(locale: Locale, ids: readonly string[] = []): string {
   return `/${locale}/world/program${ids.length ? `?p=${ids.join('.')}` : ''}`;
 }
+
+/** "Download source code" — how to get Lostland's code and host a copy.
+ *  Linked from the quiet line at the bottom of every page. */
+export function sourceHref(locale: Locale): string {
+  return `/${locale}/source`;
+}

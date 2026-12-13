@@ -325,4 +325,29 @@ export const en: Dictionary = {
     /* v4: the primary button now leads to the section HUB (app home). */
     backHome: '← Back home',
   },
+
+  /* "Download source code": the line at the bottom of every page, and its page. */
+  source: {
+    footerLink: "Download source code",
+    metaTitle: "Source code — Lostland",
+    metaDescription: "Lostland is free and open source. Download its code from GitHub and host your own copy.",
+    title: "Download source code",
+    intro: "Lostland is free and open source. Anyone may download its code, change it and host their own copy.",
+    github: "Open on GitHub",
+    zip: "Download ZIP",
+    hostTitle: "Host your own copy",
+    stepNeed: "Install {node} or newer. It includes npm.",
+    stepInstall: "Unzip the code, open a terminal in its folder and install what it needs:",
+    stepRun: "Build the site and start it:",
+    stepOpen: "Then open {url} in your browser.",
+    stepDeploy: "To put it online, fork the repository on GitHub and import your fork into Vercel, or use any host that runs Next.js. No database or secret keys are needed.",
+    licenseTitle: "What the license allows",
+    licenseAllows: "The code is shared under the GNU Affero General Public License (AGPL-3.0). You may use it, study it, change it, share it and host your own copy.",
+    licenseShare: "If you host a changed copy, you must offer its source code, with your changes, to everyone who uses it, under the same license.",
+    licenseExcept: "The Bahá’í texts and the background sounds are not under this license. They keep their own terms.",
+    licenseLink: "Read the license",
+    textsTitle: "The Bahá’í texts",
+    textsBody: "The writings and prayers are not Lostland’s, and Lostland claims no rights over them. They stay under their publishers’ terms. The Bahá’í Reference Library allows non-commercial use with this credit:",
+    textsKeep: "If you host a copy, keep this credit with the texts, and ask the publisher before any commercial use. The README lists the credits for the background sounds.",
+  },
 };

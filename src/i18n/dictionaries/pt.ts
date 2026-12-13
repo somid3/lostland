@@ -324,4 +324,29 @@ export const pt: Dictionary = {
     /* v4: o botão principal agora leva ao hub (início do app). */
     backHome: '← Voltar ao início',
   },
+
+  /* "Fazer download do código-fonte": a linha no fundo de cada página, e a sua página. */
+  source: {
+    footerLink: "Fazer download do código-fonte",
+    metaTitle: "Código-fonte — Lostland",
+    metaDescription: "O Lostland é gratuito e de código aberto. Faça download do código no GitHub e hospede a sua própria cópia.",
+    title: "Fazer download do código-fonte",
+    intro: "O Lostland é gratuito e de código aberto. Qualquer pessoa pode fazer download do código, alterá-lo e hospedar a sua própria cópia.",
+    github: "Abrir no GitHub",
+    zip: "Download do ZIP",
+    hostTitle: "Hospede a sua própria cópia",
+    stepNeed: "Instale o {node} ou uma versão mais recente. Ele inclui o npm.",
+    stepInstall: "Extraia o ZIP, abra um terminal na pasta do código e instale os pacotes necessários:",
+    stepRun: "Compile o site e inicie-o:",
+    stepOpen: "Depois, abra {url} no navegador.",
+    stepDeploy: "Para publicá-lo online, faça um fork do repositório no GitHub e importe o seu fork na Vercel, ou use qualquer serviço de hospedagem que execute Next.js. Não precisa de base de dados nem de chaves secretas.",
+    licenseTitle: "O que a licença permite",
+    licenseAllows: "O código é partilhado sob a Licença Pública Geral Affero GNU (AGPL-3.0). Pode usá-lo, estudá-lo, alterá-lo, partilhá-lo e hospedar a sua própria cópia.",
+    licenseShare: "Se hospedar uma cópia alterada, deve oferecer o código-fonte dela, com as suas alterações, a todas as pessoas que a usam, sob a mesma licença.",
+    licenseExcept: "Os textos bahá’ís e os sons de fundo não estão sob esta licença. Mantêm os seus próprios termos.",
+    licenseLink: "Ler a licença",
+    textsTitle: "Os textos bahá’ís",
+    textsBody: "Os escritos e as orações não são do Lostland, e o Lostland não reivindica quaisquer direitos sobre eles. Continuam sob os termos dos seus editores. A Biblioteca de Referência Bahá’í permite o uso não comercial com este crédito:",
+    textsKeep: "Se hospedar uma cópia, mantenha este crédito junto dos textos e peça autorização ao editor antes de qualquer uso comercial. O README indica os créditos dos sons de fundo.",
+  },
 };

@@ -22,6 +22,7 @@ import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { OfflineSupport } from '@/components/OfflineSupport';
 import { InstallHint } from '@/components/InstallHint';
+import { SourceFooter } from '@/components/SourceFooter';
 import '../globals.css';
 
 interface LocaleLayoutProps {
@@ -73,6 +74,9 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       <body>
         {children}
         <InstallHint />
+        {/* "Download source code": server-rendered, so it stays when the
+            install panel hides inside the installed app */}
+        <SourceFooter locale={code} />
         <OfflineSupport />
       </body>
     </html>

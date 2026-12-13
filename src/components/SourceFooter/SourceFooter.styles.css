@@ -1,0 +1,50 @@
+/* ============================================================
+   SourceFooter — one quiet line at the very bottom of every
+   page, under the install panel: "Download source code".
+   Small and grey, like the panel's own notes; it darkens and
+   underlines on hover. The page theme recolors it through the
+   tokens, and it mirrors itself in right-to-left languages.
+   ============================================================ */
+.source-footer {
+  padding: 4px 16px calc(28px + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.sf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  color: var(--ink-500);
+  text-decoration: none;
+  transition: color var(--t-fast);
+}
+.sf-link:hover {
+  color: var(--ink-900);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sf-ic {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+/* seam: below 700px the deck screen pins its Draw / Next bar
+   (.stage-controls, PlayScreen.styles.css) to the bottom of the window,
+   68px plus the safe area. Leave room under the line there, so the bar
+   never covers it. */
+@media (max-width: 699px) {
+  body:has(.stage-controls) .source-footer {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sf-link {
+    transition: none;
+  }
+}
