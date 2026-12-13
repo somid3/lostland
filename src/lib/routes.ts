@@ -48,3 +48,9 @@ export function savedHref(locale: Locale): string {
 export function suggestSongHref(locale: Locale): string {
   return `/${locale}/suggest-song`;
 }
+
+/** Music — every recording of the writings set to music in the song
+ *  catalog, with filters kept in the address (?genre=folk&lang=es …). */
+export function musicHref(locale: Locale): string {
+  return `/${locale}/music`;
+}
