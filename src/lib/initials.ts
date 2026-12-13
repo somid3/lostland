@@ -37,12 +37,12 @@ export function splitInitial(para: string): [string, string] {
 /**
  * Which initial Daily draws: the painted tile, or the "free" letter — no
  * tile, three lines tall, written stroke by stroke with a broad pen as the
- * page opens (src/components/FreeInitial). An experiment for comparison:
- * the tile stays the default; ?initial=free (or ?initial=tile) in the
- * address overrides this for that visit.
+ * page opens (src/components/FreeInitial). The free letter is the
+ * default; ?initial=tile (or ?initial=free) in the address overrides this
+ * for that visit.
  */
 export type InitialStyle = 'tile' | 'free';
-export const INITIAL_STYLE: InitialStyle = 'tile';
+export const INITIAL_STYLE: InitialStyle = 'free';
 
 /** The style asked for by a page address's query (?initial=free), else the default. */
 export function initialStyleFrom(search: string): InitialStyle {
