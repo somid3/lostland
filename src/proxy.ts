@@ -1,16 +1,39 @@
 /**
- * Feast Cards — locale routing proxy (FR-17.2; Next 16 renamed
- * `middleware` to `proxy` — same behavior, Node.js runtime).
+ * Lostland — locale routing proxy (FR-17.2; Next 16 renamed `middleware`
+ * to `proxy` — same behavior, Node.js runtime).
  *
- * Every page lives under /[locale]/…; this middleware:
- *   1. Leaves locale-prefixed requests alone (and refreshes the ff-locale
- *      cookie so the visitor's language persists across visits).
- *   2. Redirects everything else — including bare "/" and v0-era URLs like
- *      /deck/hot-seat — to the same path under the detected locale:
- *      stored cookie → Accept-Language match → en.
+ * Every page lives under /[locale]/…; this proxy:
+ *   1. Never sends a URL that already has a locale to another language:
+ *      shared links and search engines get the page they asked for.
+ *   2. Redirects everything else, bare "/" included (the installed app and
+ *      the start page open it), to the same path in the visitor's
+ *      language, chosen in this order:
+ *        the language they picked in the menu (ff-locale cookie)
+ *        → their country's language, if it is one of the site's
+ *        → their browser's languages (Accept-Language)
+ *        → English.
+ *      The redirect is a 307 marked `private, no-store`: it depends on the
+ *      visitor's cookies and country, so no cache may keep it for others.
  *   3. v4 (FR-40.3): 308-redirects OLD deck-play URLs onto the relocated
  *      tree — /[locale]/deck/[id] and /deck/[id] both land on
  *      /[locale]/feast-cards/deck/[id] — so no pre-v4 bookmark dies.
+ *
+ * Cookies (one year each, SameSite=Lax; names in src/i18n/config.ts):
+ *   ff-locale             the visitor's pick from the language menu. Only
+ *                         the menu writes it; opening a page in another
+ *                         language doesn't. Cookies from before this rule,
+ *                         when every visit wrote it, count as picks. Each
+ *                         page load writes the same value again, so it
+ *                         doesn't expire, and Safari, which keeps cookies
+ *                         written by scripts for 7 days at most, keeps it
+ *                         for the full year.
+ *   lostland-geo-country  the country of the visitor's first visit, so a
+ *                         trip abroad doesn't change their language. Set
+ *                         once; not readable by page scripts.
+ *   lostland-geo-lang     that country's main language, for Daily's
+ *                         reading language. Set once; readable by scripts.
+ * The country comes from Vercel's `x-vercel-ip-country` header; the IP
+ * address itself is never read, stored or logged.
  *
  * Unknown locale prefixes (e.g. /de/...) are treated as plain paths, get a
  * locale prepended, and land in the [locale] catch-all → localized 404
@@ -20,30 +43,97 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import {
   DEFAULT_LOCALE,
+  GEO_COUNTRY_COOKIE,
+  GEO_LANG_COOKIE,
   LOCALE_CODES,
   LOCALE_COOKIE,
+  LOCALE_COOKIE_MAX_AGE,
+  LOCALE_PICK_HEADER,
   isLocale,
 } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
+import { alsoRead, countryLanguage } from '@/i18n/countries';
 
-/** First supported language from the Accept-Language header, if any. */
-function matchAcceptLanguage(header: string | null): Locale | null {
-  if (!header) return null;
-  // "es-MX,es;q=0.9,en;q=0.8" → ["es-mx", "es", "en"] (q-order preserved
-  // well enough by header order for our 3-locale needs).
-  const tags = header.split(',').map((part) => part.split(';')[0].trim().toLowerCase());
-  for (const tag of tags) {
-    const primary = tag.split('-')[0];
-    if (isLocale(primary)) return primary;
+/** Accept-Language's tags, lowercased, most wanted first ("q=0" means "not this one"). */
+function acceptedLanguages(header: string | null): string[] {
+  if (!header) return [];
+  return header
+    .split(',')
+    .map((part) => {
+      const [tag, ...params] = part.split(';').map((piece) => piece.trim());
+      const q = params.find((param) => param.startsWith('q='));
+      return { tag: tag.toLowerCase(), weight: q ? Number(q.slice(2)) : 1 };
+    })
+    .filter(({ tag, weight }) => tag && tag !== '*' && weight > 0)
+    .sort((a, b) => b.weight - a.weight) // stable: equal weights keep header order
+    .map(({ tag }) => tag);
+}
+
+/** The first accepted tag whose language is one of `choices`. */
+function firstAccepted(accepted: string[], choices: readonly Locale[]): Locale | null {
+  for (const tag of accepted) {
+    const language = tag.split('-')[0];
+    const match = choices.find((code) => code === language);
+    if (match) return match;
   }
   return null;
 }
 
-/** Cookie → Accept-Language → en (FR-17.2 resolution order). */
-function detectLocale(request: NextRequest): Locale {
-  const stored = request.cookies.get(LOCALE_COOKIE)?.value;
-  if (isLocale(stored)) return stored;
-  return matchAcceptLanguage(request.headers.get('accept-language')) ?? DEFAULT_LOCALE;
+/** The visitor's country: the one remembered from their first visit, else this request's. */
+function homeCountry(request: NextRequest): string | null {
+  const remembered = request.cookies.get(GEO_COUNTRY_COOKIE)?.value;
+  if (remembered && countryLanguage(remembered)) return remembered;
+  const country = request.headers.get('x-vercel-ip-country')?.toUpperCase();
+  return country && countryLanguage(country) ? country : null;
+}
+
+/** The language for a URL without one, in the order the header describes. */
+function chooseLocale(request: NextRequest, country: string | null): Locale {
+  const picked = request.cookies.get(LOCALE_COOKIE)?.value;
+  if (isLocale(picked)) return picked;
+
+  const accepted = acceptedLanguages(request.headers.get('accept-language'));
+  const main = country ? countryLanguage(country) : undefined;
+  if (country && isLocale(main)) {
+    // Where many also read another of the site's languages (Spanish in the
+    // US, say), the browser's order picks between them.
+    return firstAccepted(accepted, [main, ...alsoRead(country)]) ?? main;
+  }
+  return firstAccepted(accepted, LOCALE_CODES) ?? DEFAULT_LOCALE;
+}
+
+/**
+ * A page load: the browser opening a page, not a script's fetch. Next
+ * removes its own RSC headers before the proxy runs, so this asks the
+ * browser's Fetch Metadata instead (or, in browsers without it, whether
+ * the request accepts HTML).
+ */
+function isPageLoad(request: NextRequest): boolean {
+  const mode = request.headers.get('sec-fetch-mode');
+  if (mode) return mode === 'navigate';
+  return (request.headers.get('accept') ?? '').includes('text/html');
+}
+
+/** Write the cookies this visit calls for. None of them comes from the URL. */
+function rememberVisitor(request: NextRequest, response: NextResponse, country: string | null) {
+  const cookie = { path: '/', maxAge: LOCALE_COOKIE_MAX_AGE, sameSite: 'lax' } as const;
+
+  // Renew the visitor's pick: same value, a fresh year. Only on page loads
+  // and the menu's own request (LanguageSwitcher): a prefetch sent just
+  // before a new pick would come back with the old language and undo it.
+  const picked = request.cookies.get(LOCALE_COOKIE)?.value;
+  if (isLocale(picked) && (isPageLoad(request) || request.headers.has(LOCALE_PICK_HEADER))) {
+    response.cookies.set(LOCALE_COOKIE, picked, cookie);
+  }
+
+  const language = country ? countryLanguage(country) : undefined;
+  if (!country || !language) return;
+  if (request.cookies.get(GEO_COUNTRY_COOKIE)?.value !== country) {
+    response.cookies.set(GEO_COUNTRY_COOKIE, country, { ...cookie, httpOnly: true });
+  }
+  if (!request.cookies.has(GEO_LANG_COOKIE)) {
+    response.cookies.set(GEO_LANG_COOKIE, language, cookie);
+  }
 }
 
 /**
@@ -71,33 +161,37 @@ export function proxy(request: NextRequest) {
   const firstSegment = pathname.split('/')[1];
 
   // Already locale-prefixed: remap legacy deck paths (FR-40.3), else pass
-  // through — remembering the choice either way (FR-17.2).
-  if ((LOCALE_CODES as readonly string[]).includes(firstSegment)) {
+  // through. Either way the language stays the one in the URL.
+  if (isLocale(firstSegment)) {
     const rest = pathname.slice(firstSegment.length + 2); // after "/xx/"
     const remapped = remapLegacyPath(rest);
-    const response = remapped
-      ? NextResponse.redirect(
-          new URL(`/${firstSegment}/${remapped}`, request.url),
-          308, // permanent — bookmarks should learn the new home
-        )
-      : NextResponse.next();
-    response.cookies.set(LOCALE_COOKIE, firstSegment, {
-      path: '/',
-      maxAge: 60 * 60 * 24 * 365, // one year
-      sameSite: 'lax',
-    });
+    if (remapped) {
+      // The same move for everyone, so it may be cached: no cookies on it.
+      return NextResponse.redirect(
+        new URL(`/${firstSegment}/${remapped}`, request.url),
+        308, // permanent — bookmarks should learn the new home
+      );
+    }
+    const response = NextResponse.next();
+    rememberVisitor(request, response, homeCountry(request));
     return response;
   }
 
-  // No locale in the URL: redirect to the detected locale, keeping the
+  // No locale in the URL: redirect to the visitor's language, keeping the
   // path — remapping v0-era "/deck/…" onto the nested tree in the SAME
   // hop (FR-40.3), so "/deck/hot-seat" → "/en/feast-cards/deck/hot-seat".
-  const locale = detectLocale(request);
+  const country = homeCountry(request);
+  const locale = chooseLocale(request, country);
   const url = request.nextUrl.clone();
   const bare = pathname === '/' ? '' : pathname;
   const remapped = remapLegacyPath(bare.replace(/^\//, ''));
   url.pathname = `/${locale}${remapped ? `/${remapped}` : bare}`;
-  return NextResponse.redirect(url);
+  const response = NextResponse.redirect(url, 307);
+  // Chosen from this visitor's cookies and country: never cache it.
+  response.headers.set('Cache-Control', 'private, no-store');
+  response.headers.set('Vary', 'Cookie, Accept-Language');
+  rememberVisitor(request, response, country);
+  return response;
 }
 
 export const config = {
