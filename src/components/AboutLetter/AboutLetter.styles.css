@@ -1,0 +1,310 @@
+/* ============================================================
+   AboutLetter — the About page. One short letter, centred, in
+   the site's serif, framed by branches that grow from the four
+   corners once when the page opens, after an old illuminated
+   border: olive acanthus stems drawn on, lobed leaves curling
+   blue at the ends, green twigs with peach flowers, pink
+   blossoms, buds and gold dots (grown like the Daily initial's
+   vines). The corners are absolutely placed and sized from the
+   column's width, so the text never moves while they grow and
+   the frame fits a 320px screen. The page theme recolors it
+   through the tokens; in right-to-left languages the frame
+   mirrors.
+   ============================================================ */
+.about {
+  min-height: 100vh;
+  overflow-x: clip; /* the hummingbird flies in from beyond the edge */
+  display: flow-root;
+  background: var(--paper-50);
+  color: var(--ink-900);
+  /* the border's colours, after old illuminated borders */
+  --ab-olive: #8f8c2e;
+  --ab-olive-edge: #5d5b19;
+  --ab-olive-hi: #cbc56a;
+  --ab-blue: #3d60aa;
+  --ab-blue-edge: #263f7c;
+  --ab-blue-hi: #a3b7e2;
+  --ab-twig: #4d7a3a;
+  --ab-leaf: #5e8d43;
+  --ab-rib: rgba(255, 255, 255, 0.45);
+  --ab-rose: #e2904b;
+  --ab-rose-mid: #eeab68;
+  --ab-rose-in: #d6713a;
+  --ab-rose-edge: #a5432a;
+  --ab-pink: #eaa7a2;
+  --ab-pink-edge: #b85e5b;
+}
+html[data-theme='dark'] .about {
+  --ab-olive: #aaa748;
+  --ab-olive-edge: #6f6c26;
+  --ab-olive-hi: #e2dc8a;
+  --ab-blue: #6a8ad6;
+  --ab-blue-edge: #3d5ca8;
+  --ab-blue-hi: #c3d2f2;
+  --ab-twig: #7aa863;
+  --ab-leaf: #84b569;
+  --ab-rib: rgba(18, 18, 20, 0.35);
+  --ab-rose: #e99c5c;
+  --ab-rose-mid: #f2b77c;
+  --ab-rose-in: #db7e48;
+  --ab-rose-edge: #b4553a;
+  --ab-pink: #eeb2ad;
+  --ab-pink-edge: #c46f6b;
+}
+.about-body {
+  container-type: inline-size;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 20px 12px 48px;
+}
+
+/* ---- the frame: four corners round the letter ---- */
+.about-frame {
+  /* one corner's width; its height keeps the drawing's 240 × 200 */
+  --corner: min(42cqi, 250px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(var(--corner) * 1.67 + 24px);
+  /* the spirals reach about two thirds of a corner in; the letter starts below them */
+  padding: calc(var(--corner) * 0.66) clamp(30px, 12cqi, 92px);
+  text-align: center;
+}
+.about-corner {
+  position: absolute;
+  width: var(--corner);
+  height: auto;
+  aspect-ratio: 240 / 200;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+.about-corner--tl,
+.about-corner--tr {
+  top: 0;
+}
+.about-corner--bl,
+.about-corner--br {
+  bottom: 0;
+}
+/* the corners are drawn for the top left; the others are its mirrors.
+   Logical sides, so in right-to-left languages the whole frame mirrors */
+.about-corner--tl,
+.about-corner--bl {
+  inset-inline-start: 0;
+}
+.about-corner--tr,
+.about-corner--br {
+  inset-inline-end: 0;
+}
+.about-corner--tr {
+  transform: scaleX(-1);
+}
+.about-corner--bl {
+  transform: scaleY(-1);
+}
+.about-corner--br {
+  transform: scale(-1, -1);
+}
+[dir='rtl'] .about-corner--tl {
+  transform: scaleX(-1);
+}
+[dir='rtl'] .about-corner--tr {
+  transform: none;
+}
+[dir='rtl'] .about-corner--bl {
+  transform: scale(-1, -1);
+}
+[dir='rtl'] .about-corner--br {
+  transform: scaleY(-1);
+}
+
+/* ---- the letter ---- */
+.about-title {
+  /* the outline's heading; the letter itself is the page */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.about-letter,
+.about-hope {
+  position: relative;
+  z-index: 2; /* above the branches; the hummingbird may pass in front */
+  max-width: 24em;
+  margin: 0 auto;
+  font-family: var(--font-serif);
+  text-wrap: pretty;
+  animation: about-fade 1.4s ease-out 0.2s both;
+}
+.about-letter {
+  font-size: clamp(19px, 5.4cqi, 25px);
+  line-height: 1.62;
+  color: var(--ink-900);
+}
+.about-hope {
+  margin-top: 0.85em;
+  font-size: clamp(17px, 4.6cqi, 21px);
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--ink-700);
+  animation-delay: 0.9s;
+}
+.about-name {
+  white-space: nowrap;
+}
+@keyframes about-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---- the branches: stems drawn on from the corner, leaves,
+   flowers and dots opening where the stem reaches them ---- */
+.about-pen,
+.about-twig {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  animation: about-draw var(--d) linear var(--t) both;
+}
+.about-pen {
+  stroke: #fff;
+}
+.about-twig {
+  stroke: var(--ab-twig);
+  stroke-width: 1.15;
+}
+.about-acanthus {
+  fill: var(--ab-olive);
+  stroke: var(--ab-olive-edge);
+  stroke-width: 0.5;
+}
+@keyframes about-draw {
+  from {
+    stroke-dashoffset: 1.02;
+  }
+}
+/* leaves unfold from where they join the stem */
+.about-grows {
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  animation: about-open 0.6s ease-out var(--t) both;
+}
+@keyframes about-open {
+  from {
+    transform: scale(0) rotate(-25deg);
+  }
+}
+.about-leaf {
+  fill: var(--ab-leaf);
+}
+.about-rib {
+  fill: none;
+  stroke: var(--ab-rib);
+  stroke-width: 0.06;
+  stroke-linecap: round;
+}
+.about-lobe {
+  fill: var(--ab-olive);
+  stroke: var(--ab-olive-edge);
+  stroke-width: 0.025;
+  stroke-linejoin: round;
+}
+.about-lobe.is-blue {
+  fill: var(--ab-blue);
+  stroke: var(--ab-blue-edge);
+}
+.about-lobe-vein {
+  fill: none;
+  stroke: var(--ab-olive-hi);
+  stroke-width: 0.05;
+  stroke-linecap: round;
+}
+.about-lobe.is-blue .about-lobe-vein {
+  stroke: var(--ab-blue-hi);
+}
+/* flowers bloom open with a little turn; buds swell from their stem */
+.about-flower:not(.about-grows) {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: about-bloom 0.75s cubic-bezier(0.3, 1.4, 0.5, 1) var(--t) both;
+}
+@keyframes about-bloom {
+  from {
+    opacity: 0;
+    transform: scale(0.1) rotate(-60deg);
+  }
+}
+.about-rose path {
+  stroke: var(--ab-rose-edge);
+  stroke-width: 0.045;
+  stroke-linejoin: round;
+}
+.about-rose-0 {
+  fill: var(--ab-rose);
+}
+.about-rose-1 {
+  fill: var(--ab-rose-mid);
+}
+.about-rose-2 {
+  fill: var(--ab-rose-in);
+}
+.about-rose .about-rose-ridges {
+  fill: none;
+  stroke-width: 0.04;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+.about-rose-heart {
+  fill: var(--ab-rose-edge);
+}
+.about-blossom {
+  fill: var(--ab-pink);
+  stroke: var(--ab-pink-edge);
+  stroke-width: 0.06;
+}
+.about-blossom-heart {
+  fill: var(--gold-400);
+  stroke: var(--gold-700);
+}
+.about-bud-body {
+  fill: var(--ab-rose);
+  stroke: var(--ab-rose-edge);
+  stroke-width: 0.06;
+}
+.about-bud-cup {
+  fill: none;
+  stroke: var(--ab-twig);
+  stroke-width: 0.12;
+  stroke-linecap: round;
+}
+.about-dot {
+  fill: var(--gold-500);
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: about-dot 0.4s ease-out var(--t) both;
+}
+@keyframes about-dot {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+/* reduced motion: the branches are already grown, the letter is there */
+@media (prefers-reduced-motion: reduce) {
+  .about-letter,
+  .about-hope,
+  .about-pen,
+  .about-twig,
+  .about-grows,
+  .about-flower,
+  .about-dot {
+    animation: none;
+  }
+}

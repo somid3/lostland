@@ -47,7 +47,7 @@ const STEP = 2; // units between points
 const GROW = 110; // units a second
 
 /** A small, repeatable random sequence (mulberry32). */
-function seeded(seed: number) {
+export function seeded(seed: number) {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;

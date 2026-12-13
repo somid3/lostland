@@ -412,4 +412,15 @@ export const ar: Dictionary = {
     textsBody: "الآثار والأدعية ليست ملكًا لـ Lostland، ولا يدّعي Lostland أي حق فيها. وهي تبقى خاضعة لشروط ناشريها. وتسمح المكتبة المرجعية البهائية باستخدامها لأغراض غير تجارية مع ذكر هذه العبارة:",
     textsKeep: "إذا استضفت نسخة، فأبقِ هذه العبارة مع النصوص، واستأذن الناشر قبل أي استخدام تجاري. ويذكر ملف README مصادر الأصوات الخلفية وتراخيصها.",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  // native review: new wording; the names stay as the family writes them
+  about: {
+    footerLink: "حول",
+    metaTitle: "حول — Lostland",
+    metaDescription: "رسالة محبة من عائلتنا إلى سائر العالم.",
+    title: "حول",
+    familyLetter: "هذا التطبيق رسالة محبة من {couple}، عائلة {sadeghpour} و{rezai} و{jovetic} و{perovic}، إلى سائر العالم.",
+    hope: "نرجو أن ينال إعجابكم.",
+  },
 };

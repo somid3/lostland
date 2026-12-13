@@ -410,4 +410,15 @@ export const fa: Dictionary = {
     textsBody: "آثار و مناجات‌ها از آنِ Lostland نیستند و Lostland هیچ حقی بر آن‌ها ادعا نمی‌کند. این متون تابع شرایط ناشرانشان هستند. کتابخانهٔ مرجع بهائی استفادهٔ غیرتجاری از آن‌ها را با ذکر این عبارت مجاز می‌داند:",
     textsKeep: "اگر نسخه‌ای را میزبانی می‌کنید، این عبارت را همراه متون نگه دارید و پیش از هر استفادهٔ تجاری از ناشر اجازه بگیرید. منابع صداهای پس‌زمینه در فایل README آمده است.",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  // native review: new wording; the names stay as the family writes them
+  about: {
+    footerLink: "درباره",
+    metaTitle: "درباره — Lostland",
+    metaDescription: "نامه‌ای سرشار از عشق از خانوادهٔ ما به همهٔ جهان.",
+    title: "درباره",
+    familyLetter: "این برنامه نامه‌ای سرشار از عشق است از {couple}، خانوادهٔ {sadeghpour}، {rezai}، {jovetic} و {perovic}، به باقی جهان.",
+    hope: "امیدواریم از آن لذت ببرید.",
+  },
 };

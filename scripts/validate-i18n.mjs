@@ -77,6 +77,8 @@ const CHROME_KEYS = [
   // "Download source code": the line on every page, and its page:
   'footerLink',
   'licenseShare',
+  // About: the line on every page, and the family's letter:
+  'familyLetter',
   // v4 counter block (FR-42..46/48.1) — spot keys across the section:
   'targetLabel',
   'dwellValue',

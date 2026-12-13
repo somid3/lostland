@@ -1,12 +1,13 @@
 /**
  * SourceFooter — rendering only (helpers in SourceFooter.logic.ts).
- * One quiet line under the install panel, on every page: "Download source
- * code", leading to /[locale]/source. A server component placed by the
+ * One quiet line under the install panel, on every page: "About", leading
+ * to /[locale]/about (its only link), and "Download source code", leading
+ * to /[locale]/source. A server component placed by the
  * root layout, so unlike the install panel (which hides once Lostland is
  * installed) it also shows inside the installed app.
  */
 import Link from 'next/link';
-import { sourceFooterLink } from './SourceFooter.logic';
+import { footerLinks } from './SourceFooter.logic';
 import type { SourceFooterProps } from './SourceFooter.types';
 import './SourceFooter.styles.css';
 
@@ -28,13 +29,35 @@ const CodeIcon = () => (
   </svg>
 );
 
+/** A small leaf on a stem (the About page's branches). */
+const LeafIcon = () => (
+  <svg
+    className="sf-ic"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M5 19c3-6 7-10 14-14" />
+    <path d="M19 5c.6 6-2.7 10.4-8.6 10.6" />
+    <path d="M19 5c-6-.4-10.2 2.6-10.8 8.4" />
+  </svg>
+);
+
 export const SourceFooter = ({ locale }: SourceFooterProps) => {
-  const link = sourceFooterLink(locale);
+  const links = footerLinks(locale);
   return (
     <div className="source-footer">
-      <Link className="sf-link" href={link.href}>
+      <Link className="sf-link" href={links.about.href}>
+        <LeafIcon />
+        {links.about.label}
+      </Link>
+      <Link className="sf-link" href={links.source.href}>
         <CodeIcon />
-        {link.label}
+        {links.source.label}
       </Link>
     </div>
   );
