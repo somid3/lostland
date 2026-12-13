@@ -1,9 +1,8 @@
 """Which Daily texts (in a language) does a page's description quote? Ranks by the share of the text's
 word-triples found in the description."""
-import json, sys, re
+import json, sys, re, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_lib import tokens, words_only
-import os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 CACHE = os.environ.get('SONG_CATALOG_CACHE', os.path.join(ROOT, '.cache', 'song-catalog'))
 corpus = json.load(open(os.path.join(CACHE, 'corpus.json')))

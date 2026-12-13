@@ -3,9 +3,12 @@ import copy, json, os, sys, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from catalog_lib import count_of, popularity_of, dump_records  # noqa: E402
+from catalog_lib import count_of, popularity_of, dump_records, text_keys_of, prune_texts  # noqa: E402
 from harvest import blocked  # noqa: E402
 from refresh_counts import refresh  # noqa: E402
+from playlist import rounded, videos_of, token_of, playlist_id  # noqa: E402
+from make_entries import split_title, slug, existing_ids  # noqa: E402
+from align import _span, prepare  # noqa: E402
 
 SAMPLE = os.path.join(HERE, '..', '..', 'src', 'data', 'song-catalog', 'recordings', 'sample.json')
 
@@ -158,6 +161,98 @@ class Refresh(unittest.TestCase):
         pages = {'https://y/1': yt(1), 'https://s/1': sc(1), 'https://y/2': yt(1), 'https://y/4': yt(1)}
         refresh(records(), reader(pages), delay=7, sleep=pauses.append)
         self.assertEqual(pauses, [7, 7, 7])
+
+
+def lockup(vid, title, channel, views, age, dur):
+    """One video as YouTube's newer playlist layout carries it."""
+    return {'lockupViewModel': {'contentType': 'LOCKUP_CONTENT_TYPE_VIDEO', 'contentId': vid,
+            'contentImage': {'thumbnailViewModel': {'overlays': [{'thumbnailBottomOverlayViewModel': {'badges': [{'thumbnailBadgeViewModel': {'text': dur}}]}}]}},
+            'metadata': {'lockupMetadataViewModel': {'title': {'content': title}, 'metadata': {'contentMetadataViewModel': {'metadataRows': [
+                {'metadataParts': [{'text': {'content': channel}}]}, {'metadataParts': [{'text': {'content': views}}, {'text': {'content': age}}]}]}}}}}}
+
+
+class PlaylistTests(unittest.TestCase):
+    def test_rounded_counts(self):
+        self.assertEqual(rounded('1.7M'), 1700000)
+        self.assertEqual(rounded('24K views'), 24000)
+        self.assertEqual(rounded('999'), 999)
+        self.assertEqual(rounded('1,234 views'), 1234)
+        self.assertIsNone(rounded('No views'))
+        self.assertIsNone(rounded(None))
+
+    def test_videos_in_the_newer_layout(self):
+        data = {'contents': [lockup('abcdefghijk', 'Luke Slott - Create In Me', 'Luke Slott', '899K views', '10 years ago', '5:44'),
+                             lockup('lmnopqrstuv', 'Long one', 'Someone', '1.2M', '16y ago', '1:02:03'),
+                             {'lockupViewModel': {'contentType': 'LOCKUP_CONTENT_TYPE_PLAYLIST', 'contentId': 'PLxyz'}}]}
+        v = videos_of(data)
+        self.assertEqual([x['id'] for x in v], ['abcdefghijk', 'lmnopqrstuv'])   # a playlist inside the list is not a video
+        self.assertEqual((v[0]['title'], v[0]['channel'], v[0]['seconds'], v[0]['viewsShown'], v[0]['age']),
+                         ('Luke Slott - Create In Me', 'Luke Slott', 344, '899K views', '10 years ago'))
+        self.assertEqual(v[1]['seconds'], 3723)
+
+    def test_videos_in_the_older_layout(self):
+        data = {'x': [{'playlistVideoRenderer': {'videoId': 'abcdefghijk', 'title': {'runs': [{'text': 'A '}, {'text': 'song'}]},
+                       'shortBylineText': {'runs': [{'text': 'Chan'}]}, 'lengthSeconds': '200', 'isPlayable': True}}]}
+        v = videos_of(data)
+        self.assertEqual((v[0]['title'], v[0]['channel'], v[0]['seconds']), ('A song', 'Chan', 200))
+
+    def test_continuation_token_in_either_layout(self):
+        self.assertEqual(token_of({'a': {'continuationItemRenderer': {'continuationEndpoint': {'continuationCommand': {'token': 'T1'}}}}}), 'T1')
+        self.assertEqual(token_of({'a': [{'continuationItemViewModel': {'continuationCommand': {'innertubeCommand': {'continuationCommand': {'token': 'T2'}}}}}]}), 'T2')
+        self.assertIsNone(token_of({'a': 1}))
+
+    def test_playlist_id_from_a_watch_link_or_bare(self):
+        self.assertEqual(playlist_id('https://www.youtube.com/watch?v=kEpoCMEndZI&list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1'), 'PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1')
+        self.assertEqual(playlist_id('PLabc_-1'), 'PLabc_-1')
+
+
+class EntryTests(unittest.TestCase):
+    def test_title_and_artist_from_a_youtube_title(self):
+        self.assertEqual(split_title('"Loving Thee" - Nabil M.', 'nabilinho'), ('Nabil M.', 'Loving Thee'))
+        self.assertEqual(split_title('\u201cHumble Thyself\u201d by Grant Hindin Miller', "Baha'i Blog"), ('Grant Hindin Miller', 'Humble Thyself'))
+        self.assertEqual(split_title('Luke Slott - Create In Me a Pure Heart', 'Someone'), ('Luke Slott', 'Create In Me a Pure Heart'))
+        self.assertEqual(split_title('Healing Prayer - Bahai Glory', 'Bahai Glory'), ('Bahai Glory', 'Healing Prayer'))
+        self.assertEqual(split_title('Make Firm Our Steps', 'yunanimuse'), ('yunanimuse', 'Make Firm Our Steps'))
+
+    def test_slug_is_plain_ascii(self):
+        self.assertEqual(slug("Bahá'u'lláh: Arabic 55", 4), 'bahaullah-arabic-55')
+        self.assertEqual(slug('', 3), '')
+
+    def test_the_batch_being_rebuilt_is_not_an_earlier_batch(self):
+        with_batch = existing_ids()
+        without = existing_ids('sample')
+        self.assertTrue(with_batch)
+        self.assertEqual(without.keys() & with_batch.keys(), without.keys())
+        self.assertFalse(set(with_batch) - set(without) == set())   # the sample's videos leave the set when it is the batch
+        self.assertEqual(existing_ids('no-such-batch'), with_batch)
+
+
+class TextPruning(unittest.TestCase):
+    def test_only_the_texts_a_record_names_are_kept(self):
+        recs = [{'texts': [{'lang': 'en', 'work': 'hidden-words', 'section': 'ar-1'}, {'lang': 'fr', 'work': 'gleanings', 'section': '144'}]}]
+        keep = text_keys_of(recs)
+        self.assertEqual(keep, {'en:hidden-words/ar-1', 'fr:gleanings/144'})
+        texts = {'en:hidden-words/ar-1': {'paras': ['a']}, 'en:gleanings/144': {'paras': ['b']}}
+        self.assertEqual(list(prune_texts(texts, keep)), ['en:hidden-words/ar-1'])
+
+
+class SpanTests(unittest.TestCase):
+    def test_a_phrase_that_repeats_by_words_alone_gets_nth(self):
+        # "my God!" and "my God.": different letters, the same words; the check counts both ways and wants an nth
+        text = {'paras': ['O my God! There is no one but Thee, and Thou art my aspiration, O my God. Amen.']}
+        toks = prepare([text])
+        words = [t[0] for t in toks[0][0]]
+        i = words.index('my')
+        s = _span(0, 0, i, i + 2, toks, [text])
+        self.assertEqual((s['q'], s['nth']), ('my God!', 1))
+        j = len(words) - 1 - words[::-1].index('my')
+        s2 = _span(0, 0, j, j + 2, toks, [text])
+        self.assertEqual((s2['q'], s2['nth']), ('my God.', 1))
+
+    def test_a_phrase_that_occurs_once_has_no_nth(self):
+        text = {'paras': ['Thou art my highest aspiration.']}
+        toks = prepare([text])
+        self.assertNotIn('nth', _span(0, 0, 0, 3, toks, [text]))
 
 
 if __name__ == '__main__':

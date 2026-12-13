@@ -11,9 +11,12 @@ def _span(ti, pi, i, j, ttoks, texts, line_text=None, part=None):
     s = {'para': pi, 'q': q}
     if len(texts) > 1:
         s['t'] = ti
-    # which occurrence of q in the paragraph is this?
+    # which occurrence of q in the paragraph is this? (counted as written, and by words alone: the check warns when
+    # either count is more than one and nth is missing)
     occ = [m.start() for m in re.finditer(re.escape(q), para)]
-    if len(occ) > 1:
+    qw = [t[0] for t in tk[i:j]]
+    by_words = sum(1 for k in range(len(tk) - len(qw) + 1) if [t[0] for t in tk[k:k + len(qw)]] == qw)
+    if len(occ) > 1 or by_words > 1:
         s['nth'] = occ.index(tk[i][1]) + 1 if tk[i][1] in occ else 1
     if line_text is not None:
         a = words_only(tokens(line_text))

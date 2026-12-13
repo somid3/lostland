@@ -315,3 +315,13 @@ def dump_records(recs):
         out.append('  }' + (',' if ri < len(recs) - 1 else ''))
     out.append(']')
     return '\n'.join(out) + '\n'
+
+
+def text_keys_of(recordings):
+    """The keys ("lang:work/section") of the texts that these recordings name."""
+    return {f"{t['lang']}:{t['work']}/{t['section']}" for r in recordings for t in r['texts']}
+
+
+def prune_texts(texts, keep):
+    """texts.json holds only the texts a record names: drop the others (an earlier run of a batch may have used them)."""
+    return {k: v for k, v in texts.items() if k in keep}

@@ -8,7 +8,7 @@ import json, sys, os, re, hashlib, copy, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from harvest import norm
 from align import analyse_description
-from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, j
+from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, j, text_keys_of, prune_texts
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -310,7 +310,16 @@ def main(entries_path, name):
     tp = os.path.join(out, 'texts.json')
     allt = json.load(open(tp)) if os.path.exists(tp) else {}
     allt.update(texts)
+    keep = text_keys_of(recs)                                   # the texts of this batch and of every other batch
+    for f in os.listdir(os.path.join(out, 'recordings')):
+        if f.endswith('.json') and f != name + '.json':
+            with open(os.path.join(out, 'recordings', f)) as fh:
+                keep |= text_keys_of(json.load(fh))
+    pruned = sorted(set(allt) - keep)
+    allt = prune_texts(allt, keep)
     open(tp, 'w').write(dump_texts(allt))
+    if pruned:
+        print(len(pruned), 'texts no record names any more were dropped from texts.json')
     open(os.path.join(out, 'recordings', name + '.json'), 'w').write(dump_records(recs))
     print(len(texts), 'texts;', len(recs), 'recordings written to recordings/' + name + '.json')
 

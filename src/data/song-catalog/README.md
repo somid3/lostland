@@ -2,13 +2,14 @@
 
 One record for every recording of the Bahá'í writings set to music, on any platform and in any language, tied to the words of the official text that it sings. The aim: show a song beside the exact words it sings, highlight a phrase the song repeats, and let a reader of one language find the songs of the same passage in other languages.
 
-This folder is data only. Nothing in the site reads it yet. It holds a **sample** (18 recordings) to test the format; the full catalog comes after the sample is approved.
+This folder is data only. Nothing in the site reads it yet. It holds a **sample** (18 recordings) to test the format and a first fill from the owner's YouTube playlist "Top 300 Baha'i music" (`recordings/playlist.json`: the songs that sing a text Daily holds; `PLAYLIST.md` says what became of every video of that list); the full catalog comes after the owner has reviewed these.
 
 | File | What it is |
 |---|---|
-| `recordings/*.json` | the records, one array per file (`sample.json` for now) |
+| `recordings/*.json` | the records, one array per file (`sample.json`, `playlist.json`) |
 | `texts.json` | the official texts the records point at: a snapshot of what Daily shows, so a record can be checked without the site |
 | `REVIEW.md` | generated sheet for the owner: every recording with the words it sings, in order |
+| `PLAYLIST.md` | generated sheet: every video of the owner's playlist and what became of it (a record, or why not), with the views its page showed |
 | `types.ts` | the types (and `index.ts`: typed data, `recordingsOf`, `locateSpan`) |
 | `../../../scripts/check-song-catalog.mjs` | the check; `--review` writes `REVIEW.md` |
 
