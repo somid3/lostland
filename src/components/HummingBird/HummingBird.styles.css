@@ -94,19 +94,25 @@ html[data-theme='dark'] .hb-feet {
   stroke: #c9c9c9;
 }
 
-/* sitting: wings folded, feet down */
-.hummingbird[data-state='perched'] .hb-wing {
+/* sitting (and before it comes): wings folded, feet down */
+.hb-wing {
   display: none;
 }
-.hummingbird:not([data-state='perched']) .hb-fold,
-.hummingbird:not([data-state='perched']) .hb-feet {
+.hummingbird[data-state='flying'] .hb-fold,
+.hummingbird[data-state='flying'] .hb-feet,
+.hummingbird[data-state='hovering'] .hb-fold,
+.hummingbird[data-state='hovering'] .hb-feet {
   display: none;
 }
-/* flying and hovering: the wings sweep up and down, a blur */
-.hummingbird:not([data-state='perched']) .hb-wing {
+/* flying and hovering: the wings sweep up and down, a blur. Only then,
+   so the page is idle while the bird sits */
+.hummingbird[data-state='flying'] .hb-wing,
+.hummingbird[data-state='hovering'] .hb-wing {
+  display: inline;
   animation: hb-beat 0.07s ease-in-out infinite alternate;
 }
-.hummingbird:not([data-state='perched']) .hb-wing--far {
+.hummingbird[data-state='flying'] .hb-wing--far,
+.hummingbird[data-state='hovering'] .hb-wing--far {
   animation-delay: -0.035s;
 }
 @keyframes hb-beat {

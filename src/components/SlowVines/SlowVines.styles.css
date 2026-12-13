@@ -1,0 +1,88 @@
+/* ============================================================
+   SlowVines — thin stems creeping along the About page's frame
+   over five minutes, joining the four corners. Thinner and
+   quieter than the corner branches, in their palette (the
+   --ab-* colours set on .about). Over the whole frame, beside
+   the corners and under the letter; it never takes the pointer.
+   The Web Animations in SlowVines.logic.ts hide every part
+   until it grows; without them (reduced motion) all shows.
+   ============================================================ */
+.slow-vines {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  user-select: none;
+}
+/* nothing shows until each part's animation holds it hidden */
+.slow-vines:not([data-ready]) {
+  visibility: hidden;
+}
+/* right to left: the frame mirrors, as the corners do */
+[dir='rtl'] .slow-vines {
+  transform: scaleX(-1);
+}
+.slow-stem {
+  fill: none;
+  stroke: var(--ab-olive);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  opacity: 0.9;
+}
+.slow-stem--tendril {
+  stroke: var(--ab-twig);
+}
+.slow-leaf,
+.slow-bud,
+.slow-blossom,
+.slow-dot {
+  transform-box: fill-box;
+}
+.slow-leaf,
+.slow-bud {
+  transform-origin: 0 50%;
+}
+.slow-blossom,
+.slow-dot {
+  transform-origin: 50% 50%;
+}
+.slow-leaf {
+  fill: var(--ab-leaf);
+  opacity: 0.85;
+}
+.slow-leaf.is-blue {
+  fill: var(--ab-blue);
+}
+.slow-bud-body {
+  stroke-width: 0.06;
+}
+.slow-bud--peach .slow-bud-body {
+  fill: var(--ab-rose);
+  stroke: var(--ab-rose-edge);
+}
+.slow-bud--pink .slow-bud-body {
+  fill: var(--ab-pink);
+  stroke: var(--ab-pink-edge);
+}
+.slow-bud-cup {
+  fill: none;
+  stroke: var(--ab-twig);
+  stroke-width: 0.12;
+  stroke-linecap: round;
+}
+.slow-blossom {
+  fill: var(--ab-pink);
+  stroke: var(--ab-pink-edge);
+  stroke-width: 0.06;
+}
+.slow-blossom-heart {
+  fill: var(--gold-400);
+  stroke: var(--gold-700);
+}
+.slow-dot {
+  fill: var(--gold-500);
+}

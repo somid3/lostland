@@ -3,7 +3,8 @@
  * branch on the left of the letter and visits 20 places: branches on
  * either side, open air round the letter where it hovers, close to the
  * viewer, and deep among the branches behind them; it rests, then goes
- * round again. Positions are measured on the page at each take-off, so it
+ * round again. Twice a round it comes to the newest growth of the slow
+ * vines. Positions are measured on the page at each take-off, so it
  * stays on its branches at any width and in either writing direction.
  */
 import { useEffect, useRef } from 'react';
@@ -20,14 +21,14 @@ export const TOUR: Stop[] = [
   { kind: 'behind', corner: 'bl', x: 62, y: 140 },
   { kind: 'perch', side: 'left', n: 1 },
   { kind: 'near', fx: 0.3, fy: 0.58, scale: 2.3 },
-  { kind: 'hover', fx: 0.95, fy: 0.5 },
+  { kind: 'vine', side: 'right' },
   { kind: 'behind', corner: 'br', x: 140, y: 58 },
   { kind: 'perch', side: 'right', n: 2 },
   { kind: 'hover', fx: 0.5, fy: 0.03 },
   { kind: 'near', fx: 0.5, fy: 0.5, scale: 2.7 },
   { kind: 'behind', corner: 'tl', x: 58, y: 132 },
   { kind: 'perch', side: 'left', n: 2 },
-  { kind: 'hover', fx: 0.05, fy: 0.5 },
+  { kind: 'vine', side: 'left' },
   { kind: 'perch', side: 'right', n: 3 },
   { kind: 'hover', fx: 0.5, fy: 0.96 },
   { kind: 'perch', side: 'left', n: 0 },
@@ -39,6 +40,7 @@ const STAY: Record<Stop['kind'], [number, number]> = {
   hover: [1300, 2300],
   near: [1600, 2400],
   behind: [1200, 1900],
+  vine: [1600, 2600],
 };
 /** The rest on a branch after a round, before the next. */
 const REST = 9000;
@@ -55,6 +57,29 @@ function cornerToFrame(frame: HTMLElement, p: CornerPoint): { x: number; y: numb
   return { x: at.x - box.left, y: at.y - box.top };
 }
 
+/**
+ * The newest grown place of the slow vines on one side (SlowVines marks
+ * them with data-visit, the phase second each has grown by), in frame
+ * pixels; null before anything there has grown.
+ */
+function newestGrowth(frame: HTMLElement, side: 'left' | 'right'): { x: number; y: number } | null {
+  const svg = frame.querySelector<SVGSVGElement>('.slow-vines');
+  const ctm = svg?.getScreenCTM();
+  if (!svg || !ctm || svg.dataset.began === undefined) return null;
+  const now = ((performance.now() - Number(svg.dataset.began)) / 1000) * Number(svg.dataset.speed ?? 1);
+  const box = frame.getBoundingClientRect();
+  let best: { x: number; y: number; at: number } | null = null;
+  for (const el of svg.querySelectorAll<SVGCircleElement>('[data-visit]')) {
+    const at = Number(el.dataset.visit);
+    if (at > now) continue;
+    const p = new DOMPoint(el.cx.baseVal.value, el.cy.baseVal.value).matrixTransform(ctm);
+    const x = p.x - box.left;
+    if ((side === 'left') !== x < box.width / 2) continue;
+    if (!best || at > best.at) best = { x, y: p.y - box.top, at };
+  }
+  return best;
+}
+
 /** Where a stop is, on the page as it stands now. */
 export function locate(frame: HTMLElement, stop: Stop, perches: CornerPoint[]): Pose {
   const w = frame.clientWidth;
@@ -62,6 +87,7 @@ export function locate(frame: HTMLElement, stop: Stop, perches: CornerPoint[]): 
   const place = (fx: number, fy: number) => ({ x: fx * w, y: fy * h });
   if (stop.kind === 'hover') return { ...place(stop.fx, stop.fy), scale: 1, back: false };
   if (stop.kind === 'near') return { ...place(stop.fx, stop.fy), scale: stop.scale, back: false };
+  if (stop.kind === 'vine') return { ...(newestGrowth(frame, stop.side) ?? place(stop.side === 'left' ? 0.05 : 0.95, 0.5)), scale: 1, back: false };
   if (stop.kind === 'behind') return { ...(cornerToFrame(frame, stop) ?? place(0.5, 0.5)), scale: 0.78, back: true };
   const seats = perches
     .map((p) => cornerToFrame(frame, p))
@@ -89,6 +115,8 @@ export function useHummingBird(perches: CornerPoint[], arriveAt: number) {
     const bird = birdRef.current;
     const frame = bird?.parentElement;
     if (!bird || !frame) return;
+    // test only: ?bird=0 keeps it away, to measure the page without it
+    if (new URLSearchParams(window.location.search).get('bird') === '0') return;
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const first: Stop = { kind: 'perch', side: 'left', n: 0 };
 

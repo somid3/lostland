@@ -8,12 +8,14 @@
  * and a few gold dots. The branches are a picture only
  * (aria-hidden), placed absolutely so they never move the text. A server
  * component: CSS grows the branches, once; reduced motion shows them grown.
- * Then a hummingbird (HummingBird, the page's one client part) comes to a
+ * Then thin vines (SlowVines) creep from the corners along the edges for
+ * five minutes until they join, and a hummingbird (HummingBird) comes to a
  * branch on the left and flies round the letter.
  */
 import { Fragment } from 'react';
 import { HummingBird } from '@/components/HummingBird';
 import { SectionNav } from '@/components/SectionNav';
+import { SlowVines } from '@/components/SlowVines';
 import { CORNER_H, CORNER_W, type BranchFlower, type BranchPart } from '@/lib/about-branches';
 import { aboutLetterView } from './AboutLetter.logic';
 import type { AboutLetterProps, PlacedCorner } from './AboutLetter.types';
@@ -162,6 +164,7 @@ export const AboutLetter = ({ locale }: AboutLetterProps) => {
             )}
           </p>
           <p className="about-hope">{view.hope}</p>
+          <SlowVines startAt={view.grownAt} />
           <HummingBird perches={view.perches} arriveAt={view.grownAt} />
         </section>
       </main>

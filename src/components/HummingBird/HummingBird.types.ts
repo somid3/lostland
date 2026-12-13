@@ -23,13 +23,15 @@ export interface HummingBirdProps {
  * - perch: sit on a branch on that side (the nth perch there, wrapping);
  * - hover: hang in the air at a place given as fractions of the frame;
  * - near: hover close to the viewer, large and in front of everything;
- * - behind: hover deep among a corner's branches, behind them.
+ * - behind: hover deep among a corner's branches, behind them;
+ * - vine: hover by the newest growth of the slow vines on that side.
  */
 export type Stop =
   | { kind: 'perch'; side: 'left' | 'right'; n: number }
   | { kind: 'hover'; fx: number; fy: number }
   | { kind: 'near'; fx: number; fy: number; scale: number }
-  | { kind: 'behind'; corner: Corner; x: number; y: number };
+  | { kind: 'behind'; corner: Corner; x: number; y: number }
+  | { kind: 'vine'; side: 'left' | 'right' };
 
 /** Where the bird is at a moment: frame pixels (its feet), size, layer. */
 export interface Pose {
