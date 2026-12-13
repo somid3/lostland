@@ -12,13 +12,30 @@ export type InitialTint = 'rose' | 'blue';
 export const tintFor = (kind: 'quote' | 'prayer'): InitialTint => (kind === 'quote' ? 'rose' : 'blue');
 
 /**
- * The tile's letter for a paragraph: its first character as a plain a–z
- * letter ("Ḥ" → "h"), or null when it opens with anything else (a quotation
- * mark, say) — then the paragraph is simply set as it is.
+ * The accented capitals that have a tile of their own, by precomposed
+ * character -> file stem (public/images/initials/<stem>-<tint>.svg). Keep in
+ * step with ACCENTED in scripts/build-initials.py.
+ */
+const ACCENTED: Record<string, string> = {
+  Á: 'a-acute', É: 'e-acute', Í: 'i-acute', Ó: 'o-acute', Ú: 'u-acute', Ñ: 'n-tilde', Ü: 'u-diaeresis',
+  À: 'a-grave', È: 'e-grave', Ò: 'o-grave', Ç: 'c-cedilla',
+  Â: 'a-circumflex', Ê: 'e-circumflex', Ô: 'o-circumflex',
+  Ã: 'a-tilde', Õ: 'o-tilde', Ä: 'a-diaeresis', Ö: 'o-diaeresis', Å: 'a-ring', Ø: 'o-stroke',
+};
+
+/**
+ * The tile's name for a paragraph: its first character, when there is a tile
+ * for it — a plain A–Z letter ("a") or one of the accented capitals above
+ * ("É" → "e-acute"). A paragraph that opens with anything else — a letter
+ * with no tile ("Ḥ"), a letter followed by a separate combining mark,
+ * another script, a quotation mark, or Spanish "¡" / "¿" — has no tile, so
+ * it is simply set as it is and the opening mark stays in the text.
  */
 export function initialOf(para: string): string | null {
-  const letter = (para[0] ?? '').normalize('NFD')[0]?.toLowerCase() ?? '';
-  return /^[a-z]$/.test(letter) ? letter : null;
+  const m = /^(\P{M})(\p{M}?)/u.exec(para);
+  if (!m || m[2]) return null;
+  if (/^[A-Za-z]$/.test(m[1])) return m[1].toLowerCase();
+  return ACCENTED[m[1]] ?? null;
 }
 
 export const initialSrc = (letter: string, tint: InitialTint) => `/images/initials/${letter}-${tint}.svg`;
