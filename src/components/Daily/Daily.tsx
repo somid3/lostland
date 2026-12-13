@@ -125,7 +125,7 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
               );
             // the letter (and a space after a one-letter word like "O") stays
             // in the text, unseen, for copy and share
-            const [lead, rest] = free ? splitFree(para) : splitInitial(para);
+            const [lead, rest] = (free && splitFree(para)) || splitInitial(para);
             return (
               <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
                 {free ? (

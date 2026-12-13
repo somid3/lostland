@@ -14,8 +14,9 @@
  * Reduced motion shows it finished.
  */
 import { useId } from 'react';
-import { penLetter, SQUARE, useWriteWhenSeen } from './FreeInitial.logic';
-import type { FrameStyle, FreeInitialProps } from './FreeInitial.types';
+import { BAND, glyphLetter, penLetter, SQUARE, useFitGlyph, useWriteWhenSeen } from './FreeInitial.logic';
+import type { Vines } from '@/lib/initial-vines';
+import type { FrameStyle, FreeInitialProps, GlyphLetter } from './FreeInitial.types';
 import './FreeInitial.styles.css';
 
 /* the corners' leaf: three petals and a dot, pointing up from 0 0 */
@@ -67,13 +68,128 @@ const ORNAMENT: Record<FrameStyle, React.ReactNode> = {
   ),
 };
 
+/* behind the letter: vines, leaves and flowers (kept clear of the letter
+   by the mask `clear`), then the square's very light gold frame */
+const Scrollwork = ({ vines, frame, gold, clear }: { vines: Vines; frame: FrameStyle; gold: string; clear: string }) => (
+  <>
+      {/* vines, leaves and flowers behind the letter */}
+      <g className="free-initial-vines" mask={`url(#${clear})`}>
+        <g className="free-initial-stems" stroke={`url(#${gold})`}>
+          {vines.stems.map((stem, i) => (
+            <path key={i} d={stem.d} pathLength={1} style={{ '--t': `${stem.at}s`, '--d': `${stem.time}s` } as React.CSSProperties} />
+          ))}
+        </g>
+        {vines.leaves.map((leaf, i) => (
+          <g key={i} transform={`translate(${leaf.x} ${leaf.y}) rotate(${leaf.angle}) scale(${leaf.size})`}>
+            <path className="free-initial-leaf" d={LEAF} style={{ '--t': `${leaf.at}s` } as React.CSSProperties} />
+          </g>
+        ))}
+        {vines.flowers.map((flower, i) => (
+          <g key={i} transform={`translate(${flower.x} ${flower.y}) rotate(${flower.turn}) scale(${flower.r})`}>
+            <g className="free-initial-flower" style={{ '--t': `${flower.at}s` } as React.CSSProperties}>
+              {PETALS.map(([px, py], j) => (
+                <circle key={j} cx={px} cy={py} r="0.42" />
+              ))}
+              <circle className="free-initial-flower-heart" r="0.26" />
+            </g>
+          </g>
+        ))}
+      </g>
+    {/* the square's very light gold frame and its ornament */}
+      <g className="free-initial-frame" stroke={`url(#${gold})`} fill={`url(#${gold})`}>
+        <path className="free-initial-rule" d={`M4 4H${SQUARE - 4}V${SQUARE - 4}H4Z`} pathLength={1} />
+        <g className="free-initial-ornament">
+          {[0, 90, 180, 270].map((turn) => (
+            <g key={turn} transform={turn ? `rotate(${turn} ${SQUARE / 2} ${SQUARE / 2})` : undefined}>
+              {ORNAMENT[frame]}
+            </g>
+          ))}
+        </g>
+      </g>
+  </>
+);
+
+/* gold leaf catching the light, as on the gilt corners */
+const Gold = ({ id, box }: { id: string; box: [number, number, number, number] }) => (
+  <linearGradient id={id} gradientUnits="userSpaceOnUse" x1={box[0]} y1={box[1]} x2={box[2]} y2={box[3]}>
+    <stop offset="0" style={{ stopColor: 'var(--gold-700)' }} />
+    <stop offset="0.25" style={{ stopColor: 'var(--gold-500)' }} />
+    <stop offset="0.4" style={{ stopColor: 'var(--gold-300)' }} />
+    <stop offset="0.55" style={{ stopColor: 'var(--gold-400)' }} />
+    <stop offset="0.75" style={{ stopColor: 'var(--gold-500)' }} />
+    <stop offset="1" style={{ stopColor: 'var(--gold-700)' }} />
+  </linearGradient>
+);
+
+const timing = (l: { inkAt: number; frameAt: number; ornamentAt: number }, more: Record<string, string> = {}) =>
+  ({ '--ink-at': `${l.inkAt}s`, '--frame-at': `${l.frameAt}s`, '--ornament-at': `${l.ornamentAt}s`, ...more }) as React.CSSProperties;
+
+/*
+ * A letter of a script we have no pen paths for, set in the visitor's own
+ * font: a broad pen sweeps across it in the script's writing direction and
+ * leaves the ink behind; then a gold edge shows just inside its outline.
+ */
+const GlyphInitial = ({ glyph, tint }: { glyph: GlyphLetter; tint: FreeInitialProps['tint'] }) => {
+  const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
+  useFitGlyph(ref, glyph.text);
+  const id = useId().replace(/:/g, '');
+  const frameGold = `free-initial-frame${id}`;
+  const clear = `free-initial-clear${id}`;
+  const reveal = `free-initial-reveal${id}`;
+  const inside = `free-initial-inside${id}`;
+  const text = (props: React.SVGProps<SVGTextElement>) => (
+    <text className="free-initial-glyph-text" x="0" y="0" textAnchor="middle" direction={glyph.rtl ? 'rtl' : 'ltr'} fontSize="100" {...props}>
+      {glyph.text}
+    </text>
+  );
+  return (
+    <svg
+      ref={ref}
+      className={`free-initial free-initial--${tint} free-initial--glyph free-initial--${glyph.script}${glyph.rtl ? ' free-initial--rtl' : ''}${seen ? ' is-writing' : ''}`}
+      viewBox={`0 0 ${SQUARE} ${SQUARE}`}
+      style={timing(glyph, { '--sweep-time': `${glyph.sweepTime}s`, '--gilt-at': `${glyph.giltAt}s` })}
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE]} />
+        <mask id={clear} maskUnits="userSpaceOnUse" x="0" y="0" width={SQUARE} height={SQUARE}>
+          <rect width={SQUARE} height={SQUARE} fill="#fff" />
+          <g data-fit="">{text({ className: 'free-initial-glyph-halo' })}</g>
+        </mask>
+        {/* the pen's sweep, laying the ink down as it goes */}
+        <mask id={reveal} maskUnits="userSpaceOnUse" x="-20" y="-20" width={SQUARE + 40} height={SQUARE + 40}>
+          <path className="free-initial-sweep" d={glyph.sweep} pathLength={1} strokeWidth={BAND} />
+        </mask>
+        <clipPath id={inside}>
+          <g data-fit="">{text({})}</g>
+        </clipPath>
+      </defs>
+      <Scrollwork vines={glyph.vines} frame={glyph.frame} gold={frameGold} clear={clear} />
+      <g className="free-initial-glyph" mask={`url(#${reveal})`}>
+        <g data-fit="">{text({ className: 'free-initial-glyph-text free-initial-glyph-ink', 'data-measure': '' } as React.SVGProps<SVGTextElement>)}</g>
+      </g>
+      <g className="free-initial-glyph-gilt" clipPath={`url(#${inside})`}>
+        <g data-fit="">{text({ className: 'free-initial-glyph-text free-initial-glyph-edge', stroke: `url(#${frameGold})` })}</g>
+      </g>
+    </svg>
+  );
+};
+
+const penData = (letter: string) => penLetter(letter) ?? penLetter(letter.normalize('NFD')[0]);
+
 export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
+  const glyph = penData(letter) ? null : glyphLetter(letter);
+  return glyph ? <GlyphInitial key={letter} glyph={glyph} tint={tint} /> : <PenInitial letter={letter} tint={tint} />;
+};
+
+const PenInitial = ({ letter, tint }: FreeInitialProps) => {
   const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
   const id = useId().replace(/:/g, '');
   const gold = `free-initial-gold${id}`;
   const frameGold = `free-initial-frame${id}`;
   const clear = `free-initial-clear${id}`;
-  const pen = penLetter(letter) ?? penLetter(letter.normalize('NFD')[0]);
+  const pen = penData(letter);
   if (!pen) return null;
   const [x, y, w, h] = pen.box;
   return (
@@ -81,25 +197,13 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
       ref={ref}
       className={`free-initial free-initial--${tint}${seen ? ' is-writing' : ''}`}
       viewBox={`0 0 ${SQUARE} ${SQUARE}`}
-      style={{ '--ink-at': `${pen.inkAt}s`, '--sprig-at': `${pen.sprig.at}s`, '--frame-at': `${pen.frameAt}s`, '--ornament-at': `${pen.ornamentAt}s` } as React.CSSProperties}
+      style={timing(pen, { '--sprig-at': `${pen.sprig.at}s` })}
       aria-hidden="true"
       focusable="false"
     >
-      {/* gold leaf catching the light, as on the gilt corners */}
       <defs>
-        {[
-          [gold, x, y, x + w, y + h],
-          [frameGold, 0, 0, SQUARE, SQUARE],
-        ].map(([key, x1, y1, x2, y2]) => (
-          <linearGradient key={key} id={String(key)} gradientUnits="userSpaceOnUse" x1={x1} y1={y1} x2={x2} y2={y2}>
-            <stop offset="0" style={{ stopColor: 'var(--gold-700)' }} />
-            <stop offset="0.25" style={{ stopColor: 'var(--gold-500)' }} />
-            <stop offset="0.4" style={{ stopColor: 'var(--gold-300)' }} />
-            <stop offset="0.55" style={{ stopColor: 'var(--gold-400)' }} />
-            <stop offset="0.75" style={{ stopColor: 'var(--gold-500)' }} />
-            <stop offset="1" style={{ stopColor: 'var(--gold-700)' }} />
-          </linearGradient>
-        ))}
+        <Gold id={gold} box={[x, y, x + w, y + h]} />
+        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE]} />
         {/* the vines keep clear of the letter: masked out round its strokes */}
         <mask id={clear} maskUnits="userSpaceOnUse" x="0" y="0" width={SQUARE} height={SQUARE}>
           <rect width={SQUARE} height={SQUARE} fill="#fff" />
@@ -111,40 +215,7 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
           </g>
         </mask>
       </defs>
-      {/* vines, leaves and flowers behind the letter */}
-      <g className="free-initial-vines" mask={`url(#${clear})`}>
-        <g className="free-initial-stems" stroke={`url(#${frameGold})`}>
-          {pen.vines.stems.map((stem, i) => (
-            <path key={i} d={stem.d} pathLength={1} style={{ '--t': `${stem.at}s`, '--d': `${stem.time}s` } as React.CSSProperties} />
-          ))}
-        </g>
-        {pen.vines.leaves.map((leaf, i) => (
-          <g key={i} transform={`translate(${leaf.x} ${leaf.y}) rotate(${leaf.angle}) scale(${leaf.size})`}>
-            <path className="free-initial-leaf" d={LEAF} style={{ '--t': `${leaf.at}s` } as React.CSSProperties} />
-          </g>
-        ))}
-        {pen.vines.flowers.map((flower, i) => (
-          <g key={i} transform={`translate(${flower.x} ${flower.y}) rotate(${flower.turn}) scale(${flower.r})`}>
-            <g className="free-initial-flower" style={{ '--t': `${flower.at}s` } as React.CSSProperties}>
-              {PETALS.map(([px, py], j) => (
-                <circle key={j} cx={px} cy={py} r="0.42" />
-              ))}
-              <circle className="free-initial-flower-heart" r="0.26" />
-            </g>
-          </g>
-        ))}
-      </g>
-      {/* the square's very light gold frame and its ornament */}
-      <g className="free-initial-frame" stroke={`url(#${frameGold})`} fill={`url(#${frameGold})`}>
-        <path className="free-initial-rule" d={`M4 4H${SQUARE - 4}V${SQUARE - 4}H4Z`} pathLength={1} />
-        <g className="free-initial-ornament">
-          {[0, 90, 180, 270].map((turn) => (
-            <g key={turn} transform={turn ? `rotate(${turn} ${SQUARE / 2} ${SQUARE / 2})` : undefined}>
-              {ORNAMENT[pen.frame]}
-            </g>
-          ))}
-        </g>
-      </g>
+      <Scrollwork vines={pen.vines} frame={pen.frame} gold={frameGold} clear={clear} />
       <g transform={pen.place}>
         {pen.strokes.map((stroke, i) => (
           <g key={i} className="free-initial-ink" transform={stroke.dx || stroke.dy ? `translate(${stroke.dx} ${stroke.dy})` : undefined} style={{ '--t': `${stroke.delay}s`, '--d': `${stroke.duration}s` } as React.CSSProperties}>

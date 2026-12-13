@@ -52,3 +52,28 @@ export interface PenLetter {
   /** Width (letter units) of the clear band the vines keep round each stroke. */
   halo: number;
 }
+
+/** Scripts written with the visitor's own fonts, not our pen paths. */
+export type GlyphScript = 'arabic' | 'devanagari' | 'thai' | 'ethiopic' | 'cjk';
+
+/**
+ * A letter of a script we have no pen paths for (Arabic, Persian, Hindi,
+ * Thai, Amharic, Chinese, Japanese): set in the visitor's own font, so its
+ * shape, joins and marks are right, and brought out by a pen sweeping
+ * across it in the script's writing direction.
+ */
+export interface GlyphLetter {
+  text: string;
+  script: GlyphScript;
+  rtl: boolean;
+  /** The sweep that reveals the ink (square units), and how long it takes (s). */
+  sweep: string;
+  sweepTime: number;
+  /** When the gold edge shows inside the letter (s). */
+  giltAt: number;
+  inkAt: number;
+  frame: FrameStyle;
+  frameAt: number;
+  ornamentAt: number;
+  vines: Vines;
+}
