@@ -1,0 +1,38 @@
+[
+  {
+    "id": "music-of-hope-blessed-is-the-spot",
+    "title": "Blessed is the spot",
+    "artist": "Music of Hope",
+    "year": 2025,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "by": "Music of Hope . Baha'i Prayers", "count": {"metric": "views", "n": 76781, "read": "2026-12-13"}}
+    ],
+    "popularity": 76781,
+    "texts": [
+      {"lang": "en", "work": "bahai-prayers", "section": "front-1", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-13", "at": "521936016"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "Blessed is the spot, and the house, and the place, and the city, and the heart, and the mountain, and the refuge, and the cave, and the valley, and the land, and the sea, and the island, and the meadow where mention of God hath been made, and His praise glorified."}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "retrieved": "2026-12-13", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."},
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "shows": "The page says \"Music video generated using Google Veo 3\" and \"Music Produced using an AI Music Studio\".", "retrieved": "2026-12-13"}
+    ],
+    "genres": {"values": ["r&b", "rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "shows": "title: \"Blessed is the spot | Hip Hop & R&B | New Music\""},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
+    "flags": ["ai-suspected"],
+    "origin": "the owner's own picks, position 1",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-13", "ref": "chosen by the owner (their own pick, relayed 2026-12-13)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "read": "2026-12-13"}
+    ],
+    "review": {"status": "pending"}
+  }
+]

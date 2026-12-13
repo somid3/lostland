@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  A nightly run of the music analyzer: at 03:30 every day it measures what is in the inbox. Install (SETUP-MAC.md, "Every night"):
+    sed -e "s|__HOME__|$HOME|g" -e "s|__REPO__|$PWD|g" tasks/music-analyzer/com.lostland.music-analyzer.plist \
+      > ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
+    launchctl bootstrap "gui/$(id -u)" ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
+  It changes files in the repository (src/data/song-catalog); it never commits or pushes: look at `git diff` and commit yourself.
+  Essentia through Docker needs Docker Desktop (or OrbStack) running at that hour; native Essentia needs nothing running.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.lostland.music-analyzer</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/Lostland/analyzer-venv/bin/python</string>
+    <string>__REPO__/tasks/music-analyzer/analyzer.py</string>
+    <string>run</string>
+    <string>--min-age</string>
+    <string>300</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>3</integer>
+    <key>Minute</key>
+    <integer>30</integer>
+  </dict>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>__HOME__/Lostland/music-inbox/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Lostland/music-inbox/launchd.log</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>Nice</key>
+  <integer>10</integer>
+  <key>LowPriorityIO</key>
+  <true/>
+</dict>
+</plist>

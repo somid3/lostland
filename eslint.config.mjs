@@ -17,7 +17,8 @@ const config = [
       'react-hooks/preserve-manual-memoization': 'off',
     },
   },
-  { ignores: ['.next/**', 'out/**', 'public/**', 'next-env.d.ts', '.cache/**'] },
+  // tasks/ holds the background jobs (Python, shell, node): they never ship to visitors and are not part of the site's code.
+  { ignores: ['.next/**', 'out/**', 'public/**', 'next-env.d.ts', '.cache/**', 'tasks/**'] },
 ];
 
 export default config;
