@@ -144,30 +144,75 @@ export interface Source {
   unknown?: true;
 }
 
-export type Basis = 'stated' | 'inferred' | 'unknown';
+export type Basis = 'stated' | 'inferred' | 'measured' | 'unknown';
+
+/**
+ * One thing measured from the audio of the recording by scripts/music-analyzer. The audio file is never kept or committed: only its
+ * SHA-256 is, with the tool that listened, its version, the model, the date, and the recording's own page (one of its `links`).
+ */
+interface MeasurementBase {
+  /** 'librosa' (tempo) or 'essentia' (genres, instruments, mood, voices). */
+  tool: string;
+  version: string;
+  /** The trained model (Essentia) or the method (librosa). */
+  model?: string;
+  /** YYYY-MM-DD. */
+  date: string;
+  /** SHA-256 of the audio file that was listened to, 64 hex digits. */
+  sha256: string;
+  /** The recording's own page. */
+  url: string;
+  /** Only on `suggested`: why the measurement was not adopted (below the minimum confidence, or it differs from a stated value). */
+  why?: string;
+}
+
+/** A measurement of genres, voices, instruments or mood: each word (of vocabulary.json) with its confidence from 0 to 1. */
+export interface WordMeasurement extends MeasurementBase {
+  confidences: Record<string, number>;
+}
+
+/** A measurement of the tempo: beats per minute (one decimal), its confidence from 0 to 1, and the class by measurement-rules.json. */
+export interface TempoMeasurement extends MeasurementBase {
+  bpm: number;
+  confidence: number;
+  value: 'slow' | 'medium' | 'fast';
+}
 
 /**
  * One kind of sound fact about a recording (genres, voices, instruments, mood). The words are those of vocabulary.json.
- * No one listened and no audio was fetched: a value comes from a written source only. `stated`: a page says it;
- * `inferred`: judged from what a page says (an artist field naming three people is a group), `shows` says how;
- * `unknown`: nothing written says it, `values` is empty.
+ * `stated`: a page says it. `inferred`: judged from what a page says (an artist field naming three people is a group); `shows` says how.
+ * `measured`: every value was heard in the audio by `scripts/music-analyzer` at or above the minimum confidence of the field
+ * (src/data/song-catalog/measurement-rules.json); `measured` lists the measurements. `unknown`: nothing written or measured says it,
+ * `values` is empty. A stated field is never overwritten by a measurement: a measurement that differs is listed in `suggested`.
  */
 export interface SoundField {
   values: string[];
   basis: Basis;
-  /** The page the value was read from (when basis is not unknown). */
+  /** The page the value was read from, or for `measured` the recording's own page (when basis is not unknown). */
   url?: string;
-  /** The words of that page it rests on. */
+  /** The words of that page it rests on, or what was measured. */
   shows?: string;
+  /**
+   * What was heard in the audio and adopted. With basis `measured` every value rests on it; with basis `inferred` it adds words
+   * (for example who sings) to the inferred ones, which `was` keeps.
+   */
+  measured?: WordMeasurement[];
+  /** Measured but not adopted: below the minimum confidence, or beside a stated value that is kept. Each says why. */
+  suggested?: WordMeasurement[];
+  /** The field as it was before a measurement replaced or extended it (inferred or unknown, never stated). */
+  was?: SoundField;
 }
 
 export interface TempoField {
   value?: 'slow' | 'medium' | 'fast';
-  /** Beats per minute, only when a page states it (basis stated); never guessed. */
+  /** Beats per minute: stated by a page (basis stated), or the measured tempo rounded (basis measured); never guessed. */
   bpm?: number;
   basis: Basis;
   url?: string;
   shows?: string;
+  measured?: TempoMeasurement[];
+  suggested?: TempoMeasurement[];
+  was?: TempoField;
 }
 
 export interface Recording {

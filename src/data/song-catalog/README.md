@@ -9,6 +9,8 @@ This folder is data only. Nothing in the site reads it yet. It holds a **sample*
 | `recordings/*.json` | the records, one array per file (`sample.json`, `playlist.json`) |
 | `texts.json` | the official texts the records point at: a snapshot of what Daily shows, so a record can be checked without the site |
 | `vocabulary.json` | the words the sound fields may use (genres, voices, instruments, tempo, mood), in one place; the check enforces them |
+| `measurement-rules.json` | what a measurement from audio turns into: the minimum confidence per field, the tempo classes, and which word each model label stands for |
+| `measurements.json` | what `scripts/music-analyzer` measured, one line per recording, with the SHA-256 of the audio file it listened to (created by the first run; never the audio itself) |
 | `REVIEW.md` | generated sheet for the owner: every recording with the words it sings, in order |
 | `PLAYLIST.md` | generated sheet: every video of the owner's playlist and what became of it (a record, or why not), with the views its page showed |
 | `OWNER-PICKS.md` | the same sheet for songs the owner picked one by one (not on a list) |
@@ -139,9 +141,10 @@ Each field says how it is known (`basis`) and where (`url`, and `shows`: the wor
 |---|---|
 | `stated` | a page says it: a tag (`Folk`), a genre field, a title, a credit line (`Ali Youssefi – Vocals, Guitar`) |
 | `inferred` | judged from what a page says, and `shows` says how: an artist field that names three people is a `group` |
-| `unknown` | nothing written says it; the values are empty. **Nothing is guessed, and `bpm` only when a page states it** |
+| `measured` | heard in the audio by `scripts/music-analyzer` at or above the minimum confidence of the field (see "Measured from audio" below); `measured` lists what was heard, with the tool, version, model, confidence, date and the SHA-256 of the audio file |
+| `unknown` | nothing written or measured says it; the values are empty. **Nothing is guessed, and `bpm` only when a page states it or it was measured** |
 
-No one listened and no audio was downloaded: the values come from written sources only (title, channel, the uploader's tags, SoundCloud's genre field, hashtag lines and short credit lines of a description). The credits of an album (a line naming the tracks a musician plays on) say nothing about one song and are not used. A line that carries the words of the text is not a credit. The words are those of `vocabulary.json`, which the check enforces:
+Until audio has been measured, no one listened and no audio was downloaded: the values come from written sources only (title, channel, the uploader's tags, SoundCloud's genre field, hashtag lines and short credit lines of a description). The credits of an album (a line naming the tracks a musician plays on) say nothing about one song and are not used. A line that carries the words of the text is not a credit. The words are those of `vocabulary.json`, which the check enforces:
 
 - `genres`: a cappella, chant, children's, classical/choral, country, electronic/techno, folk, gospel, jazz, persian classical, pop, r&b, rap/hip-hop, reggae, rock, world.
 - `voices`: at most one of `solo`, `duet`, `group`, `choir`, `instrumental`; then at most one of `male`, `female`, `mixed`, and `children`. An instrumental recording has no voice words. A named lead with backing singers counts as one.
@@ -149,7 +152,25 @@ No one listened and no audio was downloaded: the values come from written source
 - `tempo`: `slow`, `medium` or `fast`, and `bpm` (a whole number) only when a page states it.
 - `mood` (optional): `meditative`, `joyful`, `solemn`.
 
-Most values are still `unknown`; the coverage (stated / inferred / unknown) is printed by the check script and by `python3 scripts/song-catalog/sound.py --coverage`. A person who listens, or an album note, can set a field by hand: put `"sound": {"genres": {...}}` in the entry, and the record takes that value instead of the computed one (it still needs `url` and `shows`).
+Most values are still `unknown`; the coverage (stated / inferred / measured / unknown) is printed by the check script and, for the written sources only, by `python3 scripts/song-catalog/sound.py --coverage`. A person who listens, or an album note, can set a field by hand: put `"sound": {"genres": {...}}` in the entry, and the record takes that value instead of the computed one (it still needs `url` and `shows`).
+
+### Measured from audio
+
+`scripts/music-analyzer/` listens to audio files **the owner supplies** (it never downloads audio and never contacts YouTube or any other music site) and measures tempo (librosa) and, when Essentia and its models are set up, genre, instruments, mood and voice. Setup and use: `scripts/music-analyzer/SETUP-MAC.md`. What it leaves in the catalog:
+
+- **No audio.** The audio file is moved to `done/` or deleted once it is measured, and nothing audio is ever committed. Only the **SHA-256 of the file** is kept (so the same file is never measured twice, and the number can be traced to a file), with the **recording's own page** (one of its `links`) as the source of the measurement.
+- **`measurements.json`** holds what the tools said, per recording (tempo in beats per minute and its confidence; each Essentia model with the labels that stand for a word). **`recordings/*.json`** holds the result of the rules applied to it. `python3 scripts/song-catalog/measured.py` applies the store again without audio (after a rule changes), and `build.py` applies it on every rebuild, so a rebuild never loses a measurement.
+- **Only words of `vocabulary.json`.** `measurement-rules.json` says which word each model label stands for (`Folk, World, & Country---Folk` is `folk`; `Rock---*` is `rock` unless an exact label says otherwise). A label with no word is listed in the analyzer's report and **never stored**. Words the models cannot hear are never produced: `a cappella`, `chant`, `persian classical`, the Persian instruments, `solo`, `duet`, `group`, `choir`, `mixed`, `children`, `solemn`.
+- **Confidence decides.** A word at or above the field's minimum (genres 0.45, instruments 0.5, mood 0.5, voices 0.8, tempo 0.6) is **measured**; a word from 0.25 up to the minimum is only a **suggestion** (`suggested`, each with `why`); below 0.25 it is dropped. The thresholds are guesses, not calibrated: they are written in `measurement-rules.json` so they can be changed in one place.
+- **A stated value is never overwritten.** If the audio disagrees with a stated field, the stated values stay, the measurement goes to `suggested`, and the analyzer's report lists both. A measured word replaces or extends an `inferred` or `unknown` field (an inferred `solo` stays when a measured `male` is added: the field keeps basis `inferred`, with `measured` showing what was heard). `was` keeps the field as it was before, so the measurement can be taken back out.
+- **Tempo.** `bpm` is the measured tempo rounded to a whole number (the one-decimal value is in `measured`), and `value` follows from it: `slow` under 76 bpm, `medium` from 76 up to 120, `fast` from 120. The confidence is lower when the beats are uneven, when double or half the tempo is as strong as the chosen one, or when there is no clear pulse; most chant-like or free-rhythm recordings therefore get no measured tempo.
+
+```
+"tempo": {"value": "slow", "bpm": 68, "basis": "measured", "url": "https://www.youtube.com/watch?v=…", "shows": "tempo measured from the audio: 68.4 bpm (librosa 0.10.2.post1)",
+          "measured": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-14", "sha256": "<64 hex digits>",
+                        "url": "https://www.youtube.com/watch?v=…", "bpm": 68.4, "confidence": 0.82, "value": "slow"}],
+          "was": {"basis": "unknown"}}
+```
 
 ## How often it was heard: `count` and `popularity`
 
@@ -168,7 +189,7 @@ Every verified or text-only record names the page that shows the words (`evidenc
 
 ## What the check proves
 
-`node scripts/check-song-catalog.mjs` confirms that every quoted span is found, word for word, in the paragraph of the text it names (and that `nth` exists), that every text a record names is in `texts.json` (or is flagged `text-not-held`), that verified records have evidence and spans and not-verified ones have none, and that ids and links are unique and the enums are valid, and that the counts on the links are well formed and add up to each recording's `popularity`. It also fails when a record has no `sources` (or uses an address it does not list), when a text has no official page (`url`, `fetched`), when a sound field uses a word outside `vocabulary.json` or states something without the page and words it rests on, and when anything struck off in `excluded-sources.json` is still in the catalog. It warns when a quote matches only by words (punctuation or spelling differs), and prints how many sources are unknown and how many records have each sound field stated, inferred or unknown. `--site <checkout>` also compares `texts.json` with the Daily texts of that checkout (and each text's page with the one Daily records).
+`node scripts/check-song-catalog.mjs` confirms that every quoted span is found, word for word, in the paragraph of the text it names (and that `nth` exists), that every text a record names is in `texts.json` (or is flagged `text-not-held`), that verified records have evidence and spans and not-verified ones have none, and that ids and links are unique and the enums are valid, and that the counts on the links are well formed and add up to each recording's `popularity`. It also fails when a record has no `sources` (or uses an address it does not list), when a text has no official page (`url`, `fetched`), when a sound field uses a word outside `vocabulary.json` or states something without the page and words it rests on, and when anything struck off in `excluded-sources.json` is still in the catalog. It warns when a quote matches only by words (punctuation or spelling differs), and prints how many sources are unknown and how many records have each sound field stated, inferred, measured or unknown. For measurements it fails when a value is not a word of `vocabulary.json`, when a measured value is below the field's minimum confidence, when a measurement lacks its tool, version, date, SHA-256 or the recording's own page, when a stated field carries a measurement, when a measured field has no `was`, when `bpm` does not follow from the measured tempo, when a suggestion has no `why`, when a rule in `measurement-rules.json` maps a label to a word outside the vocabulary, and when `measurements.json` and the recordings name different files. `--site <checkout>` also compares `texts.json` with the Daily texts of that checkout (and each text's page with the one Daily records).
 
 It proves the quotes are in the text. It does **not** prove the recording sings them: that rests on the evidence page, which is why `review.status` starts as `pending`.
 

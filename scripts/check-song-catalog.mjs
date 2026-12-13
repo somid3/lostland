@@ -32,7 +32,7 @@ const REVIEW_STATUS = ['pending', 'approved', 'fix', 'rejected'];
 const FORMS = ['song', 'chant'];
 const FLAGS = ['repeat-marks', 'match-from-title', 'link-unread', 'text-not-held', 'ai-suspected', 'match-less-certain', 'lyrics-unlabelled'];
 const SOURCE_USES = ['found-in', 'recording', 'lyrics', 'sound'];
-const BASES = ['stated', 'inferred', 'unknown'];
+const BASES = ['stated', 'inferred', 'measured', 'unknown'];
 const SOUND_FIELDS = ['genres', 'voices', 'instruments', 'tempo', 'mood'];
 const REQUIRED_SOUND = ['genres', 'voices', 'instruments', 'tempo']; // mood is optional
 
@@ -121,6 +121,7 @@ const readJson = (f) => {
 
 const texts = readJson(path.join(DIR, 'texts.json')) ?? {};
 const VOCAB = readJson(path.join(DIR, 'vocabulary.json')) ?? { genres: [], voices: { ensemble: [], voice: [] }, instruments: [], tempo: [], mood: [] };
+const RULES = readJson(path.join(DIR, 'measurement-rules.json')) ?? { minConfidence: {}, labelMap: {}, tempoClasses: {} };
 const excludedFile = path.join(ROOT, 'scripts/song-catalog/excluded-sources.json');
 const EXCLUDED = fs.existsSync(excludedFile) ? readJson(excludedFile) ?? [] : [];
 const hostOf = (u) => (/^https?:\/\//.test(u ?? '') ? new URL(u).hostname.replace(/^www\./, '').toLowerCase() : null);
@@ -221,6 +222,7 @@ function checkSources(where, r) {
   for (const l of r.links ?? []) need(l.url, 'recording', 'link');
   for (const e of r.evidence ?? []) need(e.url, e.kind === 'no-lyrics' ? 'recording' : 'lyrics', `evidence (${e.kind})`);
   for (const f of SOUND_FIELDS) if (r[f]?.url) need(r[f].url, 'sound', `${f} page`);
+  for (const f of SOUND_FIELDS) for (const kind of ['measured', 'suggested']) for (const e of Array.isArray(r[f]?.[kind]) ? r[f][kind] : []) if (typeof e?.url === 'string') need(e.url, 'sound', `${f} ${kind} measurement page`);
   if (!srcs.some((s) => s.for?.includes('found-in'))) err(where, 'no source says where the recording was found ("found-in"): list the page, or mark it unknown');
 }
 
@@ -251,9 +253,102 @@ function checkSound(where, r) {
   if (vs.includes('instrumental') && vs.some((v) => VOCAB.voices.voice.includes(v))) err(where, 'an instrumental recording has no voices');
   const ins = r.instruments?.values ?? [];
   if (ins.includes('none') && ins.length > 1) err(where, 'instruments: "none" (a cappella) cannot be listed with an instrument');
+  checkMeasured(where, r);
   if (r.tempo?.bpm !== undefined) {
     if (!Number.isInteger(r.tempo.bpm) || r.tempo.bpm < 20 || r.tempo.bpm > 300) err(where, 'tempo.bpm must be a whole number of beats per minute');
-    if (r.tempo.basis !== 'stated') err(where, 'tempo.bpm only when a source states it (basis "stated")');
+    if (r.tempo.basis !== 'stated' && r.tempo.basis !== 'measured') err(where, 'tempo.bpm only when a source states it (basis "stated") or it was measured from the audio (basis "measured")');
+  }
+}
+
+// ---------- measured from audio (scripts/music-analyzer) ----------
+const measuredShas = new Map(); // recording id -> the SHA-256 of the audio file its measurements name
+const measureStats = { records: new Set(), suggestedFields: 0 };
+const WORDS = (f) => (f === 'voices' ? [...VOCAB.voices.ensemble, ...VOCAB.voices.voice] : VOCAB[f]);
+const tempoClassOf = (bpm) => (bpm < RULES.tempoClasses.slowBelow ? 'slow' : bpm >= RULES.tempoClasses.fastFrom ? 'fast' : 'medium');
+const inUnit = (x) => typeof x === 'number' && x >= 0 && x <= 1;
+
+/**
+ * A field a measurement touched: `measured` lists what the audio said and rests on (every word at or above the minimum confidence
+ * of its field), `suggested` what was measured and not adopted (with why), `was` the field as it was before. A stated field is never
+ * touched. Each entry names the tool, its version, the model, the date, the SHA-256 of the audio file and the recording's own page.
+ */
+function checkMeasured(where, r) {
+  for (const f of SOUND_FIELDS) {
+    const d = r[f];
+    if (d === undefined || d === null || typeof d !== 'object' || Array.isArray(d)) continue;
+    const min = RULES.minConfidence?.[f] ?? 0;
+    for (const kind of ['measured', 'suggested']) {
+      if (d[kind] === undefined) continue;
+      if (!Array.isArray(d[kind]) || !d[kind].length) { err(where, `${f}.${kind} must be a non-empty list`); continue; }
+      if (kind === 'measured') measureStats.records.add(r.id); else measureStats.suggestedFields++;
+      d[kind].forEach((e, k) => {
+        const w = `${f}.${kind}[${k}]`;
+        if (e === null || typeof e !== 'object' || Array.isArray(e)) { err(where, `${w} must be an object`); return; }
+        if (typeof e.tool !== 'string' || !e.tool) err(where, `${w} needs "tool" (what measured it)`);
+        if (typeof e.version !== 'string' || !e.version) err(where, `${w} needs "version" (of the tool)`);
+        if (e.model !== undefined && (typeof e.model !== 'string' || !e.model)) err(where, `${w}.model must be a name`);
+        if (!isDate(e.date)) err(where, `${w} needs "date" (YYYY-MM-DD)`);
+        else if (e.date > LATEST_READ) err(where, `${w}.date ${e.date} is in the future`);
+        if (!/^[0-9a-f]{64}$/.test(e.sha256 ?? '')) err(where, `${w} needs "sha256": the SHA-256 of the audio file, 64 hex digits`);
+        else {
+          if (!measuredShas.has(r.id)) measuredShas.set(r.id, new Set());
+          measuredShas.get(r.id).add(e.sha256);
+        }
+        if (!/^https:\/\//.test(e.url ?? '')) err(where, `${w} needs "url", the https address of the recording's own page`);
+        else if (!(r.links ?? []).some((l) => l.url === e.url)) err(where, `${w}.url is not one of the recording's links`);
+        if (kind === 'suggested' && (typeof e.why !== 'string' || !e.why)) err(where, `${w} needs "why": the reason it was not adopted`);
+        if (kind === 'measured' && e.why !== undefined) err(where, `${w} is adopted: it has no "why"`);
+        if (f === 'tempo') {
+          if (typeof e.bpm !== 'number' || !(e.bpm >= 20 && e.bpm <= 300)) err(where, `${w}.bpm must be a number from 20 to 300`);
+          if (!inUnit(e.confidence)) err(where, `${w}.confidence must be a number from 0 to 1`);
+          else if (kind === 'measured' && e.confidence < min) err(where, `${w}: confidence ${e.confidence} is below ${min}, the minimum for tempo (measurement-rules.json): below it a value is only a suggestion`);
+          if (!VOCAB.tempo.includes(e.value)) err(where, `${w}.value "${e.value}" is not in vocabulary.json`);
+          else if (typeof e.bpm === 'number' && RULES.tempoClasses?.slowBelow && e.value !== tempoClassOf(e.bpm)) err(where, `${w}: ${e.bpm} bpm is ${tempoClassOf(e.bpm)} by the thresholds of measurement-rules.json, not ${e.value}`);
+        } else {
+          const cs = e.confidences;
+          if (cs === null || typeof cs !== 'object' || Array.isArray(cs) || !Object.keys(cs).length) { err(where, `${w}.confidences must give a confidence for each word`); return; }
+          for (const [word, c] of Object.entries(cs)) {
+            if (!WORDS(f).includes(word)) err(where, `${w} "${word}" is not in vocabulary.json`);
+            if (!inUnit(c)) err(where, `${w} "${word}": confidence must be a number from 0 to 1`);
+            else if (kind === 'measured' && c < min) err(where, `${w} "${word}": confidence ${c} is below ${min}, the minimum for ${f} (measurement-rules.json): below it a value is only a suggestion`);
+          }
+        }
+      });
+    }
+    if (d.basis === 'stated' && (d.measured !== undefined || d.was !== undefined)) err(where, `${f} is stated: a measurement never overwrites a stated value (a different measurement belongs in "suggested")`);
+    if (d.measured !== undefined) {
+      if (d.was === null || typeof d.was !== 'object' || !['inferred', 'unknown'].includes(d.was.basis)) err(where, `${f} has measured values and needs "was": the inferred or unknown field they replaced or extended`);
+      else if (d.was.measured !== undefined || d.was.suggested !== undefined || d.was.was !== undefined) err(where, `${f}.was must be the field as it was, without measurements`);
+    } else if (d.was !== undefined) err(where, `${f} has "was" but no "measured"`);
+    if (f === 'tempo' && d.measured !== undefined && d.basis !== 'measured') err(where, 'tempo with a measurement has basis "measured"');
+    const vals = f === 'tempo' ? (d.value === undefined ? [] : [d.value]) : (Array.isArray(d.values) ? d.values : []);
+    const said = new Set(Array.isArray(d.measured) ? d.measured.flatMap((e) => Object.keys(e?.confidences ?? {})) : []);
+    if (d.basis === 'measured') {
+      if (!Array.isArray(d.measured) || !d.measured.length) err(where, `${f} is measured but lists no measurement`);
+      else if (f === 'tempo') {
+        const e = d.measured[0];
+        if (d.value !== e.value) err(where, `tempo.value "${d.value}" is not the measured "${e.value}"`);
+        if (d.bpm !== Math.round(e.bpm)) err(where, `tempo.bpm ${d.bpm} is not the measured ${e.bpm} rounded`);
+      } else for (const v of vals) if (!said.has(v)) err(where, `${f} "${v}" is measured but no measurement names it`);
+    }
+    if (f !== 'tempo') for (const v of said) if (!vals.includes(v)) err(where, `${f}: measured "${v}" is not among the values`);
+  }
+}
+
+function checkRules() {
+  const w = 'measurement-rules.json';
+  if (typeof RULES.suggestFrom !== 'number' || !(RULES.suggestFrom > 0 && RULES.suggestFrom < 1)) err(w, 'suggestFrom must be a number between 0 and 1');
+  for (const f of SOUND_FIELDS) {
+    const m = RULES.minConfidence?.[f];
+    if (typeof m !== 'number' || !(m > 0 && m <= 1)) err(w, `minConfidence.${f} must be a number above 0 and up to 1`);
+    else if (RULES.suggestFrom > m) err(w, `suggestFrom ${RULES.suggestFrom} is above minConfidence.${f}`);
+  }
+  const c = RULES.tempoClasses ?? {};
+  if (!(c.slowBelow > 0 && c.slowBelow < c.fastFrom)) err(w, 'tempoClasses: slowBelow must be above 0 and below fastFrom');
+  for (const f of ['genres', 'instruments', 'mood', 'voices']) {
+    const map = RULES.labelMap?.[f];
+    if (map === null || typeof map !== 'object') { err(w, `labelMap.${f} is missing`); continue; }
+    for (const [label, word] of Object.entries(map)) if (word !== null && !WORDS(f).includes(word)) err(w, `labelMap.${f} "${label}" maps to "${word}", which is not in vocabulary.json`);
   }
 }
 
@@ -263,7 +358,7 @@ const stats = { verified: 0, 'text-only': 0, 'not-verified': 0 };
 const spanStats = { text: 0, extra: 0, repeats: 0, loose: 0 };
 const heardStats = { counted: 0, none: 0, total: 0, stale: 0, oldest: TODAY };
 const sourceStats = { pages: new Set(), unknown: 0, unknownRecords: 0, owner: 0 };
-const soundStats = Object.fromEntries(SOUND_FIELDS.map((f) => [f, { stated: 0, inferred: 0, unknown: 0 }]));
+const soundStats = Object.fromEntries(SOUND_FIELDS.map((f) => [f, { stated: 0, inferred: 0, measured: 0, unknown: 0 }]));
 
 for (const { r, file, i } of records) {
   const where = `${file}[${i}] ${r.id ?? '?'}`;
@@ -439,14 +534,54 @@ if (SITE) {
   }
 }
 
+// ---------- measurements.json: what the analyzer measured, per recording ----------
+checkRules();
+const storeStats = { n: 0 };
+{
+  const storeFile = path.join(DIR, 'measurements.json');
+  const byId = new Map(records.map(({ r }) => [r.id, r]));
+  const recs = fs.existsSync(storeFile) ? readJson(storeFile)?.records : undefined;
+  if (recs !== undefined && (recs === null || typeof recs !== 'object' || Array.isArray(recs))) err('measurements.json', '"records" must be an object keyed by recording id');
+  else if (recs) {
+    storeStats.n = Object.keys(recs).length;
+    for (const [id, e] of Object.entries(recs)) {
+      const w = `measurements.json ${id}`;
+      const rec = byId.get(id);
+      if (!rec) { err(w, 'no recording has this id'); continue; }
+      if (e === null || typeof e !== 'object') { err(w, 'must be an object'); continue; }
+      if (!/^[0-9a-f]{64}$/.test(e.sha256 ?? '')) err(w, 'sha256 must be the SHA-256 of the audio file measured (64 hex digits); the audio itself is never kept');
+      if (!isDate(e.measuredOn)) err(w, 'measuredOn must be a date (YYYY-MM-DD)');
+      if (!(rec.links ?? []).some((l) => l.url === e.url)) err(w, 'url must be one of the recording\'s own links');
+      if (e.audio !== undefined && !(typeof e.audio?.seconds === 'number' && e.audio.seconds > 0)) err(w, 'audio.seconds must be a positive number');
+      if (e.tempo !== undefined) {
+        const t = e.tempo;
+        if (typeof t?.tool !== 'string' || typeof t?.version !== 'string' || !isDate(t?.date)) err(w, 'tempo needs tool, version and date');
+        if (!(typeof t?.bpm === 'number' && t.bpm >= 20 && t.bpm <= 300)) err(w, 'tempo.bpm must be a number from 20 to 300');
+        if (!inUnit(t?.confidence)) err(w, 'tempo.confidence must be a number from 0 to 1');
+      }
+      if (e.essentia !== undefined) {
+        const x = e.essentia;
+        if (typeof x?.version !== 'string' || !isDate(x?.date) || x.models === null || typeof x.models !== 'object') err(w, 'essentia needs version, date and models');
+        else for (const [key, m] of Object.entries(x.models)) {
+          if (typeof m?.model !== 'string' || m.labels === null || typeof m.labels !== 'object') { err(w, `essentia.models.${key} needs a model name and labels`); continue; }
+          for (const [label, v] of Object.entries(m.labels)) if (!inUnit(v)) err(w, `essentia.models.${key} label "${label}": activation must be from 0 to 1`);
+        }
+      }
+      for (const sha of measuredShas.get(id) ?? []) if (sha !== e.sha256) err(w, `the recording's measurements name another audio file (${sha.slice(0, 12)}…): run python3 scripts/music-analyzer/analyzer.py apply`);
+    }
+  }
+  for (const id of measuredShas.keys()) if (!recs?.[id]) err(id, 'has measurements but measurements.json has none for it');
+}
+
 // ---------- report ----------
 const total = records.length;
 console.log(`song catalog: ${total} recordings in ${files.length} file(s), ${Object.keys(texts).length} texts`);
 console.log(`  verified ${stats.verified}, text-only ${stats['text-only']}, not-verified ${stats['not-verified']}`);
 console.log(`  spans: ${spanStats.text} quoted (${spanStats.repeats} of them repeats), ${spanStats.extra} sung words outside the text; ${spanStats.loose} found by words only`);
-const pct = (f) => `${f} ${soundStats[f].stated}/${soundStats[f].inferred}/${soundStats[f].unknown}`;
+const pct = (f) => `${f} ${soundStats[f].stated}/${soundStats[f].inferred}/${soundStats[f].measured}/${soundStats[f].unknown}`;
 console.log(`  sources: ${sourceStats.pages.size} page addresses; ${sourceStats.unknown} source(s) in ${sourceStats.unknownRecords} record(s) marked unknown; ${sourceStats.owner} from the owner's own lists`);
-console.log(`  sound (stated/inferred/unknown): ${SOUND_FIELDS.map(pct).join(', ')}`);
+console.log(`  sound (stated/inferred/measured/unknown): ${SOUND_FIELDS.map(pct).join(', ')}`);
+console.log(`  measured from audio: ${measureStats.records.size} recording(s) have measured values, ${measureStats.suggestedFields} field(s) hold suggestions; ${storeStats.n} recording(s) in measurements.json`);
 console.log(`  heard: ${heardStats.counted} of ${heardStats.counted + heardStats.none} recordings have a public count (${fmt(heardStats.total)} in all); ${heardStats.none} ${heardStats.none === 1 ? 'has' : 'have'} none`);
 if (heardStats.stale) warnings.push(`counts: ${heardStats.stale} count(s) were read more than ${STALE_DAYS} days ago (oldest ${heardStats.oldest}); refresh them with python3 scripts/song-catalog/refresh_counts.py`);
 for (const w of warnings) console.log(`warning: ${w}`);
@@ -504,9 +639,11 @@ function writeReview() {
     const sound = SOUND_FIELDS.map((f) => {
       const d = r[f];
       const v = f === 'tempo' ? [d?.value, d?.bpm !== undefined ? `${d.bpm} bpm` : null].filter(Boolean).join(' ') : (d?.values ?? []).join(', ');
-      return `${f} ${v ? `${v} (${d.basis})` : '—'}`;
+      const sug = (d?.suggested ?? []).flatMap((e) => (f === 'tempo' ? [`${e.value} ${e.bpm} bpm`] : Object.keys(e.confidences ?? {}))).join(', ');
+      return `${f} ${v ? `${v} (${d.basis})` : '—'}${sug ? ` [suggested: ${sug}]` : ''}`;
     });
-    L(`Sound (written sources only; — = unknown): ${sound.join(' · ')}`);
+    const heard = SOUND_FIELDS.some((f) => r[f]?.measured || r[f]?.suggested);
+    L(`Sound (${heard ? '— = unknown; measured = heard in the audio, not read from a page' : 'written sources only; — = unknown'}): ${sound.join(' · ')}`);
     L();
     L(`Sources: ${(r.sources ?? []).map((x) => `${x.url ? `[${hostOf(x.url) ?? x.url}](${x.url})` : `${x.unknown ? 'unknown — ' : ''}${x.ref}`} ${x.for.join('/')}${x.at ? ` (${x.at})` : ''}${x.unread ? ' (not opened)' : ''}${x.read ? ` read ${x.read}` : ''}`).join('; ')}`);
     if (r.notes) L(`\nNote: ${r.notes}`);

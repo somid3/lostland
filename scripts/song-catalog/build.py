@@ -11,6 +11,7 @@ from align import analyse_description
 from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, dump_texts, j, text_keys_of, prune_texts, holds
 from provenance import add_source, load_excluded, is_excluded
 from sound import sound_of, lyric_triples
+from measured import apply_store
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -320,6 +321,7 @@ def build(entry, texts_out):
         rec['inDaily'] = True
     rec['origin'] = entry['origin']
     rec['sources'] = sources
+    apply_store(rec)                          # what was measured from the audio (scripts/music-analyzer) survives a rebuild
     if entry.get('notes'):
         rec['notes'] = entry['notes']
     rec['review'] = {'status': 'pending'}

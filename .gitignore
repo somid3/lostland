@@ -17,3 +17,14 @@ npm-debug.log*
 public/videos/
 .cache/
 __pycache__/
+
+# audio the music analyzer measures is never committed (scripts/music-analyzer); the catalog keeps only the SHA-256 of a file
+/music-inbox/
+/scripts/music-analyzer/**/*.mp3
+/scripts/music-analyzer/**/*.wav
+/scripts/music-analyzer/**/*.m4a
+/scripts/music-analyzer/**/*.flac
+/src/data/song-catalog/**/*.mp3
+/src/data/song-catalog/**/*.wav
+/src/data/song-catalog/**/*.m4a
+/src/data/song-catalog/**/*.flac
