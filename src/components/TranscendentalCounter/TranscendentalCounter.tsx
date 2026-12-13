@@ -88,7 +88,24 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
           <h1 className="counter-wordmark">{dict.hub.trTitle}</h1>
           <span className="rule" aria-hidden="true" />
         </div>
-        <p className="counter-tagline">{dict.hub.trDesc}</p>
+        <p className="counter-tagline">
+          {dict.hub.trDesc}
+          {/* (i) — what this practice is, for visitors new to the Bahá’í
+              Faith; far from the microphone's privacy (i) under the dial */}
+          <button
+            type="button"
+            className={`practice-info-btn${logic.practiceInfoOpen ? ' is-open' : ''}`}
+            aria-expanded={logic.practiceInfoOpen}
+            aria-controls="tc-practice-info"
+            aria-label={dict.counter.practiceInfoLabel}
+            onClick={logic.togglePracticeInfo}
+          >
+            i
+          </button>
+        </p>
+        <p id="tc-practice-info" className="practice-info" hidden={!logic.practiceInfoOpen}>
+          {dict.counter.practiceInfo}
+        </p>
       </header>
 
       {/* the "table": the dial and its actions rest on the same recessed

@@ -177,6 +177,9 @@ export const sr: Dictionary = {
     micErr: 'Mikrofon nije dostupan',
     micInfo:
       'Zvuk nikada ne napušta uređaj. Sva analiza brojanja obavlja se na telefonu i briše se po završetku meditacije.',
+    practiceInfoLabel: 'O ovoj praksi',
+    practiceInfo:
+      'Bahaiji svakog dana ponavljaju „Alláh-u-Abhá“ (Bog je Najslavniji) devedeset pet puta. Da bi se um razbistrio, ponavljaj ove reči polako, devedeset pet puta. Ako se jave misli, odloži ih na stranu, kao da ih stavljaš u malu kutiju, i nastavi da razbistravaš um.',
     secCounting: 'Brojanje',
     secSound: 'Zvuk',
     micSensLabel: 'Osetljivost mikrofona',
