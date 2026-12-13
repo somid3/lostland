@@ -114,6 +114,10 @@ for (const language of DAILY_LANGUAGES) {
   const index = readJson(path.join(INDEX, `${lang}.json`), `scripts/daily/index/${lang}.json`);
   if (!index) continue;
   indexes[lang] = index;
+  // where each passage came from (scripts/daily/sources/<lang>.json)
+  const sources = readJson(path.join(ROOT, 'scripts/daily/sources', `${lang}.json`), `scripts/daily/sources/${lang}.json`);
+  const sourceOf = (id) => sources?.passages?.[id];
+  const srcCount = { real: new Set(), unknown: new Set() };
   const quotes = new Map();
   let totalKb = 0;
   for (const name of FILES) {
@@ -153,6 +157,14 @@ for (const language of DAILY_LANGUAGES) {
         const id = `${t.ref.w}/${t.ref.s}`;
         const count = index[id];
         if (count === undefined) return fail(w, `${id} is not in ${lang}'s index`);
+        const src = sourceOf(id);
+        if (sources && (!src || !src.url)) fail(w, `${id} has no source URL (scripts/daily/sources/${lang}.json)`);
+        else if (src?.url === 'unknown') srcCount.unknown.add(id);
+        else if (src) {
+          if (!/^https?:\/\//.test(src.url)) fail(w, `${id}: source "${src.url}" is not a URL`);
+          else if (!sources.files?.[src.url]?.fetched) fail(w, `${id}: no download date for ${src.url}`);
+          srcCount.real.add(id);
+        }
         if (t.ref.p) {
           if (!Array.isArray(t.ref.p) || t.ref.p.some((i) => !Number.isInteger(i) || i < 0 || i >= count)) fail(w, `paragraphs ${JSON.stringify(t.ref.p)} outside ${id} (${count})`);
           else if (t.ref.p.length !== t.paras.length) fail(w, `${t.paras.length} paragraphs shown for ${t.ref.p.length} named`);
@@ -172,7 +184,10 @@ for (const language of DAILY_LANGUAGES) {
     });
   }
   if (quotes.size && quotes.size !== 366) fail(lang, `${quotes.size} different quotes in the year, not 366`);
-  if (totalKb) console.log(`${lang}: ${quotes.size} quotes · ${totalKb.toFixed(0)} KB a year, compressed`);
+  if (totalKb) {
+    const unknown = srcCount.unknown.size ? `, ${srcCount.unknown.size} unknown` : '';
+    console.log(`${lang}: ${quotes.size} quotes · ${totalKb.toFixed(0)} KB a year, compressed · sources: ${srcCount.real.size} passages with a URL${unknown}`);
+  }
 }
 
 /* ---- passages English prints twice, and paragraphs that differ ---- */

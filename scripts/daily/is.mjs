@@ -15,7 +15,7 @@
  * carries the notice „Höfundarréttur © Andlegt þjóðarráð bahá’ía á
  * Íslandi“ with a reference to the site; commercial use needs leave.
  */
-import { cached, cachedText, htmlText, unzip } from './lib.mjs';
+import { cached, cachedText, htmlText, sourced, unzip } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
 export const language = {
@@ -284,6 +284,14 @@ async function prayerBook() {
 export async function load({ english }) {
   const book = await prayerBook();
   const texts = [...(await hiddenWords()), ...(await gleanings()), ...(await bab()), ...(await lightOfTheWorld()), ...book.prayers];
+  const FILE = {
+    'hidden-words': 'is/hulin-ord.template.html',
+    gleanings: 'is/urval-ur-ritum-bahaullah.template.html',
+    'selections-bab': 'is/urval-ur-ritum-babsins.docx',
+    'bahai-baenir': 'is/bahai-baenir.template.html',
+  };
+  // Ljós heimsins: one page for each tablet
+  sourced(texts, (t) => (t.ref.w === 'ljos-heimsins' ? `is/ljos-heimsins/${t.ref.s.split('.')[0].padStart(2, '0')}.template.html` : FILE[t.ref.w]));
   const notes = shareBabChapters(texts, english, 'is');
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bahai-baenir');
   notes.push(

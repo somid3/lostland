@@ -8,7 +8,7 @@
  * Used by the Persian year (texts in both languages, as the Persian
  * library gives them) and the Arabic year (the texts in Arabic).
  */
-import { BIC, arabicOrPersian, cachedText, digits, htmlText } from './lib.mjs';
+import { BIC, arabicOrPersian, cachedText, digits, htmlText, sourced } from './lib.mjs';
 
 /** How Daily credits the Persian library (Persian and Arabic years). */
 export const CREDIT = { name: 'کتابخانهٔ مراجع بهائی', publisher: 'Bahá’í International Community', url: 'https://www.bahai.org/fa/library/', label: 'bahai.org/fa/library', notice: BIC };
@@ -33,8 +33,19 @@ export const TITLES = {
 };
 export const AUTHORS = { bahaullah: 'حضرت بهاءالله', abdulBaha: 'حضرت عبدالبهاء', bab: 'حضرت باب' };
 
+const fileOf = (key) => `fa/${FILES[key].split('/').pop()}`;
+/** Each work's cache file (a text came from the file of its work). */
+const WORK_FILE = {
+  'hidden-words': fileOf('hiddenWords'),
+  gleanings: fileOf('gleanings'),
+  'prayers-meditations': fileOf('meditations'),
+  'selections-abdul-baha': fileOf('abdulBaha'),
+  'selections-bab': fileOf('bab'),
+  summons: fileOf('summons'),
+};
+
 async function load(key) {
-  const html = await cachedText(`fa/${FILES[key].split('/').pop()}`, LIB + FILES[key]);
+  const html = await cachedText(fileOf(key), LIB + FILES[key]);
   let body = html.slice(html.indexOf('<body'));
   // the text ends where the notes, the closing words of the Hidden Words
   // (set apart by a rule) or the page's footer begin
@@ -158,7 +169,7 @@ export async function summons() {
     t.lang = arabicOrPersian(t.paras.join(' '));
   }
   // (the last paragraph of the Súriy-i-Mulúk carries a stray number in the source)
-  return out.filter((t) => t.paras.length && !/\d$/.test(digits(t.paras.at(-1))));
+  return sourced(out.filter((t) => t.paras.length && !/\d$/.test(digits(t.paras.at(-1)))), WORK_FILE);
 }
 
 /**
@@ -179,5 +190,5 @@ export async function persianEdition() {
   }
   texts.push(...(await bab()));
   for (const t of texts) t.lang ??= arabicOrPersian(t.paras.join(' '));
-  return texts;
+  return sourced(texts, WORK_FILE);
 }

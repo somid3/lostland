@@ -8,7 +8,7 @@
  * language's translation of the same passage, and the songs of it, can
  * be found.
  */
-import { BIC, cachedText, paragraphs, htmlText, roman, shuffle, words } from './lib.mjs';
+import { BIC, cachedText, excludedSource, paragraphs, htmlText, roman, shuffle, sourced, words } from './lib.mjs';
 
 /** English in Daily's "Read in" menu (see scripts/daily/README.md). */
 export const language = {
@@ -241,9 +241,17 @@ export async function buildEnglish({ report = false } = {}) {
   const bab = await babSelections();
   const moreB = await attributedPrayers('morePrayersBaha', 'Additional Prayers Revealed by Bahá’u’lláh', 'additional-prayers-bahaullah');
   const moreA = await attributedPrayers('morePrayersAbdulBaha', 'Additional Prayers Revealed by ‘Abdu’l‑Bahá', 'additional-prayers-abdul-baha');
+  // each work is one page of the Bahá’í Reference Library
+  const FILE_OF = {
+    'hidden-words': 'hiddenWords', 'bahai-prayers': 'prayers', 'prayers-meditations': 'meditations', gleanings: 'gleanings',
+    'selections-abdul-baha': 'abdulBaha', 'selections-bab': 'bab',
+    'additional-prayers-bahaullah': 'morePrayersBaha', 'additional-prayers-abdul-baha': 'morePrayersAbdulBaha',
+  };
+  for (const list of [hw, bp, occ, pm, gl, ab, bab.prayers, bab.quotes, moreB, moreA]) sourced(list, (t) => SOURCES[FILE_OF[t.ref.w]].split('/').pop());
+  const kept = (t) => !excludedSource(t.src?.url);
 
-  const fitsPrayer = (p) => words(p.paras) <= MAX_PRAYER_WORDS;
-  const fits = (q) => words(q.paras) >= MIN_QUOTE_WORDS && words(q.paras) <= MAX_QUOTE_WORDS;
+  const fitsPrayer = (p) => kept(p) && words(p.paras) <= MAX_PRAYER_WORDS;
+  const fits = (q) => kept(q) && words(q.paras) >= MIN_QUOTE_WORDS && words(q.paras) <= MAX_QUOTE_WORDS;
 
   // prayers: the prayer books first, then whole prayer-sections of other works
   const prayerPool = dedupe([

@@ -1,0 +1,3782 @@
+{
+ "lang": "en",
+ "files": {
+  "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml": {
+   "fetched": "2026-12-03"
+  },
+  "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml": {
+   "fetched": "2026-12-03"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml"
+  },
+  "bahai-prayers/general-1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-68": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-72": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-73": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-74": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-75": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-76": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-77": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-78": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-79": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-80": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-81": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+   "unused": true
+  },
+  "bahai-prayers/general-82": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-83": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-84": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-85": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-86": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-91": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-92": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-93": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-94": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-95": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-96": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-97": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-98": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-99": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-100": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-101": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-102": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-103": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-104": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-105": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-106": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-107": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-108": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-109": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-110": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-111": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-112": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-113": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-114": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-115": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-116": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-117": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-118": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-119": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+   "unused": true
+  },
+  "bahai-prayers/general-120": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-121": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-122": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-123": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-124": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-125": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-126": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-127": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-128": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-129": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-130": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-131": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-132": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-133": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-134": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-135": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-136": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-137": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-138": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-139": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-140": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-141": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-142": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-143": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-144": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-145": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-146": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-147": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-148": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-149": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-150": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-151": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-152": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-153": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-154": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-163": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-165": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-166": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-167": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-168": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-169": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-170": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-171": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-172": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-173": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-174": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-175": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-176": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-177": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-178": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-179": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-180": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-181": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-182": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-183": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-184": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-185": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-186": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-187": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-188": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-189": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-190": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-191": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-192": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-193": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-194": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-195": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-196": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-197": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/general-198": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+   "unused": true
+  },
+  "bahai-prayers/occasional-4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+   "unused": true
+  },
+  "bahai-prayers/occasional-6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+   "unused": true
+  },
+  "bahai-prayers/occasional-7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "bahai-prayers/occasional-14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml"
+  },
+  "prayers-meditations/1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/66": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/68": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/72": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/73": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/74": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/75": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/76": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/77": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/78": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/79": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/80": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/81": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/82": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/83": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/84": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/85": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/86": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/87": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/88": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/89": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/90": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/91": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/92": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/93": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/94": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/95": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/96": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/97": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/98": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/99": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/100": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/101": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/102": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/103": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/104": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/105": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/106": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/107": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/108": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/109": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/110": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/111": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/112": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/113": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/114": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/115": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/116": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/117": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/118": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/119": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/120": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/121": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/122": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/123": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/124": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/125": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/126": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/127": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/128": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/129": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/130": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/131": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/132": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/133": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/134": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/135": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/136": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/137": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/138": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/139": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/140": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/141": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/142": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/143": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/144": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/145": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/146": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/147": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/148": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/149": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/150": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/151": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/152": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/153": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/154": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/155": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/156": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/157": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/158": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/159": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/160": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/161": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/162": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/163": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/164": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/165": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/166": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/168": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/169": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/170": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/171": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/172": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/173": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/174": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/175": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/176": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/177": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/178": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/179": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/180": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "prayers-meditations/181": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml"
+  },
+  "prayers-meditations/184": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/prayers-meditations/prayers-meditations.xhtml",
+   "unused": true
+  },
+  "gleanings/1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/66": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/68": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/72": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/73": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/77": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/84": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/85": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/86": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/87": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/88": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/89": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/90": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/92": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/93": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/94": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/95": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/96": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/97": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/98": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/99": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/100": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/102": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/104": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/105": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/106": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/107": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/108": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/109": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/110": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/114": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/115": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/120": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/121": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/122": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/124": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/125": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/126": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/127": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/128": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/129": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/130": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/132": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/133": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/134": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/135": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/136": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/137": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/138": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/139": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/140": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/141": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/142": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/143": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/144": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/145": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/146": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/147": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/148": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/150": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/151": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/152": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/153": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/154": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/156": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/157": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/158": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/159": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/160": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/161": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+   "unused": true
+  },
+  "gleanings/162": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/163": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/164": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/165": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "gleanings/166": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/7.46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/7.48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/3.32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/4.3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/4.5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/4.9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/4.10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/5.3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/5.5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/5.7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/5.17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/5.19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/5.21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml"
+  },
+  "selections-bab/6.13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "selections-bab/6.15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+   "unused": true
+  },
+  "additional-prayers-bahaullah/1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml",
+   "unused": true
+  },
+  "additional-prayers-bahaullah/7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-bahaullah/22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/additional-prayers-revealed-bahaullah/additional-prayers-revealed-bahaullah.xhtml"
+  },
+  "additional-prayers-abdul-baha/1": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/2": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/3": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/4": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/5": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml",
+   "unused": true
+  },
+  "additional-prayers-abdul-baha/6": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml",
+   "unused": true
+  },
+  "additional-prayers-abdul-baha/7": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/8": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/9": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/10": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/11": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/12": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/13": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/14": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/15": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/16": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/17": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/18": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/19": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/20": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/21": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/22": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/23": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/24": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/25": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/26": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/27": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/28": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/29": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/30": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/31": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/32": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/33": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/34": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/35": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/36": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/37": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/38": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/39": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/40": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/41": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/42": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/43": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/44": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/45": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/46": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/47": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/48": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/49": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/50": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/51": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  },
+  "additional-prayers-abdul-baha/52": {
+   "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-prayers-revealed-abdul-baha/additional-prayers-revealed-abdul-baha.xhtml"
+  }
+ }
+}

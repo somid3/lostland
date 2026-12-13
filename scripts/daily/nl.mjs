@@ -17,7 +17,7 @@
  * notice “Copyright © Bahá’í-gemeenschap Nederland” and a link; commercial
  * use needs permission first. The books say "Alle rechten voorbehouden".
  */
-import { cached, roman } from './lib.mjs';
+import { cached, roman, sourced } from './lib.mjs';
 import { dutchDocx, dutchEndnotes } from './nl-docx.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
@@ -424,6 +424,14 @@ export async function load({ english }) {
   // the fill: passages not given above (in the Bloemlezing, or as a prayer)
   const fill = await tablets(new Set(texts.flatMap((t) => shingles(t.paras.join(' ')))));
   texts.push(...fill.fill);
+  sourced(texts, {
+    'hidden-words': DOCS.hiddenWords[0],
+    gleanings: DOCS.gleanings[0],
+    'prayers-meditations': DOCS.prayers[0],
+    'bahai-gebeden': DOCS.prayers[0],
+    'nieuw-vertaalde-gebeden': DOCS.newPrayers[0],
+    'tafelen-van-bahaullah': DOCS.tablets[0],
+  });
   notes.push(`fill: ${fill.fill.length} passages of the Tafelen van Bahá’u’lláh (${fill.overlap} left out as given in the Bloemlezing or the prayer books)`);
   const differ = texts.filter((t) => en.has(`${t.ref.w}/${t.ref.s}`) && en.get(`${t.ref.w}/${t.ref.s}`).paras.length !== t.paras.length);
   const by = differ.reduce((o, t) => ((o[t.ref.w] = (o[t.ref.w] || 0) + 1), o), {});

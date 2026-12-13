@@ -36,13 +36,24 @@ const SERIF = 'Georgia, "Iowan Old Style", "Times New Roman", serif';
 const SCRIPT_SERIF: Record<string, string> = {
   arab: '"Times New Roman", "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif',
   deva: '"Kohinoor Devanagari", "Noto Serif Devanagari", "Nirmala UI", Mangal, serif',
+  armn: 'Mshtakan, "Noto Serif Armenian", Sylfaen, serif',
+  ethi: 'Kefa, "Noto Serif Ethiopic", Nyala, Ebrima, "Abyssinica SIL", serif',
+  thai: 'Thonburi, "Noto Serif Thai", "Leelawadee UI", Tahoma, serif',
+  jpan: '"Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "MS Mincho", serif',
+  kore: 'AppleMyungjo, "Noto Serif KR", "Noto Serif CJK KR", Batang, serif',
+  hans: '"Songti SC", STSong, "Noto Serif SC", "Noto Serif CJK SC", SimSun, serif',
+  hant: '"Songti TC", "Noto Serif TC", "Noto Serif CJK TC", PMingLiU, serif',
 };
 const ARABIC_SCRIPT = new Set(['ar', 'fa', 'ur', 'ps', 'ckb']);
+const BY_LANGUAGE: Record<string, keyof typeof SCRIPT_SERIF> = {
+  hi: 'deva', mr: 'deva', ne: 'deva', hy: 'armn', am: 'ethi', ti: 'ethi', th: 'thai', ja: 'jpan', ko: 'kore',
+};
 function serifFor(lang: string | undefined): string {
-  const base = (lang ?? 'en').split('-')[0];
+  const tag = (lang ?? 'en').toLowerCase();
+  const base = tag.split('-')[0];
   if (ARABIC_SCRIPT.has(base)) return SCRIPT_SERIF.arab;
-  if (['hi', 'mr', 'ne'].includes(base)) return SCRIPT_SERIF.deva;
-  return SERIF;
+  if (base === 'zh') return SCRIPT_SERIF[/^zh-(hant|tw|hk|mo)(-|$)/.test(tag) ? 'hant' : 'hans'];
+  return BY_LANGUAGE[base] ? SCRIPT_SERIF[BY_LANGUAGE[base]] : SERIF;
 }
 const SANS = '-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 const PAPER = '#fffdf8';
@@ -202,7 +213,8 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
   const rtl = content.dir === 'rtl';
   const serif = serifFor(content.lang);
   // Arabic script carries its vowel marks above and below: a little more room
-  const leading = serif === SCRIPT_SERIF.arab ? 1.75 : 1.5;
+  // scripts with marks above and below the line, or dense characters, need more room
+  const leading = serif === SCRIPT_SERIF.arab || serif === SCRIPT_SERIF.thai ? 1.75 : serif === SERIF ? 1.5 : 1.65;
   canvas.lang = content.lang ?? 'en';
   canvas.dir = rtl ? 'rtl' : 'ltr';
   await document.fonts?.load(`${size}px ${serif}`, first.slice(0, 40)).catch(() => undefined);

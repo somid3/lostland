@@ -1,0 +1,2734 @@
+{
+ "lang": "ro",
+ "files": {
+  "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf"
+  },
+  "rugaciuni-bahai/4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/48": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/49": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/51": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/52": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/53": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/54": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+   "unused": true
+  },
+  "rugaciuni-bahai/55": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/56": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/57": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/58": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/59": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/60": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/65": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/66": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/67": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/68": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/69": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/70": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/71": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/72": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/73": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/74": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/75": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/76": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/77": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/78": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/79": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/80": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/81": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/82": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/83": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/84": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/85": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/86": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/87": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/88": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/89": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/90": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/91": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/92": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/93": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/94": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/95": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/96": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/97": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/98": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/99": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/100": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/101": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/102": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/103": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/104": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/105": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/106": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/107": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/108": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/109": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/110": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/111": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/112": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/113": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/115": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/116": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/117": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/118": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/119": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/120": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/121": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/122": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/123": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/124": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/125": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/126": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/127": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/128": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/129": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/130": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/131": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/132": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/133": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/134": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/135": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/136": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/137": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/138": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/139": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/140": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/141": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/142": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/143": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/144": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/145": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/146": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/150": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/151": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/152": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/153": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/154": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+   "unused": true
+  },
+  "rugaciuni-bahai/155": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/156": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/157": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/158": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/159": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/160": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/162": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/163": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/164": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/165": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/166": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/167": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/168": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/169": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/170": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/176": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/177": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/178": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/179": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/180": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/181": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/182": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/183": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/184": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/185": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/186": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/187": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/188": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/189": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/190": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/191": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/192": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/193": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/194": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/195": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/196": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/197": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/198": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/199": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/200": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/201": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/202": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/203": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/204": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/205": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/206": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/207": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/208": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/209": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/210": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/211": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/212": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/213": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/214": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/215": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/216": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/217": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/219": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+   "unused": true
+  },
+  "rugaciuni-bahai/220": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/221": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+   "unused": true
+  },
+  "rugaciuni-bahai/222": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+   "unused": true
+  },
+  "rugaciuni-bahai/224": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/225": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/235": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-bahai/236": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf"
+  },
+  "rugaciuni-abdul-baha/1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf",
+   "unused": true
+  },
+  "rugaciuni-abdul-baha/28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/48": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "rugaciuni-abdul-baha/49": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf"
+  },
+  "tabletele-lui-bahaullah/1.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/1.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/2.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/2.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/3.28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/3.31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/4.35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/4.37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/5.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/5.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.51": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.52": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.53": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.54": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.55": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.56": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.57": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.58": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.59": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.60": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.61": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.62": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.63": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.64": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.65": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.66": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.67": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.68": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.69": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.70": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/6.71": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/6.72": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/7.41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/7.42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.47": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.48": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.49": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.51": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.52": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.53": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.54": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.55": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.56": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.58": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.59": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.60": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.61": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.62": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.63": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.64": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.65": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.66": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.67": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.68": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.69": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.70": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.71": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.72": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.73": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.74": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.75": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.76": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/8.77": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/8.78": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.34": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/9.43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/9.44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/10.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/10.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.28": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.29": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.30": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.31": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.32": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.33": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.35": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.36": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.37": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.38": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.39": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.40": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.41": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.42": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.43": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.44": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.45": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/11.46": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/11.50": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.22": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.23": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.24": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.25": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/12.26": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/12.27": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.15": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.16": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/13.17": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.18": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.19": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.20": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/13.21": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/14.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/14.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/14.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/14.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.3": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.4": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.5": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.6": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.7": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.8": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.9": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.10": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.11": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.12": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  },
+  "tabletele-lui-bahaullah/15.13": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/15.14": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/16.1": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+   "unused": true
+  },
+  "tabletele-lui-bahaullah/16.2": {
+   "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf"
+  }
+ }
+}

@@ -1,0 +1,2392 @@
+{
+ "lang": "ja",
+ "files": {
+  "https://www.bahaijp.org/library/baha/hw_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/gl_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/prayer/prayers_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/ab/ab26_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/carmel_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/holy_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/glad_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/ornam_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/effulg_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/parad_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/world_j.htm": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahaijp.org/library/baha/wisdom_j.htm": {
+   "fetched": "2026-12-13"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://www.bahaijp.org/library/baha/hw_j.htm"
+  },
+  "gleanings/1": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/3": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/4": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/5": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/6": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/7": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/8": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/9": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/10": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/11": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/12": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/13": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/14": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/15": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/17": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/18": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/19": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/20": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/21": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/22": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/23": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/24": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/25": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/26": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/28": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/30": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/33": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/34": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/35": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/36": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/37": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/38": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/39": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/40": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/41": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/42": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/44": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/45": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/46": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/47": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/49": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/50": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/52": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/54": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/55": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/56": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/57": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/58": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/59": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/60": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/61": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/62": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/63": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/64": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/65": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/66": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/67": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/68": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/70": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/71": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/72": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/73": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/77": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/84": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/85": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/86": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/87": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/88": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/89": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/90": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/92": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/93": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/94": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/95": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/96": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/97": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/98": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/99": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/100": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/102": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/104": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/105": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/106": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/107": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/108": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/109": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/110": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/114": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/115": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/116": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/119": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/120": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/121": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/122": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/124": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/125": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/126": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/127": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/128": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/129": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/130": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/132": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/133": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/134": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/135": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/136": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/137": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/138": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/139": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/140": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/141": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/142": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/143": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/144": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/145": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/146": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/147": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/148": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/150": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/151": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/152": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/153": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/154": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/156": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/157": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/158": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/159": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/160": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/161": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/162": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/163": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/164": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/165": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "gleanings/166": {
+   "url": "https://www.bahaijp.org/library/baha/gl_j.htm"
+  },
+  "inori-no-sho/2": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/3": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/4": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/5": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/6": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/7": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/8": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/9": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/10": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/11": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/12": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/13": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/14": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/15": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/16": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/17": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/18": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/19": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/20": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/21": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/22": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/23": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/24": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/25": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/26": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/27": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/28": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/29": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/30": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/31": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/32": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/33": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/34": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/35": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/36": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/37": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/38": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/39": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/40": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/41": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/42": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/43": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/44": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/45": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/46": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/47": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/48": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/49": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/50": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/51": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/52": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/53": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/54": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/55": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/56": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/57": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/58": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/59": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/61": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/62": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/63": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/64": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/65": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/66": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/67": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/68": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/69": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/70": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/71": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/72": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/73": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/75": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/76": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/77": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/78": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/79": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/80": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/81": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/82": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/83": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/84": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/85": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/86": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/87": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/88": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/89": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/90": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/91": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/92": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/93": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/94": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/95": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/96": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/97": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/98": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/99": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/100": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/101": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/102": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/103": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/104": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/105": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/106": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/107": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/108": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/109": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/110": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/111": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/112": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/113": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/114": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/115": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/116": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/117": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/118": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/119": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/120": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/121": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/122": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/123": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/124": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/125": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/126": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/127": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/128": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/129": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/130": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/131": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/132": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/133": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/135": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/136": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/137": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/138": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/139": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/140": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/141": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/142": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/143": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/144": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/145": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/146": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/147": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/148": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/149": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/150": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/151": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/152": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/153": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/154": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/155": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/156": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/157": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/158": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/159": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/160": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/161": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/162": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/163": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/164": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/165": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/166": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/167": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/168": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/169": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/170": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/176": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/177": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/178": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/179": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/180": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/181": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/182": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/183": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/184": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/185": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/188": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/193": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/195": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/196": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/197": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/198": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/199": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/200": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/201": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/207": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/208": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/209": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/210": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/211": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/222": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/223": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/224": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/225": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/226": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/227": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/228": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/229": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm",
+   "unused": true
+  },
+  "inori-no-sho/230": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/231": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/232": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/233": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "inori-no-sho/234": {
+   "url": "https://www.bahaijp.org/library/prayer/prayers_j.htm"
+  },
+  "abdul-baha-26-no-inori/1": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/2": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/3": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/4": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/5": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/6": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/7": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/8": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/9": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/10": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/13": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/14": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/15": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/16": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/17": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/18": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/19": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/20": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/21": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/22": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/23": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/24": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "abdul-baha-26-no-inori/25": {
+   "url": "https://www.bahaijp.org/library/ab/ab26_j.htm"
+  },
+  "tablet-carmel/1": {
+   "url": "https://www.bahaijp.org/library/baha/carmel_j.htm",
+   "unused": true
+  },
+  "tablet-carmel/3": {
+   "url": "https://www.bahaijp.org/library/baha/carmel_j.htm",
+   "unused": true
+  },
+  "tablet-carmel/4": {
+   "url": "https://www.bahaijp.org/library/baha/carmel_j.htm"
+  },
+  "tablet-carmel/5": {
+   "url": "https://www.bahaijp.org/library/baha/carmel_j.htm"
+  },
+  "tablet-aqdas/1": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/2": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/3": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/4": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/5": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/6": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/7": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/8": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/9": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/10": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/11": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/12": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/13": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/14": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/15": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/16": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/17": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/18": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/19": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/22": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/23": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/24": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm"
+  },
+  "tablet-aqdas/25": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "tablet-aqdas/26": {
+   "url": "https://www.bahaijp.org/library/baha/holy_j.htm",
+   "unused": true
+  },
+  "bisharat/1": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/2": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/3": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/4": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/5": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/6": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/8": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/9": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/10": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/11": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/13": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/14": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/21": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/22": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/23": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/24": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/25": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/26": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/27": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/28": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm"
+  },
+  "bisharat/29": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/30": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "bisharat/31": {
+   "url": "https://www.bahaijp.org/library/baha/glad_j.htm",
+   "unused": true
+  },
+  "tarazat/1": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/2": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/7": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/9": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/11": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/12": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/14": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/15": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/16": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/18": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/22": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/24": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/25": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/26": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/28": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/29": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/30": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/32": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tarazat/35": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/37": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm"
+  },
+  "tarazat/38": {
+   "url": "https://www.bahaijp.org/library/baha/ornam_j.htm",
+   "unused": true
+  },
+  "tajalliyat/1": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/2": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/4": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/5": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm"
+  },
+  "tajalliyat/6": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/7": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/8": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/10": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/11": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/17": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/18": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/19": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/21": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "tajalliyat/22": {
+   "url": "https://www.bahaijp.org/library/baha/effulg_j.htm",
+   "unused": true
+  },
+  "kalimat/1": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/3": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/4": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/5": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/6": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/8": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/9": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/10": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/11": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/13": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/14": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/15": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/16": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/19": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/20": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/21": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/22": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/23": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/25": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/27": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/28": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/29": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/30": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/32": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/34": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/35": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/36": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/37": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/39": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/40": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/41": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/42": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/43": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/44": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/45": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/46": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/47": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/48": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/49": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/51": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/52": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/53": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/54": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/55": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/56": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "kalimat/57": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/60": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm"
+  },
+  "kalimat/61": {
+   "url": "https://www.bahaijp.org/library/baha/parad_j.htm",
+   "unused": true
+  },
+  "tablet-world/1": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/2": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/3": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/4": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/5": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/6": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/8": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/9": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/11": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/13": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/15": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/16": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/17": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/18": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/19": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/20": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/21": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/22": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/23": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/24": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/25": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/29": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/30": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/31": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/33": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/34": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/35": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/36": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/37": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/40": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm"
+  },
+  "tablet-world/42": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "tablet-world/43": {
+   "url": "https://www.bahaijp.org/library/baha/world_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/1": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/2": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/3": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/4": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/5": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/6": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/7": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/8": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/9": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/10": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/11": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/12": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/13": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/14": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/15": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/16": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/17": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/19": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/20": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/21": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/22": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  },
+  "words-of-wisdom/23": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm"
+  },
+  "words-of-wisdom/24": {
+   "url": "https://www.bahaijp.org/library/baha/wisdom_j.htm",
+   "unused": true
+  }
+ }
+}

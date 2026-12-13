@@ -20,7 +20,7 @@
  * The site states no terms of use; the books print "© 2025 Dansk Bahá'í
  * Forlag" and the like, and the site's footer "© Bahai.dk".
  */
-import { cached, pdfLines } from './lib.mjs';
+import { cached, pdfLines, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 const UP = 'https://www.bahai.dk/litteratur/wp-content/uploads/';
@@ -700,5 +700,13 @@ export async function load() {
   const per = texts.reduce((o, t) => ((o[t.ref.w] = (o[t.ref.w] || 0) + 1), o), {});
   notes.push(`texts per work: ${JSON.stringify(per)}`);
   for (const t of texts) delete t.topic;
+  sourced(texts, {
+    'hidden-words': PDFS.hiddenWords[0],
+    gleanings: PDFS.glimt[0],
+    'selections-abdul-baha': PDFS.abdulBaha[0],
+    'uddrag-fra-babs-skrifter': PDFS.bab[0],
+    'bahai-boenner': PDFS.prayers[0],
+    'bahaullahs-tavler': PDFS.tablets[0],
+  });
   return { texts, notes };
 }

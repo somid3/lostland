@@ -334,6 +334,21 @@
   }
  },
  {
+  "code": "vi",
+  "name": "Tiếng Việt",
+  "dir": "ltr",
+  "credit": "bahai-org-vn",
+  "credits": {
+   "bahai-org-vn": {
+    "name": "Thư viện sách Baha’i",
+    "publisher": "Hội Đồng Tinh Thần Tôn Giáo Baha’i Việt Nam",
+    "url": "https://bahai.org.vn/thu-vien/",
+    "label": "bahai.org.vn",
+    "notice": "© 2023 Cộng đồng Tôn giáo Baha’i Việt Nam"
+   }
+  }
+ },
+ {
   "code": "el",
   "name": "Ελληνικά",
   "dir": "ltr",
@@ -458,6 +473,21 @@
   }
  },
  {
+  "code": "am",
+  "name": "አማርኛ",
+  "dir": "ltr",
+  "credit": "bahai-et",
+  "credits": {
+   "bahai-et": {
+    "name": "ቅዱሳን ጽሁፎች እና መመሪያዎች",
+    "publisher": "የኢትዮጵያ ባሃኢዎች ብሔራዊ መንፈሳዊ ጉባኤ",
+    "url": "https://bahai.et/amharic/index.php/bahai-library-ethiopia/baha-i-authoritative-writings",
+    "label": "bahai.et",
+    "notice": "የአሳታሚው መብት በሕግ የተጠበቀ ነው።"
+   }
+  }
+ },
+ {
   "code": "hi",
   "name": "हिन्दी",
   "dir": "ltr",
@@ -469,6 +499,79 @@
     "url": "https://library.bahai.in/",
     "label": "library.bahai.in",
     "notice": "© २०२१ भारत के बहाइयों की राष्ट्रिय आध्यात्मिक सभा"
+   }
+  }
+ },
+ {
+  "code": "th",
+  "name": "ไทย",
+  "dir": "ltr",
+  "credit": "bot-athitthan",
+  "credits": {
+   "phra-wachana-ren-lap": {
+    "name": "พระวจนะเร้นลับของพระบาฮาอุลลาห์",
+    "publisher": "ธรรมสภาบาไฮแห่งประเทศไทย",
+    "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/",
+    "label": "bahai.or.th",
+    "notice": "© Copyright 2025 - Spiritual Assembly of the Baha’is of Thailand"
+   },
+   "pramuan-bahaullah": {
+    "name": "ประมวลพระธรรมบางบทของพระบาฮาอุลลาห์",
+    "publisher": "ธรรมสภาบาไฮแห่งประเทศไทย",
+    "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+    "label": "bahai.or.th",
+    "notice": "© Copyright 2025 - Spiritual Assembly of the Baha’is of Thailand"
+   },
+   "pramuan-abdul-baha": {
+    "name": "ประมวลพระธรรมบางบทของพระอับดุลบาฮา",
+    "publisher": "ธรรมสภาบาไฮแห่งประเทศไทย",
+    "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+    "label": "bahai.or.th",
+    "notice": "© Copyright 2025 - Spiritual Assembly of the Baha’is of Thailand"
+   },
+   "pramuan-bab": {
+    "name": "ประมวลธรรมนิพนธ์บางบทของพระบ๊อบ",
+    "publisher": "ธรรมสภาบาไฮแห่งประเทศไทย",
+    "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+    "label": "bahai.or.th",
+    "notice": "© Copyright 2025 - Spiritual Assembly of the Baha’is of Thailand"
+   },
+   "bot-athitthan": {
+    "name": "บทอธิษฐานของศาสนาบาไฮ",
+    "publisher": "ธรรมสภาบาไฮแห่งประเทศไทย",
+    "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/",
+    "label": "bahai.or.th",
+    "notice": "© Copyright 2025 - Spiritual Assembly of the Baha’is of Thailand · จัดพิมพ์โดย ธรรมสภาบาไฮแห่งประเทศไทย 1993"
+   }
+  }
+ },
+ {
+  "code": "ja",
+  "name": "日本語",
+  "dir": "ltr",
+  "credit": "bahaijp",
+  "credits": {
+   "bahaijp": {
+    "name": "オンライン・バハイ図書館",
+    "publisher": "日本バハイ全国精神行政会",
+    "url": "https://www.bahaijp.org/library.htm",
+    "label": "bahaijp.org/library",
+    "notice": "© 2026 All Right Reserved | National Spiritual Assembly of the Bahái's of Japan"
+   }
+  }
+ },
+ {
+  "code": "zh-Hans",
+  "name": "简体中文",
+  "dir": "ltr",
+  "credit": "mybahaibook",
+  "credits": {
+   "mybahaibook": {
+    "name": "巴哈伊经典检索",
+    "publisher": "马来西亚巴哈伊出版社",
+    "url": "https://yiwen.mybahaibook.org/",
+    "label": "yiwen.mybahaibook.org",
+    "notice": "Copyright © 2026 马来西亚巴哈伊出版社 All Rights Reserved."
    }
   }
  }

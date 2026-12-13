@@ -1,0 +1,2461 @@
+{
+ "lang": "bg",
+ "files": {
+  "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "http://www.bahai.bg/download/books/Prayers.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "http://www.bahai.bg/download/books/Tablets.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "http://www.bahai.bg/download/books/Aqdas.pdf": {
+   "fetched": "2026-12-13"
+  }
+ },
+ "passages": {
+  "selections-abdul-baha/1": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/2": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/4": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/6": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/7": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/9": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/10": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/12": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/13": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/17": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/19": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/23": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/25": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/26": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/28": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/29": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/30": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/31": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/33": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/34": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/37": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/41": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/42": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/44": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/45": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/47": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/49": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/53": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/54": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/55": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/56": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/57": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/58": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/60": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/61": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/62": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/64": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/65": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/67": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/73": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/75": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/76": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/77": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/79": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/80": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/82": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/84": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/86": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/87": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/89": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/90": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/91": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/92": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/93": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/94": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/97": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/98": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/99": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/100": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/101": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/102": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/103": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/104": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/105": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/107": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/108": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/109": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/110": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/112": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/113": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/114": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/115": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/116": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/118": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/119": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/120": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/122": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/125": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/126": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/128": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/130": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/131": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/132": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/133": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/134": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/136": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/137": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/139": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/140": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/141": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/143": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/144": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/146": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/148": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/149": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/150": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/151": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/152": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/154": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/155": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/158": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/162": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/163": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/165": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/167": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/168": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/169": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/172": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/173": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/174": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/175": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/176": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/177": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/178": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/180": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/181": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/182": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/185": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/187": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/190": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/192": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/193": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/195": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/196": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/198": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/200": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/201": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/202": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/204": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/205": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/206": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/208": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/209": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/210": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/211": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/212": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/213": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/214": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/215": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/216": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/217": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/218": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/221": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/222": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/223": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/226": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/230": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/231": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/232": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/235": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/236": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf"
+  },
+  "selections-abdul-baha/237": {
+   "url": "http://www.bahai.bg/download/books/Selections%20from%20the%20Writings%20of%20Abdu'l-Baha.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/8": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/9": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/11": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/12": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/13": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/14": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/15": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/16": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/18": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/19": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/20": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/21": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/22": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/23": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/24": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/25": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/26": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/27": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/28": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/29": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/30": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/31": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/32": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/33": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/34": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/35": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/36": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/37": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/38": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/39": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/40": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/41": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/42": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/43": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/44": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/45": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/49": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/50": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/51": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/52": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/53": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/54": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/55": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/56": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/57": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/58": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/59": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/61": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/62": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/63": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/64": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/65": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/66": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/67": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/68": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/69": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/70": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/71": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/72": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/73": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/74": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/75": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/76": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/77": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/78": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/79": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/80": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/81": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/82": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/83": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/84": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/85": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/86": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/87": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/88": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/89": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/90": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/91": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/92": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/93": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/94": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/95": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/96": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/97": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/98": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/99": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/100": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/101": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/102": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/103": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/104": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/105": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/106": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/107": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/108": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/109": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/110": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/111": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/112": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/113": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/114": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/115": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/116": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/117": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/118": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/119": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/120": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/121": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/122": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/125": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/130": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/132": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/133": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/134": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/135": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/136": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/137": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/138": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/139": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/140": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/141": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/143": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/144": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/145": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/146": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/147": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/148": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/149": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/150": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/151": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/152": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/153": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/154": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/155": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/156": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/157": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/158": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/159": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/160": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/161": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/162": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/163": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/164": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/165": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/166": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/167": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/168": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/169": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/170": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/171": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/177": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/178": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "bahaiski-molitvi/179": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/180": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf",
+   "unused": true
+  },
+  "bahaiski-molitvi/181": {
+   "url": "http://www.bahai.bg/download/books/Prayers.pdf"
+  },
+  "poslaniya-na-bahaulla/1.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/2.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/2.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/2.9": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/2.10": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/2.11": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/2.24": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/3.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/3.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/3.8": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/3.20": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/3.28": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.17": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.19": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.22": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/4.32": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/5.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/5.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/5.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/5.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.8": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/6.13": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/6.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/6.23": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/6.29": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/6.33": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.35": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.42": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.46": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.48": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.56": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.58": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.59": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/6.61": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/7.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/7.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/7.23": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.26": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.30": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/7.31": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/7.34": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/8.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.10": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/8.37": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.40": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.46": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.48": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.49": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.61": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.65": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.69": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/8.73": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/9.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.23": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.29": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/9.40": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.6": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.8": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.9": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.10": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.11": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.13": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.15": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.17": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.18": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.19": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/10.20": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/10.21": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.9": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.10": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.15": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.17": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.18": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.19": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.22": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.23": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.25": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.27": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.29": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.30": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.32": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.33": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.36": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.37": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/11.46": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/11.50": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/12.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/12.6": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/12.13": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/12.15": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/12.20": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/12.24": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/13.8": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/13.17": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/13.18": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.3": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/15.6": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.8": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.10": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.11": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.12": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/15.14": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/16.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/16.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.1": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.2": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.4": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.5": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.7": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.16": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.20": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.22": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.23": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.25": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.27": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.28": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.35": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.36": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.42": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.56": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.57": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.59": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.60": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.61": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.62": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.64": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.67": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.72": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.73": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.80": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.91": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.92": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.94": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.95": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.97": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.98": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.100": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf",
+   "unused": true
+  },
+  "poslaniya-na-bahaulla/17.103": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.104": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.115": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.118": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.125": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.126": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "poslaniya-na-bahaulla/17.131": {
+   "url": "http://www.bahai.bg/download/books/Tablets.pdf"
+  },
+  "ketab-e-ikan/1.3": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.4": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.7": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.17": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.23": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.26": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.29": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.33": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.35": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.40": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.41": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/1.44": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.46": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.52": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/1.62": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.2": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.3": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.4": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.6": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.7": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.13": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.14": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.16": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.26": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.27": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.37": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.43": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.67": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.70": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.73": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.75": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.77": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.79": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.82": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.84": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.89": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.90": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.94": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.95": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.107": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.109": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.115": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.128": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.129": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.137": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.140": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.141": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.147": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.148": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.150": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.151": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf",
+   "unused": true
+  },
+  "ketab-e-ikan/2.152": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.155": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-ikan/2.158": {
+   "url": "http://www.bahai.bg/download/books/The%20Kitab-i-Iqan.pdf"
+  },
+  "ketab-e-akdas/3": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/6": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/7": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/9": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/10": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/11": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/12": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/13": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/14": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/15": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/17": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/18": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/20": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/29": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/32": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/34": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/35": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/36": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/37": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/39": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/41": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/42": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/43": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/44": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/45": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/46": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/47": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/49": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/50": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/51": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/52": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/55": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/56": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/57": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/58": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/59": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/60": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/61": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/62": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/65": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/66": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/67": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/68": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/69": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/71": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/72": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/73": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/74": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/75": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/76": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/77": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/79": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/83": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/88": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/95": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/99": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/101": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/103": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/104": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/105": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/106": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/108": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/109": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/110": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/111": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/113": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/114": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/115": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/116": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/118": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/119": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/121": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/122": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/123": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/124": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/125": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/126": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/127": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/128": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/131": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/133": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/134": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/138": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/140": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/141": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/144": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/145": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/146": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/148": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/150": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/151": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/152": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/153": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/154": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/156": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/158": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/159": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/160": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/161": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/162": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/163": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/165": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/166": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/168": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/169": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/170": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/171": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf",
+   "unused": true
+  },
+  "ketab-e-akdas/172": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/173": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/177": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/178": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/180": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/181": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/182": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/183": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  },
+  "ketab-e-akdas/187": {
+   "url": "http://www.bahai.bg/download/books/Aqdas.pdf"
+  }
+ }
+}

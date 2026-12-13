@@ -15,7 +15,7 @@
  * has no Prayers and Meditations; the Báb's Selections (a PDF) are not
  * used, the other works give a whole year (see the report).
  */
-import { cached, epubDocuments, pdfLines } from './lib.mjs';
+import { cached, epubDocuments, pdfLines, sourceOf, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 const SITE = 'https://bibliotek.bahai.no';
@@ -245,7 +245,7 @@ async function prayerBook() {
   const left = { topic: 0, note: [], unsigned: 0, healing: 0 };
   let topic = '';
   let n = 0;
-  for (const { html } of epubDocuments(buf)) {
+  for (const { html, path: doc } of epubDocuments(buf)) {
     const body = html.slice(html.indexOf('<body'));
     const h1 = body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/);
     if (h1) topic = text(h1[1]);
@@ -302,6 +302,7 @@ async function prayerBook() {
       ref: { w: 'boenner', s: String(n) },
       kind: 'prayer',
       ...(occasion ? { occasion } : {}),
+      src: sourceOf(FILES.prayers[0], doc),
     });
   }
   return { prayers: out, left, counted: n };
@@ -312,6 +313,7 @@ async function prayerBook() {
 export async function load({ english }) {
   const book = await prayerBook();
   const texts = [...(await hiddenWords()), ...(await gleanings()), ...(await abdulBaha()), ...book.prayers];
+  sourced(texts, { 'hidden-words': FILES.hiddenWords[0], gleanings: FILES.gleanings[0], 'selections-abdul-baha': FILES.abdulBaha[0] });
   const notes = [];
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'boenner');
   notes.push(

@@ -1,0 +1,2513 @@
+{
+ "lang": "pt",
+ "files": {
+  "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/criancas-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/cura-04-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/paz-espiritual-01-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-13-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-16/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-18/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-14/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-02/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-17/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/mulheres-13/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/paz-espiritual-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-11/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-09/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-08/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-07/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/noite-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-05/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-18/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-17/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-16/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-15/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-14/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-13/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/humanidade-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-09/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-08/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-05/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-02/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/humanidade-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/firmeza-e-constancia-01-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/louvor-e-gratidao-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/jovens-01/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/lar-e-familia-00/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/lar-e-familia-01/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/desprendimento/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/criancas-07/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/criancas-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/criancas-3/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/criancas-01-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/desprendimento-01-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/amanhecer-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/amanhecer-1/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-08/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-07/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-05/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-03/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/unidade-01/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/desprendimento-05/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/desprendimento-04-2/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/desprendimento-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-07/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-08/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-09/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-10/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-12/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-13/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-14/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-15/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-16/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-01-3/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-02/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/ajuda-05/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/protecao-13/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/perdao-09/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/perdao-06/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/perdao-17/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/perdao-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/perdao-11/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/cura-08/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/cura-04/": {
+   "fetched": "2026-12-11"
+  },
+  "https://bahai.org.br/oracoes/cura-02-2/": {
+   "fetched": "2026-12-11"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf"
+  },
+  "gleanings/1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/40": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/41": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/42": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/44": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/45": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/46": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/47": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/49": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/50": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/52": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/54": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/55": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/56": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/57": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/58": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/59": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/60": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/61": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/62": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/63": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/64": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/65": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/66": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/67": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/68": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/70": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/71": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/72": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/73": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/77": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/84": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/85": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/86": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/87": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/88": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/89": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/90": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/92": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/93": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/94": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/95": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/96": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/97": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/98": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/99": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/100": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/101": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/102": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/104": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/105": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/106": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/107": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/108": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/109": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/110": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/114": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/115": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/116": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/119": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/120": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/121": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/122": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/124": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/125": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/126": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/127": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/128": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/129": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/130": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/132": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/133": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/134": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/135": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/136": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/137": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/138": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/139": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/140": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/141": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/142": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/143": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/144": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/145": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/146": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/147": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/148": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/150": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/151": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/152": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/153": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/154": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/156": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/157": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/158": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/159": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/160": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/161": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/162": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/163": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/164": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/165": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "gleanings/166": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/01/Selecao-dos-Escritos-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/40": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/41": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/42": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/43": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/44": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/45": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/46": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/47": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/48": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/50": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/51": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/52": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/53": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/54": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/55": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/56": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/57": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/58": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/59": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/60": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/61": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/62": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/63": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/64": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/65": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/66": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/67": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/68": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/69": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/70": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/71": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/72": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/73": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/74": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/75": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/76": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/77": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/78": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/79": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/80": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/81": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/82": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/83": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/84": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/85": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/86": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/87": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/88": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/89": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/90": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/91": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/92": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/93": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/94": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/95": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/96": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/97": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/98": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/99": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/100": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/101": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/102": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/103": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/104": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/105": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/106": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/107": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/108": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/109": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/110": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/111": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/112": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/113": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/114": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/115": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/116": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/117": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/118": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/119": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/120": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/121": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/122": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/123": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/124": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/125": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/126": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/127": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/128": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/129": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/130": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/131": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/132": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/133": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/134": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/135": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/136": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/137": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/138": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/139": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/140": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/141": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/142": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/143": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/144": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/145": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/146": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/147": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/148": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/149": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/150": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/151": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/152": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/153": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/154": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/155": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/156": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/157": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/158": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/159": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/160": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/161": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/162": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/163": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/164": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/165": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/166": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/168": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/169": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/170": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/171": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/172": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/173": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/174": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/175": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/176": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/177": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/178": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/179": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "prayers-meditations/180": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/181": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf"
+  },
+  "prayers-meditations/184": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Oracoes-e-Meditacoes-de-Baha_u_llah.pdf",
+   "unused": true
+  },
+  "selections-bab/3.1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/3.38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/4.3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/4.5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/4.6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/4.7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/4.9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/4.10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/5.18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/5.21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/pt:6.15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/pt:6.16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.1": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.3": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.4": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.6": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.7": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.8": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.9": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.10": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.11": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.12": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.13": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.14": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.15": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.16": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.17": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.18": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.19": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.20": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.21": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.22": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.23": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.24": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.25": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.26": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.27": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.28": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.30": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.31": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.32": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.33": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.34": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.35": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.37": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.38": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.39": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.40": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.41": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.42": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.43": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.44": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.45": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.46": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.47": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "selections-bab/7.48": {
+   "url": "https://bahai.org.br/wp-content/uploads/2023/03/Selecao-dos-Escritos-do-Bab.pdf"
+  },
+  "oracoes/criancas-03": {
+   "url": "https://bahai.org.br/oracoes/criancas-03/"
+  },
+  "oracoes/cura-04-2": {
+   "url": "https://bahai.org.br/oracoes/cura-04-2/"
+  },
+  "oracoes/paz-espiritual-01-2": {
+   "url": "https://bahai.org.br/oracoes/paz-espiritual-01-2/"
+  },
+  "oracoes/mulheres-13-2": {
+   "url": "https://bahai.org.br/oracoes/mulheres-13-2/"
+  },
+  "oracoes/mulheres-16": {
+   "url": "https://bahai.org.br/oracoes/mulheres-16/"
+  },
+  "oracoes/mulheres-18": {
+   "url": "https://bahai.org.br/oracoes/mulheres-18/"
+  },
+  "oracoes/mulheres-14": {
+   "url": "https://bahai.org.br/oracoes/mulheres-14/"
+  },
+  "oracoes/mulheres-02": {
+   "url": "https://bahai.org.br/oracoes/mulheres-02/"
+  },
+  "oracoes/mulheres-03": {
+   "url": "https://bahai.org.br/oracoes/mulheres-03/"
+  },
+  "oracoes/mulheres-04": {
+   "url": "https://bahai.org.br/oracoes/mulheres-04/"
+  },
+  "oracoes/mulheres-06": {
+   "url": "https://bahai.org.br/oracoes/mulheres-06/"
+  },
+  "oracoes/mulheres-17": {
+   "url": "https://bahai.org.br/oracoes/mulheres-17/"
+  },
+  "oracoes/mulheres-13": {
+   "url": "https://bahai.org.br/oracoes/mulheres-13/"
+  },
+  "oracoes/paz-espiritual-04": {
+   "url": "https://bahai.org.br/oracoes/paz-espiritual-04/",
+   "unused": true
+  },
+  "oracoes/louvor-e-gratidao-11": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-11/"
+  },
+  "oracoes/louvor-e-gratidao-09": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-09/"
+  },
+  "oracoes/louvor-e-gratidao-08": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-08/",
+   "unused": true
+  },
+  "oracoes/louvor-e-gratidao-07": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-07/",
+   "unused": true
+  },
+  "oracoes/noite-03": {
+   "url": "https://bahai.org.br/oracoes/noite-03/"
+  },
+  "oracoes/louvor-e-gratidao-05": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-05/",
+   "unused": true
+  },
+  "oracoes/louvor-e-gratidao-04": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-04/"
+  },
+  "oracoes/louvor-e-gratidao-03": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-03/"
+  },
+  "oracoes/firmeza-e-constancia-18": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-18/"
+  },
+  "oracoes/firmeza-e-constancia-17": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-17/"
+  },
+  "oracoes/firmeza-e-constancia-16": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-16/"
+  },
+  "oracoes/firmeza-e-constancia-15": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-15/"
+  },
+  "oracoes/firmeza-e-constancia-14": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-14/",
+   "unused": true
+  },
+  "oracoes/firmeza-e-constancia-13": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-13/"
+  },
+  "oracoes/humanidade-04": {
+   "url": "https://bahai.org.br/oracoes/humanidade-04/"
+  },
+  "oracoes/firmeza-e-constancia-09": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-09/"
+  },
+  "oracoes/firmeza-e-constancia-08": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-08/"
+  },
+  "oracoes/firmeza-e-constancia-05": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-05/"
+  },
+  "oracoes/firmeza-e-constancia-04": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-04/"
+  },
+  "oracoes/firmeza-e-constancia-02": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-02/"
+  },
+  "oracoes/humanidade-03": {
+   "url": "https://bahai.org.br/oracoes/humanidade-03/"
+  },
+  "oracoes/firmeza-e-constancia-01-2": {
+   "url": "https://bahai.org.br/oracoes/firmeza-e-constancia-01-2/",
+   "unused": true
+  },
+  "oracoes/louvor-e-gratidao-06": {
+   "url": "https://bahai.org.br/oracoes/louvor-e-gratidao-06/",
+   "unused": true
+  },
+  "oracoes/jovens-01": {
+   "url": "https://bahai.org.br/oracoes/jovens-01/"
+  },
+  "oracoes/lar-e-familia-00": {
+   "url": "https://bahai.org.br/oracoes/lar-e-familia-00/"
+  },
+  "oracoes/lar-e-familia-01": {
+   "url": "https://bahai.org.br/oracoes/lar-e-familia-01/"
+  },
+  "oracoes/desprendimento": {
+   "url": "https://bahai.org.br/oracoes/desprendimento/"
+  },
+  "oracoes/criancas-07": {
+   "url": "https://bahai.org.br/oracoes/criancas-07/"
+  },
+  "oracoes/criancas-06": {
+   "url": "https://bahai.org.br/oracoes/criancas-06/"
+  },
+  "oracoes/criancas-3": {
+   "url": "https://bahai.org.br/oracoes/criancas-3/"
+  },
+  "oracoes/criancas-01-2": {
+   "url": "https://bahai.org.br/oracoes/criancas-01-2/"
+  },
+  "oracoes/desprendimento-01-2": {
+   "url": "https://bahai.org.br/oracoes/desprendimento-01-2/"
+  },
+  "oracoes/amanhecer-04": {
+   "url": "https://bahai.org.br/oracoes/amanhecer-04/",
+   "unused": true
+  },
+  "oracoes/amanhecer-1": {
+   "url": "https://bahai.org.br/oracoes/amanhecer-1/"
+  },
+  "oracoes/unidade-08": {
+   "url": "https://bahai.org.br/oracoes/unidade-08/"
+  },
+  "oracoes/unidade-07": {
+   "url": "https://bahai.org.br/oracoes/unidade-07/"
+  },
+  "oracoes/unidade-06": {
+   "url": "https://bahai.org.br/oracoes/unidade-06/"
+  },
+  "oracoes/unidade-05": {
+   "url": "https://bahai.org.br/oracoes/unidade-05/"
+  },
+  "oracoes/unidade-04": {
+   "url": "https://bahai.org.br/oracoes/unidade-04/"
+  },
+  "oracoes/unidade-2": {
+   "url": "https://bahai.org.br/oracoes/unidade-2/"
+  },
+  "oracoes/unidade-03": {
+   "url": "https://bahai.org.br/oracoes/unidade-03/"
+  },
+  "oracoes/unidade-01": {
+   "url": "https://bahai.org.br/oracoes/unidade-01/"
+  },
+  "oracoes/desprendimento-05": {
+   "url": "https://bahai.org.br/oracoes/desprendimento-05/"
+  },
+  "oracoes/desprendimento-04-2": {
+   "url": "https://bahai.org.br/oracoes/desprendimento-04-2/"
+  },
+  "oracoes/desprendimento-04": {
+   "url": "https://bahai.org.br/oracoes/desprendimento-04/"
+  },
+  "oracoes/ajuda-06": {
+   "url": "https://bahai.org.br/oracoes/ajuda-06/"
+  },
+  "oracoes/ajuda-07": {
+   "url": "https://bahai.org.br/oracoes/ajuda-07/"
+  },
+  "oracoes/ajuda-08": {
+   "url": "https://bahai.org.br/oracoes/ajuda-08/"
+  },
+  "oracoes/ajuda-09": {
+   "url": "https://bahai.org.br/oracoes/ajuda-09/"
+  },
+  "oracoes/ajuda-10": {
+   "url": "https://bahai.org.br/oracoes/ajuda-10/"
+  },
+  "oracoes/ajuda-12": {
+   "url": "https://bahai.org.br/oracoes/ajuda-12/"
+  },
+  "oracoes/ajuda-13": {
+   "url": "https://bahai.org.br/oracoes/ajuda-13/",
+   "unused": true
+  },
+  "oracoes/ajuda-14": {
+   "url": "https://bahai.org.br/oracoes/ajuda-14/"
+  },
+  "oracoes/ajuda-15": {
+   "url": "https://bahai.org.br/oracoes/ajuda-15/"
+  },
+  "oracoes/ajuda-16": {
+   "url": "https://bahai.org.br/oracoes/ajuda-16/"
+  },
+  "oracoes/ajuda-01-3": {
+   "url": "https://bahai.org.br/oracoes/ajuda-01-3/"
+  },
+  "oracoes/ajuda-02": {
+   "url": "https://bahai.org.br/oracoes/ajuda-02/"
+  },
+  "oracoes/ajuda-05": {
+   "url": "https://bahai.org.br/oracoes/ajuda-05/"
+  },
+  "oracoes/protecao-13": {
+   "url": "https://bahai.org.br/oracoes/protecao-13/"
+  },
+  "oracoes/perdao-09": {
+   "url": "https://bahai.org.br/oracoes/perdao-09/"
+  },
+  "oracoes/perdao-06": {
+   "url": "https://bahai.org.br/oracoes/perdao-06/"
+  },
+  "oracoes/perdao-17": {
+   "url": "https://bahai.org.br/oracoes/perdao-17/"
+  },
+  "oracoes/perdao-04": {
+   "url": "https://bahai.org.br/oracoes/perdao-04/"
+  },
+  "oracoes/perdao-11": {
+   "url": "https://bahai.org.br/oracoes/perdao-11/"
+  },
+  "oracoes/cura-08": {
+   "url": "https://bahai.org.br/oracoes/cura-08/"
+  },
+  "oracoes/cura-04": {
+   "url": "https://bahai.org.br/oracoes/cura-04/"
+  },
+  "oracoes/cura-02-2": {
+   "url": "https://bahai.org.br/oracoes/cura-02-2/"
+  }
+ }
+}

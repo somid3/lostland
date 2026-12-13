@@ -10,6 +10,7 @@
     "lint": "eslint src",
     "covers": "node scripts/generate-covers.mjs",
     "daily": "node scripts/build-daily.mjs",
+    "daily:sources": "node --no-warnings scripts/daily-sources.mjs",
     "covers:svg": "node scripts/build-svg-covers.mjs",
     "videos": "node scripts/generate-cover-videos.mjs",
     "videos:preflight": "node scripts/generate-cover-videos.mjs --preflight",

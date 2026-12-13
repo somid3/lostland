@@ -1,0 +1,2663 @@
+{
+ "lang": "sv",
+ "files": {
+  "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/": {
+   "fetched": "2026-12-12"
+  },
+  "https://skrifter.bahai.se/texter/bahaullah/axplock.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval": {
+   "fetched": "2026-12-12"
+  },
+  "https://skrifter.bahai.se/texter/b%C3%B6ner/": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/f%C3%B6rborgade-ord/"
+  },
+  "gleanings/1": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/3": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/4": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/5": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/6": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/7": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/8": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/9": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/10": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/11": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/12": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/13": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/14": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/15": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/17": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/18": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/19": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/20": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/21": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/22": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/23": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/24": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/25": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/26": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/28": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/30": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/33": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/34": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/35": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/36": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/37": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/38": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/39": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/40": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/41": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/42": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/44": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/45": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/46": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/47": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/49": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/50": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/52": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/54": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/55": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/56": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/57": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/58": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/59": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/60": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/61": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/62": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/63": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/64": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/65": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/66": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/67": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/68": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/70": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/71": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/72": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/73": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/77": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/84": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/85": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/86": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/87": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/88": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/89": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/90": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/92": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/93": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/94": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/95": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/96": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/97": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/98": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/99": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/100": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/102": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/104": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/105": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/106": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/107": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/108": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/109": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/110": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/114": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/115": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/120": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/121": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/122": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/124": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/125": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/126": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/127": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/128": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/129": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/130": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/132": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/133": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/134": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/135": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/136": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/137": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/138": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/139": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/140": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/141": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/142": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/143": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/144": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/145": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/146": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/147": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/148": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/150": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/151": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/152": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/153": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/154": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/156": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/157": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/158": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/159": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/160": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/161": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+   "unused": true
+  },
+  "gleanings/162": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/163": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/164": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/165": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "gleanings/166": {
+   "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/158": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/206": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html"
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+   "unused": true
+  },
+  "selections-bab/3.1": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.2": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.3": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.4": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.5": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.6": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.7": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.8": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.9": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.10": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.11": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.12": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.13": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.14": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.15": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.16": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.18": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.19": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.20": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.21": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.24": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.25": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.26": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.27": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.28": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.29": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.30": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.31": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.32": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.33": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.36": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.37": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/3.38": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/4.3": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/4.5": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.6": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.7": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/4.9": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/4.10": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.2": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/5.3": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.4": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/5.5": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.6": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/5.7": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.8": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.9": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.10": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.11": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.13": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.14": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.15": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.16": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/5.17": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.18": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/5.19": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.20": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/5.21": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.1": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.2": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.3": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.4": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/sv:6.5": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/sv:6.6": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.7": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.8": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/sv:6.9": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.10": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.11": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.12": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.13": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/sv:6.14": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.15": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/sv:6.16": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.1": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.3": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.4": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.6": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.7": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.8": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.9": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.10": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.11": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.12": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.13": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.14": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.15": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.16": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.17": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.18": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.19": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.20": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.21": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.22": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.23": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.24": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.25": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.26": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.27": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.28": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.30": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.31": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.32": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.33": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.34": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.35": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.37": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.38": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.39": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.40": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.41": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.42": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.43": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.44": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+   "unused": true
+  },
+  "selections-bab/7.45": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.46": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.47": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "selections-bab/7.48": {
+   "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval"
+  },
+  "bahai-boner/1": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/2": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/4": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/5": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/6": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/7": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/8": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/9": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/10": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/11": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/12": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/13": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/14": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/15": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/16": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/17": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/18": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/19": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/20": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/21": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/22": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/23": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/24": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/25": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/26": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/27": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/28": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/29": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/30": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/31": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/32": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/33": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/34": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/35": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/36": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/37": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/38": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/39": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/40": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/41": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/46": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/47": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/48": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/49": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/50": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/51": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/52": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/53": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/54": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/55": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/56": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/57": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/58": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/59": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/60": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/61": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/62": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/63": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/64": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/65": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/66": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/67": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/68": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/69": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/70": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/71": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/72": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/73": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/74": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/75": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/76": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/77": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/78": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/79": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/80": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/81": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/82": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/83": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/84": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/85": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/86": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/87": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/88": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/89": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/90": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/91": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/92": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/93": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/94": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/95": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/96": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/108": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/109": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/",
+   "unused": true
+  },
+  "bahai-boner/110": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/111": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/"
+  },
+  "bahai-boner/120": {
+   "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/",
+   "unused": true
+  }
+ }
+}

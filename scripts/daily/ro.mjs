@@ -18,7 +18,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { BIC, CACHE, ROOT, cached, pdfLines } from './lib.mjs';
+import { BIC, CACHE, ROOT, cached, pdfLines, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 const UP = 'https://bahai.org.ro/wp-content/uploads/';
@@ -541,6 +541,12 @@ export async function load() {
   const ab = abdulBahaPrayers(join);
   const fill = tabletFill(new Set([...hw, ...book.prayers, ...ab.prayers].flatMap((t) => shingles(t.paras.join(' ')))), join);
   const texts = [...hw, ...book.prayers, ...ab.prayers, ...fill.fill];
+  sourced(texts, {
+    'hidden-words': PDFS.hiddenWords[0],
+    'rugaciuni-bahai': PDFS.prayers[0],
+    'rugaciuni-abdul-baha': PDFS.abdulBaha[0],
+    'tabletele-lui-bahaullah': PDFS.tablets[0],
+  });
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'rugaciuni-bahai');
 
   notes.push(`Hidden Words: ${hw.filter((t) => t.ref.s.startsWith('ar-')).length} Arabic, ${hw.filter((t) => t.ref.s.startsWith('fa-')).length} Persian`);

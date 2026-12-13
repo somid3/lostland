@@ -1,0 +1,2922 @@
+{
+ "lang": "hu",
+ "files": {
+  "https://bahai.hu/bahaullah-rejtett-szavak/": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.hu/valogatas-abdul-baha-irasaibol/": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.hu/valogatas-a-bab-irasaibol/": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.hu/bahai-imak/": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai.hu/bahaullah-rejtett-szavak/"
+  },
+  "gleanings/1": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/2": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/3": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/4": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/5": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/6": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/7": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/8": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/9": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/10": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/11": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/12": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/13": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/14": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/15": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/17": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/18": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/19": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/20": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/21": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/22": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/23": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/24": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/25": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/26": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/28": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/30": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/33": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/34": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/35": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/36": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/37": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/38": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/39": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/40": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/41": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/42": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/44": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/45": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/46": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/47": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/49": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/50": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/52": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/54": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/55": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/56": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/57": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/58": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/59": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/60": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/61": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/62": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/63": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/64": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/65": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/66": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/67": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/68": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/70": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/71": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/72": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/73": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/77": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/84": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/85": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/86": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/87": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/88": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/89": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/90": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/92": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/93": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/94": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/95": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/96": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/97": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/98": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/99": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/100": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/102": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/104": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/105": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/106": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/107": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/108": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/109": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/110": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/114": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/115": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/120": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/121": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/122": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/124": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/125": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/126": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/127": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/128": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/129": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/130": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/132": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/133": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/134": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/135": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/136": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/137": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/138": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/139": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/140": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/141": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/142": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/143": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/144": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/145": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/146": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/147": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/148": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/150": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/151": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/152": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/153": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/154": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/156": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/157": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/158": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/159": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/160": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/161": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+   "unused": true
+  },
+  "gleanings/162": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/163": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/164": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/165": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "gleanings/166": {
+   "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/158": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/206": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/"
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:1.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.11": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.12": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.13": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.14": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.15": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.16": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.17": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.18": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.19": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.20": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.21": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.22": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.23": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.24": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.25": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.26": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.27": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.28": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.29": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.30": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.31": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.32": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.33": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.34": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.35": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.36": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.37": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.38": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.39": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.40": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.41": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.42": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.43": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.44": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.45": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.46": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.47": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.48": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.49": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.50": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.51": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.52": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.53": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.54": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.55": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.56": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.57": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:2.58": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.11": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.12": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.13": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.14": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.15": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.16": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.18": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.19": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.20": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.21": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.24": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.25": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.26": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.27": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.28": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.29": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.30": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.31": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.32": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.33": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.36": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.37": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/3.38": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/4.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/4.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/4.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/4.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/5.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/5.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/5.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.11": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.13": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.14": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.15": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.16": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/5.17": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.18": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/5.19": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.20": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/5.21": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/hu:6.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/hu:6.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.11": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.12": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.13": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.14": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.15": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/hu:6.16": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.1": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.3": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.4": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.6": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.7": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.8": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.9": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.10": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.11": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.12": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.13": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.14": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.15": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.16": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.17": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.18": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.19": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.20": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.21": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.22": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.23": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.24": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.25": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.26": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.27": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.28": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.30": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.31": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.32": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.33": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.34": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.35": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.37": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.38": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.39": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.40": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.41": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.42": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.43": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.44": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+   "unused": true
+  },
+  "selections-bab/7.45": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.46": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.47": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "selections-bab/7.48": {
+   "url": "https://bahai.hu/valogatas-a-bab-irasaibol/"
+  },
+  "bahai-imak/7": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/8": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/9": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/10": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/11": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/12": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/13": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/14": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/16": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/17": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/18": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/19": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/20": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/21": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/25": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/26": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/27": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/28": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/30": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/31": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/32": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/33": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/34": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/35": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/36": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/37": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/38": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/39": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/41": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/42": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/46": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/47": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/48": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/49": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/53": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/54": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/55": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/56": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/57": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/58": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/61": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/62": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/64": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/65": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/66": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/67": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/68": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/69": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/71": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/72": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/75": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/76": {
+   "url": "https://bahai.hu/bahai-imak/",
+   "unused": true
+  },
+  "bahai-imak/77": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/79": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/80": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/81": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/82": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/83": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/87": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/88": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/89": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/90": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/91": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/92": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/93": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/94": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/95": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/96": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/98": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/99": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/100": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/101": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/102": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/106": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/107": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/111": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/112": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/113": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/114": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/115": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/116": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/117": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/118": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/120": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/121": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/122": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/123": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/124": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/125": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/126": {
+   "url": "https://bahai.hu/bahai-imak/",
+   "unused": true
+  },
+  "bahai-imak/127": {
+   "url": "https://bahai.hu/bahai-imak/"
+  },
+  "bahai-imak/128": {
+   "url": "https://bahai.hu/bahai-imak/"
+  }
+ }
+}

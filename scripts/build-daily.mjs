@@ -39,11 +39,12 @@ import path from 'node:path';
 import { buildEnglish, HA, LENGTHS, slot } from './daily/en.mjs';
 import { followEnglish, refId } from './daily/follow.mjs';
 import { LIST, listEntry, readers } from './daily/languages.mjs';
-import { ROOT } from './daily/lib.mjs';
+import { excludedSource, ROOT } from './daily/lib.mjs';
 import { partsOfNumbered } from './daily/shared.mjs';
 
 const OUT = path.join(ROOT, 'public/data/daily');
 const INDEX = path.join(ROOT, 'scripts/daily/index');
+const SOURCES = path.join(ROOT, 'scripts/daily/sources');
 const ALIGN = path.join(ROOT, 'src/data/daily-alignment.json');
 const REPORT = process.argv.includes('--report');
 const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -88,6 +89,28 @@ function writeIndex(lang, texts) {
   fs.writeFileSync(path.join(INDEX, `${lang}.json`), `${JSON.stringify(sections, null, 0).replace(/,"/g, ',\n"')}\n`);
 }
 
+/**
+ * Where each passage came from (kept out of the page's files): every file's
+ * URL and download date, and for each passage its file and, where the reader
+ * knows it, a place inside it. A passage of the year without one fails the
+ * check (validate-daily.mjs); scripts/daily-sources.mjs (npm run daily:sources) lists and strikes off sources.
+ */
+function writeSources(lang, texts, year) {
+  fs.mkdirSync(SOURCES, { recursive: true });
+  const shown = new Set(year.flatMap((d) => [d.quote, ...Object.values(d.prayers)]).map((t) => refId(t.ref)));
+  const files = {};
+  const passages = {};
+  for (const t of texts) {
+    const id = refId(t.ref);
+    if (passages[id]) continue;
+    const src = t.src ?? null;
+    if (src && src.url !== 'unknown') files[src.url] ??= { fetched: src.fetched };
+    passages[id] = src ? { url: src.url, ...(src.at ? { at: src.at } : {}), ...(shown.has(id) ? {} : { unused: true }) } : null;
+  }
+  const json = JSON.stringify({ lang, files, passages }, null, 1);
+  fs.writeFileSync(path.join(SOURCES, `${lang}.json`), `${json}\n`);
+}
+
 const all = await readers({ only });
 const full = !only.length;
 const english = await buildEnglish({ report: REPORT });
@@ -96,11 +119,16 @@ const alignment = { differ: {}, partsIn: {} };
 if (full || only.includes('en')) {
   const enBytes = writeYear('en', all[0].credit, english.year);
   writeIndex('en', english.corpus);
+  writeSources('en', english.corpus, english.year);
   console.log(`en: 366 days, ${(enBytes / 1024).toFixed(0)} KB · prayers per length`, english.stats.prayersPerLength, `+ ${english.stats.pinned} pinned`);
 }
 
 for (const language of all.filter((l) => l.code !== 'en')) {
-  const { texts, notes = [] } = await language.load({ english });
+  const loaded = await language.load({ english });
+  const notes = loaded.notes ?? [];
+  // sources the owner has struck off are left out (scripts/daily/excluded-sources.json)
+  const texts = loaded.texts.filter((t) => !excludedSource(t.src?.url));
+  if (texts.length < loaded.texts.length) notes.push(`${loaded.texts.length - texts.length} passages from struck-off sources left out`);
   const { year, stats, aligned } = followEnglish(english, texts, { seed: language.seed ?? 1 });
   if (stats.missing.length) {
     console.error(`${language.code}: ${stats.missing.length} gaps`, stats.missing.slice(0, 8));
@@ -109,6 +137,7 @@ for (const language of all.filter((l) => l.code !== 'en')) {
   }
   const bytes = writeYear(language.code, language.credit, year);
   writeIndex(language.code, texts);
+  writeSources(language.code, texts, year);
   // passages shared with English whose paragraphs do not match one to one
   const en = new Set(english.corpus.map((t) => refId(t.ref)));
   alignment.differ[language.code] = [...new Set(texts.filter((t) => en.has(refId(t.ref)) && !aligned(t)).map((t) => refId(t.ref)))].sort();
@@ -130,6 +159,6 @@ if (full && !process.exitCode) {
   fs.writeFileSync(LIST, `${JSON.stringify(all.map(listEntry), null, 1)}\n`);
   // a language whose reader is gone leaves no year behind
   for (const entry of fs.readdirSync(OUT)) if (!all.some((l) => l.code === entry)) fs.rmSync(path.join(OUT, entry), { recursive: true, force: true });
-  for (const entry of fs.readdirSync(INDEX)) if (!all.some((l) => `${l.code}.json` === entry)) fs.rmSync(path.join(INDEX, entry));
+  for (const dir of [INDEX, SOURCES]) for (const entry of fs.readdirSync(dir)) if (!all.some((l) => `${l.code}.json` === entry)) fs.rmSync(path.join(dir, entry));
 } else if (!full) console.log('(only some languages: the language list and alignment are left as they are — run a full build before committing)');
 if (REPORT) for (const [copy, name, n] of english.near) console.log(`  same passage, ${n} letter(s) apart: ${copy} = ${name}`);

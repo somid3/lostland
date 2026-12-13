@@ -120,3 +120,22 @@ bahai.org), so use it only where links are footnotes; `pdfLines(file)` (pages
 of lines with position, size and font, via pdfminer.six); `docxParagraphs`,
 `docParagraphs` (.doc, macOS textutil), `epubDocuments`, `unzip`; `roman`,
 `digits`, `words`, `shuffle`; `shareBabChapters`, `sameAsNumbered`.
+
+## Where each passage came from
+
+Every text carries `src`: the exact file it was read from (the PDF, EPUB,
+Word file or HTML page actually downloaded, never a site's home page), set
+with `sourceOf(file)` or `sourced(texts, fileOf)` from lib.mjs after the
+file was read with `cached()`. A place inside the file (`sourceOf(file,
+'p. 12')`) is welcome where the reader knows it. The build writes
+`scripts/daily/sources/<code>.json` (each file's URL and download date, each
+passage's file), kept out of the page's files; `npm run validate:daily`
+fails if a passage of a year has none. A URL that truly can't be recovered
+is `{ url: 'unknown' }` — never a guess.
+
+`npm run daily:sources -- <domain or URL>` lists a source's passages in
+every language; with `--remove "reason"` it strikes the source off
+(`scripts/daily/excluded-sources.json`), and the next build fills those days
+from the rest. Downloads obey robots.txt (for every agent, this build's own
+name and Claude's crawlers) and say plainly what they are; a source that
+can only be fetched by pretending otherwise is not used.

@@ -1,0 +1,2465 @@
+{
+ "lang": "nb",
+ "files": {
+  "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bibliotek.bahai.no/s/Glimt-nett.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://bibliotek.bahai.no/s/Bnnebok.epub": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bibliotek.bahai.no/s/De-skjulte-ord-nett.pdf"
+  },
+  "gleanings/1": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/3": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/4": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/5": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/6": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/7": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/8": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/9": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/10": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/11": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/12": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/13": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/14": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/15": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/17": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/18": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/19": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/20": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/21": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/22": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/23": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/24": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/25": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/26": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/28": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/30": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/33": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/34": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/35": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/36": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/37": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/38": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/39": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/40": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/41": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/42": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/43": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/44": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/45": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/46": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/47": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/49": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/50": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/52": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/54": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/55": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/56": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/57": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/58": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/59": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/60": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/61": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/62": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/63": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/64": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/65": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/66": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/67": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/68": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/70": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/71": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/72": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/73": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/77": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/84": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/85": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/86": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/87": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/88": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/89": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/90": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/92": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/93": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/94": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/95": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/96": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/97": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/98": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/99": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/100": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/102": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/104": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/105": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/106": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/107": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/108": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/109": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/110": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/114": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/115": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/120": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/121": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/122": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/124": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/125": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/126": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/127": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/128": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/129": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/130": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/132": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/133": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/134": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/135": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/136": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/137": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/138": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/139": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/140": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/141": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/142": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/143": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/144": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/145": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/146": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/147": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/148": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/150": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/151": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/152": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/153": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/154": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/156": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/157": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/158": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/159": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/160": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/161": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/162": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/163": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/164": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/165": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "gleanings/166": {
+   "url": "https://bibliotek.bahai.no/s/Glimt-nett.pdf"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/158": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/206": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf"
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://bibliotek.bahai.no/s/Et-utvalg-av-Abdul-Bahas-skrifter-nett.pdf",
+   "unused": true
+  },
+  "boenner/1": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/versjon2.xhtml"
+  },
+  "boenner/3": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0054.xhtml"
+  },
+  "boenner/4": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0055.xhtml"
+  },
+  "boenner/5": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0056.xhtml"
+  },
+  "boenner/6": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0057.xhtml"
+  },
+  "boenner/7": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0058.xhtml"
+  },
+  "boenner/8": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0059.xhtml"
+  },
+  "boenner/9": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0060.xhtml"
+  },
+  "boenner/10": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0061.xhtml"
+  },
+  "boenner/11": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0062.xhtml"
+  },
+  "boenner/12": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0063.xhtml"
+  },
+  "boenner/13": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0064.xhtml"
+  },
+  "boenner/14": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0066.xhtml"
+  },
+  "boenner/15": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0067.xhtml"
+  },
+  "boenner/16": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0068.xhtml"
+  },
+  "boenner/17": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0069.xhtml"
+  },
+  "boenner/18": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0070.xhtml"
+  },
+  "boenner/20": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0072.xhtml"
+  },
+  "boenner/21": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0073.xhtml"
+  },
+  "boenner/33": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0084.xhtml"
+  },
+  "boenner/34": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0085.xhtml"
+  },
+  "boenner/36": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0086.xhtml"
+  },
+  "boenner/38": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0087.xhtml"
+  },
+  "boenner/39": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0088.xhtml"
+  },
+  "boenner/40": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0089.xhtml"
+  },
+  "boenner/41": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0090.xhtml"
+  },
+  "boenner/43": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0216.xhtml"
+  },
+  "boenner/44": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0217.xhtml"
+  },
+  "boenner/45": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0218.xhtml"
+  },
+  "boenner/46": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0219.xhtml"
+  },
+  "boenner/49": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0091.xhtml"
+  },
+  "boenner/50": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0092.xhtml"
+  },
+  "boenner/51": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0093.xhtml"
+  },
+  "boenner/52": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0094.xhtml"
+  },
+  "boenner/53": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0095.xhtml"
+  },
+  "boenner/54": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0096.xhtml"
+  },
+  "boenner/56": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0097.xhtml"
+  },
+  "boenner/57": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0098.xhtml"
+  },
+  "boenner/58": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0099.xhtml"
+  },
+  "boenner/59": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0100.xhtml"
+  },
+  "boenner/60": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0207.xhtml"
+  },
+  "boenner/61": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0102.xhtml",
+   "unused": true
+  },
+  "boenner/62": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0103.xhtml"
+  },
+  "boenner/63": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0104.xhtml"
+  },
+  "boenner/65": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0106.xhtml"
+  },
+  "boenner/66": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0107.xhtml"
+  },
+  "boenner/67": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0108.xhtml"
+  },
+  "boenner/68": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0109.xhtml"
+  },
+  "boenner/69": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0110.xhtml"
+  },
+  "boenner/70": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0111.xhtml"
+  },
+  "boenner/71": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0112.xhtml",
+   "unused": true
+  },
+  "boenner/72": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0113.xhtml"
+  },
+  "boenner/73": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0114.xhtml"
+  },
+  "boenner/74": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0115.xhtml"
+  },
+  "boenner/75": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0116.xhtml"
+  },
+  "boenner/76": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0118.xhtml"
+  },
+  "boenner/77": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0119.xhtml"
+  },
+  "boenner/78": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0120.xhtml"
+  },
+  "boenner/79": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0121.xhtml"
+  },
+  "boenner/80": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0122.xhtml"
+  },
+  "boenner/81": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0208.xhtml"
+  },
+  "boenner/82": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0210.xhtml"
+  },
+  "boenner/83": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0211.xhtml"
+  },
+  "boenner/84": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0212.xhtml"
+  },
+  "boenner/85": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0213.xhtml"
+  },
+  "boenner/86": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0214.xhtml"
+  },
+  "boenner/87": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0123.xhtml"
+  },
+  "boenner/88": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0124.xhtml"
+  },
+  "boenner/89": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0125.xhtml"
+  },
+  "boenner/90": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0126.xhtml"
+  },
+  "boenner/92": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0128.xhtml"
+  },
+  "boenner/95": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0225.xhtml"
+  },
+  "boenner/96": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0131.xhtml"
+  },
+  "boenner/97": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0132.xhtml"
+  },
+  "boenner/98": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0133.xhtml"
+  },
+  "boenner/99": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0134.xhtml"
+  },
+  "boenner/100": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0135.xhtml"
+  },
+  "boenner/101": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0136.xhtml"
+  },
+  "boenner/102": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0137.xhtml"
+  },
+  "boenner/103": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0138.xhtml"
+  },
+  "boenner/104": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0139.xhtml"
+  },
+  "boenner/105": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0140.xhtml"
+  },
+  "boenner/106": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0141.xhtml"
+  },
+  "boenner/107": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0142.xhtml"
+  },
+  "boenner/108": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0143.xhtml"
+  },
+  "boenner/109": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0144.xhtml"
+  },
+  "boenner/110": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0145.xhtml"
+  },
+  "boenner/111": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0146.xhtml"
+  },
+  "boenner/112": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0147.xhtml"
+  },
+  "boenner/113": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0148.xhtml"
+  },
+  "boenner/115": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0149.xhtml"
+  },
+  "boenner/116": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0150.xhtml"
+  },
+  "boenner/118": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0152.xhtml"
+  },
+  "boenner/119": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0153.xhtml"
+  },
+  "boenner/120": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0154.xhtml"
+  },
+  "boenner/121": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0155.xhtml"
+  },
+  "boenner/122": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0156.xhtml",
+   "unused": true
+  },
+  "boenner/123": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0157.xhtml"
+  },
+  "boenner/124": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0158.xhtml"
+  },
+  "boenner/125": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0159.xhtml"
+  },
+  "boenner/126": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0160.xhtml"
+  },
+  "boenner/127": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0161.xhtml"
+  },
+  "boenner/128": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0162.xhtml"
+  },
+  "boenner/129": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0163.xhtml"
+  },
+  "boenner/130": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0164.xhtml"
+  },
+  "boenner/131": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0165.xhtml"
+  },
+  "boenner/132": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0166.xhtml"
+  },
+  "boenner/133": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0167.xhtml"
+  },
+  "boenner/134": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0168.xhtml"
+  },
+  "boenner/135": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0169.xhtml"
+  },
+  "boenner/136": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0170.xhtml"
+  },
+  "boenner/138": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0173.xhtml"
+  },
+  "boenner/139": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0174.xhtml"
+  },
+  "boenner/140": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0175.xhtml"
+  },
+  "boenner/142": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0177.xhtml"
+  },
+  "boenner/148": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0183.xhtml"
+  },
+  "boenner/149": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0184.xhtml"
+  },
+  "boenner/150": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0185.xhtml"
+  },
+  "boenner/151": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0186.xhtml"
+  },
+  "boenner/152": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0215.xhtml"
+  },
+  "boenner/153": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0187.xhtml"
+  },
+  "boenner/154": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0188.xhtml"
+  },
+  "boenner/155": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0189.xhtml"
+  },
+  "boenner/156": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0190.xhtml"
+  },
+  "boenner/157": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0191.xhtml"
+  },
+  "boenner/158": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0192.xhtml"
+  },
+  "boenner/159": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0193.xhtml"
+  },
+  "boenner/160": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0194.xhtml"
+  },
+  "boenner/161": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0195.xhtml"
+  },
+  "boenner/162": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0196.xhtml"
+  },
+  "boenner/163": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0197.xhtml"
+  },
+  "boenner/164": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0198.xhtml"
+  },
+  "boenner/165": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0199.xhtml"
+  },
+  "boenner/166": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0201.xhtml"
+  },
+  "boenner/167": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0202.xhtml"
+  },
+  "boenner/168": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0203.xhtml"
+  },
+  "boenner/169": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0204.xhtml"
+  },
+  "boenner/170": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0205.xhtml"
+  },
+  "boenner/171": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0206.xhtml"
+  },
+  "boenner/180": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0220.xhtml",
+   "unused": true
+  },
+  "boenner/181": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0221.xhtml",
+   "unused": true
+  },
+  "boenner/182": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0222.xhtml"
+  },
+  "boenner/183": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0223.xhtml"
+  },
+  "boenner/184": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0224.xhtml",
+   "unused": true
+  },
+  "boenner/186": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0049.xhtml"
+  },
+  "boenner/187": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0046.xhtml"
+  },
+  "boenner/188": {
+   "url": "https://bibliotek.bahai.no/s/Bnnebok.epub",
+   "at": "OEBPS/Text/Section0047.xhtml"
+  }
+ }
+}

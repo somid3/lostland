@@ -15,7 +15,7 @@
  * and Meditations; there is no terms page (only privacy and cookie notices),
  * so no ban on reuse.
  */
-import { cachedText } from './lib.mjs';
+import { cachedText, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 export const language = {
@@ -203,6 +203,12 @@ async function prayerBook() {
 export async function load({ english }) {
   const book = await prayerBook();
   const texts = [...(await hiddenWords()), ...(await gleanings()), ...(await abdulBaha()), ...book.prayers];
+  sourced(texts, {
+    'hidden-words': 'fi/katketyt-sanat.html',
+    gleanings: 'fi/poimintoja.html',
+    'selections-abdul-baha': 'fi/abdul-bahan-kirjoituksia.html',
+    'bahai-rukouksia': 'fi/bahai-rukouksia.html',
+  });
   const notes = [];
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bahai-rukouksia');
   notes.push(

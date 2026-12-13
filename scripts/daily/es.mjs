@@ -9,7 +9,7 @@
  *    con sujeción a las condiciones de uso de www.bahai.org/legal"), as
  *    PDF: Selección de los Escritos del Báb, Oraciones Bahá'ís.
  */
-import { BIC, cachedText, cached, pdfLines, roman } from './lib.mjs';
+import { BIC, cachedText, cached, pdfLines, roman, sourced } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
 export const language = {
@@ -260,6 +260,13 @@ export async function load({ english }) {
     ...(await bab()),
     ...(await prayerBook()),
   ];
+  sourced(texts, {
+    'hidden-words': 'es/palabras-ocultas.md',
+    gleanings: 'es/pasajes-escritos-bahaullah.md',
+    'selections-abdul-baha': 'es/selecciones-escritos-abdulbaha.md',
+    'selections-bab': PDFS.bab[0],
+    'oraciones-bahais': PDFS.prayers[0],
+  });
   const notes = shareBabChapters(texts, english, 'es');
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'oraciones-bahais');
   notes.push(`prayer book: ${texts.filter((t) => t.ref.w === 'oraciones-bahais').length} prayers kept, ${twins} more printed word for word in a numbered work`);

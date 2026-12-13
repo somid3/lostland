@@ -1,0 +1,1791 @@
+{
+ "lang": "th",
+ "files": {
+  "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/": {
+   "fetched": "2026-12-13"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://www.bahai.or.th/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%88%e0%b8%99%e0%b8%b0%e0%b9%80%e0%b8%a3%e0%b9%89%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b2/"
+  },
+  "pramuan-abdul-baha/1.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/1.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/1.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/1.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/2.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/2.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/4.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/4.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/4.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/5.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/5.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/6.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/6.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/7.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/7.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/7.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/7.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/11": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/15": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/15.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/15.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/15.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/15.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/17.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/18": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/18.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/19": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/19.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/19.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/20": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/21.11": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/21.13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/21.14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/22": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/22.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/22.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/23.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/23.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/23.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/23.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/23.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/24": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/24.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/24.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/26": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/26.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/26.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/27.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/29": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/30.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/30.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-abdul-baha/30.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/30.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/30.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/"
+  },
+  "pramuan-abdul-baha/30.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e/",
+   "unused": true
+  },
+  "pramuan-bab/2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/2.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/2.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/2.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/2.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/2.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/3.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/3.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/5.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/8.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/8.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/11": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/12": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/13.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/14.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/14.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/14.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/15": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/17.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/17.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/18": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/19": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/20": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/21": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/22": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/24": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/26.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/27": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/29.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/30.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/30.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/31": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/31.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/31.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/32": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/32.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/32.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/33": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/33.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/34": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/34.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/34.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/35": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/35.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/35.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/36": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/37": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/38": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/38.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/38.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/38.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/38.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/38.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/39.1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/39.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/39.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/39.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/39.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/39.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/39.8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/39.9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/40": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/40.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/40.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/40.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/40.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/40.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/41": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.2": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/41.8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/",
+   "unused": true
+  },
+  "pramuan-bab/41.9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/42": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/43": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/44": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/45": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/46": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/47": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/48": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/49": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/50": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/51": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/52": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/53": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/54": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/55": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/56": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/57": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/58": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/59": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/60": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/61": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/62": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/63": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/64": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/65": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/66": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/67": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/68": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/69": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/70": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/71": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/72": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/73": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/74": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bab/75": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%99%e0%b8%b4%e0%b8%9e%e0%b8%99%e0%b8%98%e0%b9%8c%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82/"
+  },
+  "pramuan-bahaullah/1": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/3": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/5": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/11": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/12": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/13": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/15": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/17": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/18": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/19": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/20": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/21": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/22": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/23": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/24": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/26": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/27": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/29": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/31": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/32": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/33": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/36": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/38": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/39": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/40": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/42": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/43": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/44": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/45": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/46": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/47": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/48": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/49": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/50": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/51": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/52": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/53": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/54": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/55": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/56": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/57": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/58": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/59": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/60": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/61": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/62": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/63": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/64": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/65": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/66": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/67": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/68": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/70": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/71": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/72": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/73": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/75": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/76": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/77": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/78": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/79": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/80": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/81": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/82": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/83": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/84": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/85": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/86": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/87": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/88": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/89": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/90": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/91": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/92": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/93": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/94": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/95": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/96": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/97": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/98": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/99": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/100": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/101": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/102": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/103": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/104": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/105": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/106": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/107": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/108": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/109": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/110": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/111": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/112": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/113": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/114": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/115": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/116": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/117": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/118": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/119": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/120": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/121": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/122": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/123": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/124": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/125": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/126": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/127": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/128": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/129": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/130": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/131": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/132": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/133": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/134": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/135": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/136": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/137": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/138": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/139": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/140": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/142": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/143": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/144": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/145": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/146": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/147": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/148": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/149": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/150": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/151": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/152": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/153": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/154": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/155": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/156": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/157": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/158": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/159": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/160": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/161": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/162": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/163": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/164": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/165": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/166": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/",
+   "unused": true
+  },
+  "pramuan-bahaullah/167": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/169": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/170": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/171": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "pramuan-bahaullah/172": {
+   "url": "https://www.bahai.or.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%a1%e0%b8%a7%e0%b8%a5%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%97%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%9e-2/"
+  },
+  "bot-athitthan/4": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/6": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/7": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/8": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/9": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/10": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/12": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/14": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/16": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/17": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/19": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/20": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/22": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/23": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/25": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/27": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/",
+   "unused": true
+  },
+  "bot-athitthan/28": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/29": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/30": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/35": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/36": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/37": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/40": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/41": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/42": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/44": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/45": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/46": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/49": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/50": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/52": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/53": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/54": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/55": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/58": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/59": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/60": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/61": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/62": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/63": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/66": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/67": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/68": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/69": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/70": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/71": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/72": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/73": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/77": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/78": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/80": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/81": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/85": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/86": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/88": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/96": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/97": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/98": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/99": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/100": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/101": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/102": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/103": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/104": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/106": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/107": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/108": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/109": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  },
+  "bot-athitthan/119": {
+   "url": "https://www.bahai.or.th/%e0%b8%9a%e0%b8%97%e0%b8%ad%e0%b8%98%e0%b8%b4%e0%b8%a9%e0%b8%90%e0%b8%b2%e0%b8%99-%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%9b%e0%b8%81%e0%b8%aa%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%95%e0%b8%b2/"
+  }
+ }
+}

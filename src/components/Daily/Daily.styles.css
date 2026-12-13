@@ -808,6 +808,49 @@
 .daily-card .daily-text:lang(hi) {
   line-height: 1.85;
 }
+/* Other scripts the site's serif lacks: the faces each system ships for them
+   (macOS and iOS, Windows, then Noto on Android and Linux) */
+.daily-text:lang(hy) {
+  font-family: Mshtakan, "Noto Serif Armenian", Sylfaen, var(--font-serif);
+}
+.daily-text:lang(am),
+.daily-text:lang(ti) {
+  font-family: Kefa, "Noto Serif Ethiopic", Nyala, Ebrima, "Abyssinica SIL", var(--font-serif);
+}
+.daily-card .daily-text:lang(am),
+.daily-card .daily-text:lang(ti) {
+  line-height: 1.85;
+}
+.daily-text:lang(th) {
+  font-family: Thonburi, "Noto Serif Thai", "Leelawadee UI", Tahoma, var(--font-serif);
+}
+/* Thai's vowels and tone marks stack above and below the line */
+.daily-card .daily-text:lang(th) {
+  line-height: 1.95;
+}
+.daily-text:lang(ja) {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "MS Mincho", var(--font-serif);
+}
+.daily-text:lang(ko) {
+  font-family: AppleMyungjo, "Noto Serif KR", "Noto Serif CJK KR", Batang, var(--font-serif);
+}
+.daily-text:lang(zh-Hans) {
+  font-family: "Songti SC", STSong, "Noto Serif SC", "Noto Serif CJK SC", SimSun, var(--font-serif);
+}
+.daily-text:lang(zh-Hant) {
+  font-family: "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", PMingLiU, var(--font-serif);
+}
+/* Chinese and Japanese break between characters, keeping closing marks off a
+   line's start; set a little more open, as the scripts are dense */
+.daily-text:lang(ja),
+.daily-text:lang(zh) {
+  line-break: strict;
+}
+.daily-card .daily-text:lang(ja),
+.daily-card .daily-text:lang(ko),
+.daily-card .daily-text:lang(zh) {
+  line-height: 1.85;
+}
 
 /* a small music mark in the margin beside each paragraph a song sings */
 .daily-text p {

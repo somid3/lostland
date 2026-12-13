@@ -12,7 +12,7 @@
  * förbehåll för följande": the copyright notice and source go with them,
  * the texts are not changed, and the use is non-commercial.
  */
-import { cachedText, htmlText } from './lib.mjs';
+import { cachedText, htmlText, sourced } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
 const SITE = 'https://skrifter.bahai.se/texter/';
@@ -310,6 +310,13 @@ function mended(t) {
 export async function load({ english }) {
   const book = await prayerBook();
   const texts = [...(await hiddenWords()), ...(await gleanings()), ...(await abdulBaha()), ...(await bab()), ...book.prayers];
+  sourced(texts, {
+    'hidden-words': PAGES.hiddenWords[0],
+    gleanings: PAGES.gleanings[0],
+    'selections-abdul-baha': PAGES.abdulBaha[0],
+    'selections-bab': PAGES.bab[0],
+    'bahai-boner': PAGES.prayers[0],
+  });
   const notes = shareBabChapters(texts, english, 'sv');
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bahai-boner');
   notes.push(

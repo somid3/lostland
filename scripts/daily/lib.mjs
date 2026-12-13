@@ -14,7 +14,12 @@ import zlib from 'node:zlib';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const CACHE = path.join(ROOT, '.cache/daily-src');
-const UA = { 'user-agent': 'Mozilla/5.0 (content build)' };
+// Downloads say plainly what they are; a site's robots.txt is obeyed for this
+// name, for every agent ("*") and for Claude's own crawlers, since the readers
+// are written and run with Claude.
+const AGENT = 'LostlandDailyBuild';
+const UA = { 'user-agent': `${AGENT}/1.0 (+https://lostland.com; builds the Daily page from official Bahá'í texts)` };
+const ROBOT_NAMES = new Set(['*', AGENT.toLowerCase(), 'claudebot', 'claude-user', 'claude-searchbot', 'claude-web', 'anthropic-ai']);
 
 /** The notice the Bahá'í International Community asks for (bahai.org/legal). */
 export const BIC = 'Copyright © Bahá’í International Community';
@@ -27,11 +32,112 @@ export async function cached(file, url) {
   const dest = path.join(CACHE, file);
   if (!fs.existsSync(dest)) {
     fs.mkdirSync(path.dirname(dest), { recursive: true });
-    const res = await fetch(url, { headers: UA, redirect: 'follow' });
-    if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+    const res = await politeFetch(url);
     fs.writeFileSync(dest, Buffer.from(await res.arrayBuffer()));
   }
+  FETCHED.set(file, url);
   return fs.readFileSync(dest);
+}
+
+/**
+ * Where every passage came from. cached() remembers each file's URL; a reader
+ * gives each text `src` with sourceOf(file) (or sourced() for a list), and the
+ * build writes them to scripts/daily/sources/<lang>.json. The date is when the
+ * file was downloaded (the cached file is never rewritten, so its time is that
+ * day). A source the owner has struck off (scripts/daily/excluded-sources.json,
+ * see scripts/daily-sources.mjs) is left out of every year.
+ */
+const FETCHED = new Map();
+export function sourceOf(file, at) {
+  const url = FETCHED.get(file);
+  if (!url) throw new Error(`sourceOf(${file}): read it with cached() first, so its URL is known`);
+  const fetched = fs.statSync(path.join(CACHE, file)).mtime.toISOString().slice(0, 10);
+  return { url, fetched, ...(at != null ? { at: String(at) } : {}) };
+}
+/** The cache files read so far, with their URLs (for checks). */
+export const cachedFiles = () => [...FETCHED];
+/** Gives each text the source of its file: `fileOf` maps ref.w to a cache file, or is a function of the text. */
+export function sourced(texts, fileOf) {
+  for (const t of texts) {
+    if (t.src) continue;
+    const file = typeof fileOf === 'function' ? fileOf(t) : fileOf[t.ref.w];
+    if (file) t.src = sourceOf(file);
+  }
+  return texts;
+}
+const EXCLUDED_FILE = path.join(ROOT, 'scripts/daily/excluded-sources.json');
+const EXCLUDED = fs.existsSync(EXCLUDED_FILE) ? JSON.parse(fs.readFileSync(EXCLUDED_FILE, 'utf8')).map((e) => e.match) : [];
+/** True for a URL the owner has struck off: a whole domain ("example.org") or a URL prefix. */
+export function excludedSource(url) {
+  if (!url || url === 'unknown') return false;
+  const host = new URL(url).hostname.replace(/^www\./, '');
+  return EXCLUDED.some((m) => (/^https?:/.test(m) ? url.startsWith(m) : host === m || host.endsWith(`.${m}`)));
+}
+
+/** Each site's robots.txt rules that apply to us: { rules, delay }. */
+const ROBOTS = new Map();
+const lastFetch = new Map();
+async function robotsFor(origin) {
+  if (ROBOTS.has(origin)) return ROBOTS.get(origin);
+  let text = '';
+  const res = await fetch(`${origin}/robots.txt`, { headers: UA, redirect: 'follow' }).catch(() => null);
+  if (res && res.status >= 500) throw new Error(`${origin}/robots.txt: HTTP ${res.status}; not downloading from a site whose rules can't be read`);
+  if (res?.ok) text = await res.text();
+  // groups of User-agent lines and their rules; every group naming us applies
+  const rules = [];
+  let delay = 0;
+  let agents = [];
+  let inRules = false;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.replace(/#.*/, '').trim();
+    const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/);
+    if (!m) continue;
+    const [key, value] = [m[1].toLowerCase(), m[2].trim()];
+    if (key === 'user-agent') {
+      if (inRules) agents = [];
+      inRules = false;
+      agents.push(value.toLowerCase());
+      continue;
+    }
+    inRules = true;
+    if (!agents.some((a) => ROBOT_NAMES.has(a))) continue;
+    if ((key === 'allow' || key === 'disallow') && value) rules.push({ allow: key === 'allow', pattern: value, agent: agents.join(',') });
+    if (key === 'crawl-delay') delay = Math.max(delay, Number(value) || 0);
+  }
+  const found = { rules, delay };
+  ROBOTS.set(origin, found);
+  return found;
+}
+const patternRe = (p) => new RegExp('^' + p.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$'));
+/**
+ * Fetches a URL only if robots.txt lets us: each group that names us is read
+ * on its own (its longest matching rule wins), and any group that shuts the
+ * path is obeyed. Redirects are followed one by one and checked the same way;
+ * a crawl delay is kept.
+ */
+async function politeFetch(url) {
+  let at = url;
+  for (let hop = 0; hop < 6; hop++) {
+    const u = new URL(at);
+    const { rules, delay } = await robotsFor(u.origin);
+    const pathQ = u.pathname + u.search;
+    const byAgent = Map.groupBy(rules, (r) => r.agent);
+    for (const [agent, group] of byAgent) {
+      const hits = group.filter((r) => patternRe(r.pattern).test(pathQ)).sort((a, b) => b.pattern.length - a.pattern.length || a.allow - b.allow);
+      if (hits[0] && !hits[0].allow) throw new Error(`${at}: robots.txt disallows it for ${agent} (${hits[0].pattern}); not downloaded`);
+    }
+    const wait = (lastFetch.get(u.origin) ?? 0) + delay * 1000 - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+    lastFetch.set(u.origin, Date.now());
+    const res = await fetch(at, { headers: UA, redirect: 'manual' });
+    if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
+      at = new URL(res.headers.get('location'), at).href;
+      continue;
+    }
+    if (!res.ok) throw new Error(`${at}: HTTP ${res.status}`);
+    return res;
+  }
+  throw new Error(`${url}: too many redirects`);
 }
 
 /** The same, as UTF-8 text. */

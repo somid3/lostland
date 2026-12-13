@@ -1,0 +1,3111 @@
+{
+ "lang": "uk",
+ "files": {
+  "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "arabic.xhtml"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/PotaiemniSlova.epub",
+   "at": "persian.xhtml"
+  },
+  "gleanings/2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/23": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/32": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/47": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/54": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/61": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/70": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/71": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/72": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/26": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/28": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/30": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/86": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/92": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/95": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/98": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/101": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/106": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/107": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/108": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/110": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/120": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/49": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/50": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/130": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/52": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "vybrane-z-pysan-bahaully/53": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/145": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/146": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/150": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/157": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/159": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "gleanings/166": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "gleanings.html"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/158": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/206": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml"
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneAbdulBaha.epub",
+   "at": "selections-ab.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/nearness-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/nearness-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/nearness-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/nearness-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/nearness-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/nearness-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nearness.xhtml"
+  },
+  "molytvy-bahai/evening-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/evening.xhtml"
+  },
+  "molytvy-bahai/evening-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/evening.xhtml"
+  },
+  "molytvy-bahai/tests-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/tests-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/tests.xhtml"
+  },
+  "molytvy-bahai/children-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/children-15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/children.xhtml"
+  },
+  "molytvy-bahai/aid-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/aid-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/aid.xhtml"
+  },
+  "molytvy-bahai/spititual-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/spititual-17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/spititual.xhtml"
+  },
+  "molytvy-bahai/unity-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/unity.xhtml"
+  },
+  "molytvy-bahai/unity-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/unity.xhtml"
+  },
+  "molytvy-bahai/america-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/america.xhtml"
+  },
+  "molytvy-bahai/protection-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/protection-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/protection.xhtml"
+  },
+  "molytvy-bahai/gatherings-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/gatherings-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/gatherings.xhtml"
+  },
+  "molytvy-bahai/detachment-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/detachment-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/detachment.xhtml"
+  },
+  "molytvy-bahai/healing-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/healing-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/healing-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/healing-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/healing-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/healing-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/healing.xhtml"
+  },
+  "molytvy-bahai/women-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/women-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/women.xhtml"
+  },
+  "molytvy-bahai/humanity-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/humanity.xhtml"
+  },
+  "molytvy-bahai/humanity-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/humanity.xhtml"
+  },
+  "molytvy-bahai/humanity-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/humanity.xhtml"
+  },
+  "molytvy-bahai/humanity-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/humanity.xhtml"
+  },
+  "molytvy-bahai/humanity-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/humanity.xhtml"
+  },
+  "molytvy-bahai/youth-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/youth.xhtml"
+  },
+  "molytvy-bahai/youth-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/youth.xhtml"
+  },
+  "molytvy-bahai/youth-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/youth.xhtml"
+  },
+  "molytvy-bahai/youth-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/youth.xhtml"
+  },
+  "molytvy-bahai/youth-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/youth.xhtml"
+  },
+  "molytvy-bahai/teaching-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/teaching-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/teaching-18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/teaching.xhtml"
+  },
+  "molytvy-bahai/covenant-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/covenant.xhtml"
+  },
+  "molytvy-bahai/covenant-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/covenant.xhtml"
+  },
+  "molytvy-bahai/covenant-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/covenant.xhtml"
+  },
+  "molytvy-bahai/covenant-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/covenant.xhtml"
+  },
+  "molytvy-bahai/covenant-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/covenant.xhtml"
+  },
+  "molytvy-bahai/forgiveness-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/forgiveness-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/forgiveness.xhtml"
+  },
+  "molytvy-bahai/morning-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/morning.xhtml"
+  },
+  "molytvy-bahai/morning-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/morning.xhtml"
+  },
+  "molytvy-bahai/morning-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/morning.xhtml"
+  },
+  "molytvy-bahai/morning-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/morning.xhtml"
+  },
+  "molytvy-bahai/family-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/family.xhtml"
+  },
+  "molytvy-bahai/family-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/family.xhtml"
+  },
+  "molytvy-bahai/family-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/family.xhtml"
+  },
+  "molytvy-bahai/family-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/family.xhtml"
+  },
+  "molytvy-bahai/service-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/service.xhtml"
+  },
+  "molytvy-bahai/service-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/service.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/steadfastness-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/steadfastness.xhtml"
+  },
+  "molytvy-bahai/steadfastness-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/steadfastness.xhtml"
+  },
+  "molytvy-bahai/steadfastness-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/steadfastness.xhtml"
+  },
+  "molytvy-bahai/triumph-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/triumph-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/triumph.xhtml"
+  },
+  "molytvy-bahai/praise-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml"
+  },
+  "molytvy-bahai/praise-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml"
+  },
+  "molytvy-bahai/praise-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml"
+  },
+  "molytvy-bahai/praise-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml"
+  },
+  "molytvy-bahai/praise-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml"
+  },
+  "molytvy-bahai/praise-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/praise.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/intercalary-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/intercalary.xhtml"
+  },
+  "molytvy-bahai/fast-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml"
+  },
+  "molytvy-bahai/fast-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml"
+  },
+  "molytvy-bahai/fast-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/fast-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml"
+  },
+  "molytvy-bahai/fast-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/fast-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/fast-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml"
+  },
+  "molytvy-bahai/fast-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/fast.xhtml"
+  },
+  "molytvy-bahai/nawruz-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/nawruz.xhtml"
+  },
+  "molytvy-bahai/huququllah-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/huququllah.xhtml"
+  },
+  "molytvy-bahai/huququllah-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/huququllah.xhtml"
+  },
+  "molytvy-bahai/martyrs-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/martyrs.xhtml",
+   "unused": true
+  },
+  "molytvy-bahai/molytvy-abdul-baha-1": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-21": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-23": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-25": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "molytvy-bahai/molytvy-abdul-baha-26": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/Molytvy-Bahai.epub",
+   "at": "OEBPS/Text/molytvy-abdul-baha.xhtml"
+  },
+  "vybrane-z-pysan-bahaully/60.4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/60.11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/60.13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/60.14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/60.17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/60.25": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/61.14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/61.22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.31": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.33": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.35": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.38": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.39": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.40": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/61.42": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.44": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.45": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/61.46": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/61.47": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.24": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.27": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.28": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.30": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.31": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.34": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/62.36": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/62.44": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/63.3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/63.6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/63.9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/63.13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/63.14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/63.17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/64.18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/64.19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/65.2": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.3": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.4": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.5": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.6": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.7": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.8": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/65.9": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.10": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.11": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.12": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.13": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.14": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.15": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/65.16": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.17": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.18": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.19": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.20": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html",
+   "unused": true
+  },
+  "vybrane-z-pysan-bahaully/65.21": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  },
+  "vybrane-z-pysan-bahaully/65.22": {
+   "url": "https://bahai.ua/downloads/ebooks/epub/VybraneBahaullah.epub",
+   "at": "tablets.html"
+  }
+ }
+}

@@ -9,7 +9,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { CACHE, cached, cachedText, htmlText, pdfLines, roman } from './lib.mjs';
+import { CACHE, cached, cachedText, htmlText, pdfLines, roman, sourceOf, sourced } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
 export const language = {
@@ -354,7 +354,7 @@ async function prayerPages() {
       continue;
     }
     seen.add(letters(paras));
-    out.push({ paras, author: authorOf(blocks[by][0]), source: `Orações, ${title}`, ref: { w: 'oracoes', s: slug }, kind: 'prayer' });
+    out.push({ paras, author: authorOf(blocks[by][0]), source: `Orações, ${title}`, ref: { w: 'oracoes', s: slug }, kind: 'prayer', src: sourceOf(file) });
   }
   return { prayers: out, left };
 }
@@ -364,6 +364,12 @@ async function prayerPages() {
 export async function load({ english }) {
   const { prayers, left } = await prayerPages();
   const texts = [...(await hiddenWords()), ...(await gleanings()), ...(await meditations(english)), ...(await bab()), ...prayers];
+  sourced(texts, {
+    'hidden-words': PDFS.hiddenWords[0],
+    gleanings: PDFS.gleanings[0],
+    'prayers-meditations': PDFS.meditations[0],
+    'selections-bab': PDFS.bab[0],
+  });
   const notes = shareBabChapters(texts, english, 'pt');
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'oracoes');
   notes.push(

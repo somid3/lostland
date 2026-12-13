@@ -13,7 +13,7 @@
  * (attributed to the community, with the site's address, and not against
  * the source's intent) and asks permission only for commercial use.
  */
-import { cachedText, htmlText } from './lib.mjs';
+import { cachedText, htmlText, sourced } from './lib.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
 const SITE = 'https://bahai.hu';
@@ -373,6 +373,13 @@ export async function load({ english }) {
   const notes = shareBabChapters(texts, english, 'hu');
   const book = prayerBook(await get(PAGES.prayers));
   texts.push(...book.prayers);
+  sourced(texts, {
+    'hidden-words': PAGES.hiddenWords[0],
+    gleanings: PAGES.gleanings[0],
+    'selections-abdul-baha': PAGES.abdulBaha[0],
+    'selections-bab': PAGES.bab[0],
+    'bahai-imak': PAGES.prayers[0],
+  });
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bahai-imak');
   notes.push(`prayer book: ${book.signed} signed prayers, ${book.prayers.length} kept, ${twins} printed word for word in a numbered work; left out by rule: ${book.left.join(', ')}`);
   const by = texts.reduce((o, t) => ((o[t.ref.w] = (o[t.ref.w] || 0) + 1), o), {});

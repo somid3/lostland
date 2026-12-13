@@ -12,7 +12,7 @@
  * font with no Unicode map: its text comes out as Latin letters
  * ("cgkmYYkkg" for बहाउल्लाह), so it is left out.
  */
-import { cached } from './lib.mjs';
+import { cached, sourced } from './lib.mjs';
 import { hindiDocx } from './hi-docx.mjs';
 import { sameAsNumbered, shareBabChapters } from './shared.mjs';
 
@@ -243,6 +243,12 @@ async function prayerBook() {
 export async function load({ english }) {
   const book = await prayerBook();
   const texts = [...(await hiddenWords()), ...(await abdulBaha()), ...(await bab()), ...book.prayers];
+  sourced(texts, {
+    'hidden-words': DOCS.hiddenWords[0],
+    'selections-abdul-baha': DOCS.abdulBaha[0],
+    'selections-bab': DOCS.bab[0],
+    bhagwadwani: DOCS.prayers[0],
+  });
   const notes = shareBabChapters(texts, english, 'hi');
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bhagwadwani');
   notes.push(

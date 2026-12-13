@@ -1,0 +1,2985 @@
+{
+ "lang": "is",
+ "files": {
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/01/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/02/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/08/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/09/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/10/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/11/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/13/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/15/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/18/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/19/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/21/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/24/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/26/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/29/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/31/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/32/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/34/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/36/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/37/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/38/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html": {
+   "fetched": "2026-12-12"
+  },
+  "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/hulin-ord/template.html"
+  },
+  "gleanings/1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/17": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/18": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/19": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/20": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/21": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/22": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/23": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/24": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/25": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/26": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/28": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/30": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/33": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/34": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/35": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/36": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/37": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/38": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/39": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/40": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/41": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/42": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/44": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/45": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/46": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/47": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/49": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/50": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/52": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/54": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/55": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/56": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/57": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/58": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/59": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/60": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/61": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/62": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/63": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/64": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/65": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/66": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/67": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/68": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/70": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/71": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/72": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/73": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/77": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/84": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/85": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/86": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/87": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/88": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/89": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/90": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/92": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/93": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/94": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/95": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/96": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/97": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/98": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/99": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/100": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/102": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/104": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/105": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/106": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/107": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/108": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/109": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/110": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/114": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/115": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/116": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/119": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/120": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/121": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/122": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/124": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/125": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/126": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/127": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/128": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/129": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/130": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/131": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/132": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/133": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/134": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/135": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/136": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/137": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/138": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/139": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/140": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/141": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/142": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/143": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/144": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/145": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/146": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/147": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/148": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/150": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/151": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/152": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/153": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/154": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/156": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/157": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/158": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/159": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/160": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/161": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/162": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/163": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/164": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/165": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "gleanings/166": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/bahaullah/urval-ur-ritum-bahaullah/template.html"
+  },
+  "selections-bab/3.1": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.2": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.3": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.4": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.5": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.6": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.7": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.8": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.9": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.10": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.11": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.12": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.13": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.14": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.15": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.16": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.18": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.19": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.20": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.21": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.24": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.25": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.26": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.27": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.28": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.29": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.30": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.31": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.32": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.33": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.36": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.37": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/3.38": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.3": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.5": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.6": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.7": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.9": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/4.10": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.2": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.3": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.4": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.5": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.6": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.7": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.8": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.9": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.10": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.11": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.13": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.14": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.15": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.16": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.17": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.18": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.19": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.20": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/5.21": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.1": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.2": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.3": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.4": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.5": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.6": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.7": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/is:6.8": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.9": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/is:6.10": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/is:6.11": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/is:6.12": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.13": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.14": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/is:6.15": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/is:6.16": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.1": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.3": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.4": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.6": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.7": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.8": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.9": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.10": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.11": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.12": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.13": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.14": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.15": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.16": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.17": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.18": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.19": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.20": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.21": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.22": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.23": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.24": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.25": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.26": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.27": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.28": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.30": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.31": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.32": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.33": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.34": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.35": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.37": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.38": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.39": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.40": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.41": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.42": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.43": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.44": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.45": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.46": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.47": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "selections-bab/7.48": {
+   "url": "https://bokasafn.bahai.is/helgirit-leidsogn/babinn/urval-ur-ritum-babsins/urval-ur-ritum-babsins.docx"
+  },
+  "ljos-heimsins/1.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/01/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/2.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/02/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/2.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/02/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/2.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/02/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/3.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/03/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/4.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/04/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/5.15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/05/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/6.15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/06/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html"
+  },
+  "ljos-heimsins/7.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/7.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/07/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/8.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/08/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/8.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/08/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/8.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/08/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/8.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/08/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/9.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/09/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/9.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/09/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/9.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/09/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/10.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/10/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/10.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/10/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/10.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/10/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/10.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/10/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/11.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/11/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/11.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/11/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/11.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/11/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/12.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/12.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/12.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/12.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/12.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/12/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/13.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/13/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/13.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/13/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/14.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/14/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/15.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/15/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/15.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/15/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/16.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/16.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/16.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/16.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/16.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/16/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/17.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/17.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/17.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/17.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/17.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/17/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/18.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/18/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/18.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/18/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/19.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/19/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/19.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/19/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/20.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/20.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/20.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/20.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/20.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/20/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/21.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/21/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/21.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/21/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/21.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/21/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/21.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/21/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/22.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/22/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/23.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/23.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/23.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/23.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/23.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/23/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/24.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/24/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/24.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/24/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/24.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/24/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/25.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/25/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/26.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/26/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/26.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/26/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/26.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/26/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/26.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/26/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/27.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/27.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/27.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/27.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/27.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/27/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/28.13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/28/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/29.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/29/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/29.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/29/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/29.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/29/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/29.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/29/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/30.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/30/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/31.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/31/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/31.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/31/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/31.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/31/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/31.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/31/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/32.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/32/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/32.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/32/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/32.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/32/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/32.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/32/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/33.12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/33/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/34.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/34/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/34.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/34/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/35.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/35/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/36.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/36/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/37.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/37/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/37.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/37/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/38.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/38/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/38.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/38/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/38.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/38/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/39.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/39/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.1": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.2": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.3": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.6": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "ljos-heimsins/40.12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/abdul-baha/ljos-heimsins/40/template.html",
+   "unused": true
+  },
+  "bahai-baenir/4": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/5": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/7": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/8": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/9": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/10": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/11": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/12": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/13": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/14": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/15": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/16": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/17": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/18": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/19": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/20": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/21": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/22": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/23": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/24": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/25": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/26": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/27": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/28": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/29": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/30": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/31": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/32": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/33": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/34": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/35": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/36": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/37": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/38": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/39": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/40": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/41": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/42": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/43": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/44": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/45": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/46": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/47": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/48": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/49": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/50": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/51": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/52": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/53": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/54": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/55": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/56": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/57": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/58": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/59": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/60": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/61": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/62": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/63": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/64": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/65": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/66": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/67": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/68": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/69": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/70": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/72": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/73": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/74": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/75": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/76": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/77": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/78": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/79": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/80": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/81": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/82": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/84": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/85": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/86": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/87": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/88": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/89": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/90": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/91": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/92": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/93": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/94": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/95": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/96": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/97": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/104": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/105": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/106": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/107": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/108": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/109": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/110": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/111": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/112": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/115": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/120": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/122": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/123": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/124": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/125": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/126": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/134": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/135": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/136": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/137": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/138": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/139": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/140": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/141": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/142": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/143": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/144": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/145": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/146": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/147": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/148": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/149": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/150": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/151": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/152": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/153": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/154": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/155": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/156": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/157": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/158": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/159": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/160": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/161": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/162": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/163": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/164": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/165": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/166": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/167": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/168": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/169": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/170": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/172": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/173": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/175": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/176": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/177": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/178": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/179": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/180": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/181": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/182": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/183": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/184": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/185": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/186": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/187": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/188": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/189": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/190": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/191": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/192": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/193": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/194": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/195": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/196": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/197": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/198": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/199": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/200": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/201": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/202": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/203": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/204": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/205": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/206": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/207": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/208": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/212": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/213": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/214": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/215": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/216": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/217": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html",
+   "unused": true
+  },
+  "bahai-baenir/219": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  },
+  "bahai-baenir/220": {
+   "url": "https://bokasafn.bahai.is/api/aws/helgirit-leidsogn/baenir/bahai-baenir/template.html"
+  }
+ }
+}

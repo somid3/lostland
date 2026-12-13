@@ -1,0 +1,2993 @@
+{
+ "lang": "nl",
+ "files": {
+  "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx": {
+   "fetched": "2026-12-12"
+  },
+  "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx": {
+   "fetched": "2026-12-12"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahaullah-De-Verborgen-Woorden-20150101.docx"
+  },
+  "gleanings/1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/58": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/63": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/64": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/65": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/66": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/67": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/68": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/70": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/71": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/72": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/73": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/77": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/84": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/85": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/86": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/87": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/88": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/89": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/90": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/92": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/93": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/94": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/95": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/96": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/97": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/98": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/99": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/100": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/102": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/104": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/105": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/106": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/107": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/108": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/109": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/110": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/114": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/115": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/116": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/119": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/120": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/121": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/122": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/124": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/125": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/126": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/127": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/128": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/129": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/130": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/132": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/133": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/134": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/135": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/136": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/137": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/138": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/139": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/140": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/141": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/142": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/143": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/144": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/145": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/146": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/147": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/148": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/150": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/151": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/152": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/153": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/154": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/156": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/157": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/158": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/159": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/160": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/161": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/162": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/163": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/164": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/165": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "gleanings/166": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Bloemlezing-uit-de-Geschriften-20071211.docx"
+  },
+  "bahai-gebeden/4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "bahai-gebeden/39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "prayers-meditations/2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/58": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/63": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/64": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/65": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/66": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/67": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/68": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/69": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/71": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/72": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/73": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/74": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/75": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/76": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "prayers-meditations/117": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/78": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/79": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/80": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/81": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/82": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/83": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/88": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/89": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/90": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/91": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/92": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/93": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/94": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/95": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/96": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/97": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/98": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/99": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/100": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/101": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/102": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/103": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/104": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/105": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/106": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/107": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/108": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/109": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/110": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/111": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "prayers-meditations/80": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "prayers-meditations/161": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/114": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/115": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/116": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/117": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/118": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/119": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/120": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/121": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/122": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/123": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/124": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/125": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/126": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/127": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/128": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/129": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/130": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/131": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/132": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/133": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/134": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/135": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/136": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/137": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/138": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/139": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "prayers-meditations/113": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/141": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/142": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/143": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/144": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/145": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/146": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/157": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/158": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/159": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/160": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/161": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/162": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/163": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/164": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/165": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/166": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/167": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/179": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/180": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/181": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/182": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/183": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/184": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/185": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/186": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/187": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/188": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/189": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/190": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/191": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/192": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/193": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/194": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/195": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/196": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/197": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/198": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/199": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/200": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/201": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/202": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/203": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/204": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/205": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/206": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/207": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/208": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/209": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/210": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/211": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/212": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/213": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/214": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/215": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/216": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/217": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/218": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/219": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/220": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/221": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/222": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/223": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/227": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/228": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/229": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "prayers-meditations/94": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/230b": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "bahai-gebeden/231": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/232": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/233": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/234": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/235": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "bahai-gebeden/236": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/237": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "bahai-gebeden/238": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "bahai-gebeden/239": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/240": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx"
+  },
+  "bahai-gebeden/241": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/09/Bahai-gebeden-20201013.docx",
+   "unused": true
+  },
+  "nieuw-vertaalde-gebeden/1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/58": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "nieuw-vertaalde-gebeden/62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahai-gebeden-nieuw-vertaald-20220119.docx"
+  },
+  "tafelen-van-bahaullah/2.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/2.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/2.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/2.21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/2.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/3.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/3.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/4.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/4.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/5.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/5.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/5.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/5.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/5.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/5.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/6.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/6.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/6.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/6.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/6.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/6.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/7.35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/7.40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.45": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.47": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.53": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/8.54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/8.57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/9.26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.34": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.41": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/9.42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/10.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/10.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/10.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/10.19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/10.22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/11.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/11.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.22": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/11.30": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.31": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.33": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.36": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.37": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.40": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/11.46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/12.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/12.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/12.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/12.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.20": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.21": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/12.26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/13.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/13.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/13.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/13.14": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.18": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/13.19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/14.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/14.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/14.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/14.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.3": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.5": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.7": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.8": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.9": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.10": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.11": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.12": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/15.13": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/16.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/16.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.1": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.2": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.4": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.6": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.15": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.16": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.17": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.19": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.23": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.24": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.25": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.26": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.27": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.28": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.29": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.32": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.35": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.38": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.39": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.42": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.43": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.44": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.46": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.48": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.49": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.50": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.51": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.52": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.54": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.55": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.56": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.57": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.59": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.60": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.61": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.62": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.64": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.67": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.71": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.72": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.73": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.74": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.75": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.79": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.80": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.81": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.82": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.83": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.84": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.86": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.87": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.88": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.91": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.93": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.94": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.95": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.96": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.97": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.98": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.99": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.100": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.101": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.103": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.104": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.105": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.106": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.107": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.108": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.109": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.112": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.113": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.117": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.118": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.120": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.122": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.123": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.125": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  },
+  "tafelen-van-bahaullah/17.126": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx"
+  },
+  "tafelen-van-bahaullah/17.131": {
+   "url": "https://bahai-referentiebibliotheek.nl/wp-content/uploads/2023/12/Bahaullah-Tafelen-van-Bahaullah-20220105.docx",
+   "unused": true
+  }
+ }
+}

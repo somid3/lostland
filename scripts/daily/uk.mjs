@@ -15,7 +15,7 @@
  *  - Молитви Бахаї (the prayer book), one document per topic, and the
  *    prayers of ‘Abdu’l‑Bahá translated in 2021.
  */
-import { cached, epubDocuments, htmlText, roman } from './lib.mjs';
+import { cached, epubDocuments, htmlText, roman, sourceOf } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 export const language = {
@@ -72,6 +72,7 @@ async function hiddenWords() {
         author: AUTHORS.bahaullah,
         source: `Потаємні Слова, ${name}, № ${m[1]}`,
         ref: { w: 'hidden-words', s: `${part}-${m[1]}` },
+        src: sourceOf('uk/PotaiemniSlova.epub', file),
       });
     }
     if (n !== count) throw new Error(`uk: Hidden Words ${part}: ${n} of ${count}`);
@@ -127,6 +128,7 @@ async function gleanings(english, docs) {
       source: `Крупини з Писань Бахаулли, ${whole ? m[1] : src.slice(src.indexOf(', ') + 2)}`,
       ref: whole ? { w: 'gleanings', s: String(roman(m[1])) } : { w: 'vybrane-z-pysan-bahaully', s: String(u.n) },
       kind: 'quote',
+      src: sourceOf('uk/VybraneBahaullah.epub', 'gleanings.html'),
     });
   }
   return { texts: out, parts };
@@ -214,6 +216,7 @@ function tablets(docs, given) {
       source: `Скрижалі з Писань Бахаулли, ${name}`,
       ref: { w: 'vybrane-z-pysan-bahaully', s: `${no}.${n}` },
       kind: 'quote',
+      src: sourceOf('uk/VybraneBahaullah.epub', 'tablets.html'),
       fill: true,
     });
   }
@@ -257,6 +260,7 @@ async function abdulBaha() {
       author: AUTHORS.abdulBaha,
       source: `Вибране з Писань Абдул-Баха, № ${h[1]}`,
       ref: { w: 'selections-abdul-baha', s: h[1] },
+      src: sourceOf('uk/VybraneAbdulBaha.epub', 'selections-ab.xhtml'),
     });
   });
   return { texts: out, notes };
@@ -323,6 +327,7 @@ async function prayers() {
           source: `Молитви Бахаї, ${sub || topic}`,
           ref: { w: BOOK_ID, s: `${name}-${n}` },
           kind: 'prayer',
+          src: sourceOf('uk/Molytvy-Bahai.epub', d.path),
         };
         if (OCCASION[name]) t.occasion = OCCASION[name];
         out.push(t);

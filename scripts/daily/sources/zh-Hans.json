@@ -1,0 +1,2411 @@
+{
+ "lang": "zh-Hans",
+ "files": {
+  "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes": {
+   "fetched": "2026-12-13"
+  },
+  "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes": {
+   "fetched": "2026-12-13"
+  },
+  "https://yiwen.mybahaibook.org/showBook.php?book=25": {
+   "fetched": "2026-12-13"
+  },
+  "https://yiwen.mybahaibook.org/showBook.php?book=9": {
+   "fetched": "2026-12-13"
+  },
+  "https://yiwen.mybahaibook.org/showBook.php?book=900": {
+   "fetched": "2026-12-13"
+  },
+  "https://yiwen.mybahaibook.org/showBook.php?book=34": {
+   "fetched": "2026-12-13"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=54&json=yes"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://yiwen.mybahaibook.org/getWord.php?c=55&json=yes"
+  },
+  "gleanings/1": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/3": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/4": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/5": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/6": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/7": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/8": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/9": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/10": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/11": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/12": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/13": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/14": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/15": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/17": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/18": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/19": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/20": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/21": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/22": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/23": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/24": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/25": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/26": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/28": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/30": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/33": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/34": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/35": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/36": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/37": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/38": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/39": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/40": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/41": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/42": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/44": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/45": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/46": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/47": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/49": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/50": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/52": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/54": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/55": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/56": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/57": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/58": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/59": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/60": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/61": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/62": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/63": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/64": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/65": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/66": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/67": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/68": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/70": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/71": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/72": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/73": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/77": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/84": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/85": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/86": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/87": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/88": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/89": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/90": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/92": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/93": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/94": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/95": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/96": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/97": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/98": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/99": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/100": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/101": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/102": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/104": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/105": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/106": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/107": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/108": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/109": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/110": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/114": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/115": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/119": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/120": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/121": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/122": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/124": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/125": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/126": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/127": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/128": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/129": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/130": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/131": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/132": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/133": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/134": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/135": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/136": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/137": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/138": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/139": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/140": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/141": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/142": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/143": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/144": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/145": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/146": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/147": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/148": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/150": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/151": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/152": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/153": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/154": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/156": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/157": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/158": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/159": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/160": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25",
+   "unused": true
+  },
+  "gleanings/161": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/162": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/163": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/164": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/165": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "gleanings/166": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=25"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/158": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/206": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/227": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9"
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=9",
+   "unused": true
+  },
+  "bahayi-daowen/4": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/5": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/6": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/7": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/8": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/9": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/10": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/11": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/12": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/13": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/14": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/15": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/16": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/17": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/18": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/19": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/20": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/21": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/22": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/23": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/24": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/25": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/26": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/27": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/28": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/29": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/30": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/31": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/38": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/39": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/40": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/41": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/42": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/43": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/44": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/45": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/46": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/47": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/48": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/49": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/51": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/52": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/53": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/54": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/56": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/57": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/58": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/59": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/60": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/61": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/62": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/63": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/64": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/65": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/66": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/67": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/68": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/69": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/70": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/71": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/72": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/74": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/75": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/76": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/77": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/78": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/79": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/81": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/82": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/83": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/84": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/85": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/91": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/92": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/93": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/94": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/95": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/96": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/97": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/98": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/99": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/100": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/101": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/102": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/103": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/104": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/105": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/106": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/108": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/109": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/110": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/111": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/112": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/113": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/114": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/115": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/116": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/119": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/120": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/121": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/122": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/123": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/124": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/125": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/126": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/127": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/128": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/129": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/130": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/131": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/132": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/133": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/134": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/135": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/136": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/137": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/138": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/139": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/140": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/141": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/142": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/143": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/144": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/145": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/146": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/147": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/148": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/149": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/150": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/151": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/154": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/159": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/161": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/162": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/163": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/164": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/165": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/166": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/167": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/168": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/169": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/170": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/171": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/172": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/173": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/174": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/183": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/184": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900",
+   "unused": true
+  },
+  "bahayi-daowen/185": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/186": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900",
+   "unused": true
+  },
+  "bahayi-daowen/187": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900",
+   "unused": true
+  },
+  "bahayi-daowen/189": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/190": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "bahayi-daowen/191": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=900"
+  },
+  "abodu-baha-daowen/1": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/2": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/3": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/4": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/5": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/6": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/7": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/8": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/9": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/10": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/13": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/14": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/15": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/16": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/17": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/18": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/19": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/20": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/21": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/22": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/23": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/24": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  },
+  "abodu-baha-daowen/25": {
+   "url": "https://yiwen.mybahaibook.org/showBook.php?book=34"
+  }
+ }
+}

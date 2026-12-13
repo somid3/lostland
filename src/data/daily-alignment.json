@@ -292,6 +292,33 @@
    "selections-bab/4.9",
    "selections-bab/5.1"
   ],
+  "vi": [
+   "gleanings/100",
+   "gleanings/120",
+   "gleanings/128",
+   "gleanings/13",
+   "gleanings/135",
+   "gleanings/14",
+   "gleanings/153",
+   "gleanings/160",
+   "gleanings/17",
+   "gleanings/18",
+   "gleanings/19",
+   "gleanings/22",
+   "gleanings/23",
+   "gleanings/31",
+   "gleanings/34",
+   "gleanings/35",
+   "gleanings/44",
+   "gleanings/53",
+   "gleanings/68",
+   "gleanings/7",
+   "gleanings/70",
+   "gleanings/76",
+   "gleanings/78",
+   "gleanings/87",
+   "gleanings/93"
+  ],
   "el": [
    "gleanings/105",
    "gleanings/129",
@@ -350,6 +377,7 @@
    "selections-bab/5.20",
    "selections-bab/7.40"
   ],
+  "am": [],
   "hi": [
    "hidden-words/fa-20",
    "hidden-words/fa-37",
@@ -380,6 +408,28 @@
    "selections-bab/3.2",
    "selections-bab/3.26",
    "selections-bab/5.1"
+  ],
+  "th": [
+   "hidden-words/ar-63",
+   "hidden-words/fa-9"
+  ],
+  "ja": [
+   "gleanings/100",
+   "gleanings/125",
+   "gleanings/160",
+   "gleanings/164",
+   "gleanings/19",
+   "gleanings/59",
+   "gleanings/7"
+  ],
+  "zh-Hans": [
+   "gleanings/160",
+   "gleanings/93",
+   "hidden-words/ar-39",
+   "hidden-words/ar-48",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/70"
   ]
  },
  "partsIn": {
@@ -587,6 +637,63 @@
     "id": "gleanings/113",
     "p": [
      9
+    ]
+   }
+  },
+  "zh-Hans": {
+   "bahayi-daowen/132": {
+    "id": "selections-abdul-baha/19",
+    "p": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "bahayi-daowen/135": {
+    "id": "selections-abdul-baha/35",
+    "p": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "bahayi-daowen/150": {
+    "id": "selections-abdul-baha/190",
+    "p": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "bahayi-daowen/47": {
+    "id": "selections-abdul-baha/146",
+    "p": [
+     8,
+     9,
+     10
+    ]
+   },
+   "bahayi-daowen/52": {
+    "id": "gleanings/138",
+    "p": [
+     4
+    ]
+   },
+   "bahayi-daowen/61": {
+    "id": "selections-abdul-baha/206",
+    "p": [
+     15,
+     16
+    ]
+   },
+   "bahayi-daowen/9": {
+    "id": "selections-abdul-baha/193",
+    "p": [
+     13,
+     14
     ]
    }
   }

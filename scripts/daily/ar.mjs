@@ -13,7 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { CREDIT, persianEdition, summons } from './bahai-org-fa.mjs';
-import { CACHE, cached, docParagraphs, unzip, words } from './lib.mjs';
+import { CACHE, cached, docParagraphs, sourceOf, unzip, words } from './lib.mjs';
 import { shareBabChapters } from './shared.mjs';
 
 export const language = {
@@ -52,8 +52,9 @@ const PHW = 'التّرجمة العربية للكلمات المكنونة ب�
 const MISSING = new Set([35]);
 async function persianHiddenWords() {
   const doc = path.join(CACHE, 'ar/phw.doc');
+  const zip = await cached('ar/phw-ar-doc.zip', 'https://reference.bahai.org/download/phw-ar-doc.zip');
   if (!fs.existsSync(doc)) {
-    const files = unzip(await cached('ar/phw-ar-doc.zip', 'https://reference.bahai.org/download/phw-ar-doc.zip'));
+    const files = unzip(zip);
     fs.writeFileSync(doc, files[Object.keys(files).find((n) => /Farsiyyih/.test(n))]);
   }
   const ps = docParagraphs('ar/phw.doc').filter((p) => p.t);
@@ -77,6 +78,7 @@ async function persianHiddenWords() {
     lang: 'ar',
     kind: 'quote',
     credit: 'bahai-ref-ar',
+    src: sourceOf('ar/phw-ar-doc.zip', 'Farsiyyih .doc'),
   }));
 }
 

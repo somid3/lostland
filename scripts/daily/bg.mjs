@@ -14,7 +14,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { CACHE, ROOT, cached } from './lib.mjs';
+import { CACHE, ROOT, cached, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 export const language = {
@@ -446,6 +446,13 @@ export async function load() {
   const texts = [...ab, ...book.texts];
   const twins = sameAsNumbered(texts, (t) => t.ref.w === 'bahaiski-molitvi');
   texts.push(...fill.texts, ...ikan.texts, ...akdas.texts);
+  sourced(texts, {
+    'selections-abdul-baha': PDFS.abdulBaha[0],
+    'poslaniya-na-bahaulla': PDFS.tablets[0],
+    'bahaiski-molitvi': PDFS.prayers[0],
+    'ketab-e-ikan': PDFS.iqan[0],
+    'ketab-e-akdas': PDFS.aqdas[0],
+  });
   return {
     texts,
     notes: [

@@ -19,7 +19,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { CACHE, ROOT, cached } from './lib.mjs';
+import { CACHE, ROOT, cached, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 const UP = 'https://www.bahai.gr/wp-content/uploads/2026/';
@@ -632,6 +632,15 @@ export async function load({ english }) {
   const fill = await tabletFill(new Set(texts.flatMap((t) => shingles(t.paras.join(' ')))));
   const extra = (await special()).filter((t) => !seen.has(letters(t)));
   texts.push(...extra, ...fill.fill);
+  sourced(texts, {
+    'hidden-words': PDFS.hiddenWords[0],
+    gleanings: PDFS.gleanings[0],
+    'epilogi-bab': PDFS.bab[0],
+    'bahai-proseuxes': PDFS.prayers[0],
+    '26-proseuxes': PDFS.abdulBaha[0],
+    'proseuxes-eidikes': PDFS.special[0],
+    'pinakides-theikou-sxediou': PDFS.divinePlan[0],
+  });
   notes.push(`prayer book: ${book.signed} prayers, ${book.prayers.length} kept, ${twins} printed word for word in a numbered work; left out by rule: ${book.left.join(', ') || 'none'}`);
   notes.push(`26 prayers: verse prayers kept line by line: ${abdulBaha26.verses.join(', ') || 'none'}`);
   notes.push(`special circumstances: ${extra.length} of 2 prayers not in the prayer book`);

@@ -25,7 +25,7 @@
  * The site's terms (bahai.cz/legal.html) let everything be reprinted with
  * the publisher named and a link to www.bahai.cz.
  */
-import { cached, pdfLines, roman } from './lib.mjs';
+import { cached, pdfLines, roman, sourced } from './lib.mjs';
 import { sameAsNumbered } from './shared.mjs';
 
 export const language = {
@@ -498,6 +498,16 @@ export async function load({ english }) {
   // the fill: passages of the Tablets not given above
   const fill = await tablets(new Set(texts.flatMap((t) => shingles(t.paras.join(' ')))));
   texts.push(...fill.fill);
+  sourced(texts, {
+    'hidden-words': PDFS.hiddenWords[0],
+    gleanings: PDFS.gleanings[0],
+    'z-babovych-spisu': PDFS.bab[0],
+    'bahai-modlitby': PDFS.prayers[0],
+    'modlitby-pro-obdobi-pustu': PDFS.fast[0],
+    'modlitby-zjevene-babem': PDFS.babPrayers[0],
+    'modlitba-k-naw-ruzu': PDFS.nawRuz[0],
+    'desky-po-aqdas': PDFS.tablets[0],
+  });
 
   const notes = [
     `prayer book: ${book.prayers.length} kept; left out ${book.left.join(', ')}`,
