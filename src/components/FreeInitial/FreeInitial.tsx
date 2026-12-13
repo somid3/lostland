@@ -5,9 +5,10 @@
  * FreeInitial.logic.ts). A Daily passage's first letter with no tile: it
  * stands in a square three lines of text tall, written by a broad pen
  * stroke by stroke once it is scrolled into view; then the ink settles, a
- * thin gold line is laid down each stroke, a very light gold frame with a
- * small ornament is traced round the square and a gold sprig opens beside
- * the letter, all after the cards' gilt corners. It is a picture only
+ * thin gold line is laid down each stroke, vines with leaves and small
+ * flowers grow round the letter, a very light gold frame with a small
+ * ornament is traced round the square and a gold sprig opens beside the
+ * letter, all after the cards' gilt corners. It is a picture only
  * (aria-hidden): the real letter stays in the text beside it for reading
  * aloud, copying and sharing. Remount it (a new key) to write it again.
  * Reduced motion shows it finished.
@@ -26,6 +27,13 @@ const Leaf = () => (
     <circle cy="1.4" r=".8" />
   </>
 );
+
+/* a leaf pointing along +x, 1.2 long; a five-petalled flower of radius 1 */
+const LEAF = 'M0 0C.3-.42.75-.42 1.2 0 .75.42.3.42 0 0Z';
+const PETALS = [0, 72, 144, 216, 288].map((a) => {
+  const r = (a * Math.PI) / 180;
+  return [+(Math.cos(r) * 0.55).toFixed(3), +(Math.sin(r) * 0.55).toFixed(3)];
+});
 
 /* each frame's ornament, drawn for the top left corner (and the top edge)
    of the 160 square; the page turns it to the other three */
@@ -64,6 +72,7 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
   const id = useId().replace(/:/g, '');
   const gold = `free-initial-gold${id}`;
   const frameGold = `free-initial-frame${id}`;
+  const clear = `free-initial-clear${id}`;
   const pen = penLetter(letter) ?? penLetter(letter.normalize('NFD')[0]);
   if (!pen) return null;
   const [x, y, w, h] = pen.box;
@@ -91,7 +100,40 @@ export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
             <stop offset="1" style={{ stopColor: 'var(--gold-700)' }} />
           </linearGradient>
         ))}
+        {/* the vines keep clear of the letter: masked out round its strokes */}
+        <mask id={clear} maskUnits="userSpaceOnUse" x="0" y="0" width={SQUARE} height={SQUARE}>
+          <rect width={SQUARE} height={SQUARE} fill="#fff" />
+          <g transform={pen.place} stroke="#000" strokeWidth={pen.halo} strokeLinecap="round" strokeLinejoin="round" fill="none">
+            {pen.strokes.map((stroke, i) => (
+              <path key={i} d={stroke.d} transform={stroke.dx ? `translate(${stroke.dx} 0)` : undefined} />
+            ))}
+            <circle cx={pen.sprig.x + 5} cy={pen.sprig.y - 5} r="12" fill="#000" stroke="none" />
+          </g>
+        </mask>
       </defs>
+      {/* vines, leaves and flowers behind the letter */}
+      <g className="free-initial-vines" mask={`url(#${clear})`}>
+        <g className="free-initial-stems" stroke={`url(#${frameGold})`}>
+          {pen.vines.stems.map((stem, i) => (
+            <path key={i} d={stem.d} pathLength={1} style={{ '--t': `${stem.at}s`, '--d': `${stem.time}s` } as React.CSSProperties} />
+          ))}
+        </g>
+        {pen.vines.leaves.map((leaf, i) => (
+          <g key={i} transform={`translate(${leaf.x} ${leaf.y}) rotate(${leaf.angle}) scale(${leaf.size})`}>
+            <path className="free-initial-leaf" d={LEAF} style={{ '--t': `${leaf.at}s` } as React.CSSProperties} />
+          </g>
+        ))}
+        {pen.vines.flowers.map((flower, i) => (
+          <g key={i} transform={`translate(${flower.x} ${flower.y}) rotate(${flower.turn}) scale(${flower.r})`}>
+            <g className="free-initial-flower" style={{ '--t': `${flower.at}s` } as React.CSSProperties}>
+              {PETALS.map(([px, py], j) => (
+                <circle key={j} cx={px} cy={py} r="0.42" />
+              ))}
+              <circle className="free-initial-flower-heart" r="0.26" />
+            </g>
+          </g>
+        ))}
+      </g>
       {/* the square's very light gold frame and its ornament */}
       <g className="free-initial-frame" stroke={`url(#${frameGold})`} fill={`url(#${frameGold})`}>
         <path className="free-initial-rule" d={`M4 4H${SQUARE - 4}V${SQUARE - 4}H4Z`} pathLength={1} />

@@ -17,10 +17,15 @@
  * centred) unless it is too wide or carries an accent that would not fit:
  * then it is scaled down just enough to stay inside the frame.
  *
+ * Behind the letter, vines grow round the square once it is written:
+ * scrolls, leaves and small flowers (src/lib/initial-vines.ts), its own
+ * pattern for each letter, kept a little clear of the letter's strokes.
+ *
  * The pen waits until the letter has scrolled into view (useWriteWhenSeen).
  */
 import { useEffect, useRef, useState } from 'react';
 import { FREE_INITIALS } from '@/data/free-initials';
+import { vinesFor } from '@/lib/initial-vines';
 import type { FrameStyle, PenLetter, PenStroke } from './FreeInitial.types';
 
 const SPEED = 240; // capital-height units a second
@@ -37,6 +42,8 @@ export const SQUARE = 160;
 const INSIDE = 10; // the letter keeps this far inside the square's edge
 const FRAME_TIME = 0.9; // seconds the gold rule takes to go round
 const FRAMES: FrameStyle[] = ['studs', 'curls', 'diamonds', 'leaves'];
+const HALO = 4.5; // clear space round the letter's strokes, square units
+const VINES_AFTER = 0.1; // seconds after the ink settles
 
 type Raw = { d: string; len: number; dx: number };
 type Box = readonly number[];
@@ -121,6 +128,7 @@ export function penLetter(letter: string): PenLetter | null {
   const tx = fit(SQUARE / 2 - ((base[0] + base[2]) / 2) * size, x0, x1);
   const ty = fit(SQUARE / 2 - 50 * size, y0, y1);
   const frameAt = inkAt + GILT_START;
+  const vines = vinesFor(letter, inkAt + VINES_AFTER);
   return {
     strokes,
     box: [+x0.toFixed(1), +y0.toFixed(1), +(x1 - x0).toFixed(1), +(y1 - y0).toFixed(1)],
@@ -131,6 +139,8 @@ export function penLetter(letter: string): PenLetter | null {
     frame: FRAMES[letter.normalize('NFD').charCodeAt(0) % FRAMES.length],
     frameAt: +frameAt.toFixed(3),
     ornamentAt: +(frameAt + FRAME_TIME * 0.7).toFixed(3),
+    vines,
+    halo: +(FREE_INITIALS.nib + 3.2 + (2 * HALO) / size).toFixed(2),
   };
 }
 

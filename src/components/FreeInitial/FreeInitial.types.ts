@@ -2,6 +2,7 @@
  * FreeInitial types — a Daily passage's first letter, written by hand.
  */
 import type { InitialTint } from '@/lib/initials';
+import type { Vines } from '@/lib/initial-vines';
 
 export interface FreeInitialProps {
   /** The capital to write, with any accents ("A", "É", "Ø"). */
@@ -45,4 +46,8 @@ export interface PenLetter {
   frame: FrameStyle;
   frameAt: number;
   ornamentAt: number;
+  /** The scrollwork behind the letter. */
+  vines: Vines;
+  /** Width (letter units) of the clear band the vines keep round each stroke. */
+  halo: number;
 }
