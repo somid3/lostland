@@ -15,6 +15,78 @@
   }
  },
  {
+  "code": "cs",
+  "name": "Čeština",
+  "dir": "ltr",
+  "credit": "bahai-cz",
+  "credits": {
+   "bahai-cz": {
+    "name": "Bahá’í příruční knihovna",
+    "publisher": "Národní duchovní rada Bahá’í České republiky",
+    "url": "https://bahai.cz/knihovna/",
+    "label": "bahai.cz/knihovna",
+    "notice": "© Národní duchovní rada Bahá’í České republiky"
+   },
+   "nakladatelstvi-bahai": {
+    "name": "Bahá’í příruční knihovna",
+    "publisher": "Nakladatelství Bahá’í",
+    "url": "https://bahai.cz/knihovna/",
+    "label": "bahai.cz/knihovna",
+    "notice": "© Nakladatelství Bahá’í, spol. s r. o."
+   }
+  }
+ },
+ {
+  "code": "da",
+  "name": "Dansk",
+  "dir": "ltr",
+  "credit": "bahai-boenner",
+  "credits": {
+   "de-skjulte-ord": {
+    "name": "De Skjulte Ord",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2025/08/De-Skjulte-Ord-online2.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "© 2025 Dansk Bahá'í Forlag"
+   },
+   "glimt": {
+    "name": "Glimt fra Bahá’u’lláhs Skrifter",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2016/10/Glimt-fra-Bah%C3%A1ull%C3%A1hs-Skrifter.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "© Bahai.dk"
+   },
+   "abdul-bahas-skrifter": {
+    "name": "Uddrag af ‘Abdu’l-Bahás skrifter",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2016/10/Uddrag-af-Abdul-Bah%C3%A1s-skrifter.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "Copyright © Dansk Bahá'í Forlag"
+   },
+   "babs-skrifter": {
+    "name": "Uddrag fra Bábs skrifter",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2016/10/Uddrag-af-B%C3%A1bs-skrifter.doc.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "© Bahai.dk"
+   },
+   "bahai-boenner": {
+    "name": "Bahá’í bønner",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2025/08/Bahai-Boenner-online.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "© 2025 Dansk Bahá'í Forlag"
+   },
+   "bahaullahs-tavler": {
+    "name": "Bahá’u’lláhs Tavler",
+    "publisher": "Dansk Bahá’í Forlag",
+    "url": "https://www.bahai.dk/litteratur/wp-content/uploads/2023/12/Bahaullahs-Tavler-online2.pdf",
+    "label": "bahai.dk/litteratur",
+    "notice": "© 2023 Dansk Bahá’í Forlag"
+   }
+  }
+ },
+ {
   "code": "es",
   "name": "Español",
   "dir": "ltr",
@@ -37,6 +109,115 @@
   }
  },
  {
+  "code": "is",
+  "name": "Íslenska",
+  "dir": "ltr",
+  "credit": "bokasafn-bahai-is",
+  "credits": {
+   "bokasafn-bahai-is": {
+    "name": "Bahá’í vefbókasafnið",
+    "publisher": "Andlegt þjóðarráð bahá’ía á Íslandi",
+    "url": "https://bokasafn.bahai.is/",
+    "label": "bokasafn.bahai.is",
+    "notice": "Höfundarréttur © Andlegt þjóðarráð bahá’ía á Íslandi"
+   }
+  }
+ },
+ {
+  "code": "hu",
+  "name": "Magyar",
+  "dir": "ltr",
+  "credit": "bahai-imak",
+  "credits": {
+   "rejtett-szavak": {
+    "name": "Rejtett szavak",
+    "publisher": "Magyarországi Bahá’í Közösség",
+    "url": "https://bahai.hu/bahaullah-rejtett-szavak/",
+    "label": "bahai.hu",
+    "notice": "© A Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa, 2011-2018"
+   },
+   "gyongyszemek": {
+    "name": "Gyöngyszemek Bahá’u’lláh írásaiból",
+    "publisher": "Magyarországi Bahá’í Közösség",
+    "url": "https://bahai.hu/gyongyszemek-bahaullah-irasaibol/",
+    "label": "bahai.hu",
+    "notice": "Kiadja a Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa, Budapest, 2014"
+   },
+   "abdul-baha": {
+    "name": "Válogatás ‘Abdu’l-Bahá írásaiból",
+    "publisher": "Magyarországi Bahá’í Közösség",
+    "url": "https://bahai.hu/valogatas-abdul-baha-irasaibol/",
+    "label": "bahai.hu",
+    "notice": "Kiadja a Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa, Budapest, 2023"
+   },
+   "bab": {
+    "name": "Válogatás a Báb írásaiból",
+    "publisher": "Magyarországi Bahá’í Közösség",
+    "url": "https://bahai.hu/valogatas-a-bab-irasaibol/",
+    "label": "bahai.hu",
+    "notice": "Kiadja a Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa, Budapest, 2019"
+   },
+   "bahai-imak": {
+    "name": "Bahá’í imák",
+    "publisher": "Magyarországi Bahá’í Közösség",
+    "url": "https://bahai.hu/bahai-imak/",
+    "label": "bahai.hu",
+    "notice": "Kiadja a Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa © 2007"
+   }
+  }
+ },
+ {
+  "code": "nl",
+  "name": "Nederlands",
+  "dir": "ltr",
+  "credit": "bahai-nl",
+  "credits": {
+   "bahai-nl": {
+    "name": "Bahá’í-referentiebibliotheek",
+    "publisher": "Bahá’í-gemeenschap Nederland",
+    "url": "https://bahai-referentiebibliotheek.nl/",
+    "label": "bahai-referentiebibliotheek.nl",
+    "notice": "Copyright © Bahá’í-gemeenschap Nederland"
+   }
+  }
+ },
+ {
+  "code": "nb",
+  "name": "Norsk bokmål",
+  "dir": "ltr",
+  "credit": "bibliotek-boenner",
+  "credits": {
+   "bibliotek-boenner": {
+    "name": "Bahá’í-biblioteket",
+    "publisher": "Nasjonalt Åndelig Råd for Bahá’íer i Norge",
+    "url": "https://bibliotek.bahai.no/bonner",
+    "label": "bibliotek.bahai.no",
+    "notice": "© Nasjonalt Åndelig Råd for Baháʼíer i Norge, 2011"
+   },
+   "bibliotek-skjulte-ord": {
+    "name": "Bahá’í-biblioteket",
+    "publisher": "Nasjonalt Åndelig Råd for Bahá’íer i Norge",
+    "url": "https://bibliotek.bahai.no/bahaullah",
+    "label": "bibliotek.bahai.no",
+    "notice": "© 2025 Bahá’í Forlag"
+   },
+   "bibliotek-glimt": {
+    "name": "Bahá’í-biblioteket",
+    "publisher": "Nasjonalt Åndelig Råd for Bahá’íer i Norge",
+    "url": "https://bibliotek.bahai.no/bahaullah",
+    "label": "bibliotek.bahai.no",
+    "notice": "© 2026 Bahá’í Forlag"
+   },
+   "bibliotek-abdul-baha": {
+    "name": "Bahá’í-biblioteket",
+    "publisher": "Nasjonalt Åndelig Råd for Bahá’íer i Norge",
+    "url": "https://bibliotek.bahai.no/abdul-baha",
+    "label": "bibliotek.bahai.no",
+    "notice": "© 2022 Bahá’í Forlag"
+   }
+  }
+ },
+ {
   "code": "pt",
   "name": "Português",
   "dir": "ltr",
@@ -48,6 +229,194 @@
     "url": "https://bahai.org.br/biblioteca-virtual/",
     "label": "bahai.org.br",
     "notice": "© TODOS OS DIREITOS RESERVADOS"
+   }
+  }
+ },
+ {
+  "code": "ro",
+  "name": "Română",
+  "dir": "ltr",
+  "credit": "rugaciuni-bahai",
+  "credits": {
+   "cuvintele-tainice": {
+    "name": "Cuvintele Tainice",
+    "publisher": "Editura Bahá’í",
+    "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf",
+    "label": "bahai.org.ro",
+    "notice": "© Editura Bahá’í, 2000"
+   },
+   "rugaciuni-bahai": {
+    "name": "Rugăciuni Bahá’í",
+    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
+    "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
+    "label": "bahai.org.ro",
+    "notice": "© 2011 Adunarea Spirituală Naţională a Bahá'ílor din România"
+   },
+   "rugaciuni-abdul-baha": {
+    "name": "Rugăciuni de ‘Abdu’l‑Bahá",
+    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
+    "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf",
+    "label": "bahai.org.ro",
+    "notice": "Copyright © Bahá’í International Community; © 2021 Adunarea Spirituală Naţională a Bahá’ílor din România"
+   },
+   "tabletele-lui-bahaullah": {
+    "name": "Tabletele lui Bahá’u’lláh",
+    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
+    "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
+    "label": "bahai.org.ro",
+    "notice": "COPYRIGHT © ADUNAREA SPIRITUALĂ NAŢIONALĂ A BAHÁ’ÍLOR DIN ROMÂNIA, 2017"
+   },
+   "tabletele-planului-divin": {
+    "name": "Tabletele Planului Divin",
+    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
+    "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele-Planului-Divin.pdf",
+    "label": "bahai.org.ro",
+    "notice": "COPYRIGHT © ADUNAREA SPIRITUALĂ NAŢIONALĂ A BAHÁ’ÍLOR DIN ROMÂNIA, 2016"
+   }
+  }
+ },
+ {
+  "code": "fi",
+  "name": "Suomi",
+  "dir": "ltr",
+  "credit": "kirjasto-bahai-fi",
+  "credits": {
+   "kirjasto-bahai-fi": {
+    "name": "Bahá’í-kirjasto",
+    "publisher": "Suomen Bahá’íden Kansallinen Henkinen Neuvosto / Suomen bahá’í-yhteisö",
+    "url": "https://kirjasto.bahai.fi/",
+    "label": "kirjasto.bahai.fi",
+    "notice": "© Suomen Bahá’íden Kansallinen Henkinen Neuvosto / Suomen bahá’í-yhteisö"
+   }
+  }
+ },
+ {
+  "code": "sv",
+  "name": "Svenska",
+  "dir": "ltr",
+  "credit": "skrifter-bahai-se",
+  "credits": {
+   "skrifter-bahai-se": {
+    "name": "Bahá’í-skrifter",
+    "publisher": "Svenska Bahá’í-samfundet",
+    "url": "https://skrifter.bahai.se/",
+    "label": "skrifter.bahai.se",
+    "notice": "© 2017 Svenska Bahá’í-samfundet"
+   },
+   "axplock": {
+    "name": "Bahá’í-skrifter",
+    "publisher": "Svenska Bahá’í-samfundet",
+    "url": "https://skrifter.bahai.se/texter/bahaullah/axplock.html",
+    "label": "skrifter.bahai.se",
+    "notice": "© 2022 Bahá’í-förlaget AB"
+   },
+   "abdul-bahas-skrifter": {
+    "name": "Bahá’í-skrifter",
+    "publisher": "Svenska Bahá’í-samfundet",
+    "url": "https://skrifter.bahai.se/texter/abdul-bahas-skrifter/abdul-bahas-skrifter-i-urval.html",
+    "label": "skrifter.bahai.se",
+    "notice": "© Bahá’í-förlaget AB 2022"
+   },
+   "babs-skrifter": {
+    "name": "Bahá’í-skrifter",
+    "publisher": "Svenska Bahá’í-samfundet",
+    "url": "https://skrifter.bahai.se/texter/babs-skrifter/babs-skrifter-i-urval",
+    "label": "skrifter.bahai.se",
+    "notice": "© Bahá'í-förlaget 2019"
+   },
+   "boner": {
+    "name": "Bahá’í-skrifter",
+    "publisher": "Svenska Bahá’í-samfundet",
+    "url": "https://skrifter.bahai.se/texter/b%C3%B6ner/",
+    "label": "skrifter.bahai.se",
+    "notice": "© 2019 Bahá’í-förlaget AB"
+   }
+  }
+ },
+ {
+  "code": "el",
+  "name": "Ελληνικά",
+  "dir": "ltr",
+  "credit": "bahai-proseuxes",
+  "credits": {
+   "apokrufa-logia": {
+    "name": "Τα Απόκρυφα Λόγια του Μπαχαολλά",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/03/apokrufa-logia.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "anthologia": {
+    "name": "Ανθολογία από τις Γραφές του Μπαχάολλα",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/03/anthologia-apo-tis-grafes-tou-bahaullah.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "epilogi-bab": {
+    "name": "Επιλογή από τις Γραφές του Μπαμπ",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/03/epilogi-apo-tis-grafes-tou-bab.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "bahai-proseuxes": {
+    "name": "Μπαχάι Προσευχές",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/07/bahai-proseuxes.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "26-proseuxes": {
+    "name": "Προσευχές από τον Αμπντολ-Μπαχά",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/07/26-proseuxes-apo-tin-pena-tou-abdul-baha.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "proseuxes-eidikes": {
+    "name": "Μπαχάι προσευχές για ειδικές περιστάσεις",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/07/bahai-proseuxes-gia-eidikes-peristaseis.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   },
+   "pinakides-theikou-sxediou": {
+    "name": "Πινακίδες του Θεϊκού Σχεδίου",
+    "publisher": "Μπαχάι Κοινότητα Ελλάδας",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/07/oi-pinakides-tou-theikou-sxediou.pdf",
+    "label": "bahai.gr",
+    "notice": "© Bahá’í Community Greece"
+   }
+  }
+ },
+ {
+  "code": "bg",
+  "name": "Български",
+  "dir": "ltr",
+  "credit": "bahai-bg",
+  "credits": {
+   "bahai-bg": {
+    "name": "Бахайска общност - България - Библиотека",
+    "publisher": "Национален духовен съвет на бахаите в България",
+    "url": "https://www.bahai.bg/library",
+    "label": "bahai.bg",
+    "notice": "© 2008-2026 Национален духовен съвет на бахаите в България"
+   }
+  }
+ },
+ {
+  "code": "uk",
+  "name": "Українська",
+  "dir": "ltr",
+  "credit": "bahai-ua",
+  "credits": {
+   "bahai-ua": {
+    "name": "Писання Бахаї",
+    "publisher": "Національні Духовні Збори Бахаї України",
+    "url": "https://bahai.ua/writings-ua/",
+    "label": "bahai.ua",
+    "notice": "2026 © Національні Духовні Збори Бахаї України"
    }
   }
  },

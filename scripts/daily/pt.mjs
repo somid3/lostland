@@ -173,6 +173,13 @@ async function gleanings() {
  */
 const PARTED = { 73: [3, '74'], 100: [5, '101'], 130: [3, '131'] };
 const MISNUMBERED = { 131: '132' };
+/**
+ * The book prints section 136 ("Louvado seja o Teu Nome, ó Senhor meu Deus!
+ * Sou Teu servo…" = "Lauded be Thy Name, O Lord my God! I am Thy servant…")
+ * a second time as 49; the real 49 ("…I entreat Thee by Thy Name through
+ * which the Hour hath…") is not in it. That copy is left out.
+ */
+const PRINTED_TWICE = { 49: '136' };
 async function meditations(english) {
   await cached(...PDFS.meditations);
   const heading = (l) => (bold(l) && l.size >= 15 && /^\d+$/.test(l.text.trim()) ? l.text.trim() : null);
@@ -187,6 +194,12 @@ async function meditations(english) {
   for (const no of ['73', '74', '100', '101', '130', '131', '132']) {
     const s = out.find((x) => x.no === no);
     if (s?.paras.length !== en.get(no)) throw new Error(`Orações e Meditações: section ${no} does not match English (${s?.paras.length} paragraphs, English ${en.get(no)})`);
+  }
+  for (const [copy, of] of Object.entries(PRINTED_TWICE)) {
+    const a = out.find((x) => x.no === copy);
+    const b = out.find((x) => x.no === of);
+    if (!a || !b || a.paras.join(' ') !== b.paras.join(' ')) throw new Error(`Orações e Meditações: ${copy} is no longer a copy of ${of}; check the book again`);
+    out.splice(out.indexOf(a), 1);
   }
   return out
     .filter((s) => !s.rubric)

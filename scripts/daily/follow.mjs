@@ -55,6 +55,19 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
   // a section English leaves out (set with directions or notes) is left out here too
   const dropped = new Set(english.dropped ?? []);
   for (const t of texts) if (!byRef.has(refId(t.ref)) && !dropped.has(refId(t.ref))) byRef.set(refId(t.ref), t);
+  // a passage the language prints word for word under two names (Gleanings XLII
+  // is Hidden Word Persian 77) is used once: under the name English shows, if any
+  const inEnglish = new Set(english.year.flatMap((d) => [d.quote, ...Object.values(d.prayers)]).map((t) => refId(t.ref)));
+  const byLetters = new Map();
+  for (const [id, t] of [...byRef]) {
+    const k = t.paras.join(' ').toLowerCase().replace(/[^\p{L}\p{M}]+/gu, '');
+    const kept = byLetters.get(k);
+    if (!kept) byLetters.set(k, id);
+    else if (inEnglish.has(id) && !inEnglish.has(kept)) {
+      byRef.delete(kept);
+      byLetters.set(k, id);
+    } else byRef.delete(id);
+  }
   // a passage English publishes in two works may be in the language under either name
   const names = new Map();
   for (const [copy, name] of Object.entries(english.same ?? {})) {
@@ -159,7 +172,9 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
   });
 
   // prayers for an occasion the language has but English does not share
-  const occasions = { 'naw-ruz': [slot(1, 1)], intercalary: [HA, HA + 1, HA + 2, HA + 3, HA + 4], fast: [0, 1, 2, 3, 4, 5, 6, 7].map((n) => slot(19, 1 + n * 4)) };
+  // Fast prayers spread over the 19 days of the Fast (every fourth day first)
+  const FAST_DAYS = [1, 5, 9, 13, 17, 3, 7, 11, 15, 19, 2, 6, 10, 14, 18, 4, 8, 12, 16];
+  const occasions = { 'naw-ruz': [slot(1, 1)], intercalary: [HA, HA + 1, HA + 2, HA + 3, HA + 4], fast: FAST_DAYS.map((d) => slot(19, d)) };
   const pinnedSet = new Set();
   for (const [occasion, slots] of Object.entries(occasions)) {
     const own = prayerPool.filter((p) => p.occasion === occasion && !sharedPrayers.has(refId(p.ref)));

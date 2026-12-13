@@ -27,9 +27,12 @@ A full build (no languages named) also writes `src/data/daily-languages.json`
   page numbers, paragraph numbers in the margin; joining a word the layout
   broke at a line's end; collapsing spaces; leaving out headings, editorial
   notes and introductions.
-- **Terms**: a source whose terms explicitly forbid reuse is left out.
-  Otherwise authoritative texts may be used; every text is credited with a
-  link (`language.credits`).
+- **Terms**: a source whose terms explicitly forbid reuse is left out, and
+  so is one that needs permission even for non-commercial use. Lostland is
+  non-commercial (the owner, 12 Dec 2026), so terms that allow reuse only
+  for non-commercial purposes are met. Otherwise authoritative texts may be
+  used; every text is credited with a link (`language.credits`), with the
+  notice the source asks for.
 - Downloads go through `cached(file, url)` / `cachedText` (lib.mjs) into
   `.cache/daily-src/<code>/`, one request at a time.
 

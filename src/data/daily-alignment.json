@@ -1,8 +1,37 @@
 {
  "differ": {
+  "cs": [
+   "gleanings/124",
+   "gleanings/160",
+   "gleanings/47",
+   "gleanings/90"
+  ],
+  "da": [
+   "gleanings/100",
+   "gleanings/116",
+   "gleanings/117",
+   "gleanings/125",
+   "gleanings/128",
+   "gleanings/13",
+   "gleanings/134",
+   "gleanings/139",
+   "gleanings/157",
+   "gleanings/27",
+   "gleanings/34",
+   "gleanings/43",
+   "gleanings/46",
+   "gleanings/59",
+   "gleanings/66",
+   "gleanings/75",
+   "gleanings/82",
+   "selections-abdul-baha/129",
+   "selections-abdul-baha/144",
+   "selections-abdul-baha/214",
+   "selections-abdul-baha/6",
+   "selections-abdul-baha/95"
+  ],
   "es": [
    "gleanings/160",
-   "gleanings/166",
    "selections-abdul-baha/218",
    "selections-abdul-baha/221",
    "selections-abdul-baha/70",
@@ -14,9 +43,197 @@
    "selections-bab/7.41",
    "selections-bab/7.9"
   ],
+  "is": [
+   "gleanings/160",
+   "selections-bab/3.1",
+   "selections-bab/3.11",
+   "selections-bab/3.23",
+   "selections-bab/3.31",
+   "selections-bab/3.32",
+   "selections-bab/4.1",
+   "selections-bab/4.8",
+   "selections-bab/4.9",
+   "selections-bab/5.1",
+   "selections-bab/5.10",
+   "selections-bab/5.15",
+   "selections-bab/5.9",
+   "selections-bab/7.30"
+  ],
+  "hu": [
+   "gleanings/160",
+   "hidden-words/ar-1",
+   "hidden-words/ar-10",
+   "hidden-words/ar-11",
+   "hidden-words/ar-12",
+   "hidden-words/ar-13",
+   "hidden-words/ar-14",
+   "hidden-words/ar-15",
+   "hidden-words/ar-16",
+   "hidden-words/ar-17",
+   "hidden-words/ar-18",
+   "hidden-words/ar-19",
+   "hidden-words/ar-2",
+   "hidden-words/ar-20",
+   "hidden-words/ar-21",
+   "hidden-words/ar-22",
+   "hidden-words/ar-23",
+   "hidden-words/ar-24",
+   "hidden-words/ar-25",
+   "hidden-words/ar-26",
+   "hidden-words/ar-27",
+   "hidden-words/ar-28",
+   "hidden-words/ar-29",
+   "hidden-words/ar-3",
+   "hidden-words/ar-30",
+   "hidden-words/ar-31",
+   "hidden-words/ar-32",
+   "hidden-words/ar-33",
+   "hidden-words/ar-34",
+   "hidden-words/ar-35",
+   "hidden-words/ar-36",
+   "hidden-words/ar-37",
+   "hidden-words/ar-38",
+   "hidden-words/ar-39",
+   "hidden-words/ar-4",
+   "hidden-words/ar-40",
+   "hidden-words/ar-41",
+   "hidden-words/ar-42",
+   "hidden-words/ar-43",
+   "hidden-words/ar-44",
+   "hidden-words/ar-45",
+   "hidden-words/ar-46",
+   "hidden-words/ar-47",
+   "hidden-words/ar-48",
+   "hidden-words/ar-49",
+   "hidden-words/ar-5",
+   "hidden-words/ar-50",
+   "hidden-words/ar-51",
+   "hidden-words/ar-52",
+   "hidden-words/ar-53",
+   "hidden-words/ar-54",
+   "hidden-words/ar-55",
+   "hidden-words/ar-56",
+   "hidden-words/ar-57",
+   "hidden-words/ar-58",
+   "hidden-words/ar-59",
+   "hidden-words/ar-6",
+   "hidden-words/ar-60",
+   "hidden-words/ar-61",
+   "hidden-words/ar-62",
+   "hidden-words/ar-63",
+   "hidden-words/ar-64",
+   "hidden-words/ar-65",
+   "hidden-words/ar-66",
+   "hidden-words/ar-67",
+   "hidden-words/ar-68",
+   "hidden-words/ar-69",
+   "hidden-words/ar-7",
+   "hidden-words/ar-70",
+   "hidden-words/ar-71",
+   "hidden-words/ar-8",
+   "hidden-words/ar-9",
+   "hidden-words/fa-1",
+   "hidden-words/fa-10",
+   "hidden-words/fa-11",
+   "hidden-words/fa-12",
+   "hidden-words/fa-13",
+   "hidden-words/fa-14",
+   "hidden-words/fa-15",
+   "hidden-words/fa-16",
+   "hidden-words/fa-17",
+   "hidden-words/fa-18",
+   "hidden-words/fa-19",
+   "hidden-words/fa-2",
+   "hidden-words/fa-20",
+   "hidden-words/fa-21",
+   "hidden-words/fa-22",
+   "hidden-words/fa-23",
+   "hidden-words/fa-24",
+   "hidden-words/fa-25",
+   "hidden-words/fa-26",
+   "hidden-words/fa-27",
+   "hidden-words/fa-28",
+   "hidden-words/fa-29",
+   "hidden-words/fa-3",
+   "hidden-words/fa-30",
+   "hidden-words/fa-31",
+   "hidden-words/fa-32",
+   "hidden-words/fa-33",
+   "hidden-words/fa-34",
+   "hidden-words/fa-35",
+   "hidden-words/fa-36",
+   "hidden-words/fa-37",
+   "hidden-words/fa-38",
+   "hidden-words/fa-39",
+   "hidden-words/fa-4",
+   "hidden-words/fa-40",
+   "hidden-words/fa-41",
+   "hidden-words/fa-42",
+   "hidden-words/fa-43",
+   "hidden-words/fa-44",
+   "hidden-words/fa-45",
+   "hidden-words/fa-46",
+   "hidden-words/fa-47",
+   "hidden-words/fa-48",
+   "hidden-words/fa-49",
+   "hidden-words/fa-5",
+   "hidden-words/fa-50",
+   "hidden-words/fa-51",
+   "hidden-words/fa-52",
+   "hidden-words/fa-53",
+   "hidden-words/fa-54",
+   "hidden-words/fa-55",
+   "hidden-words/fa-56",
+   "hidden-words/fa-57",
+   "hidden-words/fa-58",
+   "hidden-words/fa-59",
+   "hidden-words/fa-6",
+   "hidden-words/fa-60",
+   "hidden-words/fa-61",
+   "hidden-words/fa-62",
+   "hidden-words/fa-63",
+   "hidden-words/fa-64",
+   "hidden-words/fa-65",
+   "hidden-words/fa-66",
+   "hidden-words/fa-67",
+   "hidden-words/fa-68",
+   "hidden-words/fa-69",
+   "hidden-words/fa-7",
+   "hidden-words/fa-70",
+   "hidden-words/fa-71",
+   "hidden-words/fa-72",
+   "hidden-words/fa-73",
+   "hidden-words/fa-74",
+   "hidden-words/fa-75",
+   "hidden-words/fa-76",
+   "hidden-words/fa-77",
+   "hidden-words/fa-78",
+   "hidden-words/fa-79",
+   "hidden-words/fa-8",
+   "hidden-words/fa-80",
+   "hidden-words/fa-81",
+   "hidden-words/fa-82",
+   "hidden-words/fa-9",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/70",
+   "selections-bab/4.1",
+   "selections-bab/4.8",
+   "selections-bab/4.9",
+   "selections-bab/5.1"
+  ],
+  "nl": [
+   "gleanings/1",
+   "gleanings/137",
+   "gleanings/160",
+   "gleanings/76"
+  ],
+  "nb": [
+   "gleanings/160",
+   "selections-abdul-baha/220"
+  ],
   "pt": [
    "gleanings/160",
-   "gleanings/166",
    "gleanings/95",
    "prayers-meditations/103",
    "prayers-meditations/106",
@@ -24,7 +241,6 @@
    "prayers-meditations/114",
    "prayers-meditations/180",
    "prayers-meditations/181",
-   "prayers-meditations/184",
    "prayers-meditations/30",
    "prayers-meditations/32",
    "prayers-meditations/63",
@@ -37,31 +253,92 @@
    "selections-bab/4.9",
    "selections-bab/5.1"
   ],
+  "ro": [],
+  "fi": [
+   "gleanings/10",
+   "gleanings/13",
+   "gleanings/153",
+   "gleanings/160",
+   "gleanings/27",
+   "gleanings/3",
+   "gleanings/35",
+   "selections-abdul-baha/139",
+   "selections-abdul-baha/143",
+   "selections-abdul-baha/145",
+   "selections-abdul-baha/188",
+   "selections-abdul-baha/189",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/220",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/236",
+   "selections-abdul-baha/29",
+   "selections-abdul-baha/70"
+  ],
+  "sv": [
+   "gleanings/160",
+   "gleanings/25",
+   "gleanings/78",
+   "gleanings/98",
+   "selections-abdul-baha/191",
+   "selections-abdul-baha/210",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/225",
+   "selections-abdul-baha/33",
+   "selections-abdul-baha/4",
+   "selections-abdul-baha/70",
+   "selections-bab/4.1",
+   "selections-bab/4.8",
+   "selections-bab/4.9",
+   "selections-bab/5.1"
+  ],
+  "el": [
+   "gleanings/105",
+   "gleanings/129",
+   "gleanings/142",
+   "gleanings/160",
+   "gleanings/76"
+  ],
+  "bg": [
+   "selections-abdul-baha/155",
+   "selections-abdul-baha/185",
+   "selections-abdul-baha/191",
+   "selections-abdul-baha/202",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/70"
+  ],
+  "uk": [
+   "selections-abdul-baha/186",
+   "selections-abdul-baha/191",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/70"
+  ],
   "ar": [
-   "gleanings/166",
    "prayers-meditations/124",
    "prayers-meditations/150",
    "prayers-meditations/176",
    "prayers-meditations/180",
-   "prayers-meditations/184",
    "prayers-meditations/30",
    "prayers-meditations/56",
+   "selections-abdul-baha/159",
    "selections-bab/5.1",
    "selections-bab/5.19",
+   "selections-bab/5.20",
    "selections-bab/7.40"
   ],
   "fa": [
    "gleanings/160",
-   "gleanings/166",
    "gleanings/93",
    "prayers-meditations/124",
    "prayers-meditations/150",
    "prayers-meditations/176",
    "prayers-meditations/180",
-   "prayers-meditations/184",
    "prayers-meditations/30",
    "prayers-meditations/56",
    "selections-abdul-baha/129",
+   "selections-abdul-baha/159",
    "selections-abdul-baha/191",
    "selections-abdul-baha/218",
    "selections-abdul-baha/220",
@@ -70,6 +347,7 @@
    "selections-abdul-baha/70",
    "selections-bab/5.1",
    "selections-bab/5.19",
+   "selections-bab/5.20",
    "selections-bab/7.40"
   ],
   "hi": [
@@ -103,6 +381,215 @@
    "selections-bab/3.26",
    "selections-bab/5.1"
   ]
+ },
+ "partsIn": {
+  "es": {
+   "oraciones-bahais/106": {
+    "id": "selections-abdul-baha/206",
+    "p": [
+     16,
+     17
+    ]
+   },
+   "oraciones-bahais/13": {
+    "id": "selections-abdul-baha/193",
+    "p": [
+     13,
+     14
+    ]
+   },
+   "oraciones-bahais/140": {
+    "id": "selections-abdul-baha/146",
+    "p": [
+     8,
+     9,
+     10
+    ]
+   },
+   "oraciones-bahais/193": {
+    "id": "selections-bab/7.20",
+    "p": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "oraciones-bahais/196": {
+    "id": "selections-abdul-baha/233",
+    "p": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "oraciones-bahais/209": {
+    "id": "selections-abdul-baha/68",
+    "p": [
+     9,
+     10
+    ]
+   },
+   "oraciones-bahais/219": {
+    "id": "selections-bab/7.10",
+    "p": [
+     2,
+     3,
+     4
+    ]
+   },
+   "oraciones-bahais/220": {
+    "id": "selections-bab/7.20",
+    "p": [
+     2,
+     3
+    ]
+   },
+   "oraciones-bahais/224": {
+    "id": "selections-abdul-baha/206",
+    "p": [
+     2,
+     3,
+     4
+    ]
+   },
+   "oraciones-bahais/227": {
+    "id": "selections-abdul-baha/42",
+    "p": [
+     4
+    ]
+   },
+   "oraciones-bahais/229": {
+    "id": "selections-abdul-baha/37",
+    "p": [
+     4,
+     5
+    ]
+   },
+   "oraciones-bahais/33": {
+    "id": "selections-abdul-baha/236",
+    "p": [
+     0,
+     1,
+     2
+    ]
+   },
+   "oraciones-bahais/43": {
+    "id": "selections-abdul-baha/35",
+    "p": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "oraciones-bahais/45": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     8,
+     9,
+     10
+    ]
+   },
+   "oraciones-bahais/50": {
+    "id": "selections-abdul-baha/19",
+    "p": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "oraciones-bahais/86": {
+    "id": "selections-abdul-baha/7",
+    "p": [
+     5
+    ]
+   },
+   "oraciones-bahais/87": {
+    "id": "selections-abdul-baha/203",
+    "p": [
+     2,
+     3
+    ]
+   },
+   "oraciones-bahais/88": {
+    "id": "selections-abdul-baha/190",
+    "p": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "hu": {
+   "bahai-imak/113": {
+    "id": "selections-abdul-baha/203",
+    "p": [
+     2,
+     3
+    ]
+   },
+   "bahai-imak/121": {
+    "id": "selections-abdul-baha/233",
+    "p": [
+     16
+    ]
+   }
+  },
+  "nb": {
+   "boenner/92": {
+    "id": "selections-abdul-baha/68",
+    "p": [
+     9,
+     10
+    ]
+   }
+  },
+  "fi": {
+   "bahai-rukouksia/111": {
+    "id": "selections-abdul-baha/203",
+    "p": [
+     2,
+     3
+    ]
+   },
+   "bahai-rukouksia/112": {
+    "id": "selections-abdul-baha/7",
+    "p": [
+     5
+    ]
+   }
+  },
+  "sv": {
+   "bahai-boner/81": {
+    "id": "selections-bab/4.8",
+    "p": [
+     1
+    ]
+   },
+   "bahai-boner/95": {
+    "id": "selections-abdul-baha/203",
+    "p": [
+     2,
+     3
+    ]
+   }
+  },
+  "ar": {
+   "summons/5.93": {
+    "id": "gleanings/113",
+    "p": [
+     9
+    ]
+   }
+  }
  },
  "same": {
   "bahai-prayers/general-1": "prayers-meditations/166",
