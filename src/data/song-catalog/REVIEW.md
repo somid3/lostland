@@ -125,16 +125,16 @@ Note: Two Hidden Words sung as one song.
 
 **Words sung, in order** (a repeat is listed again; ×N = the same words N times in a row):
 
-1. (en) O Son of Being!
-2. (en) Make mention of Me on My earth,
-3. (en) that in My heaven I may remember thee,
-4. (en) thus shall Mine eyes and thine be solaced. ×2
-5. (en) Love Me, that I may love thee.
-6. (en) If thou lovest Me not, My love can in
-7. (en) no wise reach thee. ×2
-8. (en) Know this, O servant.
-9. (en) Love Me,
-10. (en) that I may love thee.
+1. (ar-43) O Son of Being!
+2. (ar-43) Make mention of Me on My earth,
+3. (ar-43) that in My heaven I may remember thee,
+4. (ar-43) thus shall Mine eyes and thine be solaced. ×2
+5. (ar-5) Love Me, that I may love thee.
+6. (ar-5) If thou lovest Me not, My love can in
+7. (ar-5) no wise reach thee. ×2
+8. (ar-5) Know this, O servant.
+9. (ar-5) Love Me,
+10. (ar-5) that I may love thee.
 
 <a id="r6"></a>
 ## 6. Thy Heart is My Home (Tu corazón es Mi morada) — Oisin Devine

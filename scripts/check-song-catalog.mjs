@@ -321,7 +321,7 @@ function writeReview() {
         const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
         let run = 1;
         while (k + run < spans.length && same(spans[k + run], s)) run++;
-        const body = 'extra' in s ? `*[${s.kind}, not in the text]* ${s.extra}` : `${(r.texts.length > 1 ? `(${r.texts[s.t ?? 0].lang}) ` : '')}${s.q}${s.sung ? `  *(sung: ${s.sung})*` : ''}`;
+        const body = 'extra' in s ? `*[${s.kind}, not in the text]* ${s.extra}` : `${(r.texts.length > 1 ? `(${new Set(r.texts.map((x) => x.lang)).size > 1 ? r.texts[s.t ?? 0].lang : r.texts[s.t ?? 0].section}) ` : '')}${s.q}${s.sung ? `  *(sung: ${s.sung})*` : ''}`;
         L(`${++nlist}. ${body}${run > 1 ? ` ×${run}` : ''}`);
         k += run;
       }
