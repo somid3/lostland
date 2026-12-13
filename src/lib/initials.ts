@@ -50,32 +50,58 @@ export function initialStyleFrom(search: string): InitialStyle {
   return asked === 'free' || asked === 'tile' ? asked : INITIAL_STYLE;
 }
 
+/** Signs that open a paragraph before its first letter, kept with it. */
+const OPENERS = '¡¿‘“«„’「『（';
+
+/** Scripts the free letter writes with the visitor's own fonts. */
+const SCRIPT_LETTER = /^[\p{Script=Arabic}\p{Script=Devanagari}\p{Script=Thai}\p{Script=Ethiopic}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+
+const graphemes = (text: string): string[] =>
+  typeof Intl !== 'undefined' && 'Segmenter' in Intl
+    ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(text), (s) => s.segment)
+    : (text.match(/\P{M}\p{M}*/gu) ?? []);
+
 /**
- * The free letter for a paragraph: its opening signs (Spanish ¡ and ¿,
- * quotation marks) and its first letter, as a capital with its accents
- * ("¡oh" → "¡O", "Ḥusayn" → "Ḥ", "Ἀ"…), when the free letters can draw it:
- * Latin, Greek or Cyrillic. Null for anything else (other scripts have no
- * drop capitals of this kind), and then the paragraph is set as it is.
+ * The free letter of a paragraph: its opening signs (Spanish ¡ and ¿,
+ * quotation marks, 「) and its first letter, the unit each script enlarges:
+ * a Latin, Greek or Cyrillic capital with its accents ("¡oh" → "¡O"); an
+ * Arabic or Persian letter on its own; a Devanagari syllable with its vowel
+ * signs; a Thai consonant with its marks (and a vowel written before it);
+ * an Ethiopic syllable; a Chinese or Japanese character. Null when the
+ * paragraph opens with anything else; then it is set as it is.
  */
 export function freeLetterOf(para: string): string | null {
-  const m = FREE_LEAD.exec(para);
-  if (!m) return null;
-  const letter = m[2].normalize('NFC').toUpperCase();
-  const { letters, alias, extra } = FREE_INITIALS;
-  const base = letter in extra ? letter : letter.normalize('NFD')[0];
-  if (!(base in letters || base in alias || base in extra)) return null;
-  return m[1] + letter;
+  return splitFree(para)?.[0].trimEnd() ?? null;
 }
-
-/** Opening signs, then a Latin, Greek or Cyrillic letter with its marks. */
-const FREE_LEAD = /^([¡¿‘“«„]*)([\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}]\p{M}*)/u;
 
 /**
  * A paragraph split around its free letter: the signs and letter the
- * drawing replaces, with any space after them, then the words that follow
- * ("¡Oh Dios!" → ["¡O", "h Dios!"]).
+ * drawing replaces (with any space after them), then the words that
+ * follow. Null when it has none. An Arabic or Persian letter stands alone
+ * in its square, and the rest of its word begins afresh, as in printed
+ * books with dropped initials (browsers cannot reliably show the word's
+ * joined shape without the letter before it).
  */
-export function splitFree(para: string): [string, string] {
-  const lead = new RegExp(FREE_LEAD.source + '\\s*', 'u').exec(para)?.[0] ?? '';
-  return [lead, para.slice(lead.length)];
+export function splitFree(para: string): [string, string] | null {
+  let at = 0;
+  while (at < para.length && OPENERS.includes(para[at])) at++;
+  const signs = para.slice(0, at);
+  const parts = graphemes(para.slice(at, at + 12));
+  let letter = parts[0] ?? '';
+  if (/^[เแโใไ]$/u.test(letter)) letter += parts[1] ?? ''; // Thai vowel written first
+  if (!letter) return null;
+  if (/^[\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}]/u.test(letter)) {
+    letter = letter.normalize('NFC');
+    const upper = letter.toUpperCase();
+    const { letters, alias, extra } = FREE_INITIALS;
+    const base = upper in extra ? upper : upper.normalize('NFD')[0];
+    if (!(base in letters || base in alias || base in extra)) return null;
+    const rest = para.slice(at + letter.length);
+    const space = /^\s*/.exec(rest)?.[0] ?? '';
+    return [signs + upper + space, rest.slice(space.length)];
+  }
+  if (!SCRIPT_LETTER.test(letter)) return null;
+  const rest = para.slice(at + letter.length);
+  const space = /^\s*/.exec(rest)?.[0] ?? '';
+  return [signs + letter + space, rest.slice(space.length)];
 }

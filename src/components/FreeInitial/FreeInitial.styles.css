@@ -162,3 +162,73 @@ html[data-theme='dark'] .free-initial--blue {
     animation: none;
   }
 }
+
+/* a letter set in the visitor's own font (Arabic, Persian, Hindi, Thai,
+   Amharic, Chinese, Japanese): fonts already on the device, nothing
+   downloaded; Arabic script stands at the right of its text */
+.free-initial--rtl {
+  float: right;
+  margin: 0 0 0 0.55em;
+}
+.free-initial--glyph [data-fit] {
+  visibility: hidden;
+}
+.free-initial--glyph[data-fitted] [data-fit] {
+  visibility: visible;
+}
+.free-initial--arabic {
+  font-family: 'Noto Naskh Arabic', Amiri, 'DecoType Naskh', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+}
+.free-initial--devanagari {
+  font-family: 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', Mangal, serif;
+}
+.free-initial--thai {
+  font-family: 'Noto Serif Thai', Thonburi, 'Leelawadee UI', Tahoma, serif;
+}
+.free-initial--ethiopic {
+  font-family: 'Noto Serif Ethiopic', Kefa, Nyala, Ebrima, serif;
+}
+.free-initial--cjk {
+  font-family: 'Hiragino Mincho ProN', 'Songti SC', 'Yu Mincho', SimSun, 'Noto Serif CJK SC', serif;
+}
+.free-initial-glyph-text {
+  font-family: inherit;
+}
+.free-initial-glyph-ink {
+  fill: var(--free-ink);
+}
+.free-initial-glyph-halo {
+  fill: #000;
+  stroke: #000;
+  stroke-linejoin: round;
+}
+/* the sweep: a broad white band drawn over the letter, column by column */
+.free-initial-sweep {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  animation: free-initial-write var(--sweep-time) cubic-bezier(0.45, 0.05, 0.4, 1) both;
+  animation-play-state: paused;
+}
+/* a gold edge just inside the outline, once the ink is down */
+.free-initial-glyph-edge {
+  fill: none;
+  stroke-width: 4.4;
+  stroke-linejoin: round;
+}
+.free-initial-glyph-gilt {
+  animation: free-initial-show 0.7s ease-out var(--gilt-at) both;
+  animation-play-state: paused;
+}
+.free-initial.is-writing .free-initial-sweep,
+.free-initial.is-writing .free-initial-glyph-gilt {
+  animation-play-state: running;
+}
+@media (prefers-reduced-motion: reduce) {
+  .free-initial-sweep,
+  .free-initial-glyph-gilt {
+    animation: none;
+  }
+}
