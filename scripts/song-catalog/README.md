@@ -31,7 +31,7 @@ python3 scripts/song-catalog/make_entries.py cand.json decisions.json entries/<b
 SONG_CATALOG_DAILY=... python3 scripts/song-catalog/build.py entries/<batch>.json <batch>
 ```
 
-`candidates.py` sorts the videos into **A** (the description quotes a Daily text at length: the match is taken as it is), **B** (some words match, or the title is the opening of a text) and **C** (nothing). `decisions.json` is `{video id: decision}`, written after reading each B and C page (and the title and artist of every A record):
+`candidates.py` sorts the videos into **A** (the description quotes a Daily text at length: the match is taken as it is), **B** (some words match, or the title is the opening of a text) and **C** (nothing). `decisions.json` is `{video id: decision}`, written after reading each B and C page (and the title and artist of every A record; the one behind the playlist fill is kept as `entries/playlist.decisions.json`, so the fill can be redone from the cached pages):
 
 - `{"texts": [["en", "bahai-prayers/general-42", null]], "title": ..., "artist": ..., "flags": [...], "confidence": ..., "why_not": ...}`: a record. A title-only match carries the flag `match-from-title`; any field `build.py` understands can be passed through; `"id"` sets the record id when the title leaves nothing to slug.
 - `{"sung": ["fr", "French"]}`: a song in a language Daily does not hold whose page prints the English translation; the record gets that language, the flag `text-not-held` and no spans (like the Chinese sample).
