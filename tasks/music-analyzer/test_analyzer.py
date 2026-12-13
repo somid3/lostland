@@ -1,4 +1,4 @@
-"""Tests of the music analyzer and of the measured basis of the catalog.   python3 -I scripts/music-analyzer/test_analyzer.py
+"""Tests of the music analyzer and of the measured basis of the catalog.   python3 -I tasks/music-analyzer/test_analyzer.py
 
 Everything runs without audio models. Tests that need a tool skip when it is missing, and say so: numpy (the audio arithmetic),
 ffmpeg and ffprobe (decoding, embedded tags), node (the checker), and librosa (the tempo tests on generated click tracks)."""
@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(ROOT, 'scripts', 'song-catalog'))
+sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
 import analyzer, matching, measured  # noqa: E402
 from catalog_lib import dump_records  # noqa: E402
 
@@ -266,7 +266,7 @@ class Merge(unittest.TestCase):
 
     def test_a_rebuilt_record_is_what_the_analyzer_would_have_made_of_the_built_one(self):
         # build.py makes the sound fields from the pages and then applies the store; the analyzer applies to what is there
-        sys.path.insert(0, os.path.join(ROOT, 'scripts', 'song-catalog'))
+        sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
         from sound import sound_of
         pages = [{'url': URL, 'title': 'Test Song - Test Artist (piano)', 'platform': 'youtube', 'author': 'Test Artist'}]
         e = entry(tempo=tempo_block(90.0, 0.8), essentia=ess(genres=genres({'Folk, World, & Country---Folk': 0.62}),
@@ -285,7 +285,7 @@ class Merge(unittest.TestCase):
         self.assertIn('piano', a['instruments']['values'])                     # what a page said is still there
 
     def test_build_py_applies_the_store(self):
-        with open(os.path.join(ROOT, 'scripts/song-catalog/build.py'), encoding='utf-8') as f:
+        with open(os.path.join(ROOT, 'tasks/song-catalog/build.py'), encoding='utf-8') as f:
             src = f.read()
         self.assertIn('from measured import apply_store', src)
         self.assertIn('apply_store(rec)', src)
@@ -861,7 +861,7 @@ class Checker(unittest.TestCase):
         raise AssertionError('record not found')
 
     def check(self, d):
-        r = subprocess.run(['node', os.path.join(ROOT, 'scripts/check-song-catalog.mjs'), '--dir', d], capture_output=True, text=True)
+        r = subprocess.run(['node', os.path.join(ROOT, 'tasks/song-catalog/check-song-catalog.mjs'), '--dir', d], capture_output=True, text=True)
         return r.returncode, r.stdout + r.stderr
 
     def broken(self, mutate, store=None, rules=None):
@@ -951,11 +951,11 @@ class Checker(unittest.TestCase):
 
 
 class Hygiene(unittest.TestCase):
-    def test_no_audio_file_is_in_the_catalog_or_the_analyzer_folders(self):
-        for base in (CATALOG, HERE):
+    def test_no_audio_file_is_in_the_catalog_or_anywhere_in_tasks(self):
+        for base in (CATALOG, os.path.join(ROOT, 'tasks')):
             for dp, _, fs in os.walk(base):
                 for f in fs:
-                    self.assertNotIn(os.path.splitext(f)[1].lower(), ('.mp3', '.wav', '.m4a', '.flac'), os.path.join(dp, f))
+                    self.assertNotIn(os.path.splitext(f)[1].lower(), ('.mp3', '.wav', '.m4a', '.flac', '.ogg', '.opus', '.aac', '.webm', '.mp4'), os.path.join(dp, f))
 
     def test_the_analyzer_never_contacts_a_music_site(self):
         banned = ('youtube.com/', 'googlevideo', 'yt-dlp', 'youtube_dl', 'pytube', 'urlopen', 'requests.get', 'urllib.request')

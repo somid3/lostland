@@ -1,13 +1,13 @@
 """Fetch the public page of each recording link and save what the page itself says
 (title, uploader, description, date, length). Text only; no audio or video is fetched.
-Pages are cached in .cache/song-catalog/pages (git-ignored; override with SONG_CATALOG_CACHE).
+Pages are cached in tasks/song-catalog/.cache/pages (git-ignored; override with SONG_CATALOG_CACHE).
 The pages also carry the platform's own count (YouTube views, SoundCloud plays): see refresh_counts.py.
 Be gentle: YouTube answers a burst of requests with a CAPTCHA page ("unusual traffic"). It is never bypassed: the
 reading stops, and goes on later. The command line below reads one page every few seconds."""
 import re, json, sys, os, subprocess, html, time, hashlib
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'
 ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
-CACHE=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(ROOT,'.cache','song-catalog')),'pages')
+CACHE=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(os.path.dirname(os.path.abspath(__file__)),'.cache')),'pages')
 os.makedirs(CACHE,exist_ok=True)
 def get(u,lang='en-US,en;q=0.9'):
     r=subprocess.run(['curl','-sL','-m','30','-A',UA,'-H','Accept-Language: '+lang,'-H','Cookie: CONSENT=YES+1; SOCS=CAI','--compressed',u],capture_output=True)

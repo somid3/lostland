@@ -18,13 +18,24 @@ public/videos/
 .cache/
 __pycache__/
 
-# audio the music analyzer measures is never committed (scripts/music-analyzer); the catalog keeps only the SHA-256 of a file
+# audio is never committed (tasks/README.md): the music analyzer measures files from outside the repository and the catalog keeps only
+# the SHA-256 of a file. Nothing audio or video in the task folders or in the catalog data.
 /music-inbox/
-/scripts/music-analyzer/**/*.mp3
-/scripts/music-analyzer/**/*.wav
-/scripts/music-analyzer/**/*.m4a
-/scripts/music-analyzer/**/*.flac
+/tasks/**/*.mp3
+/tasks/**/*.wav
+/tasks/**/*.m4a
+/tasks/**/*.flac
+/tasks/**/*.ogg
+/tasks/**/*.opus
+/tasks/**/*.aac
+/tasks/**/*.webm
+/tasks/**/*.mp4
 /src/data/song-catalog/**/*.mp3
 /src/data/song-catalog/**/*.wav
 /src/data/song-catalog/**/*.m4a
 /src/data/song-catalog/**/*.flac
+/src/data/song-catalog/**/*.ogg
+/src/data/song-catalog/**/*.opus
+/src/data/song-catalog/**/*.aac
+/src/data/song-catalog/**/*.webm
+/src/data/song-catalog/**/*.mp4

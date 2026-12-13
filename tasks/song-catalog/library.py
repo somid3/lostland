@@ -2,14 +2,14 @@
 
 Songs sing passages that Daily does not show (it shows a quote and three prayers a day). To keep what such a song sings, the
 catalog holds the passage itself, cut from the official page it is printed on. Pages of bahai.org are downloaded politely (one at
-a time, robots.txt obeyed for every agent and for Claude's crawlers, as Daily does), kept in .cache/song-catalog/library/, searched
+a time, robots.txt obeyed for every agent and for Claude's crawlers, as Daily does), kept in tasks/song-catalog/.cache/library/, searched
 for the words a song sings, and the passages named in library-passages.json are cut out into library-texts.json.
 
-  python3 scripts/song-catalog/library.py fetch PATH...      PATH: under https://www.bahai.org/library/authoritative-texts/, or a full https://www.bahai.org/ address
-  python3 scripts/song-catalog/library.py find "words" ...   every paragraph, of every page downloaded, that holds the words (letters only, any case)
-  python3 scripts/song-catalog/library.py list FILE          the prayers or numbered sections of a downloaded page, numbered the way Daily numbers them
-  python3 scripts/song-catalog/library.py where "words" ...  the passage (under its Daily-style name) and paragraph that holds the words
-  python3 scripts/song-catalog/library.py build              cut the passages of library-passages.json into library-texts.json
+  python3 tasks/song-catalog/library.py fetch PATH...      PATH: under https://www.bahai.org/library/authoritative-texts/, or a full https://www.bahai.org/ address
+  python3 tasks/song-catalog/library.py find "words" ...   every paragraph, of every page downloaded, that holds the words (letters only, any case)
+  python3 tasks/song-catalog/library.py list FILE          the prayers or numbered sections of a downloaded page, numbered the way Daily numbers them
+  python3 tasks/song-catalog/library.py where "words" ...  the passage (under its Daily-style name) and paragraph that holds the words
+  python3 tasks/song-catalog/library.py build              cut the passages of library-passages.json into library-texts.json
 
 The words are the page's, not changed: markup, footnote marks and the closing "—Author" line are removed, spaces collapsed (the rules
 of scripts/daily/README.md; the cutting follows scripts/daily/en.mjs and lib.mjs of the multilingual branch, so a passage keeps the
@@ -19,7 +19,7 @@ import json, os, re, sys, time, datetime, urllib.request, urllib.parse, urllib.e
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-CACHE = os.path.join(os.environ.get('SONG_CATALOG_CACHE', os.path.join(ROOT, '.cache', 'song-catalog')), 'library')
+CACHE = os.path.join(os.environ.get('SONG_CATALOG_CACHE', os.path.join(HERE, '.cache')), 'library')
 INDEX = os.path.join(CACHE, 'index.json')
 PASSAGES = os.path.join(HERE, 'library-passages.json')
 TEXTS = os.path.join(HERE, 'library-texts.json')

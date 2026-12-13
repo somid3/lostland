@@ -1,4 +1,4 @@
-"""Offline tests of the counting tools (no network, no cache needed):  python3 scripts/song-catalog/test_tools.py"""
+"""Offline tests of the counting tools (no network, no cache needed):  python3 tasks/song-catalog/test_tools.py"""
 import copy, contextlib, importlib.util, io, json, os, re, shutil, sys, tempfile, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))

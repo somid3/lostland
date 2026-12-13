@@ -1,5 +1,7 @@
 # Music analyzer: setting it up on a Mac (Apple Silicon, e.g. a Mac mini)
 
+The analyzer is one of the background jobs in `tasks/` (see `tasks/README.md`); it used to be in `scripts/music-analyzer/`, and every command below uses the new place.
+
 The analyzer measures songs from **audio files you give it**: tempo and loudness always, and, if you set up Essentia as well, genre, instruments, mood and voice. It writes what it heard into the song catalog (`src/data/song-catalog`). It **never downloads audio and never contacts YouTube or any other music site**: you put the files in a folder, it does the rest. The audio is never committed; the catalog keeps only a fingerprint of each file (its SHA-256) and the recording's own page.
 
 What it does with a file, in order: finds which catalog recording the file is (by the file name, see below) → measures it → writes the result into the catalog → moves the file to `done/` (or deletes it, `--after delete`) → writes `REPORT.md`. It never commits or pushes: you look at `git diff` and commit yourself.
@@ -32,7 +34,7 @@ Why Python 3.12 and not the newest: the pinned `librosa 0.10.2.post1` needs `num
 mkdir -p ~/Code && cd ~/Code
 git clone PASTE-THE-REPOSITORY-ADDRESS-HERE lostland     # the HTTPS address from the repository's GitHub page (green "Code" button)
 cd lostland
-ls scripts/music-analyzer/analyzer.py        # must exist; if not, `git checkout` the branch that has the analyzer
+ls tasks/music-analyzer/analyzer.py        # must exist; if not, `git checkout` the branch that has the analyzer
 ```
 
 If you already have the repository on this Mac: `cd` into it and `git pull`. If GitHub asks for a login (a private repository): `brew install gh && gh auth login`, then clone again.
@@ -42,7 +44,7 @@ If you already have the repository on this Mac: `cd` into it and `git pull`. If 
 ```bash
 mkdir -p ~/Lostland
 /opt/homebrew/bin/python3.12 -m venv ~/Lostland/analyzer-venv
-~/Lostland/analyzer-venv/bin/pip install -r scripts/music-analyzer/requirements.txt
+~/Lostland/analyzer-venv/bin/pip install -r tasks/music-analyzer/requirements.txt
 ```
 
 `requirements.txt` has every package pinned to one version (librosa, numpy, scipy, numba and what they need), so the install is the same on every machine. It downloads packages from PyPI once; nothing is downloaded when the analyzer runs.
@@ -51,7 +53,7 @@ mkdir -p ~/Lostland
 
 ```bash
 source ~/Lostland/analyzer-venv/bin/activate        # every new Terminal window needs this line again
-python scripts/music-analyzer/analyzer.py doctor
+python tasks/music-analyzer/analyzer.py doctor
 ```
 
 `doctor` lists what is installed. Everything under *required* must say `[ok]`; Essentia (below) is optional and may say `--`.
@@ -59,7 +61,7 @@ python scripts/music-analyzer/analyzer.py doctor
 ### 5. The checklist and the inbox
 
 ```bash
-python scripts/music-analyzer/analyzer.py ids
+python tasks/music-analyzer/analyzer.py ids
 ```
 
 This makes the inbox folder `~/Lostland/music-inbox/` and writes **`ids.csv`** in it: every recording of the catalog with its **id**, title, artist, the page of the recording, how often it was heard (most-heard first) and whether it is already measured. Open it in Numbers or Excel. Run `ids` again any time to see which songs still lack audio.
@@ -70,8 +72,8 @@ Get the audio of one recording yourself (a download, a file you have) and **name
 
 ```bash
 cp ~/Downloads/the-file.mp3 ~/Lostland/music-inbox/ali-youssefi-unite.mp3
-python scripts/music-analyzer/analyzer.py run --dry-run        # says what would happen, changes nothing
-python scripts/music-analyzer/analyzer.py run
+python tasks/music-analyzer/analyzer.py run --dry-run        # says what would happen, changes nothing
+python tasks/music-analyzer/analyzer.py run
 cat ~/Lostland/music-inbox/REPORT.md
 git status --short src/data/song-catalog
 git diff src/data/song-catalog/recordings
@@ -80,7 +82,7 @@ git diff src/data/song-catalog/recordings
 The first run is slower (librosa compiles its code once). `REPORT.md` says what matched, what was measured and what the rules did with it (adopted, suggested, disagreed with a stated value). The catalog changed in two places: `src/data/song-catalog/measurements.json` (new) and the recording in `recordings/*.json`. To keep it:
 
 ```bash
-node scripts/check-song-catalog.mjs          # optional: checks the whole catalog, needs node
+node tasks/song-catalog/check-song-catalog.mjs          # optional: checks the whole catalog, needs node
 git add src/data/song-catalog && git commit -m "Song catalog: measured Unite from the audio"
 ```
 
@@ -93,7 +95,7 @@ That is the whole path. More songs: copy more files into the inbox and run again
 ```bash
 source ~/Lostland/analyzer-venv/bin/activate
 cd ~/Code/lostland
-python scripts/music-analyzer/analyzer.py run
+python tasks/music-analyzer/analyzer.py run
 ```
 
 **How a file is matched to a recording** (`matching.py`; only a clear match is taken, nothing is guessed):
@@ -114,7 +116,7 @@ Everything that is not a clear match **stays in the inbox**, is listed under *Ne
 | `--inbox DIR` | another inbox folder (or set `LOSTLAND_MUSIC_INBOX`) |
 | `--essentia auto/native/docker/off` | see below |
 
-A different recording of an already measured song replaces the earlier measurement (the report says so). Changed a threshold in `src/data/song-catalog/measurement-rules.json`? `python scripts/music-analyzer/analyzer.py apply` re-applies everything measured so far, without any audio.
+A different recording of an already measured song replaces the earlier measurement (the report says so). Changed a threshold in `src/data/song-catalog/measurement-rules.json`? `python tasks/music-analyzer/analyzer.py apply` re-applies everything measured so far, without any audio.
 
 What is in the inbox folder: `ids.csv`, `REPORT.md` (the last run), `reports/` (every run's report), `done/` (handled audio; delete it whenever you like, the catalog does not need it), `launchd.log` (the nightly run's output).
 
@@ -131,10 +133,10 @@ Without it you get tempo and loudness only. With it the analyzer also asks five 
 ```bash
 cd ~/Code/lostland
 /opt/homebrew/bin/python3.12 -m venv ~/Lostland/essentia-venv
-~/Lostland/essentia-venv/bin/pip install -r scripts/music-analyzer/requirements-essentia.txt
-bash scripts/music-analyzer/fetch-models.sh            # the model files (12 small files) into ~/Lostland/essentia-models; the only download of the whole tool
+~/Lostland/essentia-venv/bin/pip install -r tasks/music-analyzer/requirements-essentia.txt
+bash tasks/music-analyzer/fetch-models.sh            # the model files (12 small files) into ~/Lostland/essentia-models; the only download of the whole tool
 source ~/Lostland/analyzer-venv/bin/activate
-python scripts/music-analyzer/analyzer.py doctor       # "native" should now say [ok]
+python tasks/music-analyzer/analyzer.py doctor       # "native" should now say [ok]
 ```
 
 After that `run` uses Essentia on its own (`--essentia auto`); `--essentia off` skips it. The listening runs in the second environment (`essentia_worker.py`), so the two sets of packages never meet. If `fetch-models.sh` reports a 404, the file names on https://essentia.upf.edu/models.html have changed: edit the list in the script.
@@ -142,8 +144,8 @@ After that `run` uses Essentia on its own (`--essentia auto`); `--essentia off` 
 **Docker route (only if the native route fails).** The official Essentia images are retired, and Essentia's PyPI package has no Linux ARM build, so on Apple Silicon this runs an x86 image under emulation, where TensorFlow sometimes stops with "Illegal instruction". Docker Desktop or OrbStack must be running.
 
 ```bash
-docker build --platform linux/amd64 -t lostland-essentia -f scripts/music-analyzer/Dockerfile.essentia scripts/music-analyzer
-python scripts/music-analyzer/analyzer.py run --essentia docker
+docker build --platform linux/amd64 -t lostland-essentia -f tasks/music-analyzer/Dockerfile.essentia tasks/music-analyzer
+python tasks/music-analyzer/analyzer.py run --essentia docker
 ```
 
 **What Essentia changes in the catalog:** a genre, instrument, mood or voice word is stored (`basis: measured`) only above the minimum confidence in `measurement-rules.json` and only if the rules map the model's label to a word of the vocabulary; a weaker reading becomes a *suggestion*; a model label with no word is listed in `REPORT.md` and **never stored**; a value written by a page (`stated`) is never replaced, a difference is listed in the report. Models for Persian classical music, chant and a cappella do not exist in this set, so those words are never produced; a recording of one may be labelled something close (`world`, `folk`), which is why thresholds are to be tuned against songs you know.
@@ -157,10 +159,16 @@ A LaunchAgent runs the analyzer at 03:30 on what is in the inbox. It needs you t
 ```bash
 cd ~/Code/lostland
 mkdir -p ~/Lostland/music-inbox ~/Library/LaunchAgents
-sed -e "s|__HOME__|$HOME|g" -e "s|__REPO__|$PWD|g" scripts/music-analyzer/com.lostland.music-analyzer.plist \
+sed -e "s|__HOME__|$HOME|g" -e "s|__REPO__|$PWD|g" tasks/music-analyzer/com.lostland.music-analyzer.plist \
   > ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
 plutil -lint ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
 launchctl bootstrap "gui/$(id -u)" ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
+```
+
+**Installed the job when the analyzer was still in `scripts/music-analyzer/`?** That plist names a file that is gone. Take it out and install again with the commands above:
+
+```bash
+launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"      # "no such process" just means it was not loaded
 ```
 
 Run it once now to see that it works, and read its log:
@@ -196,4 +204,4 @@ To stop it: `launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"` and d
 | `~/Lostland/essentia-venv/`, `~/Lostland/essentia-models/` | the optional Essentia environment and models |
 | `src/data/song-catalog/measurements.json` | what was measured, per recording, with the SHA-256 of the audio |
 | `src/data/song-catalog/measurement-rules.json` | thresholds and label-to-word maps |
-| `scripts/music-analyzer/README.md` | how it works, for whoever maintains it |
+| `tasks/music-analyzer/README.md` | how it works, for whoever maintains it |

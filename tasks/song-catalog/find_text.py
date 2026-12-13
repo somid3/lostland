@@ -4,7 +4,7 @@ import json, sys, re, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_lib import tokens, words_only
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
-CACHE = os.environ.get('SONG_CATALOG_CACHE', os.path.join(ROOT, '.cache', 'song-catalog'))
+CACHE = os.environ.get('SONG_CATALOG_CACHE', os.path.join(os.path.dirname(os.path.abspath(__file__)), '.cache'))
 corpus = json.load(open(os.path.join(CACHE, 'corpus.json')))
 
 def trigrams(ws, n=3):

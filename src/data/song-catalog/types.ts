@@ -125,7 +125,7 @@ export type ReviewStatus = 'pending' | 'approved' | 'fix' | 'rejected';
 /**
  * Where a fact about a recording was learned from. One entry per page (a page used twice lists both uses). Every address
  * used anywhere in the record is listed, so that everything that came from one website can be found and removed:
- * `python3 scripts/song-catalog/by-source.py <domain>`.
+ * `python3 tasks/song-catalog/by-source.py <domain>`.
  */
 export interface Source {
   /** found-in: where the recording was found; recording: its own page; lyrics: where the words were read; sound: where a genre, voice, instrument, tempo or mood was read. */
@@ -147,7 +147,7 @@ export interface Source {
 export type Basis = 'stated' | 'inferred' | 'measured' | 'unknown';
 
 /**
- * One thing measured from the audio of the recording by scripts/music-analyzer. The audio file is never kept or committed: only its
+ * One thing measured from the audio of the recording by tasks/music-analyzer. The audio file is never kept or committed: only its
  * SHA-256 is, with the tool that listened, its version, the model, the date, and the recording's own page (one of its `links`).
  */
 interface MeasurementBase {
@@ -181,7 +181,7 @@ export interface TempoMeasurement extends MeasurementBase {
 /**
  * One kind of sound fact about a recording (genres, voices, instruments, mood). The words are those of vocabulary.json.
  * `stated`: a page says it. `inferred`: judged from what a page says (an artist field naming three people is a group); `shows` says how.
- * `measured`: every value was heard in the audio by `scripts/music-analyzer` at or above the minimum confidence of the field
+ * `measured`: every value was heard in the audio by `tasks/music-analyzer` at or above the minimum confidence of the field
  * (src/data/song-catalog/measurement-rules.json); `measured` lists the measurements. `unknown`: nothing written or measured says it,
  * `values` is empty. A stated field is never overwritten by a measurement: a measurement that differs is listed in `suggested`.
  */

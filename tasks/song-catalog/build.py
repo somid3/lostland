@@ -1,5 +1,5 @@
 """Build a batch of the song catalog from an entries file and the cached pages:
-  python3 scripts/song-catalog/build.py scripts/song-catalog/entries/sample.json sample
+  python3 tasks/song-catalog/build.py tasks/song-catalog/entries/sample.json sample
 writes src/data/song-catalog/recordings/<name>.json and adds the texts used to texts.json.
 
 An entry names a recording by hand (id, title, artist, lang, links, texts, origin ...); everything about the words
@@ -16,7 +16,7 @@ from measured import apply_store
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 DAILY = os.environ.get('SONG_CATALOG_DAILY', ROOT)           # the checkout whose Daily texts are used
-CACHE = os.environ.get('SONG_CATALOG_CACHE', os.path.join(ROOT, '.cache', 'song-catalog'))
+CACHE = os.environ.get('SONG_CATALOG_CACHE', os.path.join(HERE, '.cache'))                  # git-ignored: pages and texts read from the web
 ALIGN = json.load(open(os.path.join(DAILY, 'src/data/daily-alignment.json')))
 CORPUS = json.load(open(os.path.join(CACHE, 'corpus.json')))
 RETRIEVED_FALLBACK = '2026-12-12'
@@ -321,7 +321,7 @@ def build(entry, texts_out):
         rec['inDaily'] = True
     rec['origin'] = entry['origin']
     rec['sources'] = sources
-    apply_store(rec)                          # what was measured from the audio (scripts/music-analyzer) survives a rebuild
+    apply_store(rec)                          # what was measured from the audio (tasks/music-analyzer) survives a rebuild
     if entry.get('notes'):
         rec['notes'] = entry['notes']
     rec['review'] = {'status': 'pending'}

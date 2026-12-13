@@ -1,4 +1,4 @@
-"""Read every text Daily shows, in every language, into one lookup: .cache/song-catalog/corpus.json, keyed lang:work/section.
+"""Read every text Daily shows, in every language, into one lookup: tasks/song-catalog/.cache/corpus.json, keyed lang:work/section.
 SONG_CATALOG_DAILY: the checkout to read (default: this one). Each text also gets `src` (the exact page it was downloaded from, the
 day it was downloaded and the place in it), read from scripts/daily/sources/<lang>.json of that checkout, where Daily keeps them.
 After Daily's texts come the passages cut from the official library for songs of passages Daily does not show (library-texts.json,
@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_lib import merge_library
 ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 ML=os.environ.get('SONG_CATALOG_DAILY',ROOT)   # a checkout with public/data/daily/<lang>/month-NN.json
-OUT=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(ROOT,'.cache','song-catalog')),'corpus.json')
+OUT=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(os.path.dirname(os.path.abspath(__file__)),'.cache')),'corpus.json')
 SOURCES = {}
 
 

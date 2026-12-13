@@ -1,5 +1,5 @@
 {
-  "about": "What a measurement made from audio turns into. Read by scripts/song-catalog/measured.py (the merge, also used by build.py), by scripts/music-analyzer (the measuring) and by scripts/check-song-catalog.mjs. Every number here is a judgment, written down so that it can be changed in one place: after a change, `python3 scripts/song-catalog/measured.py` re-applies the stored measurements to the recordings without any audio. The words are only those of vocabulary.json.",
+  "about": "What a measurement made from audio turns into. Read by tasks/song-catalog/measured.py (the merge, also used by build.py), by tasks/music-analyzer (the measuring) and by tasks/song-catalog/check-song-catalog.mjs. Every number here is a judgment, written down so that it can be changed in one place: after a change, `python3 tasks/song-catalog/measured.py` re-applies the stored measurements to the recordings without any audio. The words are only those of vocabulary.json.",
   "minConfidence": {
     "genres": 0.45,
     "instruments": 0.5,
@@ -7,7 +7,7 @@
     "voices": 0.8,
     "tempo": 0.6
   },
-  "minConfidenceAbout": "A measured value of a field replaces what was inferred, or fills what is unknown, only at this confidence or above; a stated value is never replaced. Below it (down to suggestFrom) the value is kept as a suggestion, so a person can decide. The confidences of the classifiers are the model's own activations; the tempo confidence is the heuristic of scripts/music-analyzer/measure_librosa.py. None of these numbers has been calibrated on a set of songs yet: look at the first run's report before trusting them.",
+  "minConfidenceAbout": "A measured value of a field replaces what was inferred, or fills what is unknown, only at this confidence or above; a stated value is never replaced. Below it (down to suggestFrom) the value is kept as a suggestion, so a person can decide. The confidences of the classifiers are the model's own activations; the tempo confidence is the heuristic of tasks/music-analyzer/measure_librosa.py. None of these numbers has been calibrated on a set of songs yet: look at the first run's report before trusting them.",
   "suggestFrom": 0.25,
   "reportUnmappedFrom": 0.35,
   "tempoAgreement": 0.08,

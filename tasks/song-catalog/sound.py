@@ -7,8 +7,8 @@ short credit lines of its description; each field says how it is known:
   unknown   nothing written says it. Left for a person who listens: nothing is guessed, and bpm is never guessed.
 The words used are the ones in src/data/song-catalog/vocabulary.json.
 
-  python3 scripts/song-catalog/sound.py            coverage of the catalog, and a table of what each record got
-  python3 scripts/song-catalog/sound.py --coverage coverage only"""
+  python3 tasks/song-catalog/sound.py            coverage of the catalog, and a table of what each record got
+  python3 tasks/song-catalog/sound.py --coverage coverage only"""
 import json, os, re, sys, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,5 +1,7 @@
 # Music analyzer
 
+A background task of `tasks/` (its rules: `../README.md`).
+
 Measures songs from audio files the owner supplies and writes the result into the song catalog (`src/data/song-catalog`) as a fourth basis, `measured`, beside `stated`, `inferred` and `unknown`. **To set it up and run it on a Mac: [SETUP-MAC.md](SETUP-MAC.md).**
 
 Rules it keeps:
@@ -38,7 +40,7 @@ The merge, per field: `stated` is frozen (a different measurement becomes `sugge
 ## Tests
 
 ```
-python3 -I scripts/music-analyzer/test_analyzer.py
+python3 -I tasks/music-analyzer/test_analyzer.py
 ```
 
 Needs nothing installed beyond Python's standard library, except what a test says it needs: **numpy** (the audio arithmetic), **ffmpeg** (decoding mp3/m4a/flac, embedded tags), **node** (the checker tests) and **librosa** (the tempo tests on generated click tracks at 60, 90, 120 and 140 BPM, which must land within ±2 BPM with confidence above the threshold, a tone and noise, which must not). A test whose tool is missing is *skipped* and says why. The Essentia models are never needed: their results are tested as fixtures, the worker is only compiled here and has run on no machine yet.

@@ -1,8 +1,8 @@
 """For every page in a list of harvested URLs, propose the Daily text it sings, or say that nothing matched.
 
-  python3 scripts/song-catalog/candidates.py urls.txt [--out candidates.json] [--from N] [--to M] [--bucket A|B|C]
+  python3 tasks/song-catalog/candidates.py urls.txt [--out candidates.json] [--from N] [--to M] [--bucket A|B|C]
 
-Two signals, over every text Daily holds in every language (.cache/song-catalog/corpus.json):
+Two signals, over every text Daily holds in every language (tasks/song-catalog/.cache/corpus.json):
   lyrics  the word-triples of the page's description (and title) that are found in a text: `hits`, and `cover`, the share
           of the text's own triples that is. A description that prints the words gives many hits.
   title   the cleaned title found word for word inside a text (a first line, or the name Daily gives a prayer).

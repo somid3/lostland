@@ -1,7 +1,7 @@
 # The analyzer's Python packages, pinned. Python 3.12 (brew install python@3.12): librosa 0.10 needs numba 0.59, which supports
 # Python 3.9 to 3.12 and not later ones. Checked against PyPI's package metadata, not installed: every package here has a macOS arm64
 # (or pure Python) wheel for Python 3.12 and every requirement of every package is satisfied by the versions pinned here.
-#   python3.12 -m venv ~/Lostland/analyzer-venv && ~/Lostland/analyzer-venv/bin/pip install -r scripts/music-analyzer/requirements.txt
+#   python3.12 -m venv ~/Lostland/analyzer-venv && ~/Lostland/analyzer-venv/bin/pip install -r tasks/music-analyzer/requirements.txt
 librosa==0.10.2.post1
 numpy==1.26.4
 scipy==1.11.4

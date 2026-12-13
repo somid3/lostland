@@ -2,7 +2,7 @@
 # Fetches the Essentia models the analyzer uses (optional; only for genre, instruments, mood, voice and who sings).
 # Run by the owner, once. The analyzer itself never downloads anything.
 #
-#   bash scripts/music-analyzer/fetch-models.sh [FOLDER]        default FOLDER: ~/Lostland/essentia-models
+#   bash tasks/music-analyzer/fetch-models.sh [FOLDER]        default FOLDER: ~/Lostland/essentia-models
 #
 # Source: https://essentia.upf.edu/models.html (Music Technology Group, Universitat Pompeu Fabra). Their licence for the models is
 # CC BY-NC-SA 4.0: free for non-commercial use, share-alike, with a separate commercial licence on request. Read it, and the

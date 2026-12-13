@@ -1,6 +1,6 @@
 """List the videos of a public YouTube playlist (page text only; no audio or video):
 
-  python3 scripts/song-catalog/playlist.py <playlist url or id> [--json out.json] [--urls out.txt] [--delay 12]
+  python3 tasks/song-catalog/playlist.py <playlist url or id> [--json out.json] [--urls out.txt] [--delay 12]
 
 Prints one line per video (position, id, length, channel, title). The first page of a playlist holds up to 100 videos;
 for a longer playlist the next pages are read one at a time with a pause. --json writes the list, --urls writes one

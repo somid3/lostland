@@ -3,7 +3,7 @@
   "basis": {
     "stated": "a page says it (the title, the description, the tags, the credits)",
     "inferred": "judged from what is written (for example how many people the artist field names); the cue is kept in `shows`",
-    "measured": "heard in the audio by scripts/music-analyzer, at or above the minimum confidence of its field (measurement-rules.json); the tool, version, model, date, confidence and the SHA-256 of the audio file are kept in `measured`",
+    "measured": "heard in the audio by tasks/music-analyzer, at or above the minimum confidence of its field (measurement-rules.json); the tool, version, model, date, confidence and the SHA-256 of the audio file are kept in `measured`",
     "unknown": "nothing written or measured says it; left for a person who listens"
   },
   "genres": [

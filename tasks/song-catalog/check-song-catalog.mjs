@@ -2,21 +2,21 @@
 /**
  * Check the song catalog (src/data/song-catalog) and write the owner's review sheet.
  *
- *   node scripts/check-song-catalog.mjs            check; exit 1 when something is wrong
- *   node scripts/check-song-catalog.mjs --review   also write src/data/song-catalog/REVIEW.md
- *   node scripts/check-song-catalog.mjs --site DIR also compare texts.json with the Daily texts in DIR/public/data/daily
- *   node scripts/check-song-catalog.mjs --dir DIR  check another copy of the catalog folder (for trying changes)
+ *   node tasks/song-catalog/check-song-catalog.mjs            check; exit 1 when something is wrong
+ *   node tasks/song-catalog/check-song-catalog.mjs --review   also write src/data/song-catalog/REVIEW.md
+ *   node tasks/song-catalog/check-song-catalog.mjs --site DIR also compare texts.json with the Daily texts in DIR/public/data/daily
+ *   node tasks/song-catalog/check-song-catalog.mjs --dir DIR  check another copy of the catalog folder (for trying changes)
  *
  * The main check: every quoted span (`q`) of every recording is found, word for word, in the paragraph of the
  * official text it names (texts.json). Other checks keep the records well formed: every record keeps the pages it was learned
  * from (`sources`) and the official page of each text; the sound fields use only the words of vocabulary.json; nothing struck
- * off in scripts/song-catalog/excluded-sources.json is left. See src/data/song-catalog/README.md.
+ * off in tasks/song-catalog/excluded-sources.json is left. See src/data/song-catalog/README.md.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const argv = process.argv.slice(2);
 const DIR = argv.includes('--dir') ? path.resolve(argv[argv.indexOf('--dir') + 1]) : path.join(ROOT, 'src/data/song-catalog');
 const args = process.argv.slice(2);
@@ -122,7 +122,7 @@ const readJson = (f) => {
 const texts = readJson(path.join(DIR, 'texts.json')) ?? {};
 const VOCAB = readJson(path.join(DIR, 'vocabulary.json')) ?? { genres: [], voices: { ensemble: [], voice: [] }, instruments: [], tempo: [], mood: [] };
 const RULES = readJson(path.join(DIR, 'measurement-rules.json')) ?? { minConfidence: {}, labelMap: {}, tempoClasses: {} };
-const excludedFile = path.join(ROOT, 'scripts/song-catalog/excluded-sources.json');
+const excludedFile = path.join(ROOT, 'tasks/song-catalog/excluded-sources.json');
 const EXCLUDED = fs.existsSync(excludedFile) ? readJson(excludedFile) ?? [] : [];
 const hostOf = (u) => (/^https?:\/\//.test(u ?? '') ? new URL(u).hostname.replace(/^www\./, '').toLowerCase() : null);
 /** The address is inside `match`: a URL prefix when match starts with http, otherwise a domain and its subdomains. */
@@ -260,7 +260,7 @@ function checkSound(where, r) {
   }
 }
 
-// ---------- measured from audio (scripts/music-analyzer) ----------
+// ---------- measured from audio (tasks/music-analyzer) ----------
 const measuredShas = new Map(); // recording id -> the SHA-256 of the audio file its measurements name
 const measureStats = { records: new Set(), suggestedFields: 0 };
 const WORDS = (f) => (f === 'voices' ? [...VOCAB.voices.ensemble, ...VOCAB.voices.voice] : VOCAB[f]);
@@ -491,7 +491,7 @@ for (const e of EXCLUDED) {
   for (const { r, file, i } of records) {
     const where = `${file}[${i}] ${r.id ?? '?'}`;
     const pages = (r.sources ?? []).filter((x) => x.url);
-    if (pages.length && !(r.sources ?? []).some((x) => x.unknown === true) && pages.every((x) => inside(x.url, e.match))) err(where, `came only from ${e.match}, which is struck off: python3 scripts/song-catalog/by-source.py ${e.match} --remove`);
+    if (pages.length && !(r.sources ?? []).some((x) => x.unknown === true) && pages.every((x) => inside(x.url, e.match))) err(where, `came only from ${e.match}, which is struck off: python3 tasks/song-catalog/by-source.py ${e.match} --remove`);
     for (const t of r.texts ?? []) if (inside(t.url, e.match)) err(where, `sings a text from ${e.match}, which is struck off`);
   }
   for (const [key, t] of Object.entries(texts)) if (inside(t.url, e.match)) err(`texts.json ${key}`, `comes from ${e.match}, which is struck off`);
@@ -567,7 +567,7 @@ const storeStats = { n: 0 };
           for (const [label, v] of Object.entries(m.labels)) if (!inUnit(v)) err(w, `essentia.models.${key} label "${label}": activation must be from 0 to 1`);
         }
       }
-      for (const sha of measuredShas.get(id) ?? []) if (sha !== e.sha256) err(w, `the recording's measurements name another audio file (${sha.slice(0, 12)}…): run python3 scripts/music-analyzer/analyzer.py apply`);
+      for (const sha of measuredShas.get(id) ?? []) if (sha !== e.sha256) err(w, `the recording's measurements name another audio file (${sha.slice(0, 12)}…): run python3 tasks/music-analyzer/analyzer.py apply`);
     }
   }
   for (const id of measuredShas.keys()) if (!recs?.[id]) err(id, 'has measurements but measurements.json has none for it');
@@ -583,7 +583,7 @@ console.log(`  sources: ${sourceStats.pages.size} page addresses; ${sourceStats.
 console.log(`  sound (stated/inferred/measured/unknown): ${SOUND_FIELDS.map(pct).join(', ')}`);
 console.log(`  measured from audio: ${measureStats.records.size} recording(s) have measured values, ${measureStats.suggestedFields} field(s) hold suggestions; ${storeStats.n} recording(s) in measurements.json`);
 console.log(`  heard: ${heardStats.counted} of ${heardStats.counted + heardStats.none} recordings have a public count (${fmt(heardStats.total)} in all); ${heardStats.none} ${heardStats.none === 1 ? 'has' : 'have'} none`);
-if (heardStats.stale) warnings.push(`counts: ${heardStats.stale} count(s) were read more than ${STALE_DAYS} days ago (oldest ${heardStats.oldest}); refresh them with python3 scripts/song-catalog/refresh_counts.py`);
+if (heardStats.stale) warnings.push(`counts: ${heardStats.stale} count(s) were read more than ${STALE_DAYS} days ago (oldest ${heardStats.oldest}); refresh them with python3 tasks/song-catalog/refresh_counts.py`);
 for (const w of warnings) console.log(`warning: ${w}`);
 for (const e of errors) console.log(`ERROR: ${e}`);
 console.log(errors.length ? `${errors.length} error(s)` : 'ok: every quoted span is found in its text');
@@ -599,7 +599,7 @@ function writeReview() {
   const L = (s = '') => lines.push(s);
   L('# Song catalog: review sheet');
   L();
-  L('Generated by `node scripts/check-song-catalog.mjs --review`. Do not edit this file; to record a decision, set `review.status` (`approved`, `fix`, `rejected`) and an optional `review.note` on the recording in `recordings/*.json`.');
+  L('Generated by `node tasks/song-catalog/check-song-catalog.mjs --review`. Do not edit this file; to record a decision, set `review.status` (`approved`, `fix`, `rejected`) and an optional `review.note` on the recording in `recordings/*.json`.');
   L();
   L(`**${total} recordings.** Verified (the sung lines are published, and each is found in the official text): ${stats.verified}. Text only (the page prints the words but not the order or repeats): ${stats['text-only']}. Not verified (no usable lyrics found): ${stats['not-verified']}.`);
   L();

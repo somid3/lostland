@@ -1,5 +1,5 @@
 # The Docker route for Essentia (optional). Build once, by the owner:
-#   docker build --platform linux/amd64 -t lostland-essentia -f scripts/music-analyzer/Dockerfile.essentia scripts/music-analyzer
+#   docker build --platform linux/amd64 -t lostland-essentia -f tasks/music-analyzer/Dockerfile.essentia tasks/music-analyzer
 #
 # The official images (mtgupf/essentia-tensorflow on Docker Hub) are retired: their page says they are no longer supported, and the
 # Essentia maintainers say to start from any Python image and install the essentia-tensorflow wheel, which is what this does.

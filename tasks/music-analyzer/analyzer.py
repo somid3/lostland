@@ -4,10 +4,10 @@
 It never downloads audio and never contacts YouTube or any other music site; the only network use of the whole tool is the one-off
 fetch-models.sh the owner runs for Essentia. Put .wav / .mp3 / .m4a / .flac files in the inbox (default ~/Lostland/music-inbox) and run
 
-  python3 scripts/music-analyzer/analyzer.py ids        write ids.csv: every record id, title, artist and page, and which still lack audio
-  python3 scripts/music-analyzer/analyzer.py run        match each file to a record, measure it, update the catalog, move it to done/
-  python3 scripts/music-analyzer/analyzer.py apply      apply the stored measurements again (after changing measurement-rules.json)
-  python3 scripts/music-analyzer/analyzer.py doctor     what is installed, what is missing
+  python3 tasks/music-analyzer/analyzer.py ids        write ids.csv: every record id, title, artist and page, and which still lack audio
+  python3 tasks/music-analyzer/analyzer.py run        match each file to a record, measure it, update the catalog, move it to done/
+  python3 tasks/music-analyzer/analyzer.py apply      apply the stored measurements again (after changing measurement-rules.json)
+  python3 tasks/music-analyzer/analyzer.py doctor     what is installed, what is missing
 
 A file is matched by its name (the record id), else by a YouTube id or address in its name or tags, else by title and artist with the
 same care: only a clear match is taken, the rest is listed in REPORT.md for the owner to rename (matching.py). Measured: tempo with a
@@ -24,7 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(ROOT, 'scripts', 'song-catalog'))
+sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
 import matching, measured  # noqa: E402
 
 DEFAULT_INBOX = os.path.expanduser('~/Lostland/music-inbox')
@@ -320,7 +320,7 @@ def cmd_run(a):
         librosa_version = librosa.__version__
     except ImportError as e:
         if not a.dry_run:
-            print(f'cannot run: {e}\nSetup is in scripts/music-analyzer/SETUP-MAC.md (run `analyzer.py doctor` to see what is missing)', file=sys.stderr)
+            print(f'cannot run: {e}\nSetup is in tasks/music-analyzer/SETUP-MAC.md (run `analyzer.py doctor` to see what is missing)', file=sys.stderr)
             return 2
         ML, librosa_version = None, None                     # a dry run only matches the files: it needs no audio library
     import measure_essentia as ME
@@ -371,7 +371,7 @@ def cmd_doctor(a):
                 ver = ' ' + __import__(mod).__version__
             except Exception as e:                                   # noqa: BLE001
                 found, ver = False, f' (cannot be imported: {e})'
-        line(found, f'{mod}{ver}', 'pip install -r scripts/music-analyzer/requirements.txt in the venv')
+        line(found, f'{mod}{ver}', 'pip install -r tasks/music-analyzer/requirements.txt in the venv')
     inbox = inbox_dir(a.inbox)
     line(os.path.isdir(inbox) and os.access(inbox, os.W_OK), f'inbox {inbox}', 'mkdir -p it (analyzer.py run makes it)')
     n = len(matching.Catalog.load(CATALOG).records)

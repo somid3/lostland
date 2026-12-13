@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """See, or strike off, everything in the song catalog that came from one website or page.
 
-  python3 scripts/song-catalog/by-source.py <domain or address>                   list it
-  python3 scripts/song-catalog/by-source.py <domain or address> --remove "why"    strike it off
+  python3 tasks/song-catalog/by-source.py <domain or address>                   list it
+  python3 tasks/song-catalog/by-source.py <domain or address> --remove "why"    strike it off
 
 <domain>   soundcloud.com   the site and every address under it (www. and other subdomains too)
 <address>  https://soundcloud.com/bahai-blog/some-song   one page, or the pages below it
@@ -14,9 +14,9 @@ Every recording keeps the pages it was learned from (`sources`) and each text ke
                   by this script; the parts that rest on it are shown so that a person decides.
   texts           texts.json entries whose page is on it (they leave together with the recordings that sing them).
 
---remove also writes the strike to scripts/song-catalog/excluded-sources.json, so that the next build of a batch leaves the same
+--remove also writes the strike to tasks/song-catalog/excluded-sources.json, so that the next build of a batch leaves the same
 things out. To undo: delete that entry and rebuild the batches (build.py), which restores everything from the entries.
-After --remove: node scripts/check-song-catalog.mjs --review   (it fails while anything struck off is left)"""
+After --remove: node tasks/song-catalog/check-song-catalog.mjs --review   (it fails while anything struck off is left)"""
 import argparse, datetime, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -93,7 +93,7 @@ def main(argv=None):
     ap.add_argument('match', help='a domain (soundcloud.com) or the address of a page')
     ap.add_argument('--remove', metavar='WHY', help='strike the source off; WHY is kept with the strike')
     ap.add_argument('--dir', default=CATALOG, help='the catalog folder (default: src/data/song-catalog)')
-    ap.add_argument('--excluded', default=EXCLUDED, help='the file of strikes (default: scripts/song-catalog/excluded-sources.json)')
+    ap.add_argument('--excluded', default=EXCLUDED, help='the file of strikes (default: tasks/song-catalog/excluded-sources.json)')
     a = ap.parse_args(argv)
     if a.remove is not None and not a.remove.strip():
         ap.error('--remove needs a reason: say why the source is struck off')
@@ -102,13 +102,13 @@ def main(argv=None):
     print(report(a.match, found, load_excluded(a.excluded)))
     if a.remove is None:
         if found['only'] or found['texts']:
-            print('\nto strike them off:  python3 scripts/song-catalog/by-source.py', a.match, '--remove "why"')
+            print('\nto strike them off:  python3 tasks/song-catalog/by-source.py', a.match, '--remove "why"')
         return 0
     found, n_texts = remove(a.match, a.remove.strip(), a.dir, a.excluded)
     print(f"\nstruck off: {len(found['only'])} recordings, {n_texts} texts removed from the catalog; the strike is in {os.path.basename(a.excluded)}")
     if found['partly']:
         print(f"{len(found['partly'])} recordings partly from it were left as they are (listed above): look at them by hand")
-    print('next: node scripts/check-song-catalog.mjs --review')
+    print('next: node tasks/song-catalog/check-song-catalog.mjs --review')
     return 0
 
 

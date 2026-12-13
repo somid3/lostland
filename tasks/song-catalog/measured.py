@@ -1,6 +1,6 @@
 """What a recording measured from its audio adds to the catalog: the store, the rules and the merge (standard library only).
 
-The music analyzer (scripts/music-analyzer) listens to audio the owner supplies and writes what it measured to
+The music analyzer (tasks/music-analyzer) listens to audio the owner supplies and writes what it measured to
 src/data/song-catalog/measurements.json, one entry per recording (the SHA-256 of the file, never the file). This module turns
 that store into the sound fields of the records, with the rules of src/data/song-catalog/measurement-rules.json. build.py
 calls it too, so that rebuilding a batch keeps what was measured.
@@ -15,8 +15,8 @@ The rules, in one place:
   every stored word is a word of vocabulary.json; a model label with no word is never stored (the analyzer's report lists it).
   applying twice gives the same as applying once; a rebuilt record with nothing measured is exactly what it was.
 
-  python3 scripts/song-catalog/measured.py            apply the stored measurements to recordings/*.json (no audio needed)
-  python3 scripts/song-catalog/measured.py --dry-run  say what would change"""
+  python3 tasks/song-catalog/measured.py            apply the stored measurements to recordings/*.json (no audio needed)
+  python3 tasks/song-catalog/measured.py --dry-run  say what would change"""
 import copy, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -25,10 +25,10 @@ sys.path.insert(0, HERE)
 CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 FIELDS = ('genres', 'voices', 'instruments', 'tempo', 'mood')
 WORD_FIELDS = ('genres', 'instruments', 'mood')
-STORE_ABOUT = ('What was measured from the audio of each recording (scripts/music-analyzer): the SHA-256 of the file that was '
+STORE_ABOUT = ('What was measured from the audio of each recording (tasks/music-analyzer): the SHA-256 of the file that was '
                'listened to (the audio itself is never kept), the record\'s own page, and the measurements. Only labels that map to '
                'a word of vocabulary.json are kept. The sound fields of recordings/*.json are made from this by '
-               'scripts/song-catalog/measured.py with measurement-rules.json; run it again after changing the rules.')
+               'tasks/song-catalog/measured.py with measurement-rules.json; run it again after changing the rules.')
 KEEP_LABELS_FROM = 0.05      # a mapped label below this activation is noise and is not kept
 
 

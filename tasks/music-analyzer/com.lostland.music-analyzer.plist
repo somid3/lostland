@@ -2,7 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!--
   A nightly run of the music analyzer: at 03:30 every day it measures what is in the inbox. Install (SETUP-MAC.md, "Every night"):
-    sed -e "s|__HOME__|$HOME|g" -e "s|__REPO__|$PWD|g" scripts/music-analyzer/com.lostland.music-analyzer.plist \
+    sed -e "s|__HOME__|$HOME|g" -e "s|__REPO__|$PWD|g" tasks/music-analyzer/com.lostland.music-analyzer.plist \
       > ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
     launchctl bootstrap "gui/$(id -u)" ~/Library/LaunchAgents/com.lostland.music-analyzer.plist
   It changes files in the repository (src/data/song-catalog); it never commits or pushes: look at `git diff` and commit yourself.
@@ -15,7 +15,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>__HOME__/Lostland/analyzer-venv/bin/python</string>
-    <string>__REPO__/scripts/music-analyzer/analyzer.py</string>
+    <string>__REPO__/tasks/music-analyzer/analyzer.py</string>
     <string>run</string>
     <string>--min-age</string>
     <string>300</string>

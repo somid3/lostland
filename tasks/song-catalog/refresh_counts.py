@@ -1,9 +1,9 @@
 """Read again how often each recording has been heard, and update the counts in recordings/*.json.
 
-  python3 scripts/song-catalog/refresh_counts.py --dry-run          # show what would change, write nothing
-  python3 scripts/song-catalog/refresh_counts.py                    # update every file in src/data/song-catalog/recordings
-  python3 scripts/song-catalog/refresh_counts.py --platform soundcloud --limit 5 --delay 3
-  python3 scripts/song-catalog/refresh_counts.py src/data/song-catalog/recordings/sample.json
+  python3 tasks/song-catalog/refresh_counts.py --dry-run          # show what would change, write nothing
+  python3 tasks/song-catalog/refresh_counts.py                    # update every file in src/data/song-catalog/recordings
+  python3 tasks/song-catalog/refresh_counts.py --platform soundcloud --limit 5 --delay 3
+  python3 tasks/song-catalog/refresh_counts.py src/data/song-catalog/recordings/sample.json
 
 What it does, per link that shows a count (YouTube: views, SoundCloud: plays):
   1. reads the public page again (text only; no audio or video), one page at a time, with a pause between pages;
@@ -14,7 +14,7 @@ What it does, per link that shows a count (YouTube: views, SoundCloud: plays):
 A page that cannot be read this time, or no longer shows a count, keeps its old count and old date: nothing is guessed
 and nothing is erased. If YouTube answers with its CAPTCHA page ("unusual traffic") the run stops there, does not try to get
 past it, and still saves what it already read; run again in an hour or more. Links on Spotify and other platforms that
-show no count are left alone. The page cache (.cache/song-catalog/pages) is updated too, so build.py gives the same numbers.
+show no count are left alone. The page cache (tasks/song-catalog/.cache/pages) is updated too, so build.py gives the same numbers.
 
 Exit status: 0 done, 2 stopped by the CAPTCHA page (the counts read so far are saved), 1 nothing to read or a bad file."""
 import argparse, json, os, sys, time
