@@ -8,7 +8,7 @@
  * hint). All browser reads happen after mount so the server shell never
  * mismatches.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Browser, HintMode, InstallHintLogic, InstallOs } from './InstallHint.types';
 
 /**
@@ -31,6 +31,7 @@ export function useInstallHintLogic(): InstallHintLogic {
   const [mode, setMode] = useState<HintMode>('install');
   const [os, setOs] = useState<InstallOs>('ios');
   const [browser, setBrowser] = useState<Browser>('chrome');
+  const installTabRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const ua = navigator.userAgent || '';
@@ -57,6 +58,12 @@ export function useInstallHintLogic(): InstallHintLogic {
     standalone,
     mode,
     selectMode: setMode,
+    installTabRef,
+    showInstall: () => {
+      setMode('install');
+      // the tab is always on screen, so focus can move before the re-render
+      installTabRef.current?.focus();
+    },
     os,
     selectOs: setOs,
     browser,
