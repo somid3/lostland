@@ -75,8 +75,8 @@ export interface DailyLogic {
    *  card; on a touch screen the first tap lights the words and a second
    *  tap opens it. */
   tapSong: (kind: Kind, touch: boolean) => void;
-  /** How the first letter is drawn: the painted tile (the default), or
-   *  the free letter a pen writes (?initial=free in the address). */
+  /** How the first letter is drawn: the free letter a pen writes (the
+   *  default), or the painted tile (?initial=tile in the address). */
   initialStyle: InitialStyle;
   /** Bookmarks. */
   savedCount: number;
