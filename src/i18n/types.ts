@@ -79,10 +79,6 @@ export interface Dictionary {
     sourceLabel: string;
     lengthLabel: string;
     lengths: { short: string; medium: string; long: string };
-    /** "Texts from the Bahá'í Reference Library:" (a link follows). */
-    sourceNote: string;
-    /** Non-English sites: says the texts are shown in English ('' in en). */
-    englishNote: string;
     /** Day browsing (aria-labels) and the "back to today" button. */
     prevDay: string;
     nextDay: string;
@@ -122,8 +118,6 @@ export interface Dictionary {
     songSuggestBack: string;
     /** Label of the reading-language menu ("Read in" [English ▾]). */
     readIn: string;
-    /** Footer: "Texts from:" before the reading language's source(s). */
-    textsFrom: string;
     /** Which part of the shown text a song sings (in the song list). */
     songWhole: string;
     /** The shown text is part of a passage the song sings whole. */

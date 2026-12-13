@@ -32,7 +32,12 @@ A full build (no languages named) also writes `src/data/daily-languages.json`
   non-commercial (the owner, 12 Dec 2026), so terms that allow reuse only
   for non-commercial purposes are met. Otherwise authoritative texts may be
   used; every text is credited with a link (`language.credits`), with the
-  notice the source asks for.
+  notice the source asks for. The page shows a text's credit when its (i)
+  is opened: the library linked (the text's own page or PDF when a reader
+  can open it, `u` in the month files; otherwise the credit's address) and
+  the notice. A language whose terms ask for a link that is clear or
+  prominent with every text gives `siteLink` ({ name, url, label }), which
+  the page also shows under the texts.
 - Downloads go through `cached(file, url)` / `cachedText` (lib.mjs) into
   `.cache/daily-src/<code>/`, one request at a time.
 

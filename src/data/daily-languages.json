@@ -34,6 +34,11 @@
     "label": "bahai.cz/knihovna",
     "notice": "© Nakladatelství Bahá’í, spol. s r. o."
    }
+  },
+  "siteLink": {
+   "name": "Bahá’í příruční knihovna",
+   "url": "https://www.bahai.cz/",
+   "label": "bahai.cz"
   }
  },
  {
@@ -164,6 +169,11 @@
     "label": "bahai.hu",
     "notice": "Kiadja a Magyarországi Bahá’í Közösség Országos Szellemi Tanácsa © 2007"
    }
+  },
+  "siteLink": {
+   "name": "Magyarországi Bahá’í Közösség",
+   "url": "https://www.bahai.hu/",
+   "label": "bahai.hu"
   }
  },
  {

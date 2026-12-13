@@ -31,6 +31,9 @@ export const language = {
   name: 'Magyar',
   dir: 'ltr',
   credit: 'bahai-imak',
+  // the terms' English text asks for a prominent link to the site with every
+  // reproduction, so the page shows it under the texts, not only behind the (i)
+  siteLink: { name: 'Magyarországi Bahá’í Közösség', url: 'https://www.bahai.hu/', label: 'bahai.hu' },
   credits: {
     'rejtett-szavak': { name: 'Rejtett szavak', publisher: 'Magyarországi Bahá’í Közösség', url: PAGES.hiddenWords[1], label: 'bahai.hu', notice: `© A ${NSA}, 2011-2018` },
     gyongyszemek: { name: 'Gyöngyszemek Bahá’u’lláh írásaiból', publisher: 'Magyarországi Bahá’í Közösség', url: PAGES.gleanings[1], label: 'bahai.hu', notice: `Kiadja a ${NSA}, Budapest, 2014` },

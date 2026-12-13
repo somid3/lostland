@@ -24,6 +24,8 @@ export interface DailyText {
   lang?: string;
   /** Its source's credit id, when not the language's usual one. */
   cr?: string;
+  /** The page (or PDF) it was taken from, when a reader can open it. */
+  u?: string;
 }
 
 /** The three prayers a day offers, by length. */

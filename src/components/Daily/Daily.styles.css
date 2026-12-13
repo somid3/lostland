@@ -514,6 +514,19 @@
   font-size: 12.5px;
   color: var(--ink-500);
 }
+/* the source, then the text's library and its notice, each on its own
+   line at the end side of the page, like the author above them */
+.daily-credit .daily-source {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+.daily-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 
 .daily-foot {
   margin-top: 30px;

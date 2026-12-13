@@ -17,7 +17,7 @@
  */
 import { useCallback, useEffect, useRef, useState, useMemo } from 'react';
 import { DAILY_LANGUAGES, dailyLanguage, dirOf } from '@/data/daily-languages';
-import type { DailyCredit } from '@/data/daily-languages';
+import type { DailyCredit, DailyLanguage } from '@/data/daily-languages';
 import { FEAST_DECKS } from '@/data/feast-decks';
 import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate } from '@/lib/bahai-calendar.mjs';
@@ -62,8 +62,10 @@ export interface DailyLogic {
   /** The language the texts are read in, once known, and the menu's choice. */
   readLang: string | null;
   setReadLang: (code: string) => void;
-  /** Where the reading language's texts come from (the page footer). */
-  credits: DailyCredit[];
+  /** Where the card's text comes from: its library and notice, shown when its (i) is open. */
+  creditFor: (kind: Kind) => DailyCredit | null;
+  /** The link the reading language's terms ask to show under the texts, if any. */
+  siteLink: DailyLanguage['siteLink'] | null;
   /** The card's text's language and direction (an Arabic original may sit in the Persian year). */
   langFor: (kind: Kind) => { lang: string; dir: 'ltr' | 'rtl' };
   /** Text size step 0–3 (applied as a CSS scale) and its two buttons. */
@@ -330,7 +332,8 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       saveReadingLanguage(code);
       setReadLang(code);
     },
-    credits: Object.values((dailyLanguage(yearLang) ?? DAILY_LANGUAGES[0]).credits),
+    creditFor: (kind) => (ready ? creditOf(ready.pair[kind], ready.lang) : null),
+    siteLink: (ready && dailyLanguage(ready.lang)?.siteLink) || null,
     langFor: (kind) => (ready ? langOf(ready.pair[kind], ready.lang) : { lang: yearLang, dir: dirOf(yearLang) }),
     size,
     smaller: () => resize(-1),

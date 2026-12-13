@@ -42,6 +42,8 @@ export interface DailyLanguage {
   /** The credit most of its texts carry. */
   credit: string;
   credits: Record<string, DailyCredit>;
+  /** A link the source's terms ask to be clear with every text: shown under the texts, not only in a text's (i). */
+  siteLink?: { name: string; url: string; label: string };
 }
 
 // the JSON's own inferred type names each language's credit ids; the shape is the same

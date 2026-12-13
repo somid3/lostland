@@ -49,8 +49,24 @@ const ALIGN = path.join(ROOT, 'src/data/daily-alignment.json');
 const REPORT = process.argv.includes('--report');
 const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 
+/**
+ * The address a reader can open to see a text where it was taken from: a web
+ * page or a PDF. Word files, EPUBs, zips, Markdown, Drive downloads and API
+ * answers are files for the build, not pages for people: their texts link
+ * their library's site instead (the credit's address).
+ */
+function pageOf(src) {
+  const url = src?.url;
+  if (!url || !/^https?:\/\//.test(url)) return null;
+  const { hostname, pathname, search } = new URL(url);
+  if (hostname === 'drive.google.com' || pathname.includes('/api/') || /[?&](json|export)=/.test(search)) return null;
+  const ext = pathname.match(/\.([a-z0-9]+)$/i)?.[1]?.toLowerCase();
+  return !ext || ['html', 'htm', 'xhtml', 'php', 'pdf'].includes(ext) ? url : null;
+}
+
 /** A text as stored for the page: words, citation, place in its source. */
 function stored(t, lang, credit) {
+  const page = pageOf(t.src);
   return {
     paras: t.paras,
     author: t.author,
@@ -59,6 +75,7 @@ function stored(t, lang, credit) {
     ref: { w: t.ref.w, s: t.ref.s, ...(t.ref.p ? { p: t.ref.p } : {}) },
     ...(t.lang && t.lang !== lang ? { lang: t.lang } : {}),
     ...(t.credit && t.credit !== credit ? { cr: t.credit } : {}),
+    ...(page ? { u: page } : {}),
   };
 }
 

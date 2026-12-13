@@ -33,6 +33,9 @@ export const language = {
   name: 'Čeština',
   dir: 'ltr',
   credit: 'bahai-cz',
+  // the terms ask for a clear ("zřetelným") link to www.bahai.cz with every
+  // reprint, so the page shows it under the texts, not only behind the (i)
+  siteLink: { name: 'Bahá’í příruční knihovna', url: 'https://www.bahai.cz/', label: 'bahai.cz' },
   credits: {
     // as the library names itself, and the copyright lines of its books: the
     // Hidden Words and the Báb's booklets (the prayer book gives none) …

@@ -6,8 +6,8 @@
  * The texts are shown verbatim from an official source in the language the
  * visitor reads in — chosen in the "Read in" menu, apart from the site's
  * language — and never machine-translated. Each text block carries its
- * own lang and dir, whatever the site's direction. The footer credits the
- * reading language's sources with the notice their terms ask for.
+ * own lang and dir, whatever the site's direction. Each text's (i) shows
+ * where it comes from: its library, linked, and the notice its terms ask for.
  */
 import Link from 'next/link';
 import { DAILY_LANGUAGES } from '@/data/daily-languages';
@@ -92,6 +92,7 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
   const saved = logic.isSaved(kind);
   const song = logic.songFor(kind);
   const sourceOpen = logic.sourceOpen === kind;
+  const credit = logic.creditFor(kind);
   const { lang, dir } = logic.langFor(kind);
   const sung = logic.sungMarks(kind);
   // a small music mark beside each paragraph a song sings
@@ -169,10 +170,26 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
           {/* shown under the author once the (i) beside the tools is tapped */}
           {sourceOpen && (
             <span className="daily-source" id={`daily-source-${kind}`} role="status">
-              <bdi lang={lang} dir={dir}>
-                {text.source}
-              </bdi>
-              {text.excerpt ? ` (${dict.excerpt})` : ''}
+              <span>
+                <bdi lang={lang} dir={dir}>
+                  {text.source}
+                </bdi>
+                {text.excerpt ? ` (${dict.excerpt})` : ''}
+              </span>
+              {/* its library — the very page or PDF when a reader can open it — and its notice */}
+              {credit && (
+                <>
+                  <span lang={lang} dir={dir}>
+                    <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
+                      {credit.name}
+                    </a>{' '}
+                    <bdi>({credit.label})</bdi>
+                  </span>
+                  <bdi lang={lang} dir={dir}>
+                    {credit.notice}
+                  </bdi>
+                </>
+              )}
             </span>
           )}
         </p>
@@ -324,32 +341,17 @@ export const Daily = (props: DailyProps) => {
       {/* getting ready for the next Nineteen-Day Feast */}
       <FeastPrep locale={props.locale} />
 
-      <footer className="daily-foot">
-        {logic.readLang === 'en' && dict.englishNote && <p>{dict.englishNote}</p>}
-        {logic.credits.map((credit) =>
-          logic.readLang === 'en' ? (
-            <p key={credit.url}>
-              {dict.sourceNote}{' '}
-              <a href={credit.url} target="_blank" rel="noopener noreferrer">
-                {credit.label}
-              </a>
-            </p>
-          ) : (
-            <p key={credit.url}>
-              {dict.textsFrom}{' '}
-              <a href={credit.url} target="_blank" rel="noopener noreferrer" lang={logic.readLang ?? undefined}>
-                {credit.name}
-              </a>{' '}
-              <bdi>({credit.label})</bdi>
-            </p>
-          ),
-        )}
-        {[...new Set(logic.credits.map((c) => c.notice))].map((notice) => (
-          <p key={notice} lang={/^[\u0600-\u06FF]/.test(notice) ? logic.readLang ?? undefined : 'en'}>
-            {notice}
+      {/* a link the reading language's terms ask to be clear with every text */}
+      {logic.siteLink && (
+        <footer className="daily-foot">
+          <p>
+            <a href={logic.siteLink.url} target="_blank" rel="noopener noreferrer" lang={logic.readLang ?? undefined}>
+              {logic.siteLink.name}
+            </a>{' '}
+            <bdi>({logic.siteLink.label})</bdi>
           </p>
-        ))}
-      </footer>
+        </footer>
+      )}
 
       {/* music note — a floating list of the sung versions: artist, song
           name, and a link to each service that has it. Nothing is embedded. */}

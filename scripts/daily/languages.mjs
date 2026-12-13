@@ -42,4 +42,4 @@ export async function readers({ only = [] } = {}) {
 }
 
 /** A language as the page needs it (src/data/daily-languages.json). */
-export const listEntry = ({ code, name, dir, credit, credits }) => ({ code, name, dir, credit, credits });
+export const listEntry = ({ code, name, dir, credit, credits, siteLink }) => ({ code, name, dir, credit, credits, ...(siteLink ? { siteLink } : {}) });
