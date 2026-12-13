@@ -8,7 +8,7 @@ import json, sys, os, re, hashlib, copy, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from harvest import norm
 from align import analyse_description
-from catalog_lib import tokens, words_only
+from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, j
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -152,6 +152,9 @@ def build(entry, texts_out):
         item = {'platform': plat, 'url': clean_url(url)}
         if d:
             item['by'] = author_of(d)
+            c = count_of(d)
+            if c:
+                item['count'] = c
             pages.append(d)
         elif by:
             item['by'] = by
@@ -206,6 +209,7 @@ def build(entry, texts_out):
         rec['year'] = y[0]
         rec['yearBasis'] = {'youtube': 'first upload on YouTube', 'soundcloud': 'first upload on SoundCloud', 'spotify': 'on Spotify'}.get(y[1], y[1])
     rec['links'] = links
+    rec['popularity'] = popularity_of(links)
     rec['texts'] = trefs
     if entry.get('news'):
         rec['news'] = entry['news']
@@ -267,35 +271,6 @@ def build(entry, texts_out):
     return rec, best
 
 
-ORDER = ['id', 'title', 'artist', 'year', 'yearBasis', 'lang', 'form', 'links', 'texts', 'news', 'verification', 'confidence',
-         'spans', 'evidence', 'flags', 'inDaily', 'origin', 'notes', 'review']
-
-
-def j(x):
-    return json.dumps(x, ensure_ascii=False)
-
-
-def dump_records(recs):
-    """One record per block; links, texts, spans, evidence one per line, so a diff shows what changed."""
-    out = ['[']
-    for ri, r in enumerate(recs):
-        keys = [k for k in ORDER if k in r] + [k for k in r if k not in ORDER]
-        out.append('  {')
-        for ki, k in enumerate(keys):
-            v = r[k]
-            comma = ',' if ki < len(keys) - 1 else ''
-            if isinstance(v, list) and v and isinstance(v[0], dict):
-                out.append(f'    {j(k)}: [')
-                for ii, it in enumerate(v):
-                    out.append('      ' + j(it) + (',' if ii < len(v) - 1 else ''))
-                out.append('    ]' + comma)
-            else:
-                out.append(f'    {j(k)}: {j(v)}{comma}')
-        out.append('  }' + (',' if ri < len(recs) - 1 else ''))
-    out.append(']')
-    return '\n'.join(out) + '\n'
-
-
 def dump_texts(texts):
     out = ['{']
     keys = sorted(texts)
@@ -329,7 +304,7 @@ def main(entries_path, name):
         sp = rec['spans']
         nt = sum(1 for s in sp if 'q' in s)
         ne = sum(1 for s in sp if 'extra' in s)
-        print(f"{rec['id']:34} {rec['lang']} {rec['verification']:12} {rec['confidence']:6} spans {len(sp):3} (text {nt}, extra {ne})",
+        print(f"{rec['id']:34} {rec['lang']} {rec['verification']:12} {rec['confidence']:6} spans {len(sp):3} (text {nt}, extra {ne}) heard {rec['popularity'] if rec['popularity'] is not None else '-':>7}",
               f"cov={best[1]['coverage']:.2f}" if best else '')
     os.makedirs(os.path.join(out, 'recordings'), exist_ok=True)
     tp = os.path.join(out, 'texts.json')

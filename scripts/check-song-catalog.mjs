@@ -83,6 +83,22 @@ function occurrences(q, para) {
   return { exact, words: at.length, at, qt };
 }
 
+// ---------- how often a recording was heard ----------
+const METRICS = ['views', 'plays', 'index'];
+const COUNTED = ['views', 'plays']; // counts that add up; an "index" (a 0-100 score) is kept on the link but never added
+const METRIC_OF = { youtube: 'views', soundcloud: 'plays' }; // what each platform's page shows
+const STALE_DAYS = 180;
+const TODAY = new Date().toISOString().slice(0, 10);
+const LATEST_READ = new Date(Date.now() + 24 * 3600 * 1000).toISOString().slice(0, 10); // dates are written in local time: a day of slack
+const isDate = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
+const fmt = (n) => n.toLocaleString('en-US');
+
+/** The number a recording is sorted by: the views and plays of its links added together; null when no link has a count. */
+function popularityOf(links) {
+  const ns = (links ?? []).filter((l) => COUNTED.includes(l?.count?.metric) && Number.isInteger(l.count.n)).map((l) => l.count.n);
+  return ns.length ? ns.reduce((a, b) => a + b, 0) : null;
+}
+
 // ---------- load ----------
 const errors = [];
 const warnings = [];
@@ -122,10 +138,28 @@ for (const [key, t] of Object.entries(texts)) {
 }
 
 // ---------- recordings ----------
+function checkCount(where, l) {
+  const c = l.count;
+  const w = `link ${l.url}`;
+  if (l.read === false) err(where, `${w} has a count but its page was not read`);
+  if (c === null || typeof c !== 'object' || Array.isArray(c)) { err(where, `${w}: count must be {metric, n, read}`); return; }
+  if (!METRICS.includes(c.metric)) err(where, `${w}: count metric must be one of ${METRICS}`);
+  else if (METRIC_OF[l.platform] && c.metric !== METRIC_OF[l.platform]) err(where, `${w}: ${l.platform} shows ${METRIC_OF[l.platform]}, not ${c.metric}`);
+  if (!Number.isInteger(c.n) || c.n < 0) err(where, `${w}: count n must be a whole number, 0 or more`);
+  else if (c.metric === 'index' && c.n > 100) err(where, `${w}: an index is 0 to 100`);
+  if (!isDate(c.read)) err(where, `${w}: count needs "read", the date it was read (YYYY-MM-DD)`);
+  else if (c.read > LATEST_READ) err(where, `${w}: count read ${c.read} is in the future`);
+  else {
+    if ((Date.parse(TODAY) - Date.parse(c.read)) / 86400000 > STALE_DAYS) heardStats.stale++;
+    if (c.read < heardStats.oldest) heardStats.oldest = c.read;
+  }
+}
+
 const ids = new Map();
 const urls = new Map();
 const stats = { verified: 0, 'text-only': 0, 'not-verified': 0 };
 const spanStats = { text: 0, extra: 0, repeats: 0, loose: 0 };
+const heardStats = { counted: 0, none: 0, total: 0, stale: 0, oldest: TODAY };
 
 for (const { r, file, i } of records) {
   const where = `${file}[${i}] ${r.id ?? '?'}`;
@@ -153,7 +187,13 @@ for (const { r, file, i } of records) {
     if (!/^https:\/\//.test(l.url ?? '')) err(where, `link url must be https: ${l.url}`);
     else if (urls.has(l.url)) err(where, `link ${l.url} also in ${urls.get(l.url)}`);
     else urls.set(l.url, where);
+    if (l.count !== undefined) checkCount(where, l);
   }
+
+  // popularity: stored for sorting, and always the sum of the counts on the links
+  if (!('popularity' in r)) err(where, '"popularity" is missing: the views and plays of its links added up, or null when no link has a count');
+  else if (r.popularity !== popularityOf(r.links)) err(where, `popularity is ${JSON.stringify(r.popularity)}, but the counts on its links add up to ${JSON.stringify(popularityOf(r.links))}`);
+  if (typeof popularityOf(r.links) === 'number') { heardStats.counted++; heardStats.total += popularityOf(r.links); } else heardStats.none++;
 
   // evidence
   for (const e of r.evidence ?? []) {
@@ -262,6 +302,8 @@ const total = records.length;
 console.log(`song catalog: ${total} recordings in ${files.length} file(s), ${Object.keys(texts).length} texts`);
 console.log(`  verified ${stats.verified}, text-only ${stats['text-only']}, not-verified ${stats['not-verified']}`);
 console.log(`  spans: ${spanStats.text} quoted (${spanStats.repeats} of them repeats), ${spanStats.extra} sung words outside the text; ${spanStats.loose} found by words only`);
+console.log(`  heard: ${heardStats.counted} of ${heardStats.counted + heardStats.none} recordings have a public count (${fmt(heardStats.total)} in all); ${heardStats.none} ${heardStats.none === 1 ? 'has' : 'have'} none`);
+if (heardStats.stale) warnings.push(`counts: ${heardStats.stale} count(s) were read more than ${STALE_DAYS} days ago (oldest ${heardStats.oldest}); refresh them with python3 scripts/song-catalog/refresh_counts.py`);
 for (const w of warnings) console.log(`warning: ${w}`);
 for (const e of errors) console.log(`ERROR: ${e}`);
 console.log(errors.length ? `${errors.length} error(s)` : 'ok: every quoted span is found in its text');
@@ -285,9 +327,14 @@ function writeReview() {
   for (const { r } of records) byLang[r.lang] = (byLang[r.lang] ?? 0) + 1;
   L(`By language sung: ${Object.entries(byLang).map(([k, v]) => `${LANG[k] ?? k} ${v}`).join(', ')}.`);
   L();
-  L('| # | Recording | Language | Status | Confidence | Review |');
-  L('|---|---|---|---|---|---|');
-  records.forEach(({ r }, n) => L(`| ${n + 1} | [${r.title.replace(/\|/g, '/')}](#r${n + 1}) — ${r.artist.replace(/\|/g, '/')} | ${LANG[r.lang] ?? r.lang} | ${r.verification} | ${r.confidence}${(r.flags ?? []).length ? ` (${r.flags.join(', ')})` : ''} | ${r.review.status} |`));
+  L('**Listens** is how often the recording has been heard: the YouTube views and SoundCloud plays of its links added together, as the platforms show them on the date given with each recording. The site lists songs by this number, highest first; a recording with no public count comes last (—). A * marks a number that leaves out a link which shows no count.');
+  L();
+  L('| # | Recording | Language | Status | Confidence | Listens | Review |');
+  L('|---|---|---|---|---|---|---|');
+  records.forEach(({ r }, n) => {
+    const partial = r.popularity !== null && r.links.some((l) => !l.count);
+    L(`| ${n + 1} | [${r.title.replace(/\|/g, '/')}](#r${n + 1}) — ${r.artist.replace(/\|/g, '/')} | ${LANG[r.lang] ?? r.lang} | ${r.verification} | ${r.confidence}${(r.flags ?? []).length ? ` (${r.flags.join(', ')})` : ''} | ${r.popularity === null ? '—' : fmt(r.popularity) + (partial ? '*' : '')} | ${r.review.status} |`);
+  });
   L();
   records.forEach(({ r }, n) => {
     L(`<a id="r${n + 1}"></a>`);
@@ -296,6 +343,11 @@ function writeReview() {
     L(`${LANG[r.lang] ?? r.lang}${r.form === 'chant' ? ' (chanted)' : ''}${r.year ? `, ${r.year} — ${r.yearBasis}` : ''} · **${r.verification}** · confidence ${r.confidence} · review: ${r.review.status}${r.review.note ? ` — ${r.review.note}` : ''}${r.inDaily ? ' · live in Daily' : ''}${r.news?.length ? ` · News ${r.news.join(', ')}` : ''}`);
     L();
     L(`Listen: ${r.links.map((l) => `[${PLAT[l.platform] ?? l.platform}](${l.url})${l.by ? ` (${l.by})` : ''}`).join(' · ')}`);
+    L();
+    const counted = r.links.filter((l) => l.count);
+    const missing = r.links.filter((l) => !l.count).map((l) => `${PLAT[l.platform] ?? l.platform}${l.read === false ? ' (page not read)' : ''}`);
+    const dates = [...new Set(counted.map((l) => l.count.read))].sort();
+    L(`Heard: ${counted.length ? `${counted.map((l) => `${PLAT[l.platform] ?? l.platform} ${fmt(l.count.n)} ${l.count.metric === 'index' ? 'popularity index (not added)' : l.count.metric}`).join(' + ')}${counted.filter((l) => COUNTED.includes(l.count.metric)).length > 1 ? ` = ${fmt(r.popularity)}` : ''} (read ${dates.join(', ')})` : 'no public count'}${missing.length && counted.length ? `; no count from ${missing.join(', ')}` : ''}${missing.length && !counted.length ? ` — ${missing.join(', ')}` : ''}`);
     L();
     L(`Text: ${r.texts.map((t) => {
       const e = texts[`${t.lang}:${t.work}/${t.section}`];

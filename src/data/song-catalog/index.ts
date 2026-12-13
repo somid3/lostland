@@ -14,9 +14,16 @@ export const TEXTS = texts as unknown as Record<string, CatalogText>;
 /** The key of a text in TEXTS. */
 export const textKey = (t: Pick<SungText, 'lang' | 'work' | 'section'>) => `${t.lang}:${t.work}/${t.section}`;
 
-/** Recordings that sing a passage (in any language), those in `lang` first. */
+/** Most heard first; a recording with no public count last; ties by id so the order never shuffles. */
+export const byPopularity = (a: Recording, b: Recording): number =>
+  (b.popularity ?? -1) - (a.popularity ?? -1) || a.id.localeCompare(b.id);
+
+/**
+ * Recordings that sing a passage (in any language), those in `lang` first; each group most heard first
+ * (see `popularity`).
+ */
 export function recordingsOf(work: string, section: string, lang?: string): Recording[] {
-  const hit = RECORDINGS.filter((r) => r.texts.some((t) => t.work === work && t.section === section));
+  const hit = RECORDINGS.filter((r) => r.texts.some((t) => t.work === work && t.section === section)).sort(byPopularity);
   return lang ? [...hit.filter((r) => r.lang === lang), ...hit.filter((r) => r.lang !== lang)] : hit;
 }
 

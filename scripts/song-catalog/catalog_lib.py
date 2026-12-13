@@ -1,6 +1,7 @@
 """Shared helpers for the song catalog tools: fold words, tokenize with offsets,
-find a lyric line in a text, read lyric lines out of a page description."""
-import re, unicodedata, difflib
+find a lyric line in a text, read lyric lines out of a page description; the listening counts of a
+recording's links; the writer of recordings/*.json."""
+import re, json, unicodedata, difflib
 
 # ---------- words ----------
 ARA = str.maketrans({'ي': 'ی', 'ك': 'ک', 'ى': 'ی', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ۀ': 'ه', 'ؤ': 'و', 'ئ': 'ی'})
@@ -255,3 +256,62 @@ def description_blocks(desc):
                 out.append((None, clean_lyric(s)))
             return 'labelled', out, {'repeat_marks': False}
     return 'plain', [(None, l.strip()) for l in raw if l.strip()], {}
+
+
+# ---------- how often a recording was heard ----------
+COUNTED = ('views', 'plays')   # metrics that are counts and can be added; 'index' (a 0-100 score) is kept but never added
+
+
+def count_of(page):
+    """The platform's own count as a page that was read shows it: YouTube views, SoundCloud plays.
+    {'metric', 'n', 'read'} or None when the page shows none (Spotify shows none; a SoundCloud track can hide its plays)."""
+    if page.get('platform') == 'youtube':
+        raw, metric = page.get('views'), 'views'
+    elif page.get('platform') == 'soundcloud':
+        raw, metric = page.get('playback_count'), 'plays'
+    else:
+        return None
+    try:
+        n = int(raw)
+    except (TypeError, ValueError):
+        return None
+    if n < 0 or not page.get('fetched'):
+        return None
+    return {'metric': metric, 'n': n, 'read': page['fetched']}
+
+
+def popularity_of(links):
+    """The one number a recording is sorted by: the views and plays of all its links added together
+    (the same performance heard on YouTube and on SoundCloud was heard on both). None when no link has a public count."""
+    ns = [l['count']['n'] for l in links if l.get('count') and l['count']['metric'] in COUNTED]
+    return sum(ns) if ns else None
+
+
+# ---------- writing recordings/*.json ----------
+ORDER = ['id', 'title', 'artist', 'year', 'yearBasis', 'lang', 'form', 'links', 'popularity', 'texts', 'news', 'verification',
+         'confidence', 'spans', 'evidence', 'flags', 'inDaily', 'origin', 'notes', 'review']
+
+
+def j(x):
+    return json.dumps(x, ensure_ascii=False)
+
+
+def dump_records(recs):
+    """One record per block; links, texts, spans, evidence one per line, so a diff shows what changed."""
+    out = ['[']
+    for ri, r in enumerate(recs):
+        keys = [k for k in ORDER if k in r] + [k for k in r if k not in ORDER]
+        out.append('  {')
+        for ki, k in enumerate(keys):
+            v = r[k]
+            comma = ',' if ki < len(keys) - 1 else ''
+            if isinstance(v, list) and v and isinstance(v[0], dict):
+                out.append(f'    {j(k)}: [')
+                for ii, it in enumerate(v):
+                    out.append('      ' + j(it) + (',' if ii < len(v) - 1 else ''))
+                out.append('    ]' + comma)
+            else:
+                out.append(f'    {j(k)}: {j(v)}{comma}')
+        out.append('  }' + (',' if ri < len(recs) - 1 else ''))
+    out.append(']')
+    return '\n'.join(out) + '\n'

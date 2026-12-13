@@ -5,6 +5,18 @@
 
 export type Platform = 'youtube' | 'spotify' | 'soundcloud' | 'bahaiblog' | 'applemusic' | 'bandcamp' | 'other';
 
+/**
+ * How often a link has been heard, as the platform's own page shows it. youtube: `views`; soundcloud: `plays`.
+ * `index` is a 0-100 score (Spotify's "popularity"), not a count: it is kept but never added into `popularity`.
+ */
+export interface LinkCount {
+  metric: 'views' | 'plays' | 'index';
+  /** The number the page shows. */
+  n: number;
+  /** The date the page was read (YYYY-MM-DD). */
+  read: string;
+}
+
 export interface RecordingLink {
   platform: Platform;
   url: string;
@@ -12,6 +24,11 @@ export interface RecordingLink {
   by?: string;
   /** false: the page could not be read (the link is kept; nothing was checked on it). */
   read?: false;
+  /**
+   * What the platform's page shows. Left out when no count can be read (Spotify's pages carry none; some
+   * SoundCloud tracks give none) and when the page could not be read: a count is never guessed.
+   */
+  count?: LinkCount;
 }
 
 /**
@@ -104,6 +121,12 @@ export interface Recording {
   lang: string;
   form?: 'song' | 'chant';
   links: RecordingLink[];
+  /**
+   * The number to sort recordings by (most heard first): the `views` and `plays` of all its links added together,
+   * since the same performance heard on YouTube and on SoundCloud was heard on both. null when no link has a public
+   * count; such a recording sorts last. Derived from `links`: the check script fails if it drifts from the counts.
+   */
+  popularity: number | null;
   texts: SungText[];
   /** News passage ids this recording sings (News is in the owner's working folder). */
   news?: string[];

@@ -11,16 +11,32 @@ Python 3 (standard library only). They build the files of `src/data/song-catalog
 
 ```
 SONG_CATALOG_DAILY=<checkout with public/data/daily for all languages> python3 scripts/song-catalog/corpus.py   # once: the texts Daily holds
-python3 scripts/song-catalog/harvest.py urls.txt                                                              # read pages (a few per minute)
+python3 scripts/song-catalog/harvest.py urls.txt [--delay 8]                                                  # read pages, one at a time (stops at a CAPTCHA page)
 python3 scripts/song-catalog/find_text.py fa "<youtube url>"                                                  # which Daily text does a page's description quote?
 python3 scripts/song-catalog/build.py scripts/song-catalog/entries/sample.json sample
 ```
 
 `SONG_CATALOG_DAILY` defaults to this checkout (Daily's other languages are on the multilingual branch); `SONG_CATALOG_CACHE` moves the cache.
 
+## Counting how often a recording was heard
+
+`harvest.py` already reads each page's own count (YouTube views, SoundCloud plays), so `build.py` writes every link's `count` and the recording's `popularity` (the sum) with no extra reading. Counts age, so they are refreshed in place:
+
+```
+python3 scripts/song-catalog/refresh_counts.py --dry-run     # show old -> new for every link, write nothing
+python3 scripts/song-catalog/refresh_counts.py               # update src/data/song-catalog/recordings/*.json and the page cache
+python3 scripts/song-catalog/refresh_counts.py --platform soundcloud --limit 5 --delay 3
+```
+
+It reads one page at a time with a pause (12 s by default) and keeps a link's old count and date when its page cannot be read or no longer shows a count. If YouTube answers with the CAPTCHA page it stops there (never bypassed), saves what it has read, and exits with status 2; run it again in an hour or more. Rough time: about 12 s a link, so 100 links take 20 minutes. The check script warns when a count is older than 180 days.
+
+At the scale of the full catalog (some hundreds of YouTube videos) the cheaper and safer way is YouTube's own Data API: `videos.list` with `part=statistics` returns the view counts of 50 videos per request for 1 quota unit (the free allowance is 10,000 a day). It needs an API key from a Google Cloud project that the owner creates; that has not been done, so nothing here uses it. No count can be read from Spotify's pages; its Web API has a 0-100 popularity score per track (also needs an app registered by the owner), which would be stored as `metric: "index"` and not added into `popularity`.
+
+`python3 scripts/song-catalog/test_tools.py` runs offline tests of the counting and refreshing code (a fake page reader, including the CAPTCHA stop).
+
 ## Things to know
 
-- **YouTube rate limit.** After a few hundred page reads in a short time YouTube answers with a CAPTCHA page. It is not bypassed: stop, wait, and go slower (the cache means each page is read once).
+- **YouTube rate limit.** After a few hundred page reads in a short time YouTube answers with a CAPTCHA page. It is not bypassed: `harvest.py` and `refresh_counts.py` read one page every few seconds and stop at that page; wait an hour or more, and go on (the cache means each page is read once).
 - **Texts are Daily's.** Only texts Daily already holds can be lined up. For a language or prayer Daily does not hold (Chinese, French, Swahili, most prayers in Persian) the record is kept with the flag `text-not-held` until an official text is added.
 - **Repeat marks** in a chart (`||: :||`, `x2`) are not expanded; the record is flagged.
 - Spoken-style edge cases the aligner cannot handle yet: lyrics split into syllables (`glo - ry`).

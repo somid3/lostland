@@ -7,9 +7,10 @@
     "yearBasis": "recorded, as the page says",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "by": "Baha'i Blog"},
-      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "by": "Baha'i Blog"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "by": "Baha'i Blog", "count": {"metric": "views", "n": 3392, "read": "2026-12-12"}},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "by": "Baha'i Blog", "count": {"metric": "plays", "n": 108, "read": "2026-12-12"}}
     ],
+    "popularity": 3500,
     "texts": [
       {"lang": "en", "work": "hidden-words", "section": "ar-1"}
     ],
@@ -42,8 +43,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "by": "bahá'í song project"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "by": "bahá'í song project", "count": {"metric": "views", "n": 3071, "read": "2026-12-12"}}
     ],
+    "popularity": 3071,
     "texts": [
       {"lang": "en", "work": "prayers-meditations", "section": "175"}
     ],
@@ -84,8 +86,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "by": "Ali Youssefi Music"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "by": "Ali Youssefi Music", "count": {"metric": "views", "n": 37272, "read": "2026-12-12"}}
     ],
+    "popularity": 37272,
     "texts": [
       {"lang": "en", "work": "selections-bab", "section": "7.20", "paras": [4, 5, 6, 7]}
     ],
@@ -112,8 +115,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "by": "Dan Haug"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "by": "Dan Haug", "count": {"metric": "views", "n": 237, "read": "2026-12-12"}}
     ],
+    "popularity": 237,
     "texts": [
       {"lang": "en", "work": "hidden-words", "section": "ar-15"}
     ],
@@ -137,9 +141,10 @@
     "yearBasis": "recorded, as the page says",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "by": "Baha'i Blog"},
-      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "by": "Baha'i Blog"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "by": "Baha'i Blog", "count": {"metric": "views", "n": 2843, "read": "2026-12-12"}},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "by": "Baha'i Blog", "count": {"metric": "plays", "n": 161, "read": "2026-12-12"}}
     ],
+    "popularity": 3004,
     "texts": [
       {"lang": "en", "work": "hidden-words", "section": "ar-43"},
       {"lang": "en", "work": "hidden-words", "section": "ar-5"}
@@ -176,9 +181,10 @@
     "yearBasis": "recorded, as the page says",
     "lang": "es",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "by": "Baha'i Blog"},
-      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "by": "Baha'i Blog"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "by": "Baha'i Blog", "count": {"metric": "views", "n": 16751, "read": "2026-12-12"}},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "by": "Baha'i Blog", "count": {"metric": "plays", "n": 2123, "read": "2026-12-12"}}
     ],
+    "popularity": 18874,
     "texts": [
       {"lang": "es", "work": "hidden-words", "section": "ar-59"},
       {"lang": "en", "work": "hidden-words", "section": "ar-59"}
@@ -209,8 +215,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "by": "yunanimuse"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "by": "yunanimuse", "count": {"metric": "views", "n": 2254, "read": "2026-12-12"}}
     ],
+    "popularity": 2254,
     "texts": [
       {"lang": "en", "work": "bahai-prayers", "section": "general-52"}
     ],
@@ -234,8 +241,9 @@
     "yearBasis": "recorded, as the page says",
     "lang": "en",
     "links": [
-      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "by": "Baha'i Blog"}
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "by": "Baha'i Blog", "count": {"metric": "plays", "n": 716, "read": "2026-12-12"}}
     ],
+    "popularity": 716,
     "texts": [
       {"lang": "en", "work": "prayers-meditations", "section": "155"}
     ],
@@ -278,6 +286,7 @@
     "links": [
       {"platform": "spotify", "url": "https://open.spotify.com/track/6MxUrpCJ5JXr4mTFLmtQUK", "read": false}
     ],
+    "popularity": null,
     "texts": [
       {"lang": "en", "work": "prayers-meditations", "section": "155"}
     ],
@@ -298,8 +307,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "by": "Justin de Leon"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "by": "Justin de Leon", "count": {"metric": "views", "n": 898603, "read": "2026-12-12"}}
     ],
+    "popularity": 898603,
     "texts": [
       {"lang": "en", "work": "prayers-meditations", "section": "155"}
     ],
@@ -323,8 +333,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "by": "Sheltering Branch"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "by": "Sheltering Branch", "count": {"metric": "views", "n": 125, "read": "2026-12-12"}}
     ],
+    "popularity": 125,
     "texts": [
       {"lang": "en", "work": "hidden-words", "section": "ar-51"}
     ],
@@ -350,9 +361,10 @@
     "yearBasis": "recorded, as the page says",
     "lang": "pt",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "by": "Baha'i Blog"},
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "by": "Baha'i Blog", "count": {"metric": "views", "n": 9698, "read": "2026-12-12"}},
       {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/o-amigo-o-friend-bruno-silvestre", "read": false}
     ],
+    "popularity": 9698,
     "texts": [
       {"lang": "pt", "work": "hidden-words", "section": "fa-3"}
     ],
@@ -377,8 +389,9 @@
     "lang": "fa",
     "form": "chant",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "by": "Afshin Darab"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "by": "Afshin Darab", "count": {"metric": "views", "n": 1236, "read": "2026-12-12"}}
     ],
+    "popularity": 1236,
     "texts": [
       {"lang": "fa", "work": "hidden-words", "section": "fa-4"}
     ],
@@ -402,8 +415,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "hi",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "by": "Baha'i Inspired"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "by": "Baha'i Inspired", "count": {"metric": "views", "n": 248, "read": "2026-12-12"}}
     ],
+    "popularity": 248,
     "texts": [
       {"lang": "hi", "work": "selections-bab", "section": "7.25"}
     ],
@@ -428,8 +442,9 @@
     "lang": "ar",
     "form": "chant",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "by": "Arabic Baha'i Prayers & Songs أدعية بهائية وأناشيد"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "by": "Arabic Baha'i Prayers & Songs أدعية بهائية وأناشيد", "count": {"metric": "views", "n": 5831, "read": "2026-12-12"}}
     ],
+    "popularity": 5831,
     "texts": [
       {"lang": "ar", "work": "hidden-words", "section": "ar-62"}
     ],
@@ -453,8 +468,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "zh",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "by": "Michelle Koay"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "by": "Michelle Koay", "count": {"metric": "views", "n": 37719, "read": "2026-12-12"}}
     ],
+    "popularity": 37719,
     "texts": [
       {"lang": "zh", "work": "selections-bab", "section": "7.48"}
     ],
@@ -478,8 +494,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "es",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "by": "Radio Bahá´í de Bolivia"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "by": "Radio Bahá´í de Bolivia", "count": {"metric": "views", "n": 98, "read": "2026-12-12"}}
     ],
+    "popularity": 98,
     "texts": [
       {"lang": "es", "work": "hidden-words", "section": "ar-17"}
     ],
@@ -501,8 +518,9 @@
     "yearBasis": "first upload on YouTube",
     "lang": "es",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "by": "Chad Stuart Smith Music"}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "by": "Chad Stuart Smith Music", "count": {"metric": "views", "n": 142, "read": "2026-12-12"}}
     ],
+    "popularity": 142,
     "texts": [
       {"lang": "es", "work": "oraciones-bahais", "section": "149"}
     ],
