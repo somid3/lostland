@@ -38,6 +38,11 @@ A full build (no languages named) also writes `src/data/daily-languages.json`
   the notice. A language whose terms ask for a link that is clear or
   prominent with every text gives `siteLink` ({ name, url, label }), which
   the page also shows under the texts.
+- **Few prayers**: a language with few prayers of its own sets
+  `spreadPrayers: true`. Each empty prayer slot then takes, of the prayers
+  of its length, the one furthest (in calendar days, the days shared with
+  English counted) from its nearest showing; with fewer than seven long
+  prayers, a long slot also takes medium ones. French and Slovak use it.
 - Downloads go through `cached(file, url)` / `cachedText` (lib.mjs) into
   `.cache/daily-src/<code>/`, one request at a time.
 

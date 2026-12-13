@@ -1,0 +1,2496 @@
+{
+ "lang": "sk",
+ "files": {
+  "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/dusa": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/priroda/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/povaha-spravanie/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/stedrost/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/citaty/zjavenie/": {
+   "fetched": "2026-12-13"
+  },
+  "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf": {
+   "fetched": "2026-12-12"
+  },
+  "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf": {
+   "fetched": "2026-12-13"
+  }
+ },
+ "passages": {
+  "ruze-lasky/1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/45": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/46": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/47": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/48": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/50": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/51": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf",
+   "unused": true
+  },
+  "ruze-lasky/54": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "ruze-lasky/55": {
+   "url": "https://www.bahai.sk/literatura/knihy/Ruze_lasky.pdf"
+  },
+  "kompilacia-dusa/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/10": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/11": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/12": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/13": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/14": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-dusa/15": {
+   "url": "https://www.bahai.sk/literatura/citaty/dusa"
+  },
+  "kompilacia-modlitba-meditacia/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/4": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/6": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/9": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/10": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/11": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/12": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/13": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/"
+  },
+  "kompilacia-modlitba-meditacia/14": {
+   "url": "https://www.bahai.sk/literatura/citaty/modlitba-meditacia/",
+   "unused": true
+  },
+  "kompilacia-priroda/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/5": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/6": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-priroda/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/priroda/"
+  },
+  "kompilacia-povaha-spravanie/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/povaha-spravanie/"
+  },
+  "kompilacia-povaha-spravanie/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/povaha-spravanie/"
+  },
+  "kompilacia-povaha-spravanie/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/povaha-spravanie/"
+  },
+  "kompilacia-povaha-spravanie/4": {
+   "url": "https://www.bahai.sk/literatura/citaty/povaha-spravanie/"
+  },
+  "kompilacia-povaha-spravanie/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/povaha-spravanie/"
+  },
+  "kompilacia-stedrost/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/5": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/",
+   "unused": true
+  },
+  "kompilacia-stedrost/9": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-stedrost/10": {
+   "url": "https://www.bahai.sk/literatura/citaty/stedrost/"
+  },
+  "kompilacia-veda-nabozenstvo/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/9": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/10": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/11": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/12": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/13": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/14": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/15": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/16": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/19": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/20": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-veda-nabozenstvo/21": {
+   "url": "https://www.bahai.sk/literatura/citaty/veda-nabozenstvo/"
+  },
+  "kompilacia-zjavenie/1": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/",
+   "unused": true
+  },
+  "kompilacia-zjavenie/2": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/",
+   "unused": true
+  },
+  "kompilacia-zjavenie/3": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/5": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/6": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/7": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/8": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/9": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/11": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/13": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/14": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/15": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "kompilacia-zjavenie/16": {
+   "url": "https://www.bahai.sk/literatura/citaty/zjavenie/"
+  },
+  "vyber-z-babovych-spisov/1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf",
+   "unused": true
+  },
+  "vyber-z-babovych-spisov/2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf",
+   "unused": true
+  },
+  "vyber-z-babovych-spisov/3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf"
+  },
+  "vyber-z-babovych-spisov/4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf"
+  },
+  "vyber-z-babovych-spisov/5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Vyber_z_Babovych_spisov.pdf"
+  },
+  "potesenie-pre-dusu/1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "potesenie-pre-dusu/37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Potesenie_pre_dusu.pdf"
+  },
+  "tabulky-po-aqdas/1.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/1.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/1.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/1.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/2.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/2.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/3.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/3.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/4.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/4.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/5.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/5.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/5.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/5.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/5.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.45": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.46": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.47": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.48": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.49": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.50": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.51": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.52": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.53": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.54": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.56": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.57": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.58": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.59": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.60": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.61": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.62": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.63": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.64": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.65": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.66": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/6.67": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.68": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.69": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.70": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.71": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/6.72": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/7.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/7.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.45": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.46": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.47": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.48": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.49": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.50": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.51": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.52": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.53": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.54": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.56": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.57": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.58": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.59": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.61": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.62": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.63": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.64": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.65": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.66": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.67": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.68": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.69": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.70": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.71": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.72": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.73": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.74": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/8.75": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/8.76": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/9.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/9.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/10.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/10.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/11.45": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.46": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/11.50": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/12.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/12.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/13.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/13.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/14.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/14.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.9": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.10": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.11": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/15.13": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/15.14": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/16.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/16.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.1": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.2": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.3": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.4": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.5": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.6": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.7": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.8": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.12": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.15": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.16": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.17": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.18": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.19": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.20": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.21": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.22": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.23": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.24": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.25": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.26": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.27": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.28": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.29": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.30": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.31": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.32": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.33": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.34": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.35": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.36": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.37": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.38": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.39": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.40": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.41": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.42": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.43": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.44": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.45": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.46": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.47": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.48": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.49": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.50": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.51": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.52": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.53": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.54": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.55": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.56": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.57": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.58": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.59": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.60": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.61": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.62": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.64": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.65": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.66": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.67": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.69": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.70": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.71": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.72": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.73": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.74": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.75": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.76": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.77": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.78": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.79": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.80": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.81": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.82": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.83": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.84": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.85": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.86": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.87": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.88": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.89": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.90": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.91": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.92": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.93": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.94": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.95": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.96": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.97": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.98": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.99": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.100": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.101": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.102": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.103": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.104": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.105": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.106": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.107": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.108": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.109": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.110": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.111": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.112": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.113": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.114": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.115": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.116": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.117": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.118": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.119": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.120": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.121": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.122": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.123": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.124": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.125": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.126": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.127": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.128": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.129": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  },
+  "tabulky-po-aqdas/uryvky.130": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.132": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.133": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.134": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf"
+  },
+  "tabulky-po-aqdas/uryvky.137": {
+   "url": "https://www.bahai.sk/literatura/knihy/Tabulky_po_Kitab-i-aqdas.pdf",
+   "unused": true
+  }
+ }
+}

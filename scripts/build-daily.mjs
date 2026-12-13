@@ -146,7 +146,7 @@ for (const language of all.filter((l) => l.code !== 'en')) {
   // sources the owner has struck off are left out (scripts/daily/excluded-sources.json)
   const texts = loaded.texts.filter((t) => !excludedSource(t.src?.url));
   if (texts.length < loaded.texts.length) notes.push(`${loaded.texts.length - texts.length} passages from struck-off sources left out`);
-  const { year, stats, aligned } = followEnglish(english, texts, { seed: language.seed ?? 1 });
+  const { year, stats, aligned } = followEnglish(english, texts, { seed: language.seed ?? 1, spread: !!language.spreadPrayers });
   if (stats.missing.length) {
     console.error(`${language.code}: ${stats.missing.length} gaps`, stats.missing.slice(0, 8));
     process.exitCode = 1;

@@ -49,7 +49,7 @@ const standsAlone = (t) => ends(t.paras[0]) || !/[.!?؟।॥。！？։።፧�
  * @param texts    the language's texts (see scripts/daily/README.md)
  * @param seed     makes the language's own shuffles differ from English
  */
-export function followEnglish(english, texts, { seed = 1 } = {}) {
+export function followEnglish(english, texts, { seed = 1, spread = false } = {}) {
   const en = new Map(english.corpus.map((t) => [refId(t.ref), t]));
   const byRef = new Map();
   // a section English leaves out (set with directions or notes) is left out here too
@@ -189,6 +189,8 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
     });
   }
 
+  if (spread) spreadPrayers(days, prayerPool.filter((p) => !pinnedSet.has(p)), lengthOf, seed);
+
   // each length cycles through the prayers no English day brings in; if
   // the language has none of its own at a length, through all of them
   const cycles = Object.fromEntries(
@@ -236,4 +238,62 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
   };
   if (days.length !== DAYS) throw new Error('year length');
   return { year: days, stats, aligned, scale };
+}
+
+/**
+ * For a language with few prayers (its reader sets `spreadPrayers`): each
+ * empty slot takes, of the prayers of its length, the one furthest from
+ * its nearest showing — before or after, the days English shares counted —
+ * and of those the one shown least. With fewer than SPREAD_MIN long
+ * prayers, a long slot also takes medium ones; never the same prayer twice
+ * on one day. Fills every slot it
+ * can; the usual cycles fill nothing after it.
+ */
+const SPREAD_MIN = 7;
+function spreadPrayers(days, pool, lengthOf, seed) {
+  const by = Object.fromEntries(LENGTHS.map((len) => [len, shuffle(pool.filter((p) => lengthOf(p) === len), 41 + seed)]));
+  // a short or medium slot keeps to its length; a long one may take a medium prayer
+  const near = { short: [], medium: [], long: ['medium'] };
+  const choices = Object.fromEntries(
+    LENGTHS.map((len) => {
+      let list = by[len];
+      for (const other of near[len]) if (list.length < SPREAD_MIN) list = [...list, ...by[other]];
+      return [len, list];
+    }),
+  );
+  // the year is stored with Ayyám-i-Há last; on the calendar it comes before the last month
+  const LAST = slot(19, 1);
+  const pos = (i) => (i >= HA ? i - (HA - LAST) : i >= LAST ? i + (days.length - HA) : i);
+  const shown = new Map(); // prayer id → the calendar days it shows on
+  const show = (id, i) => {
+    const at = shown.get(id) ?? [];
+    at.push(i);
+    at.sort((a, b) => a - b);
+    shown.set(id, at);
+  };
+  days.forEach((d, i) => Object.values(d.prayers).forEach((p) => show(refId(p.ref), pos(i))));
+  const gap = (id, i) => {
+    const at = shown.get(id);
+    if (!at) return Infinity;
+    return Math.min(...at.map((j) => Math.abs(j - i)));
+  };
+  const order = days.map((_, i) => i).sort((a, b) => pos(a) - pos(b));
+  for (const di of order) {
+    const d = days[di];
+    const i = pos(di);
+    for (const len of LENGTHS) {
+      if (d.prayers[len]) continue;
+      const taken = new Set(Object.values(d.prayers).map((p) => refId(p.ref)));
+      let best = null;
+      for (const p of choices[len]) {
+        const id = refId(p.ref);
+        if (taken.has(id)) continue;
+        const score = [gap(id, i), -(shown.get(id)?.length ?? 0)];
+        if (!best || score[0] > best.score[0] || (score[0] === best.score[0] && score[1] > best.score[1])) best = { p, score };
+      }
+      if (!best) continue;
+      d.prayers[len] = best.p;
+      show(refId(best.p.ref), i);
+    }
+  }
 }
