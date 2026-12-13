@@ -13,10 +13,11 @@ import { useRef } from 'react';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
+import { FreeInitial } from '@/components/FreeInitial';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
-import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
+import { freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
@@ -113,7 +114,9 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
             </button>
           )}
           {text.paras.map((para, i) => {
-            const initial = i === 0 ? initialOf(para) : null;
+            // the free letter (with any opening ¡ ¿ or quotation mark) or the tile's
+            const free = logic.initialStyle === 'free';
+            const initial = i === 0 ? (free ? freeLetterOf(para) : initialOf(para)) : null;
             if (!initial)
               return (
                 <p key={i}>
@@ -122,12 +125,17 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
               );
             // the letter (and a space after a one-letter word like "O") stays
             // in the text, unseen, for copy and share
-            const [lead, rest] = splitInitial(para);
+            const [lead, rest] = free ? splitFree(para) : splitInitial(para);
             return (
               <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
-                {/* an illuminated tile stands in for the first letter */}
-                {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
-                <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
+                {free ? (
+                  // the letter written by a pen, afresh for each new text
+                  <FreeInitial key={para} letter={initial} tint={tintFor(kind)} />
+                ) : (
+                  // an illuminated tile stands in for the first letter
+                  // eslint-disable-next-line @next/next/no-img-element -- tiny SVG
+                  <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
+                )}
                 <span className="daily-initial-letter">{lead}</span>
                 <span className="daily-sung">{rest}</span>
               </p>
