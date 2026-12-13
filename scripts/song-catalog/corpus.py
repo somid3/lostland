@@ -1,8 +1,14 @@
 """Read every text Daily shows, in every language, into one lookup: .cache/song-catalog/corpus.json, keyed lang:work/section.
 SONG_CATALOG_DAILY: the checkout to read (default: this one). Each text also gets `src` (the exact page it was downloaded from, the
-day it was downloaded and the place in it), read from scripts/daily/sources/<lang>.json of that checkout, where Daily keeps them."""
+day it was downloaded and the place in it), read from scripts/daily/sources/<lang>.json of that checkout, where Daily keeps them.
+After Daily's texts come the passages cut from the official library for songs of passages Daily does not show (library-texts.json,
+made by library.py). They carry `libraryFrom`: the first paragraph that was read from the library page and not taken from Daily
+(0 = the whole text). A passage Daily shows under the same name keeps Daily's words; when Daily holds only the first paragraphs of a
+section (Gleanings: the start of a long section) and those are word for word the start of the library's section, the rest is added."""
 import json,glob,os,collections
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from catalog_lib import merge_library
 ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 ML=os.environ.get('SONG_CATALOG_DAILY',ROOT)   # a checkout with public/data/daily/<lang>/month-NN.json
 OUT=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(ROOT,'.cache','song-catalog')),'corpus.json')
@@ -48,6 +54,11 @@ for lang in sorted(d for d in os.listdir(f'{ML}/public/data/daily') if os.path.i
                     score=lambda e:(sum(map(len,e['paras'])),e['yearLang']==tl)
                     if score(ent)>score(corpus[key]): corpus[key]=ent
                 else: corpus[key]=ent
+LIB = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'library-texts.json')
+held_by_library = extended = 0
+if os.path.exists(LIB):
+    held_by_library, extended = merge_library(corpus, json.load(open(LIB)))
+print(held_by_library, 'passages from the official library (not shown by Daily);', extended, 'sections of Daily completed from the library')
 os.makedirs(os.path.dirname(OUT),exist_ok=True)
 json.dump(corpus,open(OUT,'w'),ensure_ascii=False)
 print(len(corpus))

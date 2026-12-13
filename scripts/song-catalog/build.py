@@ -8,7 +8,7 @@ import json, sys, os, re, hashlib, copy, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from harvest import norm
 from align import analyse_description
-from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, dump_texts, j, text_keys_of, prune_texts
+from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, dump_texts, j, text_keys_of, prune_texts, holds
 from provenance import add_source, load_excluded, is_excluded
 from sound import sound_of, lyric_triples
 
@@ -59,34 +59,41 @@ def held_text(lang, pid):
             found.append((own, None, CORPUS[f'{lang}:{own}']))
     if not found:
         return None
-    # the copy that carries the passage's own name is the one we keep; other copies only fill gaps
-    found.sort(key=lambda f: (f[0] != pid, f[0]))
+    # the copy that carries the passage's own name is the one we keep; other copies only fill gaps (library copies last)
+    found.sort(key=lambda f: (f[2].get('libraryFrom') == 0, f[0] != pid, f[0]))
     n = 0
     for own, p, v in found:
         n = max(n, (max(p) + 1) if p else len(v['paras']))
     paras = [None] * n
+    from_library = [False] * n          # paragraph idx came from the official library, not from Daily's data
     for own, p, v in found:
         pos = p if p else list(range(len(v['paras'])))
+        lf = v.get('libraryFrom')
         for k, idx in enumerate(pos):
             if paras[idx] is None:
                 paras[idx] = v['paras'][k]
+                from_library[idx] = lf is not None and k >= lf
             elif words_only(tokens(paras[idx])) != words_only(tokens(v['paras'][k])):
                 raise SystemExit(f'copies of {pid} para {idx} in {lang} differ in words: {own}')
+    lib_idx = [i for i in range(n) if from_library[i]]
+    if lib_idx and lib_idx != list(range(lib_idx[0], n)):
+        raise SystemExit(f'{lang}:{pid}: the paragraphs read from the library are not the end of the text: {lib_idx}')
     v0 = found[0][2]
     src = v0.get('src') or {}
-    return {'paras': paras, 'daily': sorted({o for o, _, _ in found}), 'author': v0.get('author'), 'source': v0.get('source'),
+    return {'paras': paras, 'daily': sorted({o for o, _, v in found if v.get('libraryFrom') != 0}), 'author': v0.get('author'), 'source': v0.get('source'),
             'url': src.get('url'), 'fetched': src.get('fetched'), 'at': src.get('at'),
             'credit': v0.get('cr'), **({'equivalence': basis} if basis else {}),
+            **({'libraryFrom': lib_idx[0]} if lib_idx else {}),
             **({'sameAs': SAMEAS[(lang, pid)]} if (lang, pid) in SAMEAS else {})}
 
 
-def ident_text(pid):
+def ident_text(pid, paras=None):
     """The held text the words of a song in a language Daily does not hold were compared with: the English one when Daily has it,
-    else the first language that has it. {'key', 'paras', 'url', 'fetched', 'at'} or None."""
+    else the first language that has it (and has the paragraphs the song sings). {'key', 'paras', 'url', 'fetched', 'at'} or None."""
     langs = ['en'] + sorted({k.split(':', 1)[0] for k in CORPUS} - {'en'})
     for lang in langs:
         h = held_text(lang, pid)
-        if h:
+        if h and holds(h, paras):
             return {'key': f'{lang}:{pid}', **h}
     return None
 
@@ -153,6 +160,8 @@ def build(entry, texts_out):
         if paras is None:
             paras = pp
         h = held_text(lang, pid)
+        if h is not None and paras is not None and not holds(h, paras):
+            h = None        # Daily holds the passage in this language only in part, and not the paragraphs this recording sings
         if h is None:
             held.append(None)
         else:
@@ -162,7 +171,9 @@ def build(entry, texts_out):
         tr = {'lang': lang, 'work': w, 'section': s}
         if paras is not None:
             tr['paras'] = paras
-        official = h if h is not None else ident_text(pid)      # the official page the words were compared with
+        official = h if h is not None else ident_text(pid, paras)      # the official page the words were compared with
+        if h is None and official:      # a text the words were identified with is kept too: the record names it in `via`
+            texts_out[official['key']] = {'passage': pid, 'lang': official['key'].split(':', 1)[0], **{k: v for k, v in official.items() if k != 'key'}}
         if official and official.get('url'):
             tr['url'] = official['url']
             tr['fetched'] = official['fetched']
@@ -266,7 +277,7 @@ def build(entry, texts_out):
                 flags.append('repeat-marks')
                 confidence = 'medium'
                 ev[-1]['shows'] += ' The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.'
-        elif r['coverage'] >= 0.3:
+        elif r['coverage'] >= entry.get('min_coverage', 0.3):
             verification = 'text-only'
             spans = r['spans']
             confidence = 'high' if r['coverage'] >= 0.8 else 'medium'

@@ -45,7 +45,10 @@ export interface SungText {
   url: string;
   /** The day that page was downloaded (YYYY-MM-DD). */
   fetched: string;
-  /** Where in that page the passage starts, when Daily records it. */
+  /**
+   * Where in that page the passage starts. For a text read from the library: the library's id of its first
+   * paragraph; `https://www.bahai.org/r/<at>` opens that paragraph.
+   */
   at?: string;
   /**
    * Only on a text that is not held (flag `text-not-held`): the held text of the same passage, `lang:work/section`,
@@ -214,13 +217,23 @@ export interface Recording {
   review: { status: ReviewStatus; note?: string };
 }
 
-/** An official text, as held (a snapshot of what Daily shows). Key in texts.json: `lang:work/section`. */
+/**
+ * An official text, as held: a snapshot of what Daily shows, or, for a passage Daily does not show, of the official
+ * library's own page. Key in texts.json: `lang:work/section`.
+ */
 export interface CatalogText {
   lang: string;
   /** work/section, the passage's one name. */
   passage: string;
   /** The names Daily gives this text in this language, when it holds it. */
   daily?: string[];
+  /**
+   * Set when paragraphs were read from the official library (bahai.org/library) because Daily does not show them:
+   * the index of the first such paragraph. 0 = the whole text is from the library (`daily` is then empty);
+   * more than 0 = Daily holds the first paragraphs of a long section and the library completes it. Absent = all of
+   * the text is Daily's.
+   */
+  libraryFrom?: number;
   /** The same passage under another name in another language: `lang:work/section`. */
   sameAs?: string[];
   author?: string;
@@ -228,7 +241,10 @@ export interface CatalogText {
   /** The exact page this text was downloaded from (the one Daily records for it), and the day. */
   url: string;
   fetched: string;
-  /** Where in that page the passage starts, when Daily records it. */
+  /**
+   * Where in that page the passage starts. For a text read from the library: the library's id of its first
+   * paragraph; `https://www.bahai.org/r/<at>` opens that paragraph.
+   */
   at?: string;
   credit?: string;
   /** Why a text numbered differently is taken as this passage. */

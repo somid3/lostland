@@ -29,8 +29,11 @@
   "views": 1211666,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=MXjXsPWqrBA",
-  "outcome": "text-not-held",
-  "why": "Tablet of Ahmad, chanted in Persian (14:35); Daily does not hold the Tablet of Ahmad"
+  "outcome": "record",
+  "record": "ezzatollah-rohani-seissan-tablet-of-ahmad",
+  "texts": [
+   "fa:bahai-prayers/special-1"
+  ]
  },
  {
   "n": 4,
@@ -92,8 +95,11 @@
   "views": 772609,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=2TCObW_jL24",
-  "outcome": "text-not-held",
-  "why": "The Fire Tablet read to music by Arlen Yanch (16:50); a reading, and Daily does not hold the Fire Tablet"
+  "outcome": "record",
+  "record": "karim-rushdy-the-fire-tablet",
+  "texts": [
+   "en:bahai-prayers/special-2"
+  ]
  },
  {
   "n": 10,
@@ -132,8 +138,11 @@
   "views": 593728,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=KyaInAiG1Xg",
-  "outcome": "text-not-held",
-  "why": "'Healing Prayer (English & Arabic)': the page prints an excerpt ('I call on Thee O Peerless One, O Eternal One, O Single One! Thou the Sufficing, Thou the Healing, Thou the Abiding...') that is not in Daily's texts"
+  "outcome": "record",
+  "record": "ali-youssefi-healing-prayer",
+  "texts": [
+   "en:bahai-prayers/general-81"
+  ]
  },
  {
   "n": 14,
@@ -152,8 +161,11 @@
   "views": 560997,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=BTahmkQYysM",
-  "outcome": "text-not-held",
-  "why": "Tablet of Ahmad (Grant Hindin Miller's setting); Daily does not hold the Tablet of Ahmad"
+  "outcome": "record",
+  "record": "bahaivid-tablet-of-ahmad",
+  "texts": [
+   "en:bahai-prayers/special-1"
+  ]
  },
  {
   "n": 16,
@@ -175,8 +187,11 @@
   "views": 509269,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=4y2WGjl_9n4",
-  "outcome": "text-not-held",
-  "why": "'Strive' sets 'Abdu'l-Bahá's words 'Strive that your actions day by day may be beautiful prayers' (a talk of 1911); not in Daily's texts"
+  "outcome": "record",
+  "record": "bahai919-strive-bahai-music-video",
+  "texts": [
+   "en:paris-talks/26"
+  ]
  },
  {
   "n": 18,
@@ -264,8 +279,11 @@
   "views": 352594,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=fh10F3xw4x4",
-  "outcome": "text-not-held",
-  "why": "'Blessed is the spot' (a tablet of Bahá'u'lláh; voice Dash Crofts, recorded by Tom Price); the page prints it, but Daily does not hold it"
+  "outcome": "record",
+  "record": "dash-crofts-blessed-is-the-spot",
+  "texts": [
+   "en:bahai-prayers/front-1"
+  ]
  },
  {
   "n": 26,
@@ -287,8 +305,8 @@
   "views": 347337,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=bzGPwBevxV0",
-  "outcome": "text-not-held",
-  "why": "Persian prayer printed on the page (titled Tablet of Ahmad, 12:24): 'O Lord! The sincere friends are afflicted...'; not in Daily's Persian texts"
+  "outcome": "unmatched",
+  "why": "Titled \"لوح مبارک احمد\" (Tablet of Ahmad, 12:24), but the page prints a different Persian prayer (\"O Lord! The sincere friends are afflicted...\"); title and page disagree, so which text is sung is not settled"
  },
  {
   "n": 28,
@@ -307,8 +325,11 @@
   "views": 331786,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=seeatiK3dQg",
-  "outcome": "text-not-held",
-  "why": "The Long Healing Prayer, chanted by Nancy Ward (22:30); Daily does not hold the Long Healing Prayer"
+  "outcome": "record",
+  "record": "nancy-ward-the-long-healing-prayer",
+  "texts": [
+   "en:bahai-prayers/general-81"
+  ]
  },
  {
   "n": 30,
@@ -347,8 +368,11 @@
   "views": 274204,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=Gp_7x8_g_-U",
-  "outcome": "text-not-held",
-  "why": "'At All Times' (JYSEP Goodna): 'Abdu'l-Bahá's 'At all times do I speak of you and call you to mind. I pray unto the Lord, and with tears I implore Him to rain down all these blessings upon you...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "jysep-goodna-at-all-times",
+  "texts": [
+   "en:selections-abdul-baha/17"
+  ]
  },
  {
   "n": 34,
@@ -357,8 +381,11 @@
   "views": 264424,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=OY_McHozqFk",
-  "outcome": "text-not-held",
-  "why": "'Find Me' (Sahar & Hoda): sets Bahá'u'lláh's 'Pass by whatever exists in this world and find Me. I am the Sun of Perception...'; the page prints it, but it is not in Daily's texts (the shortlist took it for a song about the Faith)"
+  "outcome": "record",
+  "record": "sahar-hoda-find-me",
+  "texts": [
+   "en:tablets-bahaullah/374550898"
+  ]
  },
  {
   "n": 35,
@@ -368,7 +395,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=lmR8KCne3kM",
   "outcome": "text-not-held",
-  "why": "'God is sufficient unto me' (Tom Price, from the 1992 World Congress): a verse not in Daily's texts"
+  "why": "'God is sufficient unto me' (Tom Price, from the 1992 World Congress): a verse not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 36,
@@ -390,8 +417,11 @@
   "views": 253901,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=ZD9hsSLTt-E",
-  "outcome": "text-not-held",
-  "why": "'Be a Baha'i' (Joburg Baha'i Choir): lyrics adapted from 'Abdu'l-Bahá's 'Let each one of you be as a lamp shining forth with the light of the virtues of the world of humanity... Be illumined, be spiritual, be divine, be glorious, be quickened of God, be a Baha'i', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "the-joburg-bahai-be-a-bahai",
+  "texts": [
+   "en:promulgation-universal-peace/134"
+  ]
  },
  {
   "n": 38,
@@ -413,8 +443,11 @@
   "views": 251970,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=OoHYUNYy6To",
-  "outcome": "text-not-held",
-  "why": "'Rejoice, a song for Ridván' (Elika Mahony, in six languages: English, Swahili, German, Chinese, Spanish and French): sets Bahá'u'lláh's 'Rejoice with exceeding gladness, O people of Bahá, as ye call to remembrance the Day of supreme felicity...', printed on the page in all six languages; not in Daily's texts"
+  "outcome": "record",
+  "record": "elika-mahony-rejoice-a-song-for-ridvan",
+  "texts": [
+   "en:gleanings/14"
+  ]
  },
  {
   "n": 40,
@@ -474,7 +507,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=NwcKoFt5uIQ",
   "outcome": "text-not-held",
-  "why": "'The Fire' (Denzil & Ephrim Aumua): sets a tablet of 'Abdu'l-Bahá ('O thou lamp who art enkindled with the fire of the Love of God!'); the page prints it, but it is not in Daily's texts"
+  "why": "'The Fire' (Denzil & Ephrim Aumua): sets a tablet of ‘Abdu’l-Bahá (\"O thou lamp who art enkindled with the fire of the Love of God!\"), printed on the page; not in Daily. It is not in the library’s authoritative texts either (only in an older 1909 translation, \"Tablets of Abdul-Baha Abbas\", on the old Reference Library), so no official text is held"
  },
  {
   "n": 46,
@@ -484,7 +517,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=Iq0Ki4AIbDI",
   "outcome": "text-not-held",
-  "why": "'Refresh and Gladden my Spirit' (JB Eckl, 'Abdu'l-Bahá's prayer, sung to an original melody); not in Daily's texts"
+  "why": "'Refresh and Gladden my Spirit' (JB Eckl, 'Abdu'l-Bahá's prayer, sung to an original melody); not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  {
   "n": 47,
@@ -543,8 +576,11 @@
   "views": 172705,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=x3vHlXPnu3U",
-  "outcome": "text-not-held",
-  "why": "Tablet of Ahmad, set by Luke Slott (17:16); Daily does not hold the Tablet of Ahmad"
+  "outcome": "record",
+  "record": "luke-slott-tablet-of-ahmad",
+  "texts": [
+   "en:bahai-prayers/special-1"
+  ]
  },
  {
   "n": 53,
@@ -610,7 +646,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=xLMzspc-Khw",
   "outcome": "text-not-held",
-  "why": "'Refresh and Gladden' (Jamesley): 'Abdu'l-Bahá's prayer 'Oh God! Refresh and gladden my spirit...' with chords on the page; not in Daily's texts"
+  "why": "'Refresh and Gladden' (Jamesley): 'Abdu'l-Bahá's prayer 'Oh God! Refresh and gladden my spirit...' with chords on the page; not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  {
   "n": 59,
@@ -675,8 +711,11 @@
   "views": 129461,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=eaZuJJTfYUI",
-  "outcome": "text-not-held",
-  "why": "'Intone' (Nabil M.): sets Bahá'u'lláh's 'Intone, O My servant, the verses of God that have been received by thee...'; printed on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "nabil-m-intone",
+  "texts": [
+   "en:gleanings/136"
+  ]
  },
  {
   "n": 65,
@@ -696,7 +735,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=bbv8PjZ26GQ",
   "outcome": "text-not-held",
-  "why": "'Arise' (Ethan Crofts): sets '...arise, and rest assured that you will be with Me. Tomorrow you shall witness what God has decreed.'; printed on the page, but not in Daily's texts"
+  "why": "'Arise' (Ethan Crofts): words of the Báb as quoted in The Dawn-Breakers (\"...arise, and rest assured that you will be with Me. Tomorrow you shall witness what God has decreed.\"), printed on the page; The Dawn-Breakers is a history, not one of the texts held, and the words are not in Selections from the Writings of the Báb"
  },
  {
   "n": 67,
@@ -741,8 +780,11 @@
   "views": 108142,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=0XuutM2Dg40",
-  "outcome": "text-not-held",
-  "why": "'Fire Tablet' (Shadi and Shidan Toloui-Wallace): the Fire Tablet's words ('Were it not for the cold, how would the heat of Thy words prevail...') are on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "shadi-toloui-wallace-fire-tablet",
+  "texts": [
+   "en:bahai-prayers/special-2"
+  ]
  },
  {
   "n": 71,
@@ -833,8 +875,11 @@
   "views": 94652,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=GR85lutJXV0",
-  "outcome": "text-not-held",
-  "why": "'Royal Falcon' (Shadi Toloui-Wallace): sets Bahá'u'lláh's 'I am the Sun of Wisdom and the Ocean of Knowledge...'; printed on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "shadi-toloui-wallace-royal-falcon",
+  "texts": [
+   "en:tablets-bahaullah/374550898"
+  ]
  },
  {
   "n": 79,
@@ -932,8 +977,11 @@
   "views": 73268,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=8qH6yCWVEBc",
-  "outcome": "text-not-held",
-  "why": "'The Bab' (Naim Z, Naim S & Negin): sets the Báb's 'I am the Primal Point from which have been generated all created things...'; printed on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "naim-z-naim-the-bab",
+  "texts": [
+   "en:selections-bab/1.4"
+  ]
  },
  {
   "n": 88,
@@ -942,8 +990,11 @@
   "views": 72405,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=Dnltu55_7x4",
-  "outcome": "text-not-held",
-  "why": "'Promised One' (Luke Slott): the Báb's 'I am the Mystic Fane which the Hand of Omnipotence hath reared...' (Qayyúmu'l-Asmá' ch. 94, Selections from the Writings of the Báb p.74), printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "luke-slott-promised-one",
+  "texts": [
+   "en:selections-bab/2.57"
+  ]
  },
  {
   "n": 89,
@@ -952,8 +1003,11 @@
   "views": 71591,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=bPgKHDlKrZs",
-  "outcome": "text-not-held",
-  "why": "'Listen' (Ine): sets Bahá'u'lláh's 'O My friend, listen with heart and soul to the songs of the spirit...'; printed on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "ine-listen",
+  "texts": [
+   "en:call-divine-beloved/580916946"
+  ]
  },
  {
   "n": 90,
@@ -1053,7 +1107,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=F0xJbTb04ic",
   "outcome": "text-not-held",
-  "why": "'My name is 'Abdu'l-Bahá: the Servant of Bahá' (SugarSheddingL): 'Abdu'l-Bahá's words 'My name is 'Abdu'l-Bahá. My qualification is 'Abdu'l-Bahá...'; not in Daily's texts"
+  "why": "'My name is 'Abdu'l-Bahá: the Servant of Bahá' (SugarSheddingL): 'Abdu'l-Bahá's words 'My name is 'Abdu'l-Bahá. My qualification is 'Abdu'l-Bahá...'; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 100,
@@ -1062,8 +1116,11 @@
   "views": 59743,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=fnm_S9XXY5k",
-  "outcome": "text-not-held",
-  "why": "Tablet of the Wondrous Maiden (Ḥúr-i-‘Ujáb), set by Luke Slott (12:32); not in Daily's texts"
+  "outcome": "record",
+  "record": "luke-slott-tablet-of-the-wondrous-maiden",
+  "texts": [
+   "en:days-remembrance/767201593"
+  ]
  },
  {
   "n": 101,
@@ -1102,8 +1159,11 @@
   "views": 55779,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=ThJTGKYq4Fk",
-  "outcome": "text-not-held",
-  "why": "'The Glory of God' (Bahá'í Choir, Edgy Drama Mix and Young Mbazo, in Zulu): sets Bahá'u'lláh's 'O God, my God! Attire mine head with the crown of justice...'; printed on the page, but not in Daily's texts"
+  "outcome": "record",
+  "record": "bahai-choir-edgy-the-glory-of-god",
+  "texts": [
+   "zu:epistle-son-wolf/133814718"
+  ]
  },
  {
   "n": 105,
@@ -1211,8 +1271,8 @@
   "views": 49597,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=4cu4znN7TAQ",
-  "outcome": "text-not-held",
-  "why": "'The Promised One, The Prince of Peace' (nooreign): the page quotes Bahá'u'lláh (Gleanings, p. 92, 'Every man of insight will, in this day, readily admit that the counsels which the Pen of this wronged One hath revealed...'); not in Daily's texts; not clear that it is sung"
+  "outcome": "unmatched",
+  "why": "\"The Promised One, The Prince of Peace\" (nooreign): the page quotes one line of Bahá’u’lláh (Gleanings, \"Every man of insight will, in this day, readily admit...\") and does not say that it is sung; the song’s words are not given"
  },
  {
   "n": 115,
@@ -1257,8 +1317,11 @@
   "views": 48836,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=5tOAH2zMumw",
-  "outcome": "text-not-held",
-  "why": "'Serried Lines' (Heroes Teaching Conference collection, Bahá'í Blog): sets 'Abdu'l-Bahá's 'Verily God loveth those who, as though they were a solid wall, do battle for His Cause in serried lines!', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "music-inspired-by-serried-lines",
+  "texts": [
+   "en:selections-abdul-baha/207"
+  ]
  },
  {
   "n": 119,
@@ -1311,7 +1374,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=hmPFOZn2A48",
   "outcome": "text-not-held",
-  "why": "'Dominion is God' (Elika Mahony): Bahá'u'lláh's prayer for natural disasters ('Dominion is God's, the Lord of the seen and the unseen, the Lord of creation'); not in Daily's texts"
+  "why": "'Dominion is God' (Elika Mahony): Bahá'u'lláh's prayer for natural disasters ('Dominion is God's, the Lord of the seen and the unseen, the Lord of creation'); not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 124,
@@ -1333,8 +1396,11 @@
   "views": 42314,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=q1VfQ9czSUA",
-  "outcome": "text-not-held",
-  "why": "'So Powerful (Tanto Potente)' (Naim, English and Italian): 'Abdu'l-Bahá's 'So powerful is the light of unity that it can illuminate the whole earth', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "naim-so-powerful-tanto-potente",
+  "texts": [
+   "en:gleanings/132"
+  ]
  },
  {
   "n": 126,
@@ -1419,8 +1485,11 @@
   "views": 33658,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=jrVKl4ZcBAY",
-  "outcome": "text-not-held",
-  "why": "'The Light of Unity' (Luke Slott): 'Abdu'l-Bahá's 'God grant that the light of unity may envelop the whole earth...'; not in Daily's texts"
+  "outcome": "record",
+  "record": "luke-slott-the-light-of-unity-english",
+  "texts": [
+   "en:gleanings/7"
+  ]
  },
  {
   "n": 134,
@@ -1443,7 +1512,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=_lip5I9Z8RA",
   "outcome": "text-not-held",
-  "why": "'Behold the Candle': sets 'Abdu'l-Bahá's 'Behold a candle how it gives its light...', printed on the page; not in Daily's texts"
+  "why": "'Behold the Candle': sets 'Abdu'l-Bahá's 'Behold a candle how it gives its light...', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 136,
@@ -1550,8 +1619,11 @@
   "views": 27841,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=-skxQ3CXUCs",
-  "outcome": "text-not-held",
-  "why": "'Hlobisa' (Taraz, Nthabiseng & Page, in Zulu): sets Bahá'u'lláh's 'O God, my God! Attire mine head with the crown of justice...'; not in Daily's texts"
+  "outcome": "record",
+  "record": "taraz-nthabiseng-page-hlobisa",
+  "texts": [
+   "zu:epistle-son-wolf/133814718"
+  ]
  },
  {
   "n": 145,
@@ -1560,8 +1632,11 @@
   "views": 27051,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=766WYsdOaYo",
-  "outcome": "text-not-held",
-  "why": "'O That I Could Travel' (Sarah & Nava): 'Abdu'l-Bahá's 'O that I could travel, even though on foot and in the utmost poverty...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "sarah-nava-o-that-i-could-travel",
+  "texts": [
+   "en:tablets-divine-plan/254714407"
+  ]
  },
  {
   "n": 146,
@@ -1591,7 +1666,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=TICeoKFFsxY",
   "outcome": "text-not-held",
-  "why": "'Dominion' (Luke Slott, 'words from the Bahá'í Writings'): the same prayer for natural disasters; not in Daily's texts"
+  "why": "'Dominion' (Luke Slott, 'words from the Bahá'í Writings'): the same prayer for natural disasters; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 149,
@@ -1633,8 +1708,11 @@
   "views": 24857,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=E9c9DGbqWQo",
-  "outcome": "text-not-held",
-  "why": "'Treasure' (Colby Jeffers, hip-hop): quotes Bahá'u'lláh 'This is the month through which all other months have been illumined...'; not in Daily's texts"
+  "outcome": "record",
+  "record": "colby-jeffers-treasure",
+  "texts": [
+   "en:days-remembrance/317267723"
+  ]
  },
  {
   "n": 153,
@@ -1676,8 +1754,11 @@
   "views": 23654,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=InnEhUtjgao",
-  "outcome": "text-not-held",
-  "why": "'Blessed is the Spot' (Bahai Inspired, recited melodiously in English): a prayer of Bahá'u'lláh printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "bahai-inspired-blessed-is-the-spot",
+  "texts": [
+   "en:bahai-prayers/front-1"
+  ]
  },
  {
   "n": 157,
@@ -1801,8 +1882,11 @@
   "views": 20832,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=sroJ63CmhPc",
-  "outcome": "text-not-held",
-  "why": "'The Royal Falcon' (Paul Parrish, 1987 album 'Jewel in the Lotus'): sets Bahá'u'lláh's 'I am the Falcon of the Hand of the Almighty... I unfold the drooping wings of every broken bird', quoted on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "parrish-and-toppano-the-royal-falcon",
+  "texts": [
+   "en:tablets-bahaullah/374550898"
+  ]
  },
  {
   "n": 168,
@@ -1862,7 +1946,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=lhO6uyrfuRw",
   "outcome": "text-not-held",
-  "why": "'Refresh & Gladden My Spirit' (Angela Bryan; video by Melanie Price): a song based on 'Abdu'l-Bahá's prayer; not in Daily's texts"
+  "why": "'Refresh & Gladden My Spirit' (Angela Bryan; video by Melanie Price): a song based on 'Abdu'l-Bahá's prayer; not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  {
   "n": 174,
@@ -1956,8 +2040,11 @@
   "views": 16852,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=TtHXhG2ZCFI",
-  "outcome": "text-not-held",
-  "why": "'Marriage Prayer' (Tamara Duncan): 'Abdu'l-Bahá's marriage prayer ('O my Lord! These two bright orbs are wedded in Thy love...'), printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "tamara-duncan-marriage-prayer",
+  "texts": [
+   "en:bahai-prayers/general-90"
+  ]
  },
  {
   "n": 182,
@@ -2073,7 +2160,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=0hiqnw_4GtU",
   "outcome": "text-not-held",
-  "why": "'Refresh and Gladden' (aft1966): 'Abdu'l-Bahá's prayer ('words from the Baha'i Writings'); not in Daily's texts"
+  "why": "'Refresh and Gladden' (aft1966): 'Abdu'l-Bahá's prayer ('words from the Baha'i Writings'); not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  {
   "n": 193,
@@ -2083,7 +2170,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=qkaH9XOJD4s",
   "outcome": "text-not-held",
-  "why": "'Qul Allah'u Yakfi' (Bahai Glory): the page prints the Arabic and 'God is sufficient unto me; He verily is the All-Sufficing. In Him let the trusting trust'; not in Daily's texts"
+  "why": "'Qul Allah'u Yakfi' (Bahai Glory): the page prints the Arabic and 'God is sufficient unto me; He verily is the All-Sufficing. In Him let the trusting trust'; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 194,
@@ -2093,7 +2180,7 @@
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=7Bd5vXIihX0",
   "outcome": "text-not-held",
-  "why": "'Truthfulness is the Foundation' (Caity Bolton, in Swahili and English): 'Abdu'l-Bahá's 'Truthfulness is the foundation of all human virtues', printed on the page; not in Daily's texts"
+  "why": "'Truthfulness is the Foundation' (Caity Bolton, in Swahili and English): 'Abdu'l-Bahá's 'Truthfulness is the foundation of all human virtues', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 195,
@@ -2201,8 +2288,11 @@
   "views": 11656,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=cbH2EIPmIwk",
-  "outcome": "text-not-held",
-  "why": "'Egli vi soccorrerà (He will come to your aid)' (Anis & Shi, in Italian): 'Abdu'l-Bahá's 'He will come to your aid with invisible hosts...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "anis-shideh-egli-vi-soccorrera-he-will-come",
+  "texts": [
+   "it:selections-abdul-baha/157"
+  ]
  },
  {
   "n": 205,
@@ -2332,8 +2422,11 @@
   "views": 10330,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=jwlnVlExxr0",
-  "outcome": "text-not-held",
-  "why": "'Strive' (Joe Crone's music; a community learning video): 'Abdu'l-Bahá's words from Paris Talks ('Without action nothing in the material world can be accomplished...'), printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "margmml-strive-from-paris-talks-abdul-baha",
+  "texts": [
+   "en:paris-talks/26"
+  ]
  },
  {
   "n": 216,
@@ -2342,8 +2435,11 @@
   "views": 9677,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=GDi-stFNUxw",
-  "outcome": "text-not-held",
-  "why": "'Show That Love' (Goleta Burriston & Sophie Nelson): 'Abdu'l-Bahá's 'Love ye all religions and all races with a love that is true and sincere and show that love through deeds', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "goleta-burriston-sophie-show-that-love",
+  "texts": [
+   "en:selections-abdul-baha/34"
+  ]
  },
  {
   "n": 217,
@@ -2444,8 +2540,11 @@
   "views": 8707,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=EDeUdB4iMts",
-  "outcome": "text-not-held",
-  "why": "'El Valle de la Búsqueda' (Enrique Sabariego, in Spanish): the Valley of Search from Bahá'u'lláh's Seven Valleys, printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "enrique-sabariego-el-valle-de-la-busqueda",
+  "texts": [
+   "es:call-divine-beloved/233532682"
+  ]
  },
  {
   "n": 226,
@@ -2573,8 +2672,11 @@
   "views": 7374,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=-jGcufP1FPQ",
-  "outcome": "text-not-held",
-  "why": "'These are the Days' (Bryan Weber): quotations from Bahá'u'lláh's prayer for the Fast ('Thou hast endowed every hour of these days with a special virtue...'); a different Fast prayer from the one Daily holds, so not in Daily's texts"
+  "outcome": "record",
+  "record": "bryan-weber-these-are-the-days",
+  "texts": [
+   "en:prayers-meditations/85"
+  ]
  },
  {
   "n": 238,
@@ -2626,8 +2728,11 @@
   "views": 6847,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=ceoGQoHEWbI",
-  "outcome": "text-not-held",
-  "why": "'Olkoon Sydämenne Täynnä' (Finnish): 'Abdu'l-Bahá's 'Do not be content with showing friendship in words alone...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "alda-mea-onni-olkoon-sydamenne-taynna",
+  "texts": [
+   "fi:paris-talks/1"
+  ]
  },
  {
   "n": 243,
@@ -2666,8 +2771,11 @@
   "views": 6308,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=dqkhXlPUNTg",
-  "outcome": "text-not-held",
-  "why": "'O Divine Providence!' (Siria): a few lines of a prayer of 'Abdu'l-Bahá ('Help him to fling away his life; grant that for Thy sake, he be offered up'); not in Daily's texts"
+  "outcome": "record",
+  "record": "siria-o-divine-providence",
+  "texts": [
+   "en:selections-abdul-baha/190"
+  ]
  },
  {
   "n": 247,
@@ -2729,8 +2837,13 @@
   "views": 5579,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=NPwHmv5VnmA",
-  "outcome": "text-not-held",
-  "why": "'Conflictul și Lupta' (Romanian): 'Abdu'l-Bahá's 'When a thought of war arises, oppose it by a stronger thought of peace', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "maryam-nabil-conflictul-si-lupta-conflict-and-contention",
+  "texts": [
+   "ro:paris-talks/6",
+   "ro:will-testament-abdul-baha/007165175",
+   "ro:gleanings/5"
+  ]
  },
  {
   "n": 253,
@@ -2759,8 +2872,11 @@
   "views": 5182,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=SpcuzAJ3HoQ",
-  "outcome": "text-not-held",
-  "why": "'O seeker of Truth!' (Pejman): a prayer of 'Abdu'l-Bahá from Bahá'í Prayers; not in Daily's texts"
+  "outcome": "record",
+  "record": "pejman-o-seeker-of-truth",
+  "texts": [
+   "en:bahai-prayers/general-45"
+  ]
  },
  {
   "n": 256,
@@ -2851,8 +2967,11 @@
   "views": 4503,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=RyZXZC3WPD0",
-  "outcome": "text-not-held",
-  "why": "'Mubarak Hai Woh Jagah' (Urdu): 'Blessed is the spot', a tablet of Bahá'u'lláh in Urdu; not in Daily's texts"
+  "outcome": "record",
+  "record": "bahai-b-pakistan-urdu-bahai-prayer-mubarak-hai-woh",
+  "texts": [
+   "ur:bahai-prayers/front-1"
+  ]
  },
  {
   "n": 264,
@@ -2861,8 +2980,11 @@
   "views": 4473,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=UkovepJpDeY",
-  "outcome": "text-not-held",
-  "why": "'nur-i-ittifaq' (Luke Slott, Persian): 'Abdu'l-Bahá's 'light of unity' passage in Persian; not in Daily's texts"
+  "outcome": "record",
+  "record": "luke-slott-nur-i-ittifaq-the-light-of",
+  "texts": [
+   "fa:gleanings/7"
+  ]
  },
  {
   "n": 265,
@@ -2882,7 +3004,7 @@
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=3GMmpnzpeYM",
   "outcome": "text-not-held",
-  "why": "'Serve All Alike' (Bryan Weber): 'Abdu'l-Bahá's 'If thou seekest eternal glory, let thyself be humble and meek in the presence of the beloved of God; make thyself the servant of all, and serve all alike', printed on the page; not in Daily's texts"
+  "why": "'Serve All Alike' (Bryan Weber): 'Abdu'l-Bahá's 'If thou seekest eternal glory, let thyself be humble and meek in the presence of the beloved of God; make thyself the servant of all, and serve all alike', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  {
   "n": 267,
@@ -2921,8 +3043,11 @@
   "views": 3972,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=-wIiOSPmfE8",
-  "outcome": "text-not-held",
-  "why": "'De Heldere Stroom' (Dutch): 'Abdu'l-Bahá's 'O ye beloved of the Lord! Commit not that which will defile the limpid stream of love...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "rafael-efe-sabria-de-heldere-stroom-the-limpid-stream",
+  "texts": [
+   "nl:tablets-bahaullah/855275482"
+  ]
  },
  {
   "n": 271,
@@ -3000,8 +3125,11 @@
   "views": 3467,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=sEOU9lNpLSA",
-  "outcome": "text-not-held",
-  "why": "'La lumière de l'unité' (Luke Slott, French): 'Abdu'l-Bahá's 'God grant that the light of unity may envelop the whole earth...', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "luke-slott-la-lumiere-de-lunite-the-light",
+  "texts": [
+   "fr:gleanings/7"
+  ]
  },
  {
   "n": 278,
@@ -3123,8 +3251,11 @@
   "views": 2307,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=5dRLa53Kt9c",
-  "outcome": "text-not-held",
-  "why": "'Be Thou Ever Hopeful' (Global Arts Council, music by Alex Zografov): 'Abdu'l-Bahá's 'Be thou ever hopeful, for the bounties of God never cease to flow upon man', printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "globalartscouncil-be-thou-ever-hopeful",
+  "texts": [
+   "en:selections-abdul-baha/178"
+  ]
  },
  {
   "n": 290,
@@ -3146,8 +3277,11 @@
   "views": 2273,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=Q_OuwIxEUa8",
-  "outcome": "text-not-held",
-  "why": "'Love Is The Light' (The Bahá'í Trio): 'Abdu'l-Bahá's 'Love is the light that guideth in darkness, the living link that uniteth God with man', printed on the page in English and German; not in Daily's texts"
+  "outcome": "record",
+  "record": "the-bahai-trio-love-is-the-light",
+  "texts": [
+   "en:selections-abdul-baha/12"
+  ]
  },
  {
   "n": 292,
@@ -3331,8 +3465,11 @@
   "views": 1436,
   "bucket": "A",
   "url": "https://www.youtube.com/watch?v=rv-cMO1yL_I",
-  "outcome": "text-not-held",
-  "why": "'Service Prayer' (The Bahá'í Trio): Bahá'u'lláh's 'Do Thou destine for me, O my God, what will set me, at all times, towards Thee...', printed on the page in English and German; not in Daily's texts (it shares one line with a different prayer, Prayers and Meditations 163)"
+  "outcome": "record",
+  "record": "the-bahai-trio-service-prayer",
+  "texts": [
+   "en:prayers-meditations/150"
+  ]
  },
  {
   "n": 309,
@@ -3341,8 +3478,11 @@
   "views": 1396,
   "bucket": "C",
   "url": "https://www.youtube.com/watch?v=WoXXv25G41I",
-  "outcome": "text-not-held",
-  "why": "'The Fire Tablet' in Korean (Karim Rushdy, piano by Arlen Yanch, 13:11): Bahá'u'lláh's Fire Tablet; not in Daily's texts"
+  "outcome": "record",
+  "record": "arlen-yanch-the-fire-tablet-in-korean-piano",
+  "texts": [
+   "ko:bahai-prayers/special-2"
+  ]
  },
  {
   "n": 310,
@@ -3381,8 +3521,11 @@
   "views": 1342,
   "bucket": "B",
   "url": "https://www.youtube.com/watch?v=03_AvKwk_eU",
-  "outcome": "text-not-held",
-  "why": "'O Ye Roses' (Maggie): 'Abdu'l-Bahá's 'O ye roses in the garden of God's love! O ye bright lamps in the assemblage of His knowledge! May the soft breathings of God pass over you...' (Selections, p. 265), printed on the page; not in Daily's texts"
+  "outcome": "record",
+  "record": "margmml-o-ye-roses-from-the-writings",
+  "texts": [
+   "en:selections-abdul-baha/210"
+  ]
  },
  {
   "n": 314,

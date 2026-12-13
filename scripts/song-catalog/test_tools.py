@@ -3,7 +3,8 @@ import copy, contextlib, importlib.util, io, json, os, shutil, sys, tempfile, un
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from catalog_lib import count_of, popularity_of, dump_records, dump_texts, text_keys_of, prune_texts  # noqa: E402
+from catalog_lib import count_of, popularity_of, dump_records, dump_texts, text_keys_of, prune_texts, holds, merge_library  # noqa: E402
+import library  # noqa: E402
 from harvest import blocked  # noqa: E402
 from refresh_counts import refresh  # noqa: E402
 from playlist import rounded, videos_of, token_of, playlist_id  # noqa: E402
@@ -246,6 +247,86 @@ class TextPruning(unittest.TestCase):
         self.assertEqual(keep, {'en:hidden-words/ar-1', 'fr:gleanings/144'})
         texts = {'en:hidden-words/ar-1': {'paras': ['a']}, 'en:gleanings/144': {'paras': ['b']}}
         self.assertEqual(list(prune_texts(texts, keep)), ['en:hidden-words/ar-1'])
+
+
+    def test_a_text_the_words_were_identified_with_is_kept_and_the_missing_one_is_not(self):
+        # a Persian song of a passage Daily holds only in part in Persian: its words were compared with the English text (via)
+        recs = [{'texts': [{'lang': 'fa', 'work': 'gleanings', 'section': '7', 'paras': [2], 'via': 'en:gleanings/7'}]}]
+        keep = text_keys_of(recs)
+        self.assertEqual(keep, {'en:gleanings/7'})
+        texts = {'fa:gleanings/7': {'paras': ['x']}, 'en:gleanings/7': {'paras': ['a', 'b', 'c']}}
+        self.assertEqual(list(prune_texts(texts, keep)), ['en:gleanings/7'])
+
+
+class Library(unittest.TestCase):
+    PAGE = (
+        '<p class="c">\u2013 I \u2013</p>'
+        '<p class="zd"><a class="sf" id="111"></a><a class="td">1</a>Blessed is the spot,<sup><a href="#n1">1</a></sup> and the &amp; house.</p>'
+        '<p><a class="sf" id="222"></a>And the city.</p>'
+        '<p class="c">\u2013 II \u2013</p>'
+        '<p><a class="sf" id="333"></a>Another.</p>')
+
+    def test_a_paragraph_keeps_its_words_and_the_librarys_number_but_not_the_printed_number_or_footnote(self):
+        ps = library.paragraphs(self.PAGE)
+        self.assertEqual(ps[1]['t'], 'Blessed is the spot, and the & house.')
+        self.assertEqual((ps[1]['id'], ps[1]['cls']), ('111', 'zd'))
+        self.assertEqual((ps[2]['id'], ps[2]['cls']), ('222', ''))
+        self.assertIsNone(ps[0]['id'])
+
+    def test_numbered_sections_keep_the_id_of_each_paragraph(self):
+        secs = library.numbered_sections(self.PAGE)
+        self.assertEqual([x['id'] for x in secs], ['1', '2'])
+        self.assertEqual(secs[0]['paras'], ['Blessed is the spot, and the & house.', 'And the city.'])
+        self.assertEqual(secs[0]['pids'], ['111', '222'])
+        self.assertEqual(secs[1]['pids'], ['333'])
+
+    def test_a_page_read_for_words_matches_on_letters_only(self):
+        self.assertEqual(library.letters('Bah\u00e1\u2019u\u2019ll\u00e1h, the "Glory"!'), library.letters("Bah\u00e1'u'll\u00e1h the Glory"))
+
+
+class LibraryTexts(unittest.TestCase):
+    def lib(self, key, paras, at='900'):
+        return {key: {'paras': paras, 'author': 'A', 'source': 'S', 'ref': {'w': 'w', 's': 's'}, 'kind': 'library',
+                      'src': {'url': 'https://www.bahai.org/library/authoritative-texts/x.xhtml', 'fetched': '2026-12-13', 'at': at}}}
+
+    def test_a_passage_daily_does_not_show_is_read_wholly_from_the_library(self):
+        corpus = {}
+        self.assertEqual(merge_library(corpus, self.lib('en:gleanings/43', ['a', 'b'])), (1, 0))
+        self.assertEqual(corpus['en:gleanings/43']['libraryFrom'], 0)
+        self.assertEqual(corpus['en:gleanings/43']['src']['at'], '900')
+
+    def test_the_first_paragraphs_daily_holds_stay_daily_and_the_library_adds_the_rest(self):
+        corpus = {'en:gleanings/7': {'paras': ['Verily I say, this is the Day.'], 'src': {'url': 'daily', 'fetched': '2026-12-03'}, 'cr': None}}
+        added = merge_library(corpus, self.lib('en:gleanings/7', ['Verily, I say  this is the day', 'Great is this Day.', 'O thou!']))
+        self.assertEqual(added, (0, 1))
+        t = corpus['en:gleanings/7']
+        self.assertEqual((t['libraryFrom'], len(t['paras'])), (1, 3))
+        self.assertEqual(t['src']['at'], '900')
+
+    def test_a_text_daily_shows_that_differs_in_a_word_is_left_alone(self):
+        corpus = {'en:gleanings/7': {'paras': ['Verily I say, this is the Night.'], 'src': {'url': 'daily'}}}
+        self.assertEqual(merge_library(corpus, self.lib('en:gleanings/7', ['Verily I say, this is the Day.', 'More.'])), (0, 0))
+        self.assertNotIn('libraryFrom', corpus['en:gleanings/7'])
+        self.assertEqual(len(corpus['en:gleanings/7']['paras']), 1)
+
+    def test_a_text_daily_holds_in_full_is_never_replaced(self):
+        corpus = {'en:gleanings/43': {'paras': ['a', 'b'], 'src': {'url': 'daily'}}}
+        self.assertEqual(merge_library(corpus, self.lib('en:gleanings/43', ['a', 'b'])), (0, 0))
+        self.assertEqual(corpus['en:gleanings/43']['src'], {'url': 'daily'})
+
+    def test_a_text_is_held_for_a_record_only_when_it_has_the_paragraphs_the_record_sings(self):
+        h = {'paras': ['a', None, 'c']}
+        self.assertTrue(holds(h, [0, 2]))
+        self.assertFalse(holds(h, [1]))
+        self.assertFalse(holds(h, [3]))
+        self.assertFalse(holds(h, None))              # the whole text: a paragraph is missing
+        self.assertTrue(holds({'paras': ['a', 'b']}, None))
+
+    def test_the_text_file_writes_libraryFrom_after_the_daily_names(self):
+        out = dump_texts({'en:g/1': {'lang': 'en', 'passage': 'g/1', 'daily': ['g/1'], 'libraryFrom': 1, 'url': 'https://x', 'fetched': '2026-12-13', 'at': '5', 'paras': ['a', 'b']}})
+        self.assertLess(out.index('"daily"'), out.index('"libraryFrom"'))
+        self.assertLess(out.index('"libraryFrom"'), out.index('"url"'))
+        self.assertEqual(json.loads(out)['en:g/1']['libraryFrom'], 1)
 
 
 class SpanTests(unittest.TestCase):

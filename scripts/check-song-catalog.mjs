@@ -155,6 +155,18 @@ for (const [key, t] of Object.entries(texts)) {
   if (!/^https:\/\//.test(t.url ?? '')) err(w, 'needs "url": the exact page of the official text (from Daily\'s scripts/daily/sources)');
   if (!isDate(t.fetched)) err(w, 'needs "fetched": the date that page was downloaded (YYYY-MM-DD)');
   for (const o of t.sameAs ?? []) if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]+)?:[^/]+\/.+$/.test(o)) err(w, `sameAs "${o}" must look like lang:work/section`);
+  // where the words come from: Daily's data, or (for a passage Daily does not show) the official library's page
+  if (t.libraryFrom === undefined) {
+    if (!(t.daily ?? []).length) err(w, 'needs "daily" (the names Daily gives it) or "libraryFrom" (read from the official library): where do these words come from?');
+  } else if (!Number.isInteger(t.libraryFrom) || t.libraryFrom < 0 || t.libraryFrom >= (t.paras ?? []).length) {
+    err(w, `libraryFrom must be a whole number from 0 to ${(t.paras ?? []).length - 1}: the first paragraph read from the library`);
+  } else {
+    if (t.libraryFrom === 0 && (t.daily ?? []).length) err(w, 'libraryFrom 0 says Daily does not hold this text, yet it has "daily" names');
+    if (t.libraryFrom > 0 && !(t.daily ?? []).length) err(w, 'libraryFrom above 0 completes a text Daily holds in part, so it needs "daily"');
+    if (!/^https:\/\/www\.bahai\.org\/library\/authoritative-texts\//.test(t.url ?? '')) err(w, 'a text read from the library must come from a page of https://www.bahai.org/library/authoritative-texts/');
+    if (!/^\d+$/.test(t.at ?? '')) err(w, 'a text read from the library needs "at": the library\'s id of its first paragraph (https://www.bahai.org/r/<at> opens it)');
+    if ((t.paras ?? []).slice(t.libraryFrom).some((p) => p === null)) err(w, 'every paragraph read from the library must be held');
+  }
 }
 
 // ---------- recordings ----------
@@ -312,6 +324,15 @@ for (const { r, file, i } of records) {
     } else if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]+)?:[^/]+\/.+$/.test(t.via ?? '')) err(where, `texts[${ti}] ${key} is not held: needs "via", the held text of the same passage (lang:work/section) the words were compared with`);
     if (!entry) {
       if (!(r.flags ?? []).includes('text-not-held')) err(where, `texts[${ti}] ${key} is not in texts.json (flag "text-not-held" if the official text is not held yet)`);
+      const via = t.via ? texts[t.via] : undefined;
+      if (t.via && !via) err(where, `texts[${ti}].via ${t.via} is not in texts.json`);
+      else if (via) {
+        if (t.url !== via.url) err(where, `texts[${ti}].url differs from texts.json ${t.via}`);
+        if (t.fetched !== via.fetched) err(where, `texts[${ti}].fetched differs from texts.json ${t.via}`);
+        for (const p of t.paras ?? []) {
+          if (!Number.isInteger(p) || p < 0 || p >= via.paras.length || via.paras[p] === null) err(where, `texts[${ti}].paras has ${p}, outside ${t.via} or a paragraph of it that is not held`);
+        }
+      }
       held.push(null);
       return;
     }
@@ -409,8 +430,10 @@ if (SITE) {
       }
       const sf = path.join(SITE, 'scripts/daily/sources', `${t.lang}.json`);
       if (fs.existsSync(sf)) {
-        const theirs = JSON.parse(fs.readFileSync(sf, 'utf8')).passages?.[(t.daily ?? [])[0]];
-        if (theirs && theirs.url !== t.url) err(`texts.json ${key}`, `url differs from the one Daily records for ${t.daily[0]}`);
+        // a passage can have several names in Daily (a prayer-book number and a Selections number); the url is one Daily records for any of them
+        const passages = JSON.parse(fs.readFileSync(sf, 'utf8')).passages ?? {};
+        const urls = (t.daily ?? []).map((d) => passages[d]?.url).filter(Boolean);
+        if (urls.length && !urls.includes(t.url)) err(`texts.json ${key}`, `url differs from the one Daily records for ${t.daily.join(' / ')}`);
       }
     }
   }
@@ -472,8 +495,8 @@ function writeReview() {
     L(`Heard: ${counted.length ? `${counted.map((l) => `${PLAT[l.platform] ?? l.platform} ${fmt(l.count.n)} ${l.count.metric === 'index' ? 'popularity index (not added)' : l.count.metric}`).join(' + ')}${counted.filter((l) => COUNTED.includes(l.count.metric)).length > 1 ? ` = ${fmt(r.popularity)}` : ''} (read ${dates.join(', ')})` : 'no public count'}${missing.length && counted.length ? `; no count from ${missing.join(', ')}` : ''}${missing.length && !counted.length ? ` — ${missing.join(', ')}` : ''}`);
     L();
     L(`Text: ${r.texts.map((t) => {
-      const e = texts[`${t.lang}:${t.work}/${t.section}`];
-      return `${e?.source ?? `${t.work}/${t.section}`}${e?.author ? `, ${e.author}` : ''} (\`${t.lang}:${t.work}/${t.section}\`${t.paras ? `, paragraphs ${t.paras.join(', ')}` : ''})`;
+      const e = texts[t.via ?? `${t.lang}:${t.work}/${t.section}`];
+      return `${e?.source ?? `${t.work}/${t.section}`}${e?.author ? `, ${e.author}` : ''} (\`${t.lang}:${t.work}/${t.section}\`${t.paras ? `, paragraphs ${t.paras.join(', ')}` : ''}${t.via ? `; no official ${t.lang} text is held, the words were compared with \`${t.via}\`` : ''})`;
     }).join('; ')}`);
     L();
     for (const e of r.evidence ?? []) L(`Evidence — ${e.kind}: ${e.shows} ([page](${e.url}), read ${e.retrieved})`);

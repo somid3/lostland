@@ -319,8 +319,41 @@ def dump_records(recs):
 
 
 def text_keys_of(recordings):
-    """The keys ("lang:work/section") of the texts that these recordings name."""
-    return {f"{t['lang']}:{t['work']}/{t['section']}" for r in recordings for t in r['texts']}
+    """The keys ("lang:work/section") of the texts that these recordings rest on: the text a record names when it holds it,
+    else the text its `via` names (the held text of the same passage that the sung words were compared with)."""
+    return {t['via'] if t.get('via') else f"{t['lang']}:{t['work']}/{t['section']}" for r in recordings for t in r['texts']}
+
+
+def letters_only(s):
+    """A paragraph as its letters alone, lower case: two copies of a paragraph hold the same words when these are equal."""
+    return ''.join(c for c in s.lower() if c.isalpha())
+
+
+def holds(h, paras):
+    """Does the held text `h` (a dict with `paras`, None for a paragraph not held) have every one of `paras`, the paragraph numbers
+    a recording sings (all of its paragraphs when `paras` is None)?"""
+    return all(p is not None for p in h['paras']) if paras is None else all(i < len(h['paras']) and h['paras'][i] is not None for i in paras)
+
+
+def merge_library(corpus, lib):
+    """Add the passages cut from the official library (library-texts.json) to `corpus`, Daily's texts, in place; returns
+    (passages added, sections completed). A passage Daily does not show becomes a library text: `libraryFrom` 0, all of it read from
+    the library. A passage Daily shows under the same name keeps Daily's words. Only when Daily holds the first paragraphs of a long
+    section and these are, letter for letter, the start of the library's section is the rest added (`libraryFrom` = how many
+    paragraphs are Daily's); a text that differs in any word is left as Daily has it."""
+    added = extended = 0
+    for key, v in lib.items():
+        if key in corpus:
+            d = corpus[key]
+            n = len(d['paras'])
+            if len(v['paras']) > n and all(letters_only(a) == letters_only(b) for a, b in zip(d['paras'], v['paras'])):
+                corpus[key] = {**d, 'paras': v['paras'], 'src': v['src'], 'libraryFrom': n}
+                extended += 1
+            continue
+        corpus[key] = {'paras': v['paras'], 'author': v['author'], 'source': v['source'], 'ref': v['ref'], 'kind': 'library', 'cr': None,
+                       'yearLang': key.split(':', 1)[0], 'src': v['src'], 'libraryFrom': 0}
+        added += 1
+    return added, extended
 
 
 def prune_texts(texts, keep):
@@ -335,7 +368,7 @@ def dump_texts(texts):
     for ki, k in enumerate(keys):
         t = texts[k]
         out.append(f'  {j(k)}: {{')
-        names = ['lang', 'passage', 'daily', 'sameAs', 'author', 'source', 'url', 'fetched', 'at', 'credit', 'equivalence']
+        names = ['lang', 'passage', 'daily', 'libraryFrom', 'sameAs', 'author', 'source', 'url', 'fetched', 'at', 'credit', 'equivalence']
         for n in names:
             if n in t and t[n] is not None:
                 out.append(f'    {j(n)}: {j(t[n])},')

@@ -36,6 +36,40 @@
   ]
  },
  {
+  "id": "ezzatollah-rohani-seissan-tablet-of-ahmad",
+  "title": "لوح مبارک احمد",
+  "artist": "Ezzatollah Rohani Seissan",
+  "lang": "fa",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page has only the title (لوح مبارک احمد, \"the blessed Tablet of Ahmad\") and no words. The recording is in Persian; no official Persian text of the Tablet of Ahmad is held, so the sung words were not compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=MXjXsPWqrBA"
+   ]
+  ],
+  "texts": [
+   [
+    "fa",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 3",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 3",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "shadi-toloui-wallace-radiant-heart",
   "title": "Radiant Heart",
   "artist": "Shadi Toloui-Wallace",
@@ -58,6 +92,107 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 4",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "karim-rushdy-the-fire-tablet",
+  "title": "The Fire Tablet",
+  "artist": "Karim Rushdy",
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page says \"a reading of the Fire Tablet by Baha’u’llah\" (with music) and prints no words, so no read words could be compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=2TCObW_jL24"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-2",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 9",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 9",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "ali-youssefi-healing-prayer",
+  "title": "Healing Prayer (English & Arabic)",
+  "artist": "Ali Youssefi featuring Armin Kooshkebaghi",
+  "lang": "en",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=KyaInAiG1Xg",
+    "shows": "The page names the Healing Prayer (\"English & Arabic\") and prints lines of it (\"I call on Thee O Peerless One, O Eternal One, O Single One! Thou the Sufficing, Thou the Healing, Thou the Abiding...\"); it does not give the order in which the song sings the prayer."
+   }
+  ],
+  "min_coverage": 0.03,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=KyaInAiG1Xg"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-81",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 13",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 13",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "bahaivid-tablet-of-ahmad",
+  "title": "Tablet of Ahmad",
+  "artist": "Bahaivid",
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page names the Tablet of Ahmad (\"from the album of Grant Hindin Miller\") but prints no words, so no sung words could be compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=BTahmkQYysM"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 15",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 15",
     "read": "2026-12-12"
    }
   ]
@@ -87,6 +222,42 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 16",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "bahai919-strive-bahai-music-video",
+  "title": "STRIVE- Baha'i Music Video",
+  "artist": "bahai919",
+  "lang": "en",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=4y2WGjl_9n4",
+    "shows": "The page quotes \"Strive that your action day by day may be beautiful prayers.\" and says the song is based on ‘Abdu’l-Bahá’s talk of 1911. The sentence is the one in Paris Talks 26 (\"Therefore strive that your actions day by day may be beautiful prayers\"); the page gives no more of the song’s words."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=4y2WGjl_9n4"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "paris-talks/26",
+    [
+     6
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 17",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 17",
     "read": "2026-12-12"
    }
   ]
@@ -181,6 +352,33 @@
   ]
  },
  {
+  "id": "dash-crofts-blessed-is-the-spot",
+  "title": "Blessed is the spot",
+  "artist": "Dash Crofts (recorded by Tom Price)",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=fh10F3xw4x4"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 25",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 25",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "nabil-m-glory-be-unto-thee",
   "title": "Glory Be Unto Thee",
   "artist": "Nabil M.",
@@ -203,6 +401,110 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 26",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "nancy-ward-the-long-healing-prayer",
+  "title": "The Long Healing Prayer",
+  "artist": "Nancy Ward",
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page says the prayer \"is beautifully chanted by Nancy Ward\" and names it (the Long Healing Prayer) but prints no words, so no sung words could be compared.",
+  "form": "chant",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=seeatiK3dQg"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-81",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 29",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 29",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "jysep-goodna-at-all-times",
+  "title": "At All Times",
+  "artist": "JYSEP Goodna",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=Gp_7x8_g_-U"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/17",
+    [
+     7
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 33",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 33",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "sahar-hoda-find-me",
+  "title": "Find Me",
+  "artist": "Sahar & Hoda",
+  "lang": "en",
+  "flags": [
+   "match-less-certain"
+  ],
+  "confidence": "medium",
+  "notes": "The page prints the passage in another English translation than the official one the library holds; the passage is the same (Tablet of Maqṣúd, \"I am the Sun of Wisdom and the Ocean of Knowledge\").",
+  "force_not_verified": true,
+  "why_not": "The page prints an English rendering of the passage (\"Pass by whatever exists in this world and find Me. I am the Sun of Perception and the Ocean of Science...\") that is not the words of the official English text, so the sung words could not be compared with it line by line. The passage is the same (the official text reads \"seek none else but Me. I am the Sun of Wisdom and the Ocean of Knowledge\").",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=OY_McHozqFk",
+    "shows": "The page prints the quotation used for the lyrics: \"Pass by whatever exists in this world and find Me. I am the Sun of Perception and the Ocean of Science. I revive the withered ones and quicken the dead. I am that Light which ill...\" and says the song is based on the Writings of Bahá’u’lláh. It is another English rendering of the passage in the library’s Tablet of Maqṣúd."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=OY_McHozqFk"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 34",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 34",
     "read": "2026-12-12"
    }
   ]
@@ -235,6 +537,37 @@
   ]
  },
  {
+  "id": "the-joburg-bahai-be-a-bahai",
+  "title": "Be a Baha'i",
+  "artist": "the Joburg Baha'i Choir",
+  "lang": "en",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=ZD9hsSLTt-E"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "promulgation-universal-peace/134",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 37",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 37",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "nabilinho-create-in-me-a-pure-heart",
   "title": "Create In Me A Pure Heart",
   "artist": "nabilinho",
@@ -262,6 +595,70 @@
   ]
  },
  {
+  "id": "elika-mahony-rejoice-a-song-for-ridvan",
+  "title": "Rejoice - A song for Ridvan",
+  "artist": "Elika Mahony",
+  "lang": "en",
+  "notes": "Sung in six languages (English, Swahili, German, Chinese, Spanish and French); the page prints the words in all six, and only the English is compared with the official text.",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=OoHYUNYy6To"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "gleanings/14",
+    [
+     18
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 39",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 39",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "luke-slott-tablet-of-ahmad",
+  "title": "Tablet of Ahmad",
+  "artist": "Luke Slott",
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page says \"Words from the Writings of Bahá’u’lláh\" and links the Tablet of Ahmad, but prints no words, so no sung words could be compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=x3vHlXPnu3U"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 52",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 52",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "nadia-nura-verily-i-say",
   "title": "Verily I Say",
   "artist": "Nadia & Nura",
@@ -276,7 +673,9 @@
    [
     "en",
     "gleanings/7",
-    null
+    [
+     0
+    ]
    ]
   ],
   "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 54",
@@ -377,6 +776,35 @@
   ]
  },
  {
+  "id": "nabil-m-intone",
+  "title": "Intone",
+  "artist": "Nabil M.",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=eaZuJJTfYUI"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "gleanings/136",
+    [
+     1
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 64",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 64",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "luke-slott-healing",
   "title": "Healing",
   "artist": "Luke Slott",
@@ -436,6 +864,45 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 69",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "shadi-toloui-wallace-fire-tablet",
+  "title": "Fire Tablet",
+  "artist": "Shadi Toloui-Wallace & Shidan Toloui-Wallace",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=0XuutM2Dg40"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-2",
+    [
+     20,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 70",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 70",
     "read": "2026-12-12"
    }
   ]
@@ -536,7 +1003,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=xucCjjTYwwE",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40, so the passage is certain. The French words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -557,6 +1024,33 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 75",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "shadi-toloui-wallace-royal-falcon",
+  "title": "Royal Falcon",
+  "artist": "Shadi Toloui-Wallace",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=GR85lutJXV0"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 78",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 78",
     "read": "2026-12-12"
    }
   ]
@@ -645,6 +1139,165 @@
   ]
  },
  {
+  "id": "naim-z-naim-the-bab",
+  "title": "The Bab",
+  "artist": "Naim Z, Naim S & Negin",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=8qH6yCWVEBc"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-bab/1.4",
+    [
+     3,
+     13
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 87",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 87",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "luke-slott-promised-one",
+  "title": "Promised One",
+  "artist": "Luke Slott",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=Dnltu55_7x4"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-bab/2.57",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 88",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 88",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "ine-listen",
+  "title": "Listen",
+  "artist": "Ine",
+  "lang": "en",
+  "notes": "The page prints the passage in an older English translation than the one the library holds today; the passage is the same (the Seven Valleys, the Valley of Search’s companion passage on the songs of the spirit).",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=bPgKHDlKrZs",
+    "shows": "The page prints the quotation used for the lyrics: \"O My friend, listen with heart and soul to the songs of the spirit, and treasure them as thine own eyes. For the heavenly wisdoms, like the clouds of spring, will not rain down on the earth of men’s hearts forever...\" It is the same passage as the library’s text, in an older English translation, so its words could not be lined up with the held text."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=bPgKHDlKrZs"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "call-divine-beloved/580916946",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 89",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 89",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "luke-slott-tablet-of-the-wondrous-maiden",
+  "title": "Tablet of the Wondrous Maiden",
+  "artist": "Luke Slott",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=fnm_S9XXY5k"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "days-remembrance/767201593",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 100",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 100",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "bahai-choir-edgy-the-glory-of-god",
+  "title": "The Glory of God",
+  "artist": "Bahai Choir, Edgy Drama Mix and Young Mbazo",
+  "lang": "zu",
+  "flags": [
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "Sung in Zulu; the page quotes the English words, which are the official English text, but prints no Zulu words, so the sung words were not compared.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=ThJTGKYq4Fk",
+    "shows": "The page says the song is sung in Zulu and quotes the English: \"O God, my God! Attire mine head with the crown of justice, and my temple with the ornament of equity. Thou, verily, art the Possessor of all gifts and bounties.\""
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=ThJTGKYq4Fk"
+   ]
+  ],
+  "texts": [
+   [
+    "zu",
+    "epistle-son-wolf/133814718",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 104",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 104",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "music-inspired-by-solaced",
   "title": "Solaced",
   "artist": "Music Inspired by the Heroes Teaching Conference (Baha'i Blog)",
@@ -721,7 +1374,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=-kdylKHkxLA",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-14 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-14, so the passage is certain. The French words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -762,7 +1415,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=lXKkD_kBs6c",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:selections-bab/7.42 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:selections-bab/7.42, so the passage is certain. The French words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -802,7 +1455,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=JgnK2wpFTYk",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14 in Daily, so the passage is certain. The isiXhosa words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14, so the passage is certain. The isiXhosa words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -823,6 +1476,36 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 116",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "music-inspired-by-serried-lines",
+  "title": "Serried Lines",
+  "artist": "Music Inspired by the Heroes Teaching Conference (Baha'i Blog)",
+  "lang": "en",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=5tOAH2zMumw"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/207",
+    [
+     1
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 118",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 118",
     "read": "2026-12-12"
    }
   ]
@@ -884,6 +1567,36 @@
   ]
  },
  {
+  "id": "naim-so-powerful-tanto-potente",
+  "title": "So Powerful (Tanto Potente)",
+  "artist": "Naim",
+  "lang": "en",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=q1VfQ9czSUA"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "gleanings/132",
+    [
+     2
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 125",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 125",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "shadi-toloui-wallace-sheltered",
   "title": "Sheltered",
   "artist": "Shadi Toloui-Wallace",
@@ -938,6 +1651,35 @@
   ]
  },
  {
+  "id": "luke-slott-the-light-of-unity-english",
+  "title": "The Light Of Unity (English)",
+  "artist": "Luke Slott",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=jrVKl4ZcBAY"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 133",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 133",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "gus-emma-edelo-la-plume-du-tres-haut-the",
   "title": "La Plume du Très-Haut (The Pen of the Most High)",
   "artist": "Gus, Emma & Edelo",
@@ -952,7 +1694,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=7g_SewZwtQ4",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:gleanings/144 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:gleanings/144, so the passage is certain. The French words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -994,7 +1736,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=xtnS-cye3YM",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170 in Daily, so the passage is certain. The Swahili words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170, so the passage is certain. The Swahili words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -1061,7 +1803,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=gNI7gp9HEbI",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-2 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-2, so the passage is certain. The French words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -1155,7 +1897,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=AZpXKA_UgZU",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-3 in Daily, so the passage is certain. The siSwati words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-3, so the passage is certain. The siSwati words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -1178,6 +1920,73 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 143",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "taraz-nthabiseng-page-hlobisa",
+  "title": "Hlobisa",
+  "artist": "Taraz, Nthabiseng & Page",
+  "lang": "zu",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Zulu; the page prints the Zulu words and an English translation, but no official Zulu text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=-skxQ3CXUCs",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:epistle-son-wolf/133814718, so the passage is certain. The Zulu words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=-skxQ3CXUCs"
+   ]
+  ],
+  "texts": [
+   [
+    "zu",
+    "epistle-son-wolf/133814718",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 144",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 144",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "sarah-nava-o-that-i-could-travel",
+  "title": "O That I Could Travel",
+  "artist": "Sarah & Nava",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=766WYsdOaYo"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "tablets-divine-plan/254714407",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 145",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 145",
     "read": "2026-12-12"
    }
   ]
@@ -1215,6 +2024,34 @@
   ]
  },
  {
+  "id": "colby-jeffers-treasure",
+  "title": "Treasure",
+  "artist": "Colby Jeffers featuring Joel, Bill, Kishan, DJ and José María",
+  "lang": "en",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=E9c9DGbqWQo"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "days-remembrance/317267723",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 152",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 152",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "geoffrey-sarah-shadi-bestow-upon-me-a-heart",
   "title": "Bestow Upon Me a Heart",
   "artist": "Geoffrey, Sarah, Shadi & Hoda",
@@ -1237,6 +2074,35 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 153",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "bahai-inspired-blessed-is-the-spot",
+  "title": "Blessed is the Spot",
+  "artist": "Bahai Inspired",
+  "lang": "en",
+  "notes": "The title says it is recited in English and in Japanese (with English subtitles); only the English is compared with the official text.",
+  "form": "chant",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=InnEhUtjgao"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 156",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 156",
     "read": "2026-12-12"
    }
   ]
@@ -1340,7 +2206,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=iZIPlM-JcTg",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-31 in Daily, so the passage is certain. The Bislama words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-31, so the passage is certain. The Bislama words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -1388,6 +2254,33 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 166",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "parrish-and-toppano-the-royal-falcon",
+  "title": "The Royal Falcon",
+  "artist": "Parrish and Toppano",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=sroJ63CmhPc"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 167",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 167",
     "read": "2026-12-12"
    }
   ]
@@ -1540,6 +2433,33 @@
   ]
  },
  {
+  "id": "tamara-duncan-marriage-prayer",
+  "title": "Marriage Prayer",
+  "artist": "Tamara Duncan",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=TtHXhG2ZCFI"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-90",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 181",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 181",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "yoshie-aleksandar-healing-prayer",
   "title": "治癒の祈り (Healing prayer)",
   "artist": "Yoshie & Aleksandar",
@@ -1554,7 +2474,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=wUX3xu65B-0",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-76 in Daily, so the passage is certain. The Japanese words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-76, so the passage is certain. The Japanese words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -1685,6 +2605,46 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 203",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "anis-shideh-egli-vi-soccorrera-he-will-come",
+  "title": "Egli vi soccorrerà (He will come to your aid)",
+  "artist": "Anis & Shideh",
+  "lang": "it",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Italian; the page prints the Italian words and an English translation, but no official Italian text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=cbH2EIPmIwk",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:selections-abdul-baha/157, so the passage is certain. The Italian words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=cbH2EIPmIwk"
+   ]
+  ],
+  "texts": [
+   [
+    "it",
+    "selections-abdul-baha/157",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 204",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 204",
     "read": "2026-12-12"
    }
   ]
@@ -1908,6 +2868,64 @@
   ]
  },
  {
+  "id": "margmml-strive-from-paris-talks-abdul-baha",
+  "title": "STRIVE- from Paris Talks, Abdu'l Baha.",
+  "artist": "margmml",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=jwlnVlExxr0"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "paris-talks/26",
+    [
+     5
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 215",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 215",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "goleta-burriston-sophie-show-that-love",
+  "title": "Show That Love",
+  "artist": "Goleta Burriston & Sophie Nelson",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=GDi-stFNUxw"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/34",
+    [
+     4
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 216",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 216",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "elina-mea-nader-create",
   "title": "Create",
   "artist": "Elina, Mea, Nader, Pedram & Annika",
@@ -2021,6 +3039,46 @@
   ]
  },
  {
+  "id": "enrique-sabariego-el-valle-de-la-busqueda",
+  "title": "El Valle de la Busqueda",
+  "artist": "Enrique Sabariego",
+  "lang": "es",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Spanish; the page prints the Spanish words and an English translation, but no official Spanish text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=EDeUdB4iMts",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:call-divine-beloved/233532682, so the passage is certain. The Spanish words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=EDeUdB4iMts"
+   ]
+  ],
+  "texts": [
+   [
+    "es",
+    "call-divine-beloved/233532682",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 225",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 225",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "colin-shoemaker-gott-genugt-god-sufficeth",
   "title": "Gott Genügt (God Sufficeth)",
   "artist": "Colin Shoemaker",
@@ -2035,7 +3093,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=oHhihAc04XM",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40 in Daily, so the passage is certain. The German words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40, so the passage is certain. The German words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -2076,7 +3134,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=bi3G430MlYo",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14 in Daily, so the passage is certain. The Swedish words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14, so the passage is certain. The Swedish words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -2116,7 +3174,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=leOIH8K-hG4",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170 in Daily, so the passage is certain. The Finnish words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170, so the passage is certain. The Finnish words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -2137,6 +3195,41 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 234",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "bryan-weber-these-are-the-days",
+  "title": "These are the Days",
+  "artist": "Bryan Weber",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=-jGcufP1FPQ"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "prayers-meditations/85",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 237",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 237",
     "read": "2026-12-12"
    }
   ]
@@ -2164,6 +3257,75 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 239",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "alda-mea-onni-olkoon-sydamenne-taynna",
+  "title": "Olkoon Sydämenne Täynnä",
+  "artist": "Alda, Mea, Onni, Nader & Pedram",
+  "lang": "fi",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Finnish; the page prints the Finnish words and an English translation, but no official Finnish text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=ceoGQoHEWbI",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:paris-talks/1, so the passage is certain. The Finnish words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=ceoGQoHEWbI"
+   ]
+  ],
+  "texts": [
+   [
+    "fi",
+    "paris-talks/1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 242",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 242",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "siria-o-divine-providence",
+  "title": "O Divine Providence!",
+  "artist": "Siria",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=dqkhXlPUNTg"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/190",
+    [
+     10
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 246",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 246",
     "read": "2026-12-12"
    }
   ]
@@ -2210,6 +3372,83 @@
   ]
  },
  {
+  "id": "maryam-nabil-conflictul-si-lupta-conflict-and-contention",
+  "title": "Conflictul și Lupta (Conflict and Contention)",
+  "artist": "Maryam & Nabil",
+  "lang": "ro",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Romanian; the page prints the Romanian words and an English translation, but no official Romanian text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=NPwHmv5VnmA",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:paris-talks/6, en:will-testament-abdul-baha/007165175, en:gleanings/5, so the passage is certain. The Romanian words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=NPwHmv5VnmA"
+   ]
+  ],
+  "texts": [
+   [
+    "ro",
+    "paris-talks/6",
+    null
+   ],
+   [
+    "ro",
+    "will-testament-abdul-baha/007165175",
+    null
+   ],
+   [
+    "ro",
+    "gleanings/5",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 252",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 252",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "pejman-o-seeker-of-truth",
+  "title": "O seeker of Truth!",
+  "artist": "Pejman",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=SpcuzAJ3HoQ"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-45",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 255",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 255",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "fleur-tessa-o-fab-yr-ysbryd-o-son",
   "title": "O Fab Yr Ysbryd (O Son of Spirit)",
   "artist": "Fleur & Tessa",
@@ -2224,7 +3463,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=-EKrsBjyQJY",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-1 in Daily, so the passage is certain. The Welsh words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-1, so the passage is certain. The Welsh words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -2335,6 +3574,122 @@
   ]
  },
  {
+  "id": "bahai-b-pakistan-urdu-bahai-prayer-mubarak-hai-woh",
+  "title": "Urdu Baha'i Prayer: Mubarak Hai Woh Jagah-Blessed is the spot- Sama Qaemi-NeakAkhtar",
+  "artist": "Baha'i B.Pakistan",
+  "lang": "ur",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page says it is an Urdu translation and transliteration of \"Blessed is the spot\" and prints no words; no official Urdu text is held, so the words were not compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=RyZXZC3WPD0"
+   ]
+  ],
+  "texts": [
+   [
+    "ur",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 263",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 263",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "luke-slott-nur-i-ittifaq-the-light-of",
+  "title": "nur-i-ittifaq (The Light of Unity - Persian)",
+  "artist": "Luke Slott",
+  "lang": "fa",
+  "flags": [
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "Sung in Persian; the page prints the Persian sentence and its transliteration but no English, and no official Persian text is held, so the words were not compared. The title names it as the Persian version of the song The Light of Unity (see the English version of the same song).",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=UkovepJpDeY",
+    "shows": "The page prints the Persian words with a transliteration (\"Insha’a-lláh, áfáq bi-núri ittifáq munavvar shawad...\"); they are not from an official source and are not checked. The title says it is the Persian version of “The Light of Unity”."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=UkovepJpDeY"
+   ]
+  ],
+  "texts": [
+   [
+    "fa",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 264",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 264",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "rafael-efe-sabria-de-heldere-stroom-the-limpid-stream",
+  "title": "De Heldere Stroom (The Limpid Stream)",
+  "artist": "Rafael, Efe, Sabria & Maarten",
+  "lang": "nl",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Dutch; the page prints the Dutch words and an English translation, but no official Dutch text is held yet.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=-wIiOSPmfE8",
+    "shows": "The page prints an English translation of the words; it matches the English text of en:tablets-bahaullah/855275482, so the passage is certain. The Dutch words on the page are not from an official source and are not checked."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=-wIiOSPmfE8"
+   ]
+  ],
+  "texts": [
+   [
+    "nl",
+    "tablets-bahaullah/855275482",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 270",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 270",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "payam-i-badi-o-son-of-spirit-hidden-words",
   "title": "O Son of Spirit (Hidden Words, Arabic 1)",
   "artist": "Payam-ï Badí",
@@ -2423,6 +3778,48 @@
   ]
  },
  {
+  "id": "luke-slott-la-lumiere-de-lunite-the-light",
+  "title": "La lumière de l'unité (The Light of Unity - French)",
+  "artist": "Luke Slott",
+  "lang": "fr",
+  "flags": [
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "Sung in French; the page prints the French sentence but no English, and no official French text is held, so the words were not compared. The title names it as the French version of the song The Light of Unity (see the English version of the same song).",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=sEOU9lNpLSA",
+    "shows": "The page prints the French words (\"Dieu veuille que la lumière de l’unité puisse envelopper la terre entière...\"); they are not from an official source and are not checked. The title says it is the French version of “The Light of Unity”."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=sEOU9lNpLSA"
+   ]
+  ],
+  "texts": [
+   [
+    "fr",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 277",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 277",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "physical-existence-films-o-son-of-being-en-espanol",
   "title": "O Son of Being (en español)",
   "artist": "Physical Existence Films",
@@ -2460,6 +3857,42 @@
   ]
  },
  {
+  "id": "globalartscouncil-be-thou-ever-hopeful",
+  "title": "Be Thou Ever Hopeful",
+  "artist": "GlobalArtsCouncil",
+  "lang": "en",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=5dRLa53Kt9c",
+    "shows": "The page quotes two sentences as the text (\"Be thou ever hopeful for the bounties of God never cease to flow upon man\", \"Man is under all conditions immersed in a sea of God’s blessings\") and credits it to the Holy Writings. Both are in this passage; the page does not give the song’s lyrics or their order."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=5dRLa53Kt9c"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/178",
+    [
+     0
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 289",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 289",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "the-bahai-trio-most-great-dispensation",
   "title": "Most Great Dispensation",
   "artist": "The Baha'i Trio",
@@ -2482,6 +3915,36 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 290",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "the-bahai-trio-love-is-the-light",
+  "title": "Love Is The Light",
+  "artist": "The Bahá'i Trio",
+  "lang": "en",
+  "min_coverage": 0.1,
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=Q_OuwIxEUa8"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/12",
+    [
+     0
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 291",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 291",
     "read": "2026-12-12"
    }
   ]
@@ -2596,7 +4059,7 @@
    {
     "kind": "quoted-text",
     "url": "https://www.youtube.com/watch?v=EbPJ6kCN9Og",
-    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-12 in Daily, so the passage is certain. The Chinese words on the page are not from an official source and are not checked."
+    "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-12, so the passage is certain. The Chinese words on the page are not from an official source and are not checked."
    }
   ],
   "links": [
@@ -2652,6 +4115,104 @@
    {
     "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
     "at": "position 305",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "the-bahai-trio-service-prayer",
+  "title": "Service Prayer",
+  "artist": "The Bahá'i Trio",
+  "lang": "en",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=rv-cMO1yL_I",
+    "shows": "The page prints the prayer in English and in German (\"Do Thou destine for me, O My God, what will set me, at all times, towards Thee...\"). The English is the last two paragraphs of Prayers and Meditations 150, apart from a few typed words (“chord”, “whatsover”, “Most-High”); the page does not give the song’s lyrics or their order."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=rv-cMO1yL_I"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "prayers-meditations/150",
+    [
+     6,
+     7
+    ]
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 308",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 308",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "arlen-yanch-the-fire-tablet-in-korean-piano",
+  "title": "The Fire Tablet - in Korean (Piano",
+  "artist": "Arlen Yanch)",
+  "lang": "ko",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "force_not_verified": true,
+  "why_not": "The page says it is the Fire Tablet of Baha’u’llah in Korean (voice of Yoon Chan, piano by Arlen Yanch) and prints no words; no official Korean text is held, so the words were not compared.",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=WoXXv25G41I"
+   ]
+  ],
+  "texts": [
+   [
+    "ko",
+    "bahai-prayers/special-2",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 309",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 309",
+    "read": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "margmml-o-ye-roses-from-the-writings",
+  "title": "O Ye Roses- from the writings of Abdu'l Baha",
+  "artist": "margmml",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=03_AvKwk_eU"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/210",
+    null
+   ]
+  ],
+  "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 313",
+  "foundIn": [
+   {
+    "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1",
+    "at": "position 313",
     "read": "2026-12-12"
    }
   ]

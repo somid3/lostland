@@ -9,7 +9,7 @@
 decisions.json is {video id: decision}; a video with no decision and a strong lyric match (bucket A) is taken as it is:
 the best matching text, the language of that text. A decision is one of
   {"skip": "<why>", "kind": "faith-song" | "not-bahai" | "unmatched" | "instrumental" | "duplicate"}   -> not a record; listed in the results
-  {"sung": ["xh", "isiXhosa"]}      a song in a language Daily does not hold whose page prints the English translation: the record
+  {"sung": ["xh", "isiXhosa"]}      a song in a language the catalog holds no text for whose page prints the English translation: the record
                                      gets that language, the English passage, the flag text-not-held and no spans (like the Chinese sample)
   {"texts": [["en", "bahai-prayers/general-42", null]], "lang": "en", "title": "...", "artist": "...",
    "flags": [...], "confidence": "...", "notes": "...", "force_not_verified": true, "why_not": "..."}            -> a record (any field is optional
@@ -22,7 +22,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, HERE)
 
 PASS = ('lang', 'title', 'artist', 'flags', 'confidence', 'notes', 'force_not_verified', 'why_not', 'form', 'inDaily', 'news',
-        'lyric_markers', 'lyric_note', 'evidence_extra', 'fix_extra', 'verification')
+        'lyric_markers', 'lyric_note', 'evidence_extra', 'fix_extra', 'verification', 'min_coverage')
 
 
 def slug(s, words=6):
@@ -77,9 +77,9 @@ def existing_ids(batch=None):
 
 
 SECTIONS = [
-    ('record', 'Added to the catalog', 'The recording sings a text Daily holds; the record points at the passage.'),
+    ('record', 'Added to the catalog', "The recording sings a text the catalog holds (one Daily shows, or one cut from the official library); the record points at the passage."),
     ('already-in-catalog', 'Already in the catalog', 'A record from an earlier batch has this video.'),
-    ('text-not-held', "Sing the Writings, but the text is not in Daily", 'No passage to point at yet. Adding the text to Daily (or News) would let these be added.'),
+    ('text-not-held', "Sing the Writings, but no official text is held", 'No passage to point at yet. Adding the official text (cut from the library, as library.py does, or shown by Daily) would let these be added.'),
     ('faith-song', 'About the Faith, no passage', 'Original words (or only based on the Writings): there is no passage to highlight.'),
     ('original-other', 'Original songs, not clearly about the Faith', ''),
     ('not-bahai', 'Not Bahá\'í songs', ''),
@@ -182,7 +182,7 @@ if __name__ == '__main__':
                 e.setdefault('confidence', 'high')
                 e.setdefault('why_not', f'Sung in {name}; the page prints the {name} words and an English translation, but no official {name} text is held yet.')
                 e['evidence_extra'] = e.get('evidence_extra', []) + [{'kind': 'quoted-text', 'url': r['url'], 'shows':
-                    f"The page prints an English translation of the words; it matches the English text of {', '.join(matched)} in Daily, so the passage is certain. "
+                    f"The page prints an English translation of the words; it matches the English text of {', '.join(matched)}, so the passage is certain. "
                     f"The {name} words on the page are not from an official source and are not checked."}]
             e = {'id': base if used[base] == 1 else f'{base}-{used[base]}', **e, 'links': [['youtube', r['url']]], 'texts': texts,
                  'origin': f"{source}, position {r['n']}",

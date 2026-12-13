@@ -24,8 +24,22 @@
   ]
  },
  "MXjXsPWqrBA": {
-  "kind": "text-not-held",
-  "skip": "Tablet of Ahmad, chanted in Persian (14:35); Daily does not hold the Tablet of Ahmad"
+  "texts": [
+   [
+    "fa",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "lang": "fa",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page has only the title (لوح مبارک احمد, \"the blessed Tablet of Ahmad\") and no words. The recording is in Persian; no official Persian text of the Tablet of Ahmad is held, so the sung words were not compared.",
+  "id": "ezzatollah-rohani-seissan-tablet-of-ahmad"
  },
  "U141AajCCuA": {
   "title": "Radiant Heart",
@@ -44,8 +58,20 @@
   "skip": "a prayer of 'Abdu'l-Bahá in Persian, in the voice of Sonbol Taefi; the page does not say which prayer"
  },
  "2TCObW_jL24": {
-  "kind": "text-not-held",
-  "skip": "The Fire Tablet read to music by Arlen Yanch (16:50); a reading, and Daily does not hold the Fire Tablet"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-2",
+    null
+   ]
+  ],
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page says \"a reading of the Fire Tablet by Baha’u’llah\" (with music) and prints no words, so no read words could be compared."
  },
  "B412Ij9IAnc": {
   "kind": "faith-song",
@@ -60,20 +86,62 @@
   "skip": "'Queen of Carmel' (lyrics and music Jean Rebstock Murday, Global Music 1997): an original song about the Faith, no passage"
  },
  "KyaInAiG1Xg": {
-  "kind": "text-not-held",
-  "skip": "'Healing Prayer (English & Arabic)': the page prints an excerpt ('I call on Thee O Peerless One, O Eternal One, O Single One! Thou the Sufficing, Thou the Healing, Thou the Abiding...') that is not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-81",
+    null
+   ]
+  ],
+  "title": "Healing Prayer (English & Arabic)",
+  "artist": "Ali Youssefi featuring Armin Kooshkebaghi",
+  "min_coverage": 0.03,
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=KyaInAiG1Xg",
+    "shows": "The page names the Healing Prayer (\"English & Arabic\") and prints lines of it (\"I call on Thee O Peerless One, O Eternal One, O Single One! Thou the Sufficing, Thou the Healing, Thou the Abiding...\"); it does not give the order in which the song sings the prayer."
+   }
+  ],
+  "id": "ali-youssefi-healing-prayer"
  },
  "hAIMNRhM5Sw": {
   "kind": "faith-song",
   "skip": "'The Photograph' (Alan McKay and Sonbol Taefi): an original song for the centenary of 'Abdu'l-Bahá's travels to the West"
  },
  "BTahmkQYysM": {
-  "kind": "text-not-held",
-  "skip": "Tablet of Ahmad (Grant Hindin Miller's setting); Daily does not hold the Tablet of Ahmad"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page names the Tablet of Ahmad (\"from the album of Grant Hindin Miller\") but prints no words, so no sung words could be compared."
  },
  "4y2WGjl_9n4": {
-  "kind": "text-not-held",
-  "skip": "'Strive' sets 'Abdu'l-Bahá's words 'Strive that your actions day by day may be beautiful prayers' (a talk of 1911); not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "paris-talks/26",
+    [
+     6
+    ]
+   ]
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=4y2WGjl_9n4",
+    "shows": "The page quotes \"Strive that your action day by day may be beautiful prayers.\" and says the song is based on ‘Abdu’l-Bahá’s talk of 1911. The sentence is the one in Paris Talks 26 (\"Therefore strive that your actions day by day may be beautiful prayers\"); the page gives no more of the song’s words."
+   }
+  ]
  },
  "IQrWYGxtpdw": {
   "texts": [
@@ -108,20 +176,42 @@
   "skip": "'Prayer in Hindi'; no description, so which prayer is not stated"
  },
  "fh10F3xw4x4": {
-  "kind": "text-not-held",
-  "skip": "'Blessed is the spot' (a tablet of Bahá'u'lláh; voice Dash Crofts, recorded by Tom Price); the page prints it, but Daily does not hold it"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "title": "Blessed is the spot",
+  "artist": "Dash Crofts (recorded by Tom Price)",
+  "id": "dash-crofts-blessed-is-the-spot"
  },
  "bzGPwBevxV0": {
-  "kind": "text-not-held",
-  "skip": "Persian prayer printed on the page (titled Tablet of Ahmad, 12:24): 'O Lord! The sincere friends are afflicted...'; not in Daily's Persian texts"
+  "kind": "unmatched",
+  "skip": "Titled \"لوح مبارک احمد\" (Tablet of Ahmad, 12:24), but the page prints a different Persian prayer (\"O Lord! The sincere friends are afflicted...\"); title and page disagree, so which text is sung is not settled"
  },
  "jLnfWlGxw0c": {
   "kind": "unmatched",
   "skip": "'Rise' (Afshin Toufighian and Ali Youssefi): the page says the words are from the Hidden Words but does not say which"
  },
  "seeatiK3dQg": {
-  "kind": "text-not-held",
-  "skip": "The Long Healing Prayer, chanted by Nancy Ward (22:30); Daily does not hold the Long Healing Prayer"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-81",
+    null
+   ]
+  ],
+  "form": "chant",
+  "title": "The Long Healing Prayer",
+  "artist": "Nancy Ward",
+  "force_not_verified": true,
+  "confidence": "high",
+  "flags": [
+   "match-from-title"
+  ],
+  "why_not": "The page says the prayer \"is beautifully chanted by Nancy Ward\" and names it (the Long Healing Prayer) but prints no words, so no sung words could be compared."
  },
  "NRwyAwfuZiU": {
   "kind": "faith-song",
@@ -136,24 +226,70 @@
   "skip": "Persian prayer of 'Abdu'l-Bahá ('O compassionate Lord, free this heart from every attachment'); not in Daily's Persian texts"
  },
  "Gp_7x8_g_-U": {
-  "kind": "text-not-held",
-  "skip": "'At All Times' (JYSEP Goodna): 'Abdu'l-Bahá's 'At all times do I speak of you and call you to mind. I pray unto the Lord, and with tears I implore Him to rain down all these blessings upon you...', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/17",
+    [
+     7
+    ]
+   ]
+  ]
  },
  "lmR8KCne3kM": {
   "kind": "text-not-held",
-  "skip": "'God is sufficient unto me' (Tom Price, from the 1992 World Congress): a verse not in Daily's texts"
+  "skip": "'God is sufficient unto me' (Tom Price, from the 1992 World Congress): a verse not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "ZD9hsSLTt-E": {
-  "kind": "text-not-held",
-  "skip": "'Be a Baha'i' (Joburg Baha'i Choir): lyrics adapted from 'Abdu'l-Bahá's 'Let each one of you be as a lamp shining forth with the light of the virtues of the world of humanity... Be illumined, be spiritual, be divine, be glorious, be quickened of God, be a Baha'i', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "promulgation-universal-peace/134",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "min_coverage": 0.1
  },
  "OY_McHozqFk": {
-  "kind": "text-not-held",
-  "skip": "'Find Me' (Sahar & Hoda): sets Bahá'u'lláh's 'Pass by whatever exists in this world and find Me. I am the Sun of Perception...'; the page prints it, but it is not in Daily's texts (the shortlist took it for a song about the Faith)"
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ],
+  "force_not_verified": true,
+  "confidence": "medium",
+  "flags": [
+   "match-less-certain"
+  ],
+  "why_not": "The page prints an English rendering of the passage (\"Pass by whatever exists in this world and find Me. I am the Sun of Perception and the Ocean of Science...\") that is not the words of the official English text, so the sung words could not be compared with it line by line. The passage is the same (the official text reads \"seek none else but Me. I am the Sun of Wisdom and the Ocean of Knowledge\").",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=OY_McHozqFk",
+    "shows": "The page prints the quotation used for the lyrics: \"Pass by whatever exists in this world and find Me. I am the Sun of Perception and the Ocean of Science. I revive the withered ones and quicken the dead. I am that Light which ill...\" and says the song is based on the Writings of Bahá’u’lláh. It is another English rendering of the passage in the library’s Tablet of Maqṣúd."
+   }
+  ],
+  "notes": "The page prints the passage in another English translation than the official one the library holds; the passage is the same (Tablet of Maqṣúd, \"I am the Sun of Wisdom and the Ocean of Knowledge\")."
  },
  "OoHYUNYy6To": {
-  "kind": "text-not-held",
-  "skip": "'Rejoice, a song for Ridván' (Elika Mahony, in six languages: English, Swahili, German, Chinese, Spanish and French): sets Bahá'u'lláh's 'Rejoice with exceeding gladness, O people of Bahá, as ye call to remembrance the Day of supreme felicity...', printed on the page in all six languages; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "gleanings/14",
+    [
+     18
+    ]
+   ]
+  ],
+  "min_coverage": 0.1,
+  "title": "Rejoice - A song for Ridvan",
+  "artist": "Elika Mahony",
+  "notes": "Sung in six languages (English, Swahili, German, Chinese, Spanish and French); the page prints the words in all six, and only the English is compared with the official text."
  },
  "UdkvhFgCoMk": {
   "kind": "original-other",
@@ -177,11 +313,11 @@
  },
  "NwcKoFt5uIQ": {
   "kind": "text-not-held",
-  "skip": "'The Fire' (Denzil & Ephrim Aumua): sets a tablet of 'Abdu'l-Bahá ('O thou lamp who art enkindled with the fire of the Love of God!'); the page prints it, but it is not in Daily's texts"
+  "skip": "'The Fire' (Denzil & Ephrim Aumua): sets a tablet of ‘Abdu’l-Bahá (\"O thou lamp who art enkindled with the fire of the Love of God!\"), printed on the page; not in Daily. It is not in the library’s authoritative texts either (only in an older 1909 translation, \"Tablets of Abdul-Baha Abbas\", on the old Reference Library), so no official text is held"
  },
  "Iq0Ki4AIbDI": {
   "kind": "text-not-held",
-  "skip": "'Refresh and Gladden my Spirit' (JB Eckl, 'Abdu'l-Bahá's prayer, sung to an original melody); not in Daily's texts"
+  "skip": "'Refresh and Gladden my Spirit' (JB Eckl, 'Abdu'l-Bahá's prayer, sung to an original melody); not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  "hmKVcqAUwQ8": {
   "kind": "unmatched",
@@ -204,8 +340,20 @@
   "skip": "video about the ascension of 'Abdu'l-Bahá (28 November 1921); the page prints no words, no passage"
  },
  "x3vHlXPnu3U": {
-  "kind": "text-not-held",
-  "skip": "Tablet of Ahmad, set by Luke Slott (17:16); Daily does not hold the Tablet of Ahmad"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-1",
+    null
+   ]
+  ],
+  "lang": "en",
+  "flags": [
+   "match-from-title"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page says \"Words from the Writings of Bahá’u’lláh\" and links the Tablet of Ahmad, but prints no words, so no sung words could be compared."
  },
  "j58Zd_aPnQc": {
   "kind": "unmatched",
@@ -221,7 +369,7 @@
  },
  "xLMzspc-Khw": {
   "kind": "text-not-held",
-  "skip": "'Refresh and Gladden' (Jamesley): 'Abdu'l-Bahá's prayer 'Oh God! Refresh and gladden my spirit...' with chords on the page; not in Daily's texts"
+  "skip": "'Refresh and Gladden' (Jamesley): 'Abdu'l-Bahá's prayer 'Oh God! Refresh and gladden my spirit...' with chords on the page; not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  "Bg4VWhaFUkc": {
   "kind": "faith-song",
@@ -252,8 +400,15 @@
   "why_not": "The page names the prayer ('Baha'i prayer for assistance revealed by The Bab', English and Arabic) but does not print its words."
  },
  "eaZuJJTfYUI": {
-  "kind": "text-not-held",
-  "skip": "'Intone' (Nabil M.): sets Bahá'u'lláh's 'Intone, O My servant, the verses of God that have been received by thee...'; printed on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "gleanings/136",
+    [
+     1
+    ]
+   ]
+  ]
  },
  "k0j3oXvKQzQ": {
   "kind": "unmatched",
@@ -261,15 +416,34 @@
  },
  "bbv8PjZ26GQ": {
   "kind": "text-not-held",
-  "skip": "'Arise' (Ethan Crofts): sets '...arise, and rest assured that you will be with Me. Tomorrow you shall witness what God has decreed.'; printed on the page, but not in Daily's texts"
+  "skip": "'Arise' (Ethan Crofts): words of the Báb as quoted in The Dawn-Breakers (\"...arise, and rest assured that you will be with Me. Tomorrow you shall witness what God has decreed.\"), printed on the page; The Dawn-Breakers is a history, not one of the texts held, and the words are not in Selections from the Writings of the Báb"
  },
  "o4-NeRSIAZ4": {
   "kind": "original-other",
   "skip": "'Divine Tapestry' (Smith and Dragoman, album 'Open the Gates'): an original piece"
  },
  "0XuutM2Dg40": {
-  "kind": "text-not-held",
-  "skip": "'Fire Tablet' (Shadi and Shidan Toloui-Wallace): the Fire Tablet's words ('Were it not for the cold, how would the heat of Thy words prevail...') are on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/special-2",
+    [
+     20,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   ]
+  ],
+  "title": "Fire Tablet",
+  "artist": "Shadi Toloui-Wallace & Shidan Toloui-Wallace"
  },
  "eVn-3rhKn9k": {
   "kind": "faith-song",
@@ -284,8 +458,15 @@
   "skip": "'Blessed Is The Spot': a 60-second animation from a children's prayer book, not a song"
  },
  "GR85lutJXV0": {
-  "kind": "text-not-held",
-  "skip": "'Royal Falcon' (Shadi Toloui-Wallace): sets Bahá'u'lláh's 'I am the Sun of Wisdom and the Ocean of Knowledge...'; printed on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ],
+  "title": "Royal Falcon",
+  "artist": "Shadi Toloui-Wallace"
  },
  "MCgECrSqahM": {
   "kind": "original-other",
@@ -308,16 +489,42 @@
   "skip": "'Look at me, follow me, be as I am': a Bahá'í song; the page gives no source and the words are not in Daily's texts"
  },
  "8qH6yCWVEBc": {
-  "kind": "text-not-held",
-  "skip": "'The Bab' (Naim Z, Naim S & Negin): sets the Báb's 'I am the Primal Point from which have been generated all created things...'; printed on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-bab/1.4",
+    [
+     3,
+     13
+    ]
+   ]
+  ]
  },
  "Dnltu55_7x4": {
-  "kind": "text-not-held",
-  "skip": "'Promised One' (Luke Slott): the Báb's 'I am the Mystic Fane which the Hand of Omnipotence hath reared...' (Qayyúmu'l-Asmá' ch. 94, Selections from the Writings of the Báb p.74), printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-bab/2.57",
+    null
+   ]
+  ]
  },
  "bPgKHDlKrZs": {
-  "kind": "text-not-held",
-  "skip": "'Listen' (Ine): sets Bahá'u'lláh's 'O My friend, listen with heart and soul to the songs of the spirit...'; printed on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "call-divine-beloved/580916946",
+    null
+   ]
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=bPgKHDlKrZs",
+    "shows": "The page prints the quotation used for the lyrics: \"O My friend, listen with heart and soul to the songs of the spirit, and treasure them as thine own eyes. For the heavenly wisdoms, like the clouds of spring, will not rain down on the earth of men’s hearts forever...\" It is the same passage as the library’s text, in an older English translation, so its words could not be lined up with the held text."
+   }
+  ],
+  "notes": "The page prints the passage in an older English translation than the one the library holds today; the passage is the same (the Seven Valleys, the Valley of Search’s companion passage on the songs of the spirit)."
  },
  "w3WEqRiwKHw": {
   "kind": "unmatched",
@@ -357,11 +564,16 @@
  },
  "F0xJbTb04ic": {
   "kind": "text-not-held",
-  "skip": "'My name is 'Abdu'l-Bahá: the Servant of Bahá' (SugarSheddingL): 'Abdu'l-Bahá's words 'My name is 'Abdu'l-Bahá. My qualification is 'Abdu'l-Bahá...'; not in Daily's texts"
+  "skip": "'My name is 'Abdu'l-Bahá: the Servant of Bahá' (SugarSheddingL): 'Abdu'l-Bahá's words 'My name is 'Abdu'l-Bahá. My qualification is 'Abdu'l-Bahá...'; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "fnm_S9XXY5k": {
-  "kind": "text-not-held",
-  "skip": "Tablet of the Wondrous Maiden (Ḥúr-i-‘Ujáb), set by Luke Slott (12:32); not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "days-remembrance/767201593",
+    null
+   ]
+  ]
  },
  "uili-_T9sgI": {
   "kind": "faith-song",
@@ -446,8 +658,29 @@
   "skip": "'Eshgh Manam' (Behzad Khoshmashrab): based on a poem of Mansur al-Hallaj that is cited in a prayer of 'Abdu'l-Bahá; the words are the poem's"
  },
  "ThJTGKYq4Fk": {
-  "kind": "text-not-held",
-  "skip": "'The Glory of God' (Bahá'í Choir, Edgy Drama Mix and Young Mbazo, in Zulu): sets Bahá'u'lláh's 'O God, my God! Attire mine head with the crown of justice...'; printed on the page, but not in Daily's texts"
+  "texts": [
+   [
+    "zu",
+    "epistle-son-wolf/133814718",
+    null
+   ]
+  ],
+  "lang": "zu",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Zulu; the page quotes the English words, which are the official English text, but prints no Zulu words, so the sung words were not compared.",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=ThJTGKYq4Fk",
+    "shows": "The page says the song is sung in Zulu and quotes the English: \"O God, my God! Attire mine head with the crown of justice, and my temple with the ornament of equity. Thou, verily, art the Possessor of all gifts and bounties.\""
+   }
+  ],
+  "title": "The Glory of God",
+  "artist": "Bahai Choir, Edgy Drama Mix and Young Mbazo"
  },
  "xw9TYDGJSX8": {
   "kind": "faith-song",
@@ -473,16 +706,26 @@
   "why_not": "The page names the prayer ('a prayer by the Báb', Qul: Allah yakfi min kull shay') but does not print its words; the Arabic text is not held, the English (Bahá'í Prayers general-40) is."
  },
  "4cu4znN7TAQ": {
-  "kind": "text-not-held",
-  "skip": "'The Promised One, The Prince of Peace' (nooreign): the page quotes Bahá'u'lláh (Gleanings, p. 92, 'Every man of insight will, in this day, readily admit that the counsels which the Pen of this wronged One hath revealed...'); not in Daily's texts; not clear that it is sung"
+  "kind": "unmatched",
+  "skip": "\"The Promised One, The Prince of Peace\" (nooreign): the page quotes one line of Bahá’u’lláh (Gleanings, \"Every man of insight will, in this day, readily admit...\") and does not say that it is sung; the song’s words are not given"
  },
  "v2SePQ_zP4Q": {
   "kind": "original-other",
   "skip": "'Oneness' (Nabil & Karim): an original song"
  },
  "5tOAH2zMumw": {
-  "kind": "text-not-held",
-  "skip": "'Serried Lines' (Heroes Teaching Conference collection, Bahá'í Blog): sets 'Abdu'l-Bahá's 'Verily God loveth those who, as though they were a solid wall, do battle for His Cause in serried lines!', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/207",
+    [
+     1
+    ]
+   ]
+  ],
+  "min_coverage": 0.1,
+  "title": "Serried Lines",
+  "artist": "Music Inspired by the Heroes Teaching Conference (Baha'i Blog)"
  },
  "o5QgWlWf71E": {
   "kind": "unmatched",
@@ -498,11 +741,11 @@
  },
  "hmPFOZn2A48": {
   "kind": "text-not-held",
-  "skip": "'Dominion is God' (Elika Mahony): Bahá'u'lláh's prayer for natural disasters ('Dominion is God's, the Lord of the seen and the unseen, the Lord of creation'); not in Daily's texts"
+  "skip": "'Dominion is God' (Elika Mahony): Bahá'u'lláh's prayer for natural disasters ('Dominion is God's, the Lord of the seen and the unseen, the Lord of creation'); not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "TICeoKFFsxY": {
   "kind": "text-not-held",
-  "skip": "'Dominion' (Luke Slott, 'words from the Bahá'í Writings'): the same prayer for natural disasters; not in Daily's texts"
+  "skip": "'Dominion' (Luke Slott, 'words from the Bahá'í Writings'): the same prayer for natural disasters; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "8qk0jHXDmcM": {
   "kind": "unmatched",
@@ -525,12 +768,19 @@
   "skip": "'Be Unrestrained' (Heroes Teaching Conference collection, Bahá'í Blog): the page prints no words and names no text"
  },
  "jrVKl4ZcBAY": {
-  "kind": "text-not-held",
-  "skip": "'The Light of Unity' (Luke Slott): 'Abdu'l-Bahá's 'God grant that the light of unity may envelop the whole earth...'; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ]
  },
  "_lip5I9Z8RA": {
   "kind": "text-not-held",
-  "skip": "'Behold the Candle': sets 'Abdu'l-Bahá's 'Behold a candle how it gives its light...', printed on the page; not in Daily's texts"
+  "skip": "'Behold the Candle': sets 'Abdu'l-Bahá's 'Behold a candle how it gives its light...', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "m7PnPPEUw70": {
   "kind": "original-other",
@@ -541,12 +791,26 @@
   "skip": "Hindi song at the opening ceremony of the Terraces on Mount Carmel (May 2001); the page prints no words"
  },
  "-skxQ3CXUCs": {
-  "kind": "text-not-held",
-  "skip": "'Hlobisa' (Taraz, Nthabiseng & Page, in Zulu): sets Bahá'u'lláh's 'O God, my God! Attire mine head with the crown of justice...'; not in Daily's texts"
+  "sung": [
+   "zu",
+   "Zulu"
+  ],
+  "texts": [
+   [
+    "en",
+    "epistle-son-wolf/133814718",
+    null
+   ]
+  ]
  },
  "766WYsdOaYo": {
-  "kind": "text-not-held",
-  "skip": "'O That I Could Travel' (Sarah & Nava): 'Abdu'l-Bahá's 'O that I could travel, even though on foot and in the utmost poverty...', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "tablets-divine-plan/254714407",
+    null
+   ]
+  ]
  },
  "DImAcL1ea8g": {
   "kind": "faith-song",
@@ -581,8 +845,17 @@
   "skip": "'Power Over All Things' (Anise K ft. Nathaniel, 2017 bicentenary song): the page prints no words"
  },
  "E9c9DGbqWQo": {
-  "kind": "text-not-held",
-  "skip": "'Treasure' (Colby Jeffers, hip-hop): quotes Bahá'u'lláh 'This is the month through which all other months have been illumined...'; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "days-remembrance/317267723",
+    null
+   ]
+  ],
+  "min_coverage": 0.1,
+  "title": "Treasure",
+  "artist": "Colby Jeffers featuring Joel, Bill, Kishan, DJ and José María",
+  "id": "colby-jeffers-treasure"
  },
  "iPNEm295WK4": {
   "kind": "faith-song",
@@ -593,8 +866,17 @@
   "skip": "'Fire and Gold' (Shadi Toloui-Wallace, album 'Verdant Isle'): a live performance of an original song"
  },
  "InnEhUtjgao": {
-  "kind": "text-not-held",
-  "skip": "'Blessed is the Spot' (Bahai Inspired, recited melodiously in English): a prayer of Bahá'u'lláh printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "form": "chant",
+  "title": "Blessed is the Spot",
+  "artist": "Bahai Inspired",
+  "notes": "The title says it is recited in English and in Japanese (with English subtitles); only the English is compared with the official text."
  },
  "MBez9ZzoVRE": {
   "kind": "unmatched",
@@ -613,12 +895,25 @@
   "skip": "'Paradigm' (Colby Jeffers and AWU): an original song"
  },
  "q1VfQ9czSUA": {
-  "kind": "text-not-held",
-  "skip": "'So Powerful (Tanto Potente)' (Naim, English and Italian): 'Abdu'l-Bahá's 'So powerful is the light of unity that it can illuminate the whole earth', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "gleanings/132",
+    [
+     2
+    ]
+   ]
+  ],
+  "min_coverage": 0.1
  },
  "sroJ63CmhPc": {
-  "kind": "text-not-held",
-  "skip": "'The Royal Falcon' (Paul Parrish, 1987 album 'Jewel in the Lotus'): sets Bahá'u'lláh's 'I am the Falcon of the Hand of the Almighty... I unfold the drooping wings of every broken bird', quoted on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/374550898",
+    null
+   ]
+  ]
  },
  "DcNOorYsTFo": {
   "kind": "original-other",
@@ -642,7 +937,7 @@
  },
  "lhO6uyrfuRw": {
   "kind": "text-not-held",
-  "skip": "'Refresh & Gladden My Spirit' (Angela Bryan; video by Melanie Price): a song based on 'Abdu'l-Bahá's prayer; not in Daily's texts"
+  "skip": "'Refresh & Gladden My Spirit' (Angela Bryan; video by Melanie Price): a song based on 'Abdu'l-Bahá's prayer; not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  "Yyojt4QycPs": {
   "kind": "faith-song",
@@ -688,8 +983,13 @@
   "why_not": "The title is Nepali for 'Thy name is my healing', the first words of the healing prayer; the page prints no words."
  },
  "TtHXhG2ZCFI": {
-  "kind": "text-not-held",
-  "skip": "'Marriage Prayer' (Tamara Duncan): 'Abdu'l-Bahá's marriage prayer ('O my Lord! These two bright orbs are wedded in Thy love...'), printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-90",
+    null
+   ]
+  ]
  },
  "MFheNx5AMSA": {
   "kind": "original-other",
@@ -725,15 +1025,15 @@
  },
  "0hiqnw_4GtU": {
   "kind": "text-not-held",
-  "skip": "'Refresh and Gladden' (aft1966): 'Abdu'l-Bahá's prayer ('words from the Baha'i Writings'); not in Daily's texts"
+  "skip": "'Refresh and Gladden' (aft1966): 'Abdu'l-Bahá's prayer ('words from the Baha'i Writings'); not in Daily's texts. No official text is held: the prayer is not in the library’s Bahá’í Prayers; a memorandum of the Universal House of Justice’s Research Department (5 June 2006) says all attempts to find its original text have so far failed, and a letter on behalf of the House (6 June 2004) lets the friends use it"
  },
  "qkaH9XOJD4s": {
   "kind": "text-not-held",
-  "skip": "'Qul Allah'u Yakfi' (Bahai Glory): the page prints the Arabic and 'God is sufficient unto me; He verily is the All-Sufficing. In Him let the trusting trust'; not in Daily's texts"
+  "skip": "'Qul Allah'u Yakfi' (Bahai Glory): the page prints the Arabic and 'God is sufficient unto me; He verily is the All-Sufficing. In Him let the trusting trust'; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "7Bd5vXIihX0": {
   "kind": "text-not-held",
-  "skip": "'Truthfulness is the Foundation' (Caity Bolton, in Swahili and English): 'Abdu'l-Bahá's 'Truthfulness is the foundation of all human virtues', printed on the page; not in Daily's texts"
+  "skip": "'Truthfulness is the Foundation' (Caity Bolton, in Swahili and English): 'Abdu'l-Bahá's 'Truthfulness is the foundation of all human virtues', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "nKfCSBmJNuA": {
   "kind": "unmatched",
@@ -760,8 +1060,17 @@
   "skip": "'I Believe' (Colby Jeffers and Awu): an original song"
  },
  "cbH2EIPmIwk": {
-  "kind": "text-not-held",
-  "skip": "'Egli vi soccorrerà (He will come to your aid)' (Anis & Shi, in Italian): 'Abdu'l-Bahá's 'He will come to your aid with invisible hosts...', printed on the page; not in Daily's texts"
+  "sung": [
+   "it",
+   "Italian"
+  ],
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/157",
+    null
+   ]
+  ]
  },
  "U4EKrrrMCvU": {
   "kind": "original-other",
@@ -824,12 +1133,26 @@
   "why_not": "The page says the words are 'taken from a Bahai prayer' and the title names the prayer; the page prints no words."
  },
  "jwlnVlExxr0": {
-  "kind": "text-not-held",
-  "skip": "'Strive' (Joe Crone's music; a community learning video): 'Abdu'l-Bahá's words from Paris Talks ('Without action nothing in the material world can be accomplished...'), printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "paris-talks/26",
+    [
+     5
+    ]
+   ]
+  ]
  },
  "GDi-stFNUxw": {
-  "kind": "text-not-held",
-  "skip": "'Show That Love' (Goleta Burriston & Sophie Nelson): 'Abdu'l-Bahá's 'Love ye all religions and all races with a love that is true and sincere and show that love through deeds', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/34",
+    [
+     4
+    ]
+   ]
+  ]
  },
  "rdgoanpjMZE": {
   "kind": "not-bahai",
@@ -864,8 +1187,17 @@
   "skip": "'Hai Nath' (Baha'i Hindi): 'a short Bahá'í prayer in Hindi revealed by the Báb'; the page does not say which prayer"
  },
  "EDeUdB4iMts": {
-  "kind": "text-not-held",
-  "skip": "'El Valle de la Búsqueda' (Enrique Sabariego, in Spanish): the Valley of Search from Bahá'u'lláh's Seven Valleys, printed on the page; not in Daily's texts"
+  "sung": [
+   "es",
+   "Spanish"
+  ],
+  "texts": [
+   [
+    "en",
+    "call-divine-beloved/233532682",
+    null
+   ]
+  ]
  },
  "R1JShzITBmg": {
   "kind": "faith-song",
@@ -900,8 +1232,23 @@
   "skip": "'Fetters' (Tara Ellis, Dawnbreaker Collective): an original song"
  },
  "-jGcufP1FPQ": {
-  "kind": "text-not-held",
-  "skip": "'These are the Days' (Bryan Weber): quotations from Bahá'u'lláh's prayer for the Fast ('Thou hast endowed every hour of these days with a special virtue...'); a different Fast prayer from the one Daily holds, so not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "prayers-meditations/85",
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ]
+   ]
+  ],
+  "title": "These are the Days",
+  "artist": "Bryan Weber"
  },
  "-C911pDccUc": {
   "kind": "faith-song",
@@ -916,8 +1263,17 @@
   "skip": "'Embrace The World' (Green Acre youth week): a song written by the youth"
  },
  "ceoGQoHEWbI": {
-  "kind": "text-not-held",
-  "skip": "'Olkoon Sydämenne Täynnä' (Finnish): 'Abdu'l-Bahá's 'Do not be content with showing friendship in words alone...', printed on the page; not in Daily's texts"
+  "sung": [
+   "fi",
+   "Finnish"
+  ],
+  "texts": [
+   [
+    "en",
+    "paris-talks/1",
+    null
+   ]
+  ]
  },
  "TGPQpK_F6vI": {
   "kind": "original-other",
@@ -932,8 +1288,15 @@
   "skip": "'El tesoro' (Arsham Evoghli): the page has no description"
  },
  "dqkhXlPUNTg": {
-  "kind": "text-not-held",
-  "skip": "'O Divine Providence!' (Siria): a few lines of a prayer of 'Abdu'l-Bahá ('Help him to fling away his life; grant that for Thy sake, he be offered up'); not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/190",
+    [
+     10
+    ]
+   ]
+  ]
  },
  "6B-aScmCC_c": {
   "texts": [
@@ -978,8 +1341,27 @@
   "skip": "'Eternidad' (Arrayanes), over photographs of the Bahá'í House of Worship of South America: an original song"
  },
  "NPwHmv5VnmA": {
-  "kind": "text-not-held",
-  "skip": "'Conflictul și Lupta' (Romanian): 'Abdu'l-Bahá's 'When a thought of war arises, oppose it by a stronger thought of peace', printed on the page; not in Daily's texts"
+  "sung": [
+   "ro",
+   "Romanian"
+  ],
+  "texts": [
+   [
+    "en",
+    "paris-talks/6",
+    null
+   ],
+   [
+    "en",
+    "will-testament-abdul-baha/007165175",
+    null
+   ],
+   [
+    "en",
+    "gleanings/5",
+    null
+   ]
+  ]
  },
  "SIUvab9uLiI": {
   "kind": "faith-song",
@@ -990,8 +1372,13 @@
   "skip": "'Baha'i Hidden Word' (Liz Lachmar): the page does not say which Hidden Word"
  },
  "SpcuzAJ3HoQ": {
-  "kind": "text-not-held",
-  "skip": "'O seeker of Truth!' (Pejman): a prayer of 'Abdu'l-Bahá from Bahá'í Prayers; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-45",
+    null
+   ]
+  ]
  },
  "70mcS_JiToo": {
   "kind": "unmatched",
@@ -1006,12 +1393,46 @@
   "skip": "'Je suis un oiseau' (Isingforlyrics, French): a tablet of 'Abdu'l-Bahá to the believers of Canada and the United States; the passage is not identified"
  },
  "RyZXZC3WPD0": {
-  "kind": "text-not-held",
-  "skip": "'Mubarak Hai Woh Jagah' (Urdu): 'Blessed is the spot', a tablet of Bahá'u'lláh in Urdu; not in Daily's texts"
+  "texts": [
+   [
+    "ur",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "lang": "ur",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page says it is an Urdu translation and transliteration of \"Blessed is the spot\" and prints no words; no official Urdu text is held, so the words were not compared."
  },
  "UkovepJpDeY": {
-  "kind": "text-not-held",
-  "skip": "'nur-i-ittifaq' (Luke Slott, Persian): 'Abdu'l-Bahá's 'light of unity' passage in Persian; not in Daily's texts"
+  "texts": [
+   [
+    "fa",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ],
+  "lang": "fa",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in Persian; the page prints the Persian sentence and its transliteration but no English, and no official Persian text is held, so the words were not compared. The title names it as the Persian version of the song The Light of Unity (see the English version of the same song).",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=UkovepJpDeY",
+    "shows": "The page prints the Persian words with a transliteration (\"Insha’a-lláh, áfáq bi-núri ittifáq munavvar shawad...\"); they are not from an official source and are not checked. The title says it is the Persian version of “The Light of Unity”."
+   }
+  ]
  },
  "ELjuki3IuTI": {
   "kind": "unmatched",
@@ -1019,7 +1440,7 @@
  },
  "3GMmpnzpeYM": {
   "kind": "text-not-held",
-  "skip": "'Serve All Alike' (Bryan Weber): 'Abdu'l-Bahá's 'If thou seekest eternal glory, let thyself be humble and meek in the presence of the beloved of God; make thyself the servant of all, and serve all alike', printed on the page; not in Daily's texts"
+  "skip": "'Serve All Alike' (Bryan Weber): 'Abdu'l-Bahá's 'If thou seekest eternal glory, let thyself be humble and meek in the presence of the beloved of God; make thyself the servant of all, and serve all alike', printed on the page; not in Daily's texts. The official library pages read for this (the prayer book, Prayers and Meditations, Gleanings, Selections from ‘Abdu’l‑Bahá, the Báb, Paris Talks, Promulgation, the Tablets, Days of Remembrance, the Seven Valleys, the Epistle to the Son of the Wolf, the Divine Plan) do not have it (searched 2026-12-13)."
  },
  "zi2pr-jPeJ0": {
   "kind": "unmatched",
@@ -1034,8 +1455,17 @@
   "skip": "'Education is Not a Crime' (Colby Jeffers ft. Lucy Brand): an original song for the campaign about the Bahá'ís denied education in Iran"
  },
  "-wIiOSPmfE8": {
-  "kind": "text-not-held",
-  "skip": "'De Heldere Stroom' (Dutch): 'Abdu'l-Bahá's 'O ye beloved of the Lord! Commit not that which will defile the limpid stream of love...', printed on the page; not in Daily's texts"
+  "sung": [
+   "nl",
+   "Dutch"
+  ],
+  "texts": [
+   [
+    "en",
+    "tablets-bahaullah/855275482",
+    null
+   ]
+  ]
  },
  "uWXWupmPhxY": {
   "kind": "unmatched",
@@ -1069,8 +1499,29 @@
   "why_not": "Sung in Lao; the title ('Say God Sufficeth') names the Báb's prayer, but the page prints no words and no official Lao text is held."
  },
  "sEOU9lNpLSA": {
-  "kind": "text-not-held",
-  "skip": "'La lumière de l'unité' (Luke Slott, French): 'Abdu'l-Bahá's 'God grant that the light of unity may envelop the whole earth...', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "fr",
+    "gleanings/7",
+    [
+     2
+    ]
+   ]
+  ],
+  "lang": "fr",
+  "flags": [
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "Sung in French; the page prints the French sentence but no English, and no official French text is held, so the words were not compared. The title names it as the French version of the song The Light of Unity (see the English version of the same song).",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=sEOU9lNpLSA",
+    "shows": "The page prints the French words (\"Dieu veuille que la lumière de l’unité puisse envelopper la terre entière...\"); they are not from an official source and are not checked. The title says it is the French version of “The Light of Unity”."
+   }
+  ]
  },
  "4zo0XIvxKo8": {
   "kind": "unmatched",
@@ -1341,12 +1792,34 @@
   "skip": "Song by Yuri Petukhov in Russian welcoming the Bahá'í Faith to Ukraine: original words"
  },
  "5dRLa53Kt9c": {
-  "kind": "text-not-held",
-  "skip": "'Be Thou Ever Hopeful' (Global Arts Council, music by Alex Zografov): 'Abdu'l-Bahá's 'Be thou ever hopeful, for the bounties of God never cease to flow upon man', printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/178",
+    [
+     0
+    ]
+   ]
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=5dRLa53Kt9c",
+    "shows": "The page quotes two sentences as the text (\"Be thou ever hopeful for the bounties of God never cease to flow upon man\", \"Man is under all conditions immersed in a sea of God’s blessings\") and credits it to the Holy Writings. Both are in this passage; the page does not give the song’s lyrics or their order."
+   }
+  ]
  },
  "Q_OuwIxEUa8": {
-  "kind": "text-not-held",
-  "skip": "'Love Is The Light' (The Bahá'í Trio): 'Abdu'l-Bahá's 'Love is the light that guideth in darkness, the living link that uniteth God with man', printed on the page in English and German; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/12",
+    [
+     0
+    ]
+   ]
+  ],
+  "min_coverage": 0.1
  },
  "KbH_6SKplA8": {
   "kind": "faith-song",
@@ -1432,8 +1905,21 @@
   "skip": "'Diese wunderbare Welt' (watchaut): a Bahá'í children's song in German; original words"
  },
  "WoXXv25G41I": {
-  "kind": "text-not-held",
-  "skip": "'The Fire Tablet' in Korean (Karim Rushdy, piano by Arlen Yanch, 13:11): Bahá'u'lláh's Fire Tablet; not in Daily's texts"
+  "texts": [
+   [
+    "ko",
+    "bahai-prayers/special-2",
+    null
+   ]
+  ],
+  "lang": "ko",
+  "flags": [
+   "match-from-title",
+   "text-not-held"
+  ],
+  "force_not_verified": true,
+  "confidence": "high",
+  "why_not": "The page says it is the Fire Tablet of Baha’u’llah in Korean (voice of Yoon Chan, piano by Arlen Yanch) and prints no words; no official Korean text is held, so the words were not compared."
  },
  "RAfv1XnhAD4": {
   "kind": "original-other",
@@ -1448,8 +1934,13 @@
   "skip": "'The Promised One' (Sam Intharaphithak, in Lao): an original song"
  },
  "03_AvKwk_eU": {
-  "kind": "text-not-held",
-  "skip": "'O Ye Roses' (Maggie): 'Abdu'l-Bahá's 'O ye roses in the garden of God's love! O ye bright lamps in the assemblage of His knowledge! May the soft breathings of God pass over you...' (Selections, p. 265), printed on the page; not in Daily's texts"
+  "texts": [
+   [
+    "en",
+    "selections-abdul-baha/210",
+    null
+   ]
+  ]
  },
  "pZOA1hwp0C8": {
   "kind": "unmatched",
@@ -1524,8 +2015,23 @@
   "skip": "'New Baha'i Bhajan released on the occasion of the Bicentennial Celebrations' (Vibhuti Sharma): an original bhajan; the page has no description"
  },
  "rv-cMO1yL_I": {
-  "kind": "text-not-held",
-  "skip": "'Service Prayer' (The Bahá'í Trio): Bahá'u'lláh's 'Do Thou destine for me, O my God, what will set me, at all times, towards Thee...', printed on the page in English and German; not in Daily's texts (it shares one line with a different prayer, Prayers and Meditations 163)"
+  "texts": [
+   [
+    "en",
+    "prayers-meditations/150",
+    [
+     6,
+     7
+    ]
+   ]
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=rv-cMO1yL_I",
+    "shows": "The page prints the prayer in English and in German (\"Do Thou destine for me, O My God, what will set me, at all times, towards Thee...\"). The English is the last two paragraphs of Prayers and Meditations 150, apart from a few typed words (“chord”, “whatsover”, “Most-High”); the page does not give the song’s lyrics or their order."
+   }
+  ]
  },
  "zK-2KBB3Uys": {
   "kind": "faith-song",
@@ -1540,5 +2046,16 @@
   "artist": "Daniel G (cover of a song by Liang Heping)",
   "notes": "A cover with ukulele of a Chinese song (composer Liang Heping, lead singer Zhao Li) from the album 'Illumine my heart'.",
   "confidence": "high"
+ },
+ "urJyeAmuem8": {
+  "texts": [
+   [
+    "en",
+    "gleanings/7",
+    [
+     0
+    ]
+   ]
+  ]
  }
 }

@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "music-of-hope-blessed-is-the-spot",
+  "title": "Blessed is the spot",
+  "artist": "Music of Hope",
+  "lang": "en",
+  "flags": [
+   "ai-suspected"
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0",
+    "shows": "The page says \"Music video generated using Google Veo 3\" and \"Music Produced using an AI Music Studio\"."
+   }
+  ],
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=qOvwy3I4qY0"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "origin": "the owner's own picks, position 1",
+  "foundIn": [
+   {
+    "ref": "chosen by the owner (their own pick, relayed 2026-12-13)",
+    "read": "2026-12-13"
+   }
+  ]
+ }
+]

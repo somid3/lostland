@@ -2,6 +2,7 @@
  * The song catalog as typed data. Nothing in the site imports this yet.
  * Add each new file of recordings/ to the list below.
  */
+import ownerPicks from './recordings/owner-picks.json';
 import playlist from './recordings/playlist.json';
 import sample from './recordings/sample.json';
 import texts from './texts.json';
@@ -9,7 +10,7 @@ import type { CatalogText, Recording, SungText, TextSpan } from './types';
 
 export type * from './types';
 
-export const RECORDINGS = [...sample, ...playlist] as unknown as Recording[];
+export const RECORDINGS = [...sample, ...playlist, ...ownerPicks] as unknown as Recording[];
 export const TEXTS = texts as unknown as Record<string, CatalogText>;
 
 /** The key of a text in TEXTS. */

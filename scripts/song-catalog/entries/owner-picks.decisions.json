@@ -1,6 +1,23 @@
 {
  "qOvwy3I4qY0": {
-  "kind": "text-not-held",
-  "skip": "Picked by the owner (asked 2026-12-13). Sings Bahá'u'lláh's prayer \"Blessed is the spot, and the house, and the place, and the city…\" (Bahá'í Prayers, General Prayers), printed in full in the description as \"– Bahá'u'lláh\". Daily does not hold this prayer, so there is nothing to point at yet. Hip hop / R&B; the page says the video was made with Google Veo 3 and the music with \"an AI Music Studio\", so the record will carry ai-suspected once the text is added."
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/front-1",
+    null
+   ]
+  ],
+  "title": "Blessed is the spot",
+  "artist": "Music of Hope",
+  "flags": [
+   "ai-suspected"
+  ],
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0",
+    "shows": "The page says \"Music video generated using Google Veo 3\" and \"Music Produced using an AI Music Studio\"."
+   }
+  ]
  }
 }
