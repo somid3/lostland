@@ -264,3 +264,11 @@ html[data-theme='dark'] .ih-wordmark {
     transition: none;
   }
 }
+
+/* the narrowest phones: three slightly narrower segments keep the switcher
+   inside a 320px screen */
+@media (max-width: 359px) {
+  .ih-seg {
+    --seg-w: 88px;
+  }
+}

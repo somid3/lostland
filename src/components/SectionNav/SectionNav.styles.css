@@ -174,3 +174,22 @@
     padding-inline: 9px;
   }
 }
+
+/* five section links on the narrowest phones: slimmer pills, and if a long
+   translation still doesn't fit, the row scrolls on its own instead of
+   widening the page */
+@media (max-width: 399px) {
+  .section-nav > .snav-mid {
+    gap: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .section-nav > .snav-mid::-webkit-scrollbar {
+    display: none;
+  }
+  .snav-link {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+}

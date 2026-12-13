@@ -335,3 +335,12 @@
   justify-self: center;
   align-self: center;
 }
+
+/* the narrowest phones: columns may shrink below their numerals' width,
+   and a tighter gap keeps the week inside a 320px screen */
+@media (max-width: 359px) {
+  .phist-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 3px;
+  }
+}
