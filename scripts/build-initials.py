@@ -41,7 +41,20 @@ HAND_DRAWN = {
   </g>''',
 }
 
-for letter in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
+# Accented capitals, drawn from Great Vibes' own precomposed glyphs so the
+# accent is part of the letter. File stems are URL-safe; keep this list in
+# step with ACCENTED in src/lib/initials.ts. The fit below uses the whole
+# glyph (accent included), so tall ones like Á and Å are scaled to fit.
+ACCENTED = {
+    'Á': 'a-acute', 'É': 'e-acute', 'Í': 'i-acute', 'Ó': 'o-acute', 'Ú': 'u-acute', 'Ñ': 'n-tilde', 'Ü': 'u-diaeresis',
+    'À': 'a-grave', 'È': 'e-grave', 'Ò': 'o-grave', 'Ç': 'c-cedilla',
+    'Â': 'a-circumflex', 'Ê': 'e-circumflex', 'Ô': 'o-circumflex',
+    'Ã': 'a-tilde', 'Õ': 'o-tilde', 'Ä': 'a-diaeresis', 'Ö': 'o-diaeresis', 'Å': 'a-ring', 'Ø': 'o-stroke',
+}
+LETTERS = {c: c.lower() for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'}
+LETTERS.update(ACCENTED)
+
+for letter, stem in LETTERS.items():
     glyph = glyphs[cmap[ord(letter)]]
     bounds = BoundsPen(glyphs)
     glyph.draw(bounds)
@@ -74,6 +87,6 @@ for letter in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
   {letter_svg}
 </svg>
 '''
-        with open(os.path.join(OUT, f'{letter.lower()}-{way}.svg'), 'w') as f:
+        with open(os.path.join(OUT, f'{stem}-{way}.svg'), 'w') as f:
             f.write(svg)
-print('wrote', 26 * len(WAYS), 'tiles')
+print('wrote', len(LETTERS) * len(WAYS), 'tiles')
