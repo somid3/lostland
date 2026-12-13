@@ -82,11 +82,10 @@ export const sr: Dictionary = {
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
   feastPrep: {
-    label: "Sledeća Gozba",
+    // native review: new wording, leads into the Feast's name below it
+    label: "Ideje za savetovanje na sledećoj Gozbi:",
     feastOf: "Gozba {name}",
-    eveNote: "Bahá’í dan počinje zalaskom sunca, pa se Gozba može održati već od prethodne večeri.",
     openCards: "Otvori Feast Cards za ovu Gozbu",
-    notesLabel: "Ideje za savetovanje na sledećoj Gozbi",
     notesPlaceholder: "Ideje za zajednicu, teme za savetovanje, šta bismo mogli da unapredimo…",
     assemblyLabel: "Imejl vaše lokalne institucije",
     emailIdeas: "Pošalji lokalnoj instituciji",

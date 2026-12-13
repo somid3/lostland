@@ -2,7 +2,8 @@
 
 /**
  * FeastPrep logic — which Feast is next and how many days away it is, plus
- * a private notepad for ideas and consultation topics.
+ * a private notepad for ideas and consultation topics, and when the gold
+ * ornament above the panel may be drawn.
  *
  * Nothing here leaves the device: the notes and the Assembly's address
  * live in localStorage, and the two buttons only open the visitor's OWN
@@ -19,6 +20,11 @@ import type { FeastPrepProps, UpcomingFeast } from './FeastPrep.types';
 
 export const NOTES_KEY = 'lostland:feast-notes';
 export const ASSEMBLY_KEY = 'lostland:assembly-email';
+
+/* the gold ornament above the panel is drawn once it is on screen, by the
+   same watcher that holds the Daily initial's pen: false until most of it
+   has been seen, then true for good */
+export { useWriteWhenSeen as useDrawWhenSeen } from '@/components/FreeInitial/FreeInitial.logic';
 
 export interface FeastPrepLogic {
   /** null until resolved (or when the date is outside the calendar table). */
