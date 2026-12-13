@@ -8,6 +8,7 @@
  */
 import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
+import { MusicFilter } from '@/components/MusicFilter';
 import { MusicSong } from '@/components/MusicSong';
 import { formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -16,7 +17,6 @@ import type { MusicProps, SortKey } from './Music.types';
 import './Music.styles.css';
 
 const SEARCH_ICON = 'M7 12.5a5.5 5.5 0 100-11 5.5 5.5 0 000 11zM11 11l3.5 3.5';
-const FILTER_ICON = 'M2 4h12M4.5 8h7M7 12h2';
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -62,56 +62,22 @@ const MusicView = ({ locale, search }: View) => {
             <option value="length">{dict.sortLength}</option>
           </select>
         </label>
-        <button
-          type="button"
-          className={`music-filter-toggle${logic.panelOpen ? ' is-on' : ''}`}
-          aria-expanded={logic.panelOpen}
-          aria-controls="music-filters"
-          onClick={logic.togglePanel}
-        >
-          <Icon d={FILTER_ICON} />
-          {dict.filters}
-          {logic.activeCount > 0 && <span className="music-badge">{n(logic.activeCount)}</span>}
-        </button>
       </div>
 
-      <section id="music-filters" className={`music-filters${logic.panelOpen ? ' is-open' : ''}`} aria-label={dict.filtersAria}>
-        {logic.groups.map((g) =>
-          g.kind === 'select' ? (
-            <label key={g.field} className="music-group music-group--select">
-              <span className="music-group-name">{g.label}</span>
-              <select value={logic.query.filters[g.field][0] ?? ''} onChange={(e) => logic.choose(g.field, e.target.value)}>
-                <option value="">{dict.any}</option>
-                {g.options.map((o) => (
-                  <option key={o.value} value={o.value} disabled={o.disabled}>
-                    {o.label} ({n(o.count)})
-                  </option>
-                ))}
-              </select>
-            </label>
-          ) : (
-            <fieldset key={g.field} className="music-group">
-              <legend className="music-group-name">{g.label}</legend>
-              <div className="music-opts">
-                {g.options.map((o) => (
-                  <button
-                    key={o.value}
-                    type="button"
-                    className={`music-opt${o.selected ? ' is-on' : ''}${o.unknown ? ' is-unknown' : ''}`}
-                    aria-pressed={o.selected}
-                    disabled={o.disabled}
-                    onClick={() => logic.toggle(g.field, o.value)}
-                  >
-                    {o.label}
-                    <span className="music-n">{n(o.count)}</span>
-                  </button>
-                ))}
-              </div>
-            </fieldset>
-          ),
-        )}
-        <p className="music-basis">{dict.basisNote}</p>
-      </section>
+      <div className="music-filters" ref={logic.rowRef} role="group" aria-label={dict.filtersAria}>
+        {logic.groups.map((g) => (
+          <div key={g.field} className="music-filter-slot" data-field={g.field}>
+            <MusicFilter
+              group={g}
+              locale={locale}
+              onToggle={(value) => logic.toggle(g.field, value)}
+              onClear={() => logic.clearField(g.field)}
+              onOpenChange={logic.holdRow}
+            />
+          </div>
+        ))}
+      </div>
+      <p className="music-basis">{dict.basisNote}</p>
 
       <div className="music-status">
         <p aria-live="polite">

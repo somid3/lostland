@@ -84,8 +84,12 @@ function chipsOf(song: Song, locale: Locale): SongChip[] {
       : f.values.map((v) => ({
           key: `${name}-${v}`,
           label: soundName(locale, v),
-          inferred: f.basis === 'inferred',
-          title: (f.basis === 'inferred' ? dict.inferred : dict.stated).replace('{why}', f.shows ?? ''),
+          /* only what a page states is drawn solid */
+          inferred: f.basis !== 'stated',
+          title: (f.basis === 'measured' ? dict.measured : f.basis === 'inferred' ? dict.inferred : dict.stated).replace(
+            '{why}',
+            f.shows ?? '',
+          ),
         })),
   );
 }

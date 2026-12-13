@@ -8,8 +8,9 @@ import catalog from './catalog.json';
 import vocabulary from './vocabulary.json';
 
 /** How a sound value is known: a page says it, it is judged from what a
- *  page says, or nothing written says it. No one has listened. */
-export type Basis = 'stated' | 'inferred' | 'unknown';
+ *  page says, it was measured from the audio (scripts/music-analyzer in the
+ *  catalog), or nothing says it. */
+export type Basis = 'stated' | 'inferred' | 'measured' | 'unknown';
 
 /** One sound field of a song (genres, voices, instruments, tempo, mood). */
 export interface SoundField {

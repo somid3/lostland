@@ -2,6 +2,7 @@
  * Music types — the song catalog page: filters kept in the address,
  * counts per choice, and the sorted list.
  */
+import type { RefObject } from 'react';
 import type { Locale } from '@/i18n/config';
 import type { Song } from '@/data/music';
 
@@ -19,6 +20,8 @@ export type SortKey = 'popular' | 'title' | 'length';
  *  them matches; groups combine), the search words, and the order. */
 export interface MusicQuery {
   filters: Record<FilterField, string[]>;
+  /** The groups that have a value, in the order they were first given one. */
+  order: FilterField[];
   q: string;
   sort: SortKey;
 }
@@ -29,7 +32,7 @@ export interface FilterOption {
   label: string;
   count: number;
   selected: boolean;
-  /** Zero songs: shown greyed (small groups) — big groups leave it out. */
+  /** Zero songs: shown greyed (short lists) — long lists leave it out. */
   disabled: boolean;
   /** The "Unknown" choice (nothing written says it). */
   unknown: boolean;
@@ -38,16 +41,19 @@ export interface FilterOption {
 export interface FilterGroup {
   field: FilterField;
   label: string;
-  /** chips: several can be chosen; select: a drop-down, one at a time. */
-  kind: 'chips' | 'select';
   options: FilterOption[];
+  /** The chosen values' names, comma-separated ('' when none). */
+  summary: string;
 }
 
 export interface MusicLogic {
   /** The songs that match, in the chosen order. */
   songs: Song[];
   total: number;
+  /** In display order: groups with a value first. */
   groups: FilterGroup[];
+  /** The row of filters (its reordering is animated). */
+  rowRef: RefObject<HTMLDivElement | null>;
   query: MusicQuery;
   /** How many groups (and the search) narrow the list. */
   activeCount: number;
@@ -55,10 +61,11 @@ export interface MusicLogic {
   searchText: string;
   setSearch: (text: string) => void;
   toggle: (field: FilterField, value: string) => void;
-  choose: (field: FilterField, value: string) => void;
+  /** Empty one group. */
+  clearField: (field: FilterField) => void;
+  /** While a drop-down is open the row keeps its order (so the list being
+   *  ticked does not jump away); it moves when the drop-down closes. */
+  holdRow: (open: boolean) => void;
   setSort: (sort: SortKey) => void;
   clear: () => void;
-  /** The narrow-screen filter panel. */
-  panelOpen: boolean;
-  togglePanel: () => void;
 }

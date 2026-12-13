@@ -425,9 +425,11 @@ export interface Dictionary {
     sortPopular: string;
     sortTitle: string;
     sortLength: string;
-    /** The filter panel: its toggle, aria, and "Clear filters". */
-    filters: string;
+    /** The filter row: its aria; one drop-down's "Clear" and "Done" (the
+        narrow-screen sheet); and "Clear filters" for all of them. */
     filtersAria: string;
+    clearOne: string;
+    done: string;
     clear: string;
     /** Filter group names. */
     genre: string;
@@ -438,8 +440,6 @@ export interface Dictionary {
     language: string;
     length: string;
     text: string;
-    /** First choice of a drop-down: no filter. */
-    any: string;
     /** Choice for songs whose value nothing written states. */
     unknown: string;
     /** Length buckets. */
@@ -450,9 +450,11 @@ export interface Dictionary {
     count: string;
     /** Under the filters: where the sound details come from. */
     basisNote: string;
-    /** Tooltips of a chip: stated by a page, or inferred from one. */
+    /** Tooltips of a chip: stated by a page, inferred from one, or measured
+        from the recording's audio. */
     stated: string;
     inferred: string;
+    measured: string;
     /** Empty results. */
     empty: string;
     emptyHint: string;
