@@ -88,9 +88,12 @@ never an English id. For a prayer book, call `sameAsNumbered(texts, inBook)`
 (shared.mjs): a prayer printed word for word in a numbered work takes that
 work's name, so it is shared wherever English shows it.
 
-Paragraphs correspond to English's only when the counts are equal; keep
-the source's paragraphs (a Hidden Word is `[invocation, text]` where the
-source sets the invocation apart).
+Paragraphs correspond to English's (for excerpts and the music marks of
+songs in other languages) only when the counts are equal and each paragraph
+runs about as long as English's; `follow.mjs` checks this. Keep the source's
+paragraphs (a Hidden Word is `[invocation, text]` where the source sets the
+invocation apart), but join a paragraph the layout broke mid-sentence (a
+page break), and never print one twice.
 
 ### What English uses, and leaves out
 

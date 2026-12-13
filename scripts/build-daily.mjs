@@ -16,10 +16,12 @@
  *   language shows the same passage on the same day wherever it has it
  *   (scripts/daily/follow.mjs) and fills its other days from its own texts.
  * Also src/data/daily-languages.json — the languages, in menu order, with
- * their credits (the page's list); src/data/daily-alignment.json — which passages' paragraphs do not
- * match English one to one (`differ`, per language), and which English
- * texts are the same passage as, or whole paragraphs of, a passage in a
- * numbered work (`same`, `parts`) — for songs across languages; and
+ * their credits (the page's list); src/data/daily-alignment.json — which
+ * passages' paragraphs do not match English one to one (`differ`, per
+ * language), which English texts are the same passage as, or whole
+ * paragraphs of, a passage in a numbered work (`same`, `parts`), and which
+ * of another language's prayers are whole paragraphs of one (`partsIn`,
+ * per language) — for songs across languages; and
  * scripts/daily/index/<lang>.json (every passage of the language and its
  * paragraph count — for scripts/validate-daily.mjs).
  *
@@ -38,6 +40,7 @@ import { buildEnglish, HA, LENGTHS, slot } from './daily/en.mjs';
 import { followEnglish, refId } from './daily/follow.mjs';
 import { LIST, listEntry, readers } from './daily/languages.mjs';
 import { ROOT } from './daily/lib.mjs';
+import { partsOfNumbered } from './daily/shared.mjs';
 
 const OUT = path.join(ROOT, 'public/data/daily');
 const INDEX = path.join(ROOT, 'scripts/daily/index');
@@ -88,7 +91,7 @@ function writeIndex(lang, texts) {
 const all = await readers({ only });
 const full = !only.length;
 const english = await buildEnglish({ report: REPORT });
-const alignment = { differ: {} };
+const alignment = { differ: {}, partsIn: {} };
 
 if (full || only.includes('en')) {
   const enBytes = writeYear('en', all[0].credit, english.year);
@@ -109,6 +112,10 @@ for (const language of all.filter((l) => l.code !== 'en')) {
   // passages shared with English whose paragraphs do not match one to one
   const en = new Set(english.corpus.map((t) => refId(t.ref)));
   alignment.differ[language.code] = [...new Set(texts.filter((t) => en.has(refId(t.ref)) && !aligned(t)).map((t) => refId(t.ref)))].sort();
+  // its prayers that are paragraphs of a numbered passage (for that passage's songs), as shown in its year
+  const shown = new Set(year.flatMap((d) => [d.quote, ...Object.values(d.prayers)]).map((t) => refId(t.ref)));
+  const parts = Object.entries(partsOfNumbered(texts)).filter(([copy]) => shown.has(copy));
+  if (parts.length) alignment.partsIn[language.code] = Object.fromEntries(parts.sort(([a], [b]) => a.localeCompare(b)));
   console.log(
     `${language.code}: ${stats.quotes} quotes, ${stats.prayers} prayers, ${(bytes / 1024).toFixed(0)} KB · shares ${stats.sharedQuoteDays} quote days, ${stats.sharedPrayerSlots}/1098 prayer slots, ${stats.sharedWholeDays} whole days with English · length ×${stats.scale}`,
   );

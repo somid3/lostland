@@ -70,8 +70,23 @@ export function followEnglish(english, texts, { seed = 1 } = {}) {
   for (const [id, t] of byRef) if (en.has(id)) ratios.push(size(t.paras) / words(en.get(id).paras));
   const scale = Math.round(median(ratios) * 100) / 100;
 
-  /** Paragraphs correspond one to one when both have the same count. */
-  const aligned = (t) => en.has(refId(t.ref)) && en.get(refId(t.ref)).paras.length === t.paras.length;
+  /**
+   * Paragraphs correspond one to one when both have the same count and each
+   * runs about as long as English's (against the passage as a whole): a
+   * translation that moves a paragraph break, and joins two others, keeps
+   * the count but not the parts. Short paragraphs (an invocation, a closing
+   * line) are not judged: a few words swing their length.
+   */
+  const aligned = (t) => {
+    const e = en.get(refId(t.ref));
+    if (!e || e.paras.length !== t.paras.length) return false;
+    const r = size(t.paras) / words(e.paras);
+    return e.paras.every((p, i) => {
+      const w = words([p]);
+      const ratio = size([t.paras[i]]) / (r * w);
+      return w < 25 || (ratio >= 0.5 && ratio <= 2);
+    });
+  };
   const role = (t) => en.get(refId(t.ref))?.role ?? t.kind;
   const lengthOf = (t) => {
     const w = size(t.paras);

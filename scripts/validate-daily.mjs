@@ -60,6 +60,7 @@ const LEFTOVERS = [
   [/\p{L}[*†‡§]/u, 'footnote mark'],
   [/�/, 'broken character'],
   [/[\u0000-\u0008\u000B-\u001F]/, 'control character'],
+  [/document has been downloaded|^Last modified:|terms of use found at/i, 'page footer'],
   [/ {2,}/, 'double space'],
   [/^\s|\s$/, 'space at an end'],
 ];
@@ -139,6 +140,8 @@ for (const language of DAILY_LANGUAGES) {
         const w = `${at} ${what}`;
         if (!t || typeof t !== 'object') return fail(w, 'missing');
         if (!Array.isArray(t.paras) || !t.paras.length || t.paras.some((p) => typeof p !== 'string' || !p)) fail(w, 'no paragraphs');
+        // a paragraph read twice (a refrain is shorter than this)
+        else if (t.paras.some((p, i) => i > 0 && p.length > 30 && p === t.paras[i - 1])) fail(w, 'a paragraph printed twice in a row');
         if (!t.author) fail(w, 'no author');
         if (!t.source) fail(w, 'no source');
         for (const [field, value] of [['author', t.author], ['source', t.source], ...(t.paras ?? []).map((p, i) => [`paragraph ${i + 1}`, p])]) {
@@ -185,6 +188,19 @@ if (alignment) {
     const n = en[part.id];
     if (n === undefined) fail('alignment parts', `${part.id} is not an English passage`);
     else if (!part.p?.length || part.p.some((i) => i < 0 || i >= n) || part.p.length !== en[copy]) fail('alignment parts', `${copy}: paragraphs ${JSON.stringify(part.p)} do not fit ${part.id}`);
+  }
+  for (const [lang, parts] of Object.entries(alignment.partsIn ?? {})) {
+    const index = indexes[lang];
+    if (!codes.has(lang) || lang === 'en' || !index) {
+      fail('alignment partsIn', `"${lang}" is not another reading language`);
+      continue;
+    }
+    for (const [copy, part] of Object.entries(parts)) {
+      const n = index[part.id];
+      if (index[copy] === undefined) fail(`alignment partsIn ${lang}`, `${copy} is not in ${lang}'s index`);
+      else if (n === undefined) fail(`alignment partsIn ${lang}`, `${part.id} is not in ${lang}'s index`);
+      else if (!part.p?.length || part.p.some((i, j) => i < 0 || i >= n || (j && i !== part.p[j - 1] + 1)) || part.p.length !== index[copy]) fail(`alignment partsIn ${lang}`, `${copy}: paragraphs ${JSON.stringify(part.p)} do not fit ${part.id}`);
+    }
   }
   for (const [lang, ids] of Object.entries(alignment.differ ?? {})) {
     if (!codes.has(lang)) fail('alignment differ', `"${lang}" is not a reading language`);

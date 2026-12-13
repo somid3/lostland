@@ -45,7 +45,10 @@ const SKIP_TOPICS = new Set(['The Departed', 'Marriage']);
 
 async function load(key) {
   const html = await cachedText(SOURCES[key].split('/').pop(), LIB + SOURCES[key]);
-  return html.slice(html.indexOf('<body'));
+  const body = html.slice(html.indexOf('<body'));
+  // the library's page footer (download notice, "Last modified") is not the text
+  const footer = body.indexOf('<div class="wf">');
+  return footer < 0 ? body : body.slice(0, footer);
 }
 
 const SECTION_MARK = /^– ([IVXLC]+|\d+) –$/;

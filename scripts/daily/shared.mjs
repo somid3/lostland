@@ -52,3 +52,42 @@ export function sameAsNumbered(texts, inBook) {
   }
   return found;
 }
+
+/** The works English numbers: a passage of one is known by that name in every language. */
+const NUMBERED = new Set(['hidden-words', 'gleanings', 'prayers-meditations', 'selections-abdul-baha', 'selections-bab']);
+const paraLetters = (p) => p.toLowerCase().replace(/[^\p{L}\p{M}]+/gu, ' ').trim();
+
+/**
+ * A language's prayers that are a run of whole paragraphs of a numbered
+ * passage in the same language — a prayer book printing paragraphs 3–4 of
+ * one of the Báb's prayers as a prayer of its own — so that songs of that
+ * passage find them (as English's prayer book copies, en.mjs). Compared
+ * letter for letter, paragraph by paragraph; never guessed. Returns
+ * { copy: { id: passage, p: [its paragraphs] } } (ids "work/section").
+ */
+export function partsOfNumbered(texts) {
+  const id = (t) => `${t.ref.w}/${t.ref.s}`;
+  const where = new Map();
+  for (const t of texts) {
+    if (!NUMBERED.has(t.ref.w)) continue;
+    t.paras.forEach((p, i) => {
+      const k = paraLetters(p);
+      if (!where.has(k)) where.set(k, []);
+      where.get(k).push([t, i]);
+    });
+  }
+  const parts = {};
+  for (const b of texts) {
+    if (NUMBERED.has(b.ref.w) || parts[id(b)]) continue;
+    const keys = b.paras.map(paraLetters);
+    if (keys.join(' ').length < 100) continue; // a line or two: too short to tell
+    for (const [t, i] of where.get(keys[0]) ?? []) {
+      if (t.paras.length <= keys.length || i + keys.length > t.paras.length) continue;
+      if (keys.every((k, j) => paraLetters(t.paras[i + j]) === k)) {
+        parts[id(b)] = { id: id(t), p: keys.map((_, j) => i + j) };
+        break;
+      }
+    }
+  }
+  return parts;
+}

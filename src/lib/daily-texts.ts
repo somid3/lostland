@@ -5,7 +5,8 @@
  * Every text carries a `ref` into its source. A passage is known by one
  * name: English prints some passages twice (a prayer of the prayer book
  * that is also a section of Prayers and Meditations, or whole paragraphs of
- * one), and src/data/daily-alignment.json — built from the sources by
+ * one), as other languages' prayer books do, and
+ * src/data/daily-alignment.json — built from the sources by
  * scripts/build-daily.mjs — maps each copy to that name. The same file
  * lists, per language, the passages whose paragraphs do not match English
  * one to one: a song's paragraphs are marked in another language only where
@@ -22,17 +23,25 @@ export interface TextRef {
   p?: number[];
 }
 
+type Parts = Record<string, { id: string; p: number[] }>;
 interface Alignment {
   differ: Record<string, string[]>;
   same: Record<string, string>;
-  parts: Record<string, { id: string; p: number[] }>;
+  /** English's prayer-book copies of paragraphs of a numbered passage. */
+  parts: Parts;
+  /** Other languages' copies of the kind, per language. */
+  partsIn?: Record<string, Parts>;
 }
 const ALIGN = ALIGNMENT as Alignment;
 
-/** The passage a text shows, by its one name, and which of its paragraphs (all when unset). */
-export function passageOf(ref: TextRef): { id: string; p?: number[] } {
+/**
+ * The passage a text shows, by its one name, and which of its paragraphs
+ * (all when unset). `lang`: the language whose names the ref uses (the
+ * year it is from, or the song's language).
+ */
+export function passageOf(ref: TextRef, lang = 'en'): { id: string; p?: number[] } {
   const own = `${ref.w}/${ref.s}`;
-  const part = ALIGN.parts[own];
+  const part = ALIGN.partsIn?.[lang]?.[own] ?? ALIGN.parts[own];
   if (part) return { id: part.id, p: ref.p ? ref.p.map((i) => part.p[i]) : part.p };
   return { id: ALIGN.same[own] ?? own, p: ref.p };
 }
@@ -66,12 +75,12 @@ export interface SongMatch {
 export function songsFor(text: { paras: string[]; ref?: TextRef; lang?: string }, yearLang: string): SongMatch[] {
   if (!text.ref) return [];
   const lang = text.lang ?? yearLang;
-  const shown = passageOf(text.ref);
+  const shown = passageOf(text.ref, yearLang);
   const all = text.paras.map((_, i) => i);
   const mine: SongMatch[] = [];
   const others: SongMatch[] = [];
   for (const song of DAILY_SONGS) {
-    const sung = passageOf({ w: song.work, s: song.section, p: song.paras });
+    const sung = passageOf({ w: song.work, s: song.section, p: song.paras }, song.lang);
     if (sung.id !== shown.id) continue;
     const other = song.lang !== lang;
     let part: SongPart;
