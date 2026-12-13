@@ -89,11 +89,10 @@ export const ar: Dictionary = {
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
   feastPrep: {
-    label: "الضيافة القادمة",
+    // native review: new wording, leads into the Feast's name below it
+    label: "أفكار للمشورة في الضيافة القادمة:",
     feastOf: "ضيافة {name}",
-    eveNote: "يبدأ اليوم البهائي عند غروب الشمس، ولذلك يمكن أن تُقام الضيافة منذ مساء اليوم السابق.",
     openCards: "افتح بطاقات هذه الضيافة",
-    notesLabel: "أفكار للمشورة في الضيافة القادمة",
     notesPlaceholder: "أفكار للجامعة، مواضيع للمشورة، سبل للتحسين…",
     assemblyLabel: "البريد الإلكتروني لمؤسستكم المحلية",
     emailIdeas: "إرسال إلى المؤسسة المحلية",

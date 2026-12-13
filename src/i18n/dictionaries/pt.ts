@@ -86,11 +86,10 @@ export const pt: Dictionary = {
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
   feastPrep: {
-    label: "Próxima Festa",
+    // native review: new wording, leads into the Feast's name below it
+    label: "Ideias para consultar na próxima:",
     feastOf: "Festa de {name}",
-    eveNote: "O dia bahá’í começa ao pôr do sol, por isso a Festa pode realizar-se a partir da noite anterior.",
     openCards: "Abrir os seus Feast Cards",
-    notesLabel: "Ideias para consultar na próxima Festa",
     notesPlaceholder: "Ideias para a comunidade, temas de consulta, coisas que podemos melhorar…",
     assemblyLabel: "E-mail da sua instituição local",
     emailIdeas: "Enviar à instituição local",

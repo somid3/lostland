@@ -87,11 +87,10 @@ export const fa: Dictionary = {
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
   feastPrep: {
-    label: "ضیافت بعدی",
+    // native review: new wording, leads into the Feast's name below it
+    label: "ایده‌هایی برای مشورت در ضیافت بعدی:",
     feastOf: "ضیافت {name}",
-    eveNote: "روز بهائی از غروب آفتاب آغاز می‌شود؛ بنابراین ضیافت می‌تواند از شامگاه روز پیش برگزار شود.",
     openCards: "باز کردن کارت‌های این ضیافت",
-    notesLabel: "ایده‌هایی برای مشورت در ضیافت بعدی",
     notesPlaceholder: "ایده‌هایی برای جامعه، موضوع‌هایی برای مشورت، راه‌هایی برای بهتر شدن…",
     assemblyLabel: "ایمیل مؤسسهٔ محلی شما",
     emailIdeas: "ارسال به مؤسسهٔ محلی",

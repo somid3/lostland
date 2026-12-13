@@ -1,26 +1,112 @@
 /* FeastPrep — the next-Feast card on Daily (prefix: fprep-). */
+
+/* ---- the gold ornament in the gap above the panel ----
+   A dot with a flourish on each side, in the gilt corners' gold. Once it is
+   on screen (.is-seen) the dot shows, each flourish is drawn outward from
+   it and its end dot appears, about 1.5 s in all. Until then it waits,
+   unseen; with reduced motion it is simply there. Its top margin takes
+   the place of the prayer card's 22px (the two collapse into the larger),
+   so the space above it is the same as below it. */
+.fprep-orn {
+  display: flex;
+  justify-content: center;
+  margin: 28px 0;
+}
+.fprep-orn svg {
+  display: block;
+  width: 104px;
+  height: 16px;
+  overflow: visible;
+}
+.fprep-orn .is-shade {
+  stop-color: var(--gold-700);
+}
+.fprep-orn .is-leaf {
+  stop-color: var(--gold-500);
+}
+.fprep-orn .is-warm {
+  stop-color: var(--gold-400);
+}
+.fprep-orn .is-light {
+  stop-color: var(--gold-300);
+}
+.fprep-orn path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: 0;
+  animation: fprep-orn-draw 0.7s cubic-bezier(0.45, 0.05, 0.4, 1) 0.25s both;
+  animation-play-state: paused;
+}
+.fprep-orn .fprep-orn-scroll {
+  stroke-width: 1.35;
+}
+.fprep-orn .fprep-orn-tail {
+  stroke-width: 0.75;
+  opacity: 0.8;
+  animation-duration: 0.55s;
+  animation-delay: 0.85s;
+}
+.fprep-orn circle {
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: fprep-orn-show 0.45s ease-out both;
+  animation-play-state: paused;
+}
+.fprep-orn .fprep-orn-end {
+  animation-delay: 1.25s;
+}
+.fprep-orn.is-seen path,
+.fprep-orn.is-seen circle {
+  animation-play-state: running;
+}
+@keyframes fprep-orn-draw {
+  from {
+    stroke-dashoffset: 1.05;
+  }
+}
+@keyframes fprep-orn-show {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fprep-orn path,
+  .fprep-orn circle {
+    animation: none;
+  }
+}
+
 .fprep {
+  --fprep-pad: 34px; /* side padding, also used to size the privacy note */
   margin: 0 0 22px;
-  padding: 30px 34px 26px;
+  padding: 30px var(--fprep-pad) 26px;
   border: 1px solid var(--line-200);
   border-radius: var(--radius-panel);
   background: var(--paper-0);
   box-shadow: var(--shadow-1);
 }
+/* the heading: a small line that leads into the Feast's name below it */
+.fprep-head {
+  margin: 0;
+  font: inherit;
+  text-align: center;
+}
 .fprep-label {
+  display: block;
   margin: 0 0 18px;
   font-size: 11px;
   font-weight: 600;
+  line-height: 1.45;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-500);
-  text-align: center;
-}
-
-.fprep-count {
-  text-align: center;
 }
 .fprep-name {
+  display: block;
   margin: 0;
   font-family: var(--font-serif);
   font-size: 26px;
@@ -52,15 +138,16 @@
 .fprep-days-num {
   font-weight: 700;
 }
-.fprep-eve {
-  margin: 16px 0 0;
+/* "Open its Feast Cards", on its own line under the date */
+.fprep-cards {
+  margin: 14px 0 0;
   padding-bottom: 20px;
   border-bottom: 1px solid var(--line-200);
   font-size: 13px;
   line-height: 1.55;
-  color: var(--ink-500);
+  text-align: center;
 }
-.fprep-eve a {
+.fprep-cards a {
   color: var(--ink-900);
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -153,20 +240,27 @@
   outline: 2px solid var(--ink-900);
   outline-offset: 2px;
 }
+/* wraps at 80% of the panel's width (its padding included), centred */
 .fprep-private {
-  margin: 14px 0 0;
+  max-width: calc(0.8 * (100% + 2 * var(--fprep-pad)));
+  margin: 14px auto 0;
   font-size: 12.5px;
   line-height: 1.55;
   color: var(--ink-500);
   text-align: center;
+  text-wrap: pretty;
 }
 
 @media (max-width: 639px) {
   .fprep {
-    padding: 24px 22px 20px;
+    --fprep-pad: 22px;
+    padding: 24px var(--fprep-pad) 20px;
   }
   .fprep-name {
     font-size: 22px;
+  }
+  .fprep-orn {
+    margin: 24px 0;
   }
 }
 

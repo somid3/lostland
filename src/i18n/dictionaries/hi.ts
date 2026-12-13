@@ -86,11 +86,10 @@ export const hi: Dictionary = {
 
   /* Daily's next-Feast card: countdown, notepad, email drafts. */
   feastPrep: {
-    label: "अगला भोज",
+    // native review: new wording, leads into the Feast's name below it
+    label: "अगले भोज में परामर्श के लिए विचार:",
     feastOf: "{name} का भोज",
-    eveNote: "बहाई दिन सूर्यास्त से शुरू होता है, इसलिए भोज पिछली शाम से आयोजित किया जा सकता है।",
     openCards: "इसके Feast Cards खोलें",
-    notesLabel: "अगले भोज में परामर्श के लिए विचार",
     notesPlaceholder: "समुदाय के लिए विचार, परामर्श के विषय, सुधार के तरीके…",
     assemblyLabel: "आपकी स्थानीय संस्था का ईमेल",
     emailIdeas: "स्थानीय संस्था को ईमेल करें",

@@ -131,13 +131,15 @@ export interface Dictionary {
 
   /** Daily's "next Feast" card: countdown, notepad and two email drafts. */
   feastPrep: {
+    /**
+     * The small line above the Feast's name, leading into it ("Ideas to
+     * consult at the next:" / "Feast of Sharaf"). With the name it is the
+     * panel's heading, which also names the notepad.
+     */
     label: string;
     /** "Feast of {name}" — the month name is never translated. */
     feastOf: string;
-    /** The Bahá'í day begins at sunset the evening before. */
-    eveNote: string;
     openCards: string;
-    notesLabel: string;
     notesPlaceholder: string;
     assemblyLabel: string;
     emailIdeas: string;
