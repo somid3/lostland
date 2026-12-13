@@ -169,6 +169,8 @@ export const pt: Dictionary = {
     footer: 'FEITO PARA A FESTA DE DEZENOVE DIAS · ESCOLHA UM BARALHO E JOGUE',
     gridAria: 'Todos os baralhos',
     langLabel: 'Idioma',
+    langRecent: 'Usados recentemente',
+    langAll: 'Todos os idiomas',
     chipsAria: 'Filtrar baralhos por categoria',
   },
 

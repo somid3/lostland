@@ -6,4 +6,8 @@ export interface LanguageSwitcherProps {
   locale: Locale;
   /** Localized aria-label for the trigger ("Language"). */
   label: string;
+  /** Screen-reader name of the group of languages picked before ("Recently used"). */
+  recentLabel: string;
+  /** Screen-reader name of the group of the other languages ("All languages"). */
+  allLabel: string;
 }

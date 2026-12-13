@@ -167,6 +167,8 @@ export const es: Dictionary = {
     footer: 'HECHO PARA LA FIESTA DE DIECINUEVE DÍAS · ELIGE UN MAZO Y A JUGAR',
     gridAria: 'Todos los mazos',
     langLabel: 'Idioma',
+    langRecent: 'Usados recientemente',
+    langAll: 'Todos los idiomas',
     chipsAria: 'Filtrar mazos por categoría',
   },
 

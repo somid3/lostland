@@ -172,6 +172,8 @@ export const ar: Dictionary = {
     footer: 'صُنع لضيافة التسعة عشر يومًا · اختر مجموعة والعب',
     gridAria: 'كل المجموعات',
     langLabel: 'اللغة',
+    langRecent: 'المستخدمة مؤخرًا',
+    langAll: 'كل اللغات',
     chipsAria: 'تصفية المجموعات حسب الفئة',
   },
 

@@ -170,6 +170,8 @@ export const fa: Dictionary = {
     footer: 'ساخته‌شده برای ضیافت نوزده‌روزه · دسته‌ای برگزینید و بازی کنید',
     gridAria: 'همهٔ دسته‌ها',
     langLabel: 'زبان',
+    langRecent: 'اخیراً استفاده‌شده',
+    langAll: 'همه زبان‌ها',
     chipsAria: 'پالایش دسته‌ها بر اساس گروه',
   },
 

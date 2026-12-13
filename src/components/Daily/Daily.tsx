@@ -18,6 +18,7 @@ import { formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
+import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
 import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
@@ -28,6 +29,13 @@ import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
 
 /* small line icons (16px grid, currentColor) */
+/** One entry of the "Read in" menu, named in its own language. */
+const languageOption = (l: (typeof DAILY_LANGUAGES)[number]) => (
+  <option key={l.code} value={l.code} lang={l.code}>
+    {l.name}
+  </option>
+);
+
 const Icon = ({ d, filled }: { d: string; filled?: boolean }) => (
   <svg viewBox="0 0 16 16" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d={d} />
@@ -176,6 +184,7 @@ const TextCard = ({ kind, label, text, logic, dict }: CardProps) => {
 export const Daily = (props: DailyProps) => {
   const full = getDictionary(props.locale);
   const dict = full.daily;
+  const readIn = splitByRecent(DAILY_LANGUAGES, (l) => l.code, useRecentLanguages('reading'));
   const logic = useDailyLogic(props);
   const openSong = logic.songOpen ? logic.songFor(logic.songOpen) : null;
   const { state } = logic;
@@ -289,11 +298,15 @@ export const Daily = (props: DailyProps) => {
         <label htmlFor="daily-readin">{dict.readIn}</label>
         <span className="daily-readin-pick">
           <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
-            {DAILY_LANGUAGES.map((l) => (
-              <option key={l.code} value={l.code} lang={l.code}>
-                {l.name}
-              </option>
-            ))}
+            {/* languages read in before come first, as their own group */}
+            {readIn.recent.length ? (
+              <>
+                <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
+                <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
+              </>
+            ) : (
+              readIn.rest.map(languageOption)
+            )}
           </select>
           <Icon d={ICON.down} />
         </span>

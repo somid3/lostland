@@ -10,6 +10,8 @@
  * Only the visitor's own choice is ever saved.
  */
 import { DAILY_LANGUAGES } from '@/data/daily-languages';
+import { isLocale } from '@/i18n/config';
+import { recentLanguages, rememberLanguage } from '@/lib/recent-languages';
 
 export const READ_LANG_KEY = 'lostland:daily-lang';
 export const GEO_COOKIE = 'lostland-geo-lang';
@@ -64,13 +66,35 @@ export function readingLanguage(locale: string): string {
   return dailyCodeFor(cookie(GEO_COOKIE)) ?? defaultReadingLanguage(locale);
 }
 
-/** Keeps the visitor's own choice for later visits. */
+/** Keeps the visitor's own choice for later visits, and in their list of languages used. */
 export function saveReadingLanguage(code: string): void {
   try {
     window.localStorage.setItem(READ_LANG_KEY, code);
   } catch {
     /* not remembered — still applies for this visit */
   }
+  rememberLanguage('reading', code, siteLocaleFor(code));
+}
+
+/** The site language a Daily language is also offered as, if any ("pt" → pt; "cs" → none). */
+const siteLocaleFor = (code: string): string | null => {
+  const base = code.split('-')[0].toLowerCase();
+  return isLocale(base) ? base : null;
+};
+
+/**
+ * A choice saved before the list of languages used existed starts that list
+ * (only the visitor's own choice is ever saved, so it counts as a pick).
+ */
+export function startRecentReadingLanguages(): void {
+  if (recentLanguages('reading').length) return;
+  let saved: string | null = null;
+  try {
+    saved = dailyCodeFor(window.localStorage.getItem(READ_LANG_KEY));
+  } catch {
+    return;
+  }
+  if (saved) rememberLanguage('reading', saved);
 }
 
 /** A month's file of Daily texts in a language. */

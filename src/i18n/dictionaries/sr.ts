@@ -169,6 +169,8 @@ export const sr: Dictionary = {
     footer: 'NAPRAVLJENO ZA GOZBU DEVETNAESTOG DANA · IZABERITE ŠPIL I IGRAJTE',
     gridAria: 'Svi špilovi',
     langLabel: 'Jezik',
+    langRecent: 'Nedavno korišćeni',
+    langAll: 'Svi jezici',
     chipsAria: 'Filtriraj špilove po kategoriji',
   },
 

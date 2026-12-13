@@ -22,7 +22,7 @@ import { FEAST_DECKS } from '@/data/feast-decks';
 import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate } from '@/lib/bahai-calendar.mjs';
 import { useBookmarks } from '@/lib/bookmarks';
-import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage } from '@/lib/daily-reading';
+import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
 import type { SongMatch } from '@/lib/daily-texts';
 import { tintFor } from '@/lib/initials';
@@ -141,7 +141,10 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [state, setState] = useState<DailyState>({ kind: 'loading' });
   // unknown until mounted: the visitor's choice and country live on the device
   const [readLang, setReadLang] = useState<string | null>(null);
-  useEffect(() => setReadLang(readingLanguage(locale)), [locale]);
+  useEffect(() => {
+    startRecentReadingLanguages();
+    setReadLang(readingLanguage(locale));
+  }, [locale]);
   const [offset, setOffset] = useState(0);
   const [size, setSize] = useState(1);
   const [selection, setSelection] = useState<SelectionBar | null>(null);

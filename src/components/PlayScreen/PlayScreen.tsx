@@ -55,7 +55,7 @@ export const PlayScreen = (props: PlayScreenProps) => {
             {dict.nav.home}
           </Link>
           <ThemeToggle label={dict.nav.themeToggle} />
-          <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} />
+          <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
         </span>
       </nav>
 

@@ -252,6 +252,10 @@ export interface Dictionary {
     gridAria: string;
     /** aria-label of the language switcher trigger. */
     langLabel: string;
+    /** Every language list: name of the group of languages picked before. */
+    langRecent: string;
+    /** Every language list: name of the group of the other languages. */
+    langAll: string;
     /** aria-label of the category-chip row (FR-22.3). */
     chipsAria: string;
   };

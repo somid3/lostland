@@ -169,6 +169,8 @@ export const en: Dictionary = {
     footer: 'MADE FOR THE NINETEEN DAY FEAST · PICK A DECK AND PLAY',
     gridAria: 'All decks',
     langLabel: 'Language',
+    langRecent: 'Recently used',
+    langAll: 'All languages',
     chipsAria: 'Filter decks by category',
   },
 

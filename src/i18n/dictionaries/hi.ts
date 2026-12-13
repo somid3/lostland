@@ -169,6 +169,8 @@ export const hi: Dictionary = {
     footer: 'उन्नीस-दिवसीय दावत के लिए बना · एक डेक चुनिए और खेलिए',
     gridAria: 'सभी डेक',
     langLabel: 'भाषा',
+    langRecent: 'हाल में चुनी गईं',
+    langAll: 'सभी भाषाएँ',
     chipsAria: 'श्रेणी के अनुसार डेक छाँटें',
   },
 

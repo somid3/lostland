@@ -69,7 +69,7 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
 
       <div className="snav-end">
         <ThemeToggle label={dict.nav.themeToggle} />
-        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} />
+        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
       </div>
     </header>
   );

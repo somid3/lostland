@@ -60,6 +60,12 @@
   color: var(--ink-900);
   font-weight: 600;
 }
+/* the thin rule between the languages picked before and the rest */
+.lang-switch .lang-divider {
+  border: 0;
+  border-top: 1px solid var(--line-300);
+  margin: 5px 8px;
+}
 
 /* --- v2 (FR-21.8): SEVEN locales stay compact — past the height cap the
    menu scrolls behind mask fades instead of pushing a 390px header
