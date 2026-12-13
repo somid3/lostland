@@ -408,4 +408,15 @@ export const pt: Dictionary = {
     textsBody: "Os escritos e as orações não são do Lostland, e o Lostland não reivindica quaisquer direitos sobre eles. Continuam sob os termos dos seus editores. A Biblioteca de Referência Bahá’í permite o uso não comercial com este crédito:",
     textsKeep: "Se hospedar uma cópia, mantenha este crédito junto dos textos e peça autorização ao editor antes de qualquer uso comercial. O README indica os créditos dos sons de fundo.",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  // native review: new wording; the names stay as the family writes them
+  about: {
+    footerLink: "Sobre",
+    metaTitle: "Sobre — Lostland",
+    metaDescription: "Uma carta de amor da nossa família para o resto do mundo.",
+    title: "Sobre",
+    familyLetter: "Este aplicativo é uma carta de amor de {couple}, a família {sadeghpour}, {rezai}, {jovetic} e {perovic}, para o resto do mundo.",
+    hope: "Esperamos que você goste.",
+  },
 };

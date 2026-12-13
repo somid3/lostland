@@ -408,4 +408,14 @@ export const en: Dictionary = {
     textsBody: "The writings and prayers are not Lostland’s, and Lostland claims no rights over them. They stay under their publishers’ terms. The Bahá’í Reference Library allows non-commercial use with this credit:",
     textsKeep: "If you host a copy, keep this credit with the texts, and ask the publisher before any commercial use. The README lists the credits for the background sounds.",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  about: {
+    footerLink: "About",
+    metaTitle: "About — Lostland",
+    metaDescription: "A letter of love from our family to the rest of the world.",
+    title: "About",
+    familyLetter: "This app is a letter of love from {couple}, the {sadeghpour}, {rezai}, {jovetic} and {perovic} family, to the rest of the world.",
+    hope: "We hope you enjoy it.",
+  },
 };

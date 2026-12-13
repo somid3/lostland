@@ -615,4 +615,23 @@ export interface Dictionary {
     textsBody: string;
     textsKeep: string;
   };
+
+  /**
+   * About: the quiet line at the bottom of every page and the page it
+   * opens (/[locale]/about), a short letter from the family. The names
+   * stay as the family writes them, in Latin script: the letter places
+   * them with {couple}, {sadeghpour}, {rezai}, {jovetic} and {perovic}.
+   */
+  about: {
+    /** The line at the bottom of every page. */
+    footerLink: string;
+    /** Browser title and description of the page. */
+    metaTitle: string;
+    metaDescription: string;
+    /** The page's heading, for screen readers. */
+    title: string;
+    /** The letter, and the line under it. */
+    familyLetter: string;
+    hope: string;
+  };
 }

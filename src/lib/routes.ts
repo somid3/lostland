@@ -76,3 +76,9 @@ export function sourceHref(locale: Locale): string {
 export function musicHref(locale: Locale): string {
   return `/${locale}/music`;
 }
+
+/** About — a short letter of love from the family behind Lostland.
+ *  Linked only from the quiet line at the bottom of every page. */
+export function aboutHref(locale: Locale): string {
+  return `/${locale}/about`;
+}

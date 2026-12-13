@@ -1,0 +1,127 @@
+/* ============================================================
+   HummingBird — the small bird round the About page's letter.
+   Placed at the frame's top left and moved by a transform each
+   frame (HummingBird.logic.ts), so it never moves the text.
+   In front, it passes over the branches and the letter; behind
+   ("back"), the branches are drawn over it. In flight and while
+   hovering its wings beat so fast they blur; on a branch they
+   fold along its back and its feet show.
+   ============================================================ */
+.hummingbird {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 3;
+  width: 44px;
+  height: 36px;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  will-change: transform;
+  transition: opacity 0.4s ease-out;
+}
+.hummingbird[data-shown] {
+  opacity: 1;
+}
+/* behind the branches (the corners sit at z-index 1) */
+.hummingbird[data-layer='back'] {
+  z-index: 0;
+}
+.hummingbird svg {
+  display: block;
+  overflow: visible;
+}
+.hb-body {
+  fill: #2f8a5f;
+  stroke: #1d5a3c;
+  stroke-width: 0.4;
+}
+.hb-sheen {
+  fill: #7fd0a2;
+  opacity: 0.8;
+}
+.hb-breast {
+  fill: #eef2ea;
+}
+.hb-tail {
+  fill: #2b5e47;
+  stroke: #1c3f2f;
+  stroke-width: 0.35;
+}
+.hb-throat {
+  fill: #c62f5c;
+}
+.hb-beak {
+  fill: none;
+  stroke: #262626;
+  stroke-width: 1.1;
+  stroke-linecap: round;
+}
+.hb-eye {
+  fill: #141414;
+}
+.hb-glint {
+  fill: #fff;
+}
+.hb-feet {
+  fill: none;
+  stroke: #3a3a3a;
+  stroke-width: 0.8;
+  stroke-linecap: round;
+}
+.hb-fold {
+  fill: #3c6b55;
+  stroke: #234536;
+  stroke-width: 0.35;
+}
+.hb-wing {
+  fill: #b9cfc4;
+  stroke: #6c8a7b;
+  stroke-width: 0.35;
+  opacity: 0.8;
+  transform-box: view-box;
+  transform-origin: 22.5px 14.5px;
+}
+.hb-wing--far {
+  fill: #93ad9f;
+}
+html[data-theme='dark'] .hb-wing {
+  fill: #d2e3da;
+  stroke: #8fb0a0;
+}
+html[data-theme='dark'] .hb-beak,
+html[data-theme='dark'] .hb-feet {
+  stroke: #c9c9c9;
+}
+
+/* sitting: wings folded, feet down */
+.hummingbird[data-state='perched'] .hb-wing {
+  display: none;
+}
+.hummingbird:not([data-state='perched']) .hb-fold,
+.hummingbird:not([data-state='perched']) .hb-feet {
+  display: none;
+}
+/* flying and hovering: the wings sweep up and down, a blur */
+.hummingbird:not([data-state='perched']) .hb-wing {
+  animation: hb-beat 0.07s ease-in-out infinite alternate;
+}
+.hummingbird:not([data-state='perched']) .hb-wing--far {
+  animation-delay: -0.035s;
+}
+@keyframes hb-beat {
+  from {
+    transform: rotate(-8deg) scaleY(1);
+  }
+  to {
+    transform: rotate(115deg) scaleY(0.85);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hummingbird {
+    transition: none;
+  }
+  .hb-wing {
+    animation: none;
+  }
+}

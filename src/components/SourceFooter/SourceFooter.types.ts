@@ -1,5 +1,5 @@
-/** SourceFooter — types for the quiet "Download source code" line at the
- *  bottom of every page. */
+/** SourceFooter — types for the quiet line at the bottom of every page:
+ *  "About" and "Download source code". */
 import type { Locale } from '@/i18n/config';
 
 export interface SourceFooterProps {
@@ -11,4 +11,10 @@ export interface SourceFooterProps {
 export interface SourceFooterLink {
   href: string;
   label: string;
+}
+
+/** Both of the line's links. */
+export interface SourceFooterLinks {
+  about: SourceFooterLink;
+  source: SourceFooterLink;
 }

@@ -408,4 +408,15 @@ export const hi: Dictionary = {
     textsBody: "ये पवित्र लेख और प्रार्थनाएँ Lostland की संपत्ति नहीं हैं, और Lostland उन पर कोई अधिकार नहीं जताता। वे अपने प्रकाशकों की शर्तों के अधीन रहते हैं। बहाई संदर्भ पुस्तकालय इस श्रेय के साथ उनके गैर-व्यावसायिक उपयोग की अनुमति देता है:",
     textsKeep: "अगर आप कोई प्रति होस्ट करते हैं, तो पाठों के साथ यह श्रेय बनाए रखें, और किसी भी व्यावसायिक उपयोग से पहले प्रकाशक से अनुमति लें। पृष्ठभूमि की ध्वनियों के श्रेय README में दिए गए हैं।",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  // native review: new wording; the names stay as the family writes them
+  about: {
+    footerLink: "परिचय",
+    metaTitle: "परिचय — Lostland",
+    metaDescription: "हमारे परिवार की ओर से बाकी दुनिया के लिए प्रेम-पत्र।",
+    title: "परिचय",
+    familyLetter: "यह ऐप {couple}, यानी {sadeghpour}, {rezai}, {jovetic} और {perovic} परिवार, की ओर से बाकी दुनिया के लिए एक प्रेम-पत्र है।",
+    hope: "हमें आशा है कि आपको यह पसंद आएगा।",
+  },
 };

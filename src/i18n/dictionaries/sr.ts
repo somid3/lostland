@@ -408,4 +408,15 @@ export const sr: Dictionary = {
     textsBody: "Spisi i molitve ne pripadaju Lostlandu i Lostland ne polaže nikakva prava na njih. Oni ostaju pod uslovima svojih izdavača. Bahá’í referentna biblioteka dozvoljava njihovu nekomercijalnu upotrebu uz ovu napomenu:",
     textsKeep: "Ako postavite kopiju, zadržite ovu napomenu uz tekstove i zatražite dozvolu izdavača pre bilo kakve komercijalne upotrebe. Autori i licence zvukova u pozadini navedeni su u README datoteci.",
   },
+
+  /* About: the line at the bottom of every page, and the family's letter. */
+  // native review: new wording; the names stay as the family writes them
+  about: {
+    footerLink: "O nama",
+    metaTitle: "O nama — Lostland",
+    metaDescription: "Pismo ljubavi naše porodice ostatku sveta.",
+    title: "O nama",
+    familyLetter: "Ova aplikacija je pismo ljubavi koje {couple}, porodica {sadeghpour}, {rezai}, {jovetic} i {perovic}, šalju ostatku sveta.",
+    hope: "Nadamo se da ćete uživati u njoj.",
+  },
 };

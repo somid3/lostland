@@ -1,11 +1,16 @@
 /* ============================================================
    SourceFooter — one quiet line at the very bottom of every
-   page, under the install panel: "Download source code".
+   page, under the install panel: "About" and "Download
+   source code". They wrap onto two lines on narrow screens.
    Small and grey, like the panel's own notes; it darkens and
    underlines on hover. The page theme recolors it through the
    tokens, and it mirrors itself in right-to-left languages.
    ============================================================ */
 .source-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 4px;
   padding: 4px 16px calc(28px + env(safe-area-inset-bottom, 0px));
   text-align: center;
   font-size: 12.5px;
