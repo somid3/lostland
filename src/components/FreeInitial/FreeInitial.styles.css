@@ -1,0 +1,55 @@
+/* the free illuminated initial: a drop cap with no tile, its capital as
+   tall as three lines of text (about 3x the tile's letter), written by a
+   broad pen in the quote's rose or the prayer's blue */
+.free-initial {
+  --free-cap: 4em; /* capital height: three lines at line-height 1.65 */
+  --u: calc(var(--free-cap) / 100);
+  float: left;
+  width: calc(var(--vw) * var(--u));
+  height: calc(var(--vh) * var(--u));
+  /* the capital's top (y=0) meets the top of the first line's capitals;
+     room above it for an accent hangs into the space over the paragraph */
+  margin: calc(var(--vy) * var(--u) + 0.36em) 0.22em 0 calc(-0.1 * var(--free-cap));
+  overflow: visible;
+  pointer-events: none;
+  user-select: none;
+  --free-ink: #a8362f;
+}
+.free-initial--blue {
+  --free-ink: #2e5ea8;
+}
+html[data-theme='dark'] .free-initial {
+  --free-ink: #ec8a80;
+}
+html[data-theme='dark'] .free-initial--blue {
+  --free-ink: #8db0f2;
+}
+.free-initial path {
+  fill: none;
+  stroke: var(--free-ink);
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: 0;
+  /* the pen moves at an even pace and eases in and out of each stroke;
+     once the letter is written its ink spreads a little */
+  animation:
+    free-initial-write var(--d) cubic-bezier(0.45, 0.05, 0.4, 1) var(--t) both,
+    free-initial-ink 0.5s ease-out var(--ink-at) both;
+}
+@keyframes free-initial-write {
+  from {
+    stroke-dashoffset: 1.05;
+  }
+}
+@keyframes free-initial-ink {
+  from {
+    stroke-width: 1.9;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .free-initial path {
+    animation: none;
+  }
+}

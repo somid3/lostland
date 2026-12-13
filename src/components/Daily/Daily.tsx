@@ -13,10 +13,11 @@ import { useRef } from 'react';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
+import { FreeInitial } from '@/components/FreeInitial';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
-import { initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
+import { freeLetterOf, initialOf, initialSrc, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
@@ -125,9 +126,14 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
             const [lead, rest] = splitInitial(para);
             return (
               <p key={i} className={text.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
-                {/* an illuminated tile stands in for the first letter */}
-                {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
-                <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
+                {logic.initialStyle === 'free' ? (
+                  // the letter written by a pen, afresh for each new text
+                  <FreeInitial key={para} letter={freeLetterOf(para) ?? initial.toUpperCase()} tint={tintFor(kind)} />
+                ) : (
+                  // an illuminated tile stands in for the first letter
+                  // eslint-disable-next-line @next/next/no-img-element -- tiny SVG
+                  <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
+                )}
                 <span className="daily-initial-letter">{lead}</span>
                 <span className="daily-sung">{rest}</span>
               </p>
