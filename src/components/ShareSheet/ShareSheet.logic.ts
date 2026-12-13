@@ -4,10 +4,14 @@
  * ShareSheet logic — builds the share card once the sheet opens, then
  * exports it as a PNG or a short looping video and hands the file to the
  * device's share sheet (download where sharing files is not supported).
+ * The card is drawn in the light or dark mode on screen (lib/share-theme),
+ * and redrawn if that mode changes while the sheet is open.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { cardToPng, cardToVideo, createShareCard, shareFile, videoFormat } from '@/lib/share-card';
 import type { ShareCard } from '@/lib/share-card';
+import { currentShareTheme, sharePalette, watchShareTheme } from '@/lib/share-theme';
+import type { ShareTheme } from '@/lib/share-theme';
 import type { ShareSheetProps } from './ShareSheet.types';
 
 export interface ShareSheetLogic {
@@ -27,11 +31,19 @@ export function useShareSheetLogic({ content, filename, onClose }: ShareSheetPro
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
   const [canVideo, setCanVideo] = useState(false);
+  const [theme, setTheme] = useState<ShareTheme | null>(null);
+
+  // follow the mode on screen: the visitor's choice, else the OS setting
+  useEffect(() => {
+    setTheme(currentShareTheme());
+    return watchShareTheme(setTheme);
+  }, []);
 
   useEffect(() => {
+    if (!theme) return;
     let cancelled = false;
     setCanVideo(videoFormat() !== null);
-    createShareCard(content).then((card) => {
+    createShareCard(content, sharePalette()).then((card) => {
       if (cancelled) return;
       cardRef.current = card;
       previewRef.current?.replaceChildren(card.canvas);
@@ -40,7 +52,7 @@ export function useShareSheetLogic({ content, filename, onClose }: ShareSheetPro
     return () => {
       cancelled = true;
     };
-  }, [content]);
+  }, [content, theme]);
 
   // Escape closes; the page behind does not scroll while the sheet is open
   useEffect(() => {
