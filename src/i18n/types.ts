@@ -144,6 +144,69 @@ export interface Dictionary {
     hostBody: string;
   };
 
+  /**
+   * The World Today — passages from the Bahá’í writings for the events of
+   * our time (/[locale]/world), set in two columns: forces of
+   * disintegration and forces of integration. Also the devotional program
+   * built from them. {date} is a date already written the locale's way.
+   */
+  world: {
+    /** Section name: the page heading and browser title. */
+    title: string;
+    /** The short name in the top bar (tight at 320px). */
+    nav: string;
+    tagline: string;
+    /** Browser titles, and the description of the World page. */
+    metaTitle: string;
+    metaDescription: string;
+    programMetaTitle: string;
+    /** The two columns: aria of the pair, then each column's heading and
+        the plain line under it. */
+    forcesAria: string;
+    disintegration: string;
+    disintegrationNote: string;
+    integration: string;
+    integrationNote: string;
+    /** Aria of an event list. */
+    events: string;
+    /** An ongoing event's dates: "Since {date}" for a month or a year, and
+        for a full date (some languages add an article before a day). */
+    since: string;
+    sinceDay: string;
+    /** A theme or event page: aria of its in-page links, group headings,
+        and each card's label. */
+    jumpAria: string;
+    quotes: string;
+    prayers: string;
+    stories: string;
+    quoteLabel: string;
+    prayerLabel: string;
+    storyLabel: string;
+    /** Card tools and the source link. */
+    addToProgram: string;
+    removeFromProgram: string;
+    openSource: string;
+    excerpt: string;
+    /** Footer: the texts are in English ('' in en), quoted word for word. */
+    englishNote: string;
+    sourceNote: string;
+    /** The program page: passages for a devotional gathering. */
+    program: string;
+    programTagline: string;
+    programEmpty: string;
+    findPassages: string;
+    moveUp: string;
+    moveDown: string;
+    print: string;
+    shareLink: string;
+    linkCopied: string;
+    /** A program opened from someone else's link. */
+    sharedTitle: string;
+    keepShared: string;
+    replaceNote: string;
+    unknownNote: string;
+  };
+
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */
   nav: {
     /** The "Home" (hub) link label. */

@@ -18,6 +18,7 @@ export interface SavedLogic {
   closeShare: () => void;
 }
 
+/** The notice of passages saved before it was kept with them (all English). */
 const NOTICE = '© Bahá’í International Community · bahai.org/library · lostland.com';
 
 export function useSavedLogic(): SavedLogic {
@@ -33,8 +34,9 @@ export function useSavedLogic(): SavedLogic {
         author: item.author,
         source: item.source,
         art: item.art,
-        notice: NOTICE,
-        tint: tintFor(item.kind),
+        notice: item.notice ?? NOTICE,
+        // a World story is drawn like a quote
+        tint: tintFor(item.kind === 'prayer' ? 'prayer' : 'quote'),
       }),
     closeShare: useCallback(() => setSharing(null), []),
   };

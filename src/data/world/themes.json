@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "war-and-peace",
+    "force": "disintegration",
+    "title": {
+      "en": "War and peace",
+      "es": "Guerra y paz",
+      "fa": "جنگ و صلح",
+      "pt": "Guerra e paz",
+      "hi": "युद्ध और शांति",
+      "ar": "الحرب والسلام",
+      "sr": "Rat i mir"
+    }
+  },
+  {
+    "slug": "natural-disasters",
+    "force": "disintegration",
+    "title": {
+      "en": "Natural disasters",
+      "es": "Desastres naturales",
+      "fa": "بلایای طبیعی",
+      "pt": "Desastres naturais",
+      "hi": "प्राकृतिक आपदाएँ",
+      "ar": "الكوارث الطبيعية",
+      "sr": "Prirodne katastrofe"
+    }
+  },
+  {
+    "slug": "persecution-and-injustice",
+    "force": "disintegration",
+    "title": {
+      "en": "Persecution and injustice",
+      "es": "Persecución e injusticia",
+      "fa": "آزار و بی‌عدالتی",
+      "pt": "Perseguição e injustiça",
+      "hi": "उत्पीड़न और अन्याय",
+      "ar": "الاضطهاد والظلم",
+      "sr": "Progon i nepravda"
+    }
+  },
+  {
+    "slug": "prejudice-and-racism",
+    "force": "disintegration",
+    "title": {
+      "en": "Prejudice and racism",
+      "es": "Prejuicio y racismo",
+      "fa": "تعصب و نژادپرستی",
+      "pt": "Preconceito e racismo",
+      "hi": "पूर्वाग्रह और नस्लवाद",
+      "ar": "التعصب والعنصرية",
+      "sr": "Predrasude i rasizam"
+    }
+  },
+  {
+    "slug": "oneness-of-humankind",
+    "force": "integration",
+    "title": {
+      "en": "The oneness of humankind",
+      "es": "La unidad del género humano",
+      "fa": "وحدت عالم انسانی",
+      "pt": "A unidade do gênero humano",
+      "hi": "मानव जाति की एकता",
+      "ar": "وحدة العالم الإنساني",
+      "sr": "Jedinstvo čovečanstva"
+    }
+  },
+  {
+    "slug": "global-cooperation",
+    "force": "integration",
+    "title": {
+      "en": "Global cooperation",
+      "es": "Cooperación mundial",
+      "fa": "همکاری جهانی",
+      "pt": "Cooperação mundial",
+      "hi": "वैश्विक सहयोग",
+      "ar": "التعاون العالمي",
+      "sr": "Globalna saradnja"
+    }
+  },
+  {
+    "slug": "equality-of-women-and-men",
+    "force": "integration",
+    "title": {
+      "en": "Equality of women and men",
+      "es": "Igualdad de mujeres y hombres",
+      "fa": "برابری زنان و مردان",
+      "pt": "Igualdade entre mulheres e homens",
+      "hi": "स्त्री-पुरुष की समानता",
+      "ar": "المساواة بين المرأة والرجل",
+      "sr": "Ravnopravnost žena i muškaraca"
+    }
+  },
+  {
+    "slug": "science-and-religion",
+    "force": "integration",
+    "title": {
+      "en": "Science and religion in harmony",
+      "es": "Ciencia y religión en armonía",
+      "fa": "هماهنگی علم و دین",
+      "pt": "Ciência e religião em harmonia",
+      "hi": "विज्ञान और धर्म में सामंजस्य",
+      "ar": "الانسجام بين العلم والدين",
+      "sr": "Nauka i religija u skladu"
+    }
+  }
+]

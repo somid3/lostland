@@ -47,9 +47,10 @@ export const Saved = ({ locale }: SavedProps) => {
         <p className="saved-empty">{dict.savedEmpty}</p>
       ) : (
         logic.items.map((item) => (
-          <section key={item.id} className={`daily-card daily-card--${item.kind}`}>
+          // a World story is set like a quote
+          <section key={item.id} className={`daily-card daily-card--${item.kind === 'prayer' ? 'prayer' : 'quote'}`}>
             <h2 className="daily-label">
-              {item.kind === 'quote' ? dict.quoteLabel : dict.prayerLabel}
+              {item.kind === 'quote' ? dict.quoteLabel : item.kind === 'prayer' ? dict.prayerLabel : full.world.storyLabel}
               {item.dateLabel && (
                 <span className="saved-date" lang="en" dir="ltr">
                   {' · '}
@@ -74,7 +75,14 @@ export const Saved = ({ locale }: SavedProps) => {
               <p className="daily-credit" lang="en" dir="ltr">
                 <span className="daily-author">{item.author}</span>
                 <span className="daily-source">
-                  {item.source}
+                  {/* passages saved from World link to their place in the source */}
+                  {item.url ? (
+                    <a className="saved-source" href={item.url} target="_blank" rel="noopener noreferrer">
+                      {item.source}
+                    </a>
+                  ) : (
+                    item.source
+                  )}
                   {item.partial ? ` (${dict.excerpt})` : ''}
                 </span>
               </p>

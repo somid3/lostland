@@ -145,8 +145,12 @@
     padding: 6px 12px;
     font-size: 12.5px;
   }
-  /* three section links no longer fit beside the wordmark and switcher:
-     the links take their own centred second row */
+}
+
+/* below 600px the four section links no longer fit beside the wordmark
+   and switcher (the bar needs up to ~570px, with "Português"): the links
+   take their own centred second row */
+@media (max-width: 599px) {
   .section-nav {
     flex-wrap: wrap;
   }
@@ -161,5 +165,12 @@
   }
   .section-nav > .snav-mid--min {
     display: none;
+  }
+}
+
+/* the narrowest phones (320px): four section links need slimmer pills */
+@media (max-width: 359px) {
+  .snav-link {
+    padding-inline: 9px;
   }
 }
