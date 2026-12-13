@@ -105,6 +105,8 @@ export const sr: Dictionary = {
   /* News — odlomci iz bahá’í spisa za dugotrajne svetske događaje. */
   world: {
     title: "Svet danas",
+    doorTitle: "Svet danas",
+    door: "Bahá’í spisi za događaje našeg vremena.",
     nav: "Svet",
     tagline: "Odlomci iz bahá’í spisa za događaje našeg vremena, za čitanje, za okupljanje u molitvi i za deljenje.",
     metaTitle: "Svet danas — Lostland",
@@ -324,8 +326,9 @@ export const sr: Dictionary = {
   },
 
   music: {
-    title: "Music",
-    metaTitle: "Music — Lostland",
+    title: "Muzika",
+    metaTitle: "Muzika — Lostland",
+    door: "Bahá’í spisi uz muziku, iz celog sveta.",
     tagline: "Snimci bahá’í spisa uglazbljenih, iz celog sveta.",
     search: "Pretraži naslove, izvođače i reči",
     sort: "Redosled",

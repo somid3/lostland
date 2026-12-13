@@ -105,6 +105,8 @@ export const en: Dictionary = {
   /* The World Today — passages from the Bahá’í writings for the events of our time, beside the forces of disintegration and of integration. */
   world: {
     title: "The World Today",
+    doorTitle: "World Today",
+    door: "Bahá’í writings for the events of our time.",
     nav: "World",
     tagline: "Passages from the Bahá’í writings for the events of our time, to read, to gather in devotion, and to share.",
     metaTitle: "The World Today — Lostland",
@@ -327,6 +329,7 @@ export const en: Dictionary = {
   music: {
     title: "Music",
     metaTitle: "Music — Lostland",
+    door: "Bahá’í writings set to music, from around the world.",
     tagline: "Recordings of the Bahá’í writings set to music, from around the world.",
     search: "Search titles, artists and words",
     sort: "Sort",

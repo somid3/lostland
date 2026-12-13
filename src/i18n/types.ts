@@ -160,6 +160,9 @@ export interface Dictionary {
   world: {
     /** Section name: the page heading and browser title. */
     title: string;
+    /** The home page's door: a short title and a two-line description. */
+    doorTitle: string;
+    door: string;
     /** The short name in the top bar (tight at 320px). */
     nav: string;
     tagline: string;
@@ -498,6 +501,8 @@ export interface Dictionary {
     /** Section name: nav link and page heading. */
     title: string;
     metaTitle: string;
+    /** The home page's door: a two-line description. */
+    door: string;
     tagline: string;
     /** Search box and its label. */
     search: string;

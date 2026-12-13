@@ -24,7 +24,7 @@ import { defaultReadingLanguage } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
 import { freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
-import { feastCardsHref, meditationHref, savedHref, suggestSongHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, musicHref, savedHref, suggestSongHref, worldHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
@@ -273,7 +273,7 @@ export const Daily = (props: DailyProps) => {
 
   return (
     <main className="daily-body" style={{ '--daily-scale': sizeScale(logic.size) } as React.CSSProperties}>
-      {/* Daily is the landing page: two doors to the other rooms sit above
+      {/* Daily is the landing page: doors to the other rooms sit above
           its title, each with the room's own mark (the counter's ring, the
           deck's stacked cards — abstract and symbol-free) */}
       <nav className="daily-rooms" aria-label={full.nav.sectionsAria}>
@@ -298,6 +298,36 @@ export const Daily = (props: DailyProps) => {
           <span className="daily-room-text">
             <span className="daily-room-title">{full.hub.ffTitle}</span>
             <span className="daily-room-desc">{full.hub.ffDesc}</span>
+          </span>
+          <span className="daily-room-go" aria-hidden="true">
+            <Icon d={ICON.next} />
+          </span>
+        </Link>
+        <Link className="daily-room" href={worldHref(props.locale)}>
+          <span className="daily-room-art daily-room-art--page" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+          <span className="daily-room-text">
+            <span className="daily-room-title">{full.world.doorTitle}</span>
+            <span className="daily-room-desc">{full.world.door}</span>
+          </span>
+          <span className="daily-room-go" aria-hidden="true">
+            <Icon d={ICON.next} />
+          </span>
+        </Link>
+        <Link className="daily-room" href={musicHref(props.locale)}>
+          <span className="daily-room-art daily-room-art--wave" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+            <span />
+            <span />
+          </span>
+          <span className="daily-room-text">
+            <span className="daily-room-title">{full.music.title}</span>
+            <span className="daily-room-desc">{full.music.door}</span>
           </span>
           <span className="daily-room-go" aria-hidden="true">
             <Icon d={ICON.next} />

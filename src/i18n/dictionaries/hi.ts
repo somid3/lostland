@@ -105,6 +105,8 @@ export const hi: Dictionary = {
   /* News — दुनिया की लंबी चलने वाली घटनाओं के लिए बहाई लेखों से अंश। */
   world: {
     title: "आज का विश्व",
+    doorTitle: "आज का विश्व",
+    door: "हमारे समय की घटनाओं के लिए बहाई लेख।",
     nav: "विश्व",
     tagline: "हमारे समय की घटनाओं के लिए बहाई लेखों से अंश — पढ़ने, भक्ति में एकत्र होने और साझा करने के लिए।",
     metaTitle: "आज का विश्व — Lostland",
@@ -324,8 +326,9 @@ export const hi: Dictionary = {
   },
 
   music: {
-    title: "Music",
-    metaTitle: "Music — Lostland",
+    title: "संगीत",
+    metaTitle: "संगीत — Lostland",
+    door: "संगीत में बहाई लेख, दुनिया भर से।",
     tagline: "दुनिया भर से, संगीत में ढाले गए बहाई लेखों की रिकॉर्डिंग।",
     search: "शीर्षक, कलाकार और शब्द खोजें",
     sort: "क्रम",

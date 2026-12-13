@@ -108,6 +108,8 @@ export const ar: Dictionary = {
   /* News — نصوص من الآثار البهائية لأحداث العالم الممتدة. */
   world: {
     title: "العالم اليوم",
+    doorTitle: "العالم اليوم",
+    door: "آثار بهائية لأحداث عصرنا.",
     nav: "العالم",
     tagline: "مقتطفات من الآثار البهائية لأحداث زماننا، للقراءة وللاجتماع في العبادة وللمشاركة.",
     metaTitle: "العالم اليوم — Lostland",
@@ -328,8 +330,9 @@ export const ar: Dictionary = {
   },
 
   music: {
-    title: "Music",
-    metaTitle: "Music — Lostland",
+    title: "موسيقى",
+    metaTitle: "موسيقى — Lostland",
+    door: "آثار بهائية ملحّنة من أنحاء العالم.",
     tagline: "تسجيلات للآثار البهائية مُلحَّنةً، من أنحاء العالم.",
     search: "ابحث في العناوين والفنانين والكلمات",
     sort: "الترتيب",

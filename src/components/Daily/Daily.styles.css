@@ -98,6 +98,12 @@
   font-size: 12.5px;
   line-height: 1.4;
   color: var(--ink-500);
+  /* every door's description stays within two lines */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 .daily-room-go {
   flex: none;
@@ -152,6 +158,54 @@
 }
 .daily-room-art--deck span:nth-child(3) {
   border-color: var(--ink-900);
+  background: var(--ink-900);
+}
+/* World Today: a page with its lines of print */
+.daily-room-art--page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid var(--line-300);
+  border-radius: 6px;
+  background: var(--paper-0);
+  box-shadow: var(--shadow-1);
+}
+.daily-room-art--page span {
+  height: 3px;
+  border-radius: 2px;
+  background: var(--ink-500);
+}
+.daily-room-art--page span:first-child {
+  height: 5px;
+  background: var(--ink-900);
+}
+.daily-room-art--page span:last-child {
+  width: 60%;
+}
+/* Music: a quiet sound wave */
+.daily-room-art--wave {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.daily-room-art--wave span {
+  width: 5px;
+  border-radius: 3px;
+  background: var(--ink-700);
+}
+.daily-room-art--wave span:nth-child(1),
+.daily-room-art--wave span:nth-child(5) {
+  height: 14px;
+}
+.daily-room-art--wave span:nth-child(2),
+.daily-room-art--wave span:nth-child(4) {
+  height: 30px;
+}
+.daily-room-art--wave span:nth-child(3) {
+  height: 46px;
   background: var(--ink-900);
 }
 @media (max-width: 639px) {

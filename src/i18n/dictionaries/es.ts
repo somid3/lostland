@@ -103,6 +103,8 @@ export const es: Dictionary = {
   /* News — pasajes de los escritos bahá’ís para los acontecimientos duraderos del mundo. */
   world: {
     title: "El mundo hoy",
+    doorTitle: "El mundo hoy",
+    door: "Escritos bahá’ís para los sucesos de nuestro tiempo.",
     nav: "Mundo",
     tagline: "Pasajes de los escritos bahá’ís para los acontecimientos de nuestro tiempo, para leer, para reunirse en devoción y para compartir.",
     metaTitle: "El mundo hoy — Lostland",
@@ -322,8 +324,9 @@ export const es: Dictionary = {
   },
 
   music: {
-    title: "Music",
-    metaTitle: "Music — Lostland",
+    title: "Música",
+    metaTitle: "Música — Lostland",
+    door: "Escritos bahá’ís con música, de todo el mundo.",
     tagline: "Grabaciones de los escritos bahá’ís puestos en música, de todo el mundo.",
     search: "Busca títulos, artistas y palabras",
     sort: "Ordenar",
