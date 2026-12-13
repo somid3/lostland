@@ -1,0 +1,257 @@
+"""Shared helpers for the song catalog tools: fold words, tokenize with offsets,
+find a lyric line in a text, read lyric lines out of a page description."""
+import re, unicodedata, difflib
+
+# ---------- words ----------
+ARA = str.maketrans({'ي': 'ی', 'ك': 'ک', 'ى': 'ی', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ۀ': 'ه', 'ؤ': 'و', 'ئ': 'ی'})
+CJK = re.compile(r'[㐀-鿿豈-﫿぀-ヿ가-힯]')
+
+
+def fold(w):
+    w = unicodedata.normalize('NFKD', w)
+    w = ''.join(c for c in w if not unicodedata.combining(c))
+    w = w.lower().translate(ARA)
+    w = w.replace('’', "'").replace('‘', "'").replace('ʼ', "'").replace('ʻ', "'").replace('`', "'")
+    w = w.replace('‌', '').replace('‍', '').replace('ـ', '')
+    w = re.sub(r"[^\w']+", '', w, flags=re.UNICODE).strip("'_")
+    return w
+
+
+def tokens(s):
+    """[(folded, start, end)] over s. Whitespace and dashes separate words; CJK counts a character as a word."""
+    out = []
+    for m in re.finditer(r'[^\s—–]+', s):
+        chunk = m.group()
+        if CJK.search(chunk):
+            for k, ch in enumerate(chunk):
+                f = fold(ch)
+                if f:
+                    out.append((f, m.start() + k, m.start() + k + 1))
+        else:
+            f = fold(chunk)
+            if f:
+                out.append((f, m.start(), m.end()))
+    # Arabic script: editions differ on whether "و" (and) is written apart or attached; make it part of the next word
+    merged = []
+    k = 0
+    while k < len(out):
+        f, a, b = out[k]
+        if f == 'و' and k + 1 < len(out) and not CJK.search(out[k + 1][0]):
+            nf, na, nb = out[k + 1]
+            merged.append(('و' + nf, a, nb))
+            k += 2
+        else:
+            merged.append(out[k])
+            k += 1
+    return merged
+
+
+def words_only(toks):
+    return [t[0] for t in toks]
+
+
+# ---------- locating a lyric line in a text ----------
+def exact_windows(line, para):
+    n = len(line)
+    L = len(para)
+    return [i for i in range(0, L - n + 1) if all(para[i + k][0] == line[k] for k in range(n))]
+
+
+def fuzzy_windows(line, para, thr):
+    n = len(line)
+    L = len(para)
+    best = []
+    pw = [t[0] for t in para]
+    for size in {max(1, n - 2), max(1, n - 1), n, n + 1, n + 2}:
+        for i in range(0, L - size + 1):
+            r = difflib.SequenceMatcher(None, line, pw[i:i + size], autojunk=False).ratio()
+            if r >= thr:
+                best.append((r, i, i + size))
+    return best
+
+
+def locate(line_toks, paras_toks, thr=0.78):
+    """All candidate places of the line: [(score, para, i, j)] (j exclusive). Exact matches first."""
+    line = words_only(line_toks)
+    n = len(line)
+    if n == 0:
+        return []
+    out = []
+    for pi, pt in enumerate(paras_toks):
+        for i in exact_windows(line, pt):
+            out.append((1.0, pi, i, i + n))
+    if out:
+        return out
+    if n >= 3:
+        for pi, pt in enumerate(paras_toks):
+            for r, i, j in fuzzy_windows(line, pt, thr):
+                out.append((r, pi, i, j))
+        out.sort(key=lambda x: -x[0])
+        if out:
+            top = out[0][0]
+            out = [o for o in out if o[0] >= top - 0.02]
+    return out
+
+
+def bridge(line_toks, paras_toks):
+    """A line that runs from the end of one paragraph into the start of the next
+    ("O SON OF SPIRIT! My first counsel ..."): [(pi, i, j), (pi+1, 0, k)] or None."""
+    line = words_only(line_toks)
+    n = len(line)
+    for pi in range(len(paras_toks) - 1):
+        a = words_only(paras_toks[pi])
+        b = words_only(paras_toks[pi + 1])
+        for k in range(1, n):
+            head, tail = line[:k], line[k:]
+            if len(a) >= k and a[len(a) - k:] == head and len(b) >= len(tail) and b[:len(tail)] == tail:
+                return [(pi, len(a) - k, len(a)), (pi + 1, 0, len(tail))]
+    return None
+
+
+def bridge_fuzzy(line_toks, paras_toks, thr=0.9):
+    """Like bridge, but the part in the second paragraph may differ by a word or two."""
+    line = words_only(line_toks)
+    n = len(line)
+    for pi in range(len(paras_toks) - 1):
+        a = words_only(paras_toks[pi])
+        for k in range(1, n - 2):
+            if len(a) >= k and a[len(a) - k:] == line[:k]:
+                tail = line_toks[k:]
+                for sc, qi, i, j in locate(tail, [paras_toks[pi + 1]], thr):
+                    if i <= 1:
+                        return [(pi, len(a) - k, len(a)), (pi + 1, i, j)]
+    return None
+
+
+# ---------- reading lyric lines out of a description ----------
+CHORD = re.compile(r'^(?:[A-G][#b]?(?:(?:maj|min|mi|dim|aug|sus|add|m|M)?\d*)*(?:\([^)]*\))?(?:/[A-G][#b]?)?|N\.?C\.?|[|:%/\-x0-9()]+|\|+:?|:?\|+|[Rr]epeat:?|x\d+|\d+x)$')
+HEAD = re.compile(r'^[\s▬=\-_*~#\[(]*(lyrics|chords|lyrics\s*(?:&|and)\s*chords|based on|music|language|links|about.*|credits?)[\s▬=\-_*~#:\])]*$', re.I)
+AUTHOR = re.compile(r"^[\s\-–—~•*]*(bah[aá]['’‘]?u['’‘]?ll[aá]h|the b[aá]b|['’‘]?abdu['’‘]?l[-‑ ]?bah[aá]|shoghi effendi)[\s.,]*$", re.I)
+MARK = re.compile(r'^\s*[\[(]?\s*(intro|verse\s*\d*|chorus|refrain|bridge|outro|ending|interlude|instrumental|solo|pre-?chorus|coda|tag|vamp)\s*\d*\s*[\])]?\s*:?\s*$', re.I)
+NONLYRIC = re.compile(r'(https?://|www\.|©|\bplease note\b|\bguitar\b|\btuning\b|\bcapo\b|\bmetre\b|\bmeter\b|\bkey of\b|\btempo\b|\bbpm\b|^key\s*:|^chords?\b|^strum|^subscribe|follow us|you can also|listen to|filmed|recorded|produced|thank|support|download|available|stream|patreon|bandcamp|instagram|facebook|spotify|itunes|amazon)', re.I)
+
+
+LABELLED = re.compile(r'^\s*((?:verse|chorus|refrain|bridge|intro|outro|pre-?chorus|tag|coda|hook)\s*\d*)\s*[:\-–]\s*(\S.*)$', re.I)
+
+
+def split_label(s):
+    """"Verse 1: words" -> ("Verse 1", "words"); lines without a label -> (None, s). Chord lists after a label are not words."""
+    m = LABELLED.match(s)
+    if m and not is_chord_line(m.group(2)):
+        return m.group(1).strip().title(), m.group(2).strip()
+    return None, s
+
+
+DIRECTIVE = re.compile(r'^(intro|outro|verse|chorus|bridge|interlude|instrumental|solo|repeat|capo|play|then|tacet|riff|ending|coda|key|tuning)\b[\s:.\-]*$', re.I)
+
+
+def is_chord_line(line):
+    toks = [t for t in re.split(r'[\s,]+', line.strip()) if t]
+    if not toks:
+        return False
+    if DIRECTIVE.match(toks[0].rstrip(':')) or DIRECTIVE.match(toks[0]):
+        toks = toks[1:]
+        toks = [t for t in toks if not re.match(r'^[\d:]+$', t)]
+        if not toks:
+            return True
+    return all(CHORD.match(t) for t in toks) and not (len(toks) == 1 and toks[0] == 'A')
+
+
+def strip_edge_chords(line):
+    toks = line.split()
+    while toks and CHORD.match(toks[-1]) and (len(toks[-1]) > 1 or toks[-1] in 'BCDEFG') and len(toks) > 1 and not re.match(r'^[A-Za-z]{2,}$', toks[-1]) :
+        toks.pop()
+    while toks and CHORD.match(toks[0]) and any(c.isdigit() or c in '#/' for c in toks[0]) and len(toks) > 1:
+        toks.pop(0)
+    return ' '.join(toks)
+
+
+def clean_lyric(line):
+    line = re.sub(r'^\s*\|*:?\|*\s*', '', line)       # repeat bars at the start
+    line = re.sub(r'\s*:?\|+:?\s*$', '', line)         # ... and at the end
+    line = re.sub(r'\(\s*x?\d+x?\s*\)|\bx\d+\b|\(repeat[^)]*\)', ' ', line, flags=re.I)
+    line = strip_edge_chords(line)
+    line = re.sub(r'\s+', ' ', line).strip(' \t–—-')
+    return line
+
+
+def split_ellipsis(line):
+    """"A … B" (omitted words) is two sung pieces."""
+    parts = [x.strip() for x in re.split(r'\s*(?:…|\.{3,})\s*', line) if x.strip()]
+    return parts or [line]
+
+
+def split_periodic(line):
+    """"O my God, O my God" is the unit "O my God" sung twice."""
+    words = line.split()
+    n = len(words)
+    f = [fold(w) for w in words]
+    for p in range(1, n // 2 + 1):
+        if n % p == 0 and f[:p] == f[p:2 * p] and all(f[k] == f[k % p] for k in range(n)):
+            return [' '.join(words[k:k + p]) for k in range(0, n, p)]
+    return [line]
+
+
+def is_heading(s):
+    return bool(re.match(r'^[▬=\-_*~]{1,}\s*[^\W\d_][^▬=_*~]*?\s*[▬=\-_*~]{2,}$', s))
+
+
+def description_blocks(desc):
+    """Return (kind, [(part, line)]): kind is 'chart' (chords with lyric lines), 'labelled' (a Lyrics: label)
+    or 'plain'. Lyric lines come in order; part is the section marker last seen."""
+    raw = [l.rstrip() for l in desc.replace('\r', '').split('\n')]
+    idx = [i for i, l in enumerate(raw) if is_chord_line(l.strip())]
+    chart_start = None
+    for i, l in enumerate(raw):
+        if re.search(r'^[\s▬=\-_*~#\[(]*lyrics\s*(&|and)\s*chords[\s▬=\-_*~#\])]*:?\s*$|^\W*chords\W*:?\s*$|\[lyrics\]|\[intro\]|\[verse', l, re.I):
+            chart_start = i + 1
+            break
+    if chart_start is None and idx:
+        chart_start = idx[0]
+    out = []
+    REPEATMARK = re.compile(r'\(\s*repeat|\|\|:|:\|\||\(\s*x\s?\d|\bx\s?[2-9]\b|\bbis\b', re.I)
+    if chart_start is not None and len(idx) >= 2:
+        part = None
+        flags = {'repeat_marks': any(REPEATMARK.search(l) for l in raw[chart_start:])}
+        for l in raw[chart_start:]:
+            s = l.strip()
+            if not s:
+                continue
+            if is_heading(s) and any(x[1] for x in out):
+                break
+            if re.match(r'^\W*lyrics\W*$', s, re.I):
+                part = None
+                continue
+            m = MARK.match(s)
+            if m:
+                part = m.group(1).strip().title()
+                continue
+            lab, rest = split_label(s)
+            if lab:
+                part, s = lab, rest
+                if is_chord_line(s):
+                    continue
+            if is_heading(s) or HEAD.match(s) or re.match(r'^[▬\-=_*~]{3,}$', s) or is_chord_line(s) or AUTHOR.match(s):
+                continue
+            if NONLYRIC.search(s):
+                continue
+            out.append((part, clean_lyric(s)))
+        out = [(p, l) for p, l in out if l]
+        if out:
+            return 'chart', out, flags
+    for i, l in enumerate(raw):
+        if re.match(r'^\W*(?:[►▶•*\-]\s*)?lyrics\W*$', l.strip(), re.I) and not re.search(r'quote', l, re.I):
+            for l2 in raw[i + 1:]:
+                s = l2.strip()
+                if not s:
+                    out.append((None, ''))
+                    continue
+                if is_heading(s) or (NONLYRIC.search(s) and len(s.split()) < 25):
+                    if any(x[1] for x in out):
+                        break
+                    continue
+                if AUTHOR.match(s):
+                    continue
+                out.append((None, clean_lyric(s)))
+            return 'labelled', out, {'repeat_marks': False}
+    return 'plain', [(None, l.strip()) for l in raw if l.strip()], {}

@@ -1,0 +1,451 @@
+[
+ {
+  "id": "norris-my-first-counsel",
+  "title": "My First Counsel",
+  "artist": "Cynthia Norris",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=Zs6RCQR_ImU"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "hidden-words/ar-1",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1"
+ },
+ {
+  "id": "bahai-song-project-morning-prayer",
+  "title": "Morning Prayer",
+  "artist": "bahá'í song project",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=TraNZgVIFxA"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-93",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95"
+ },
+ {
+  "id": "youssefi-ordain-for-me",
+  "title": "Ordain for Me",
+  "artist": "Ali Youssefi",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=536xmHw1cP4"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-112",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107"
+ },
+ {
+  "id": "haug-hidden-words-arabic-15",
+  "title": "The Hidden Words of Bahá’u’lláh: Arabic 15",
+  "artist": "Dan Haug",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=8k4nSRkkmkQ"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "hidden-words/ar-15",
+    null
+   ]
+  ],
+  "origin": "songs-to-review.md #6"
+ },
+ {
+  "id": "goleta-make-mention-of-me",
+  "title": "Make Mention of Me / Love Me that I May Love Thee",
+  "artist": "Goleta, Kingsley, Sonya, Mesbah & Danika",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=tn37TUmglXg"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "hidden-words/ar-43",
+    null
+   ],
+   [
+    "en",
+    "hidden-words/ar-5",
+    null
+   ]
+  ],
+  "origin": "songs-to-review.md #32 and #37 (one recording, two Hidden Words)",
+  "notes": "Two Hidden Words sung as one song."
+ },
+ {
+  "id": "devine-thy-heart-is-my-home",
+  "title": "Thy Heart is My Home (Tu corazón es Mi morada)",
+  "artist": "Oisin Devine",
+  "lang": "es",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=W_BflddqUN4"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine"
+   ]
+  ],
+  "texts": [
+   [
+    "es",
+    "hidden-words/ar-59",
+    null
+   ],
+   [
+    "en",
+    "hidden-words/ar-59",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #44",
+  "notes": "Sung in Spanish and in English. The Spanish chorus is sung in another Spanish wording than the official Spanish text held (see the \"translation\" extra).",
+  "fix_extra": {
+   "Tu espíritu es el lugar": "translation"
+  }
+ },
+ {
+  "id": "crone-make-firm-our-steps",
+  "title": "Make Firm Our Steps",
+  "artist": "Joe Crone",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=YCzrt5UiiQc"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-52",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #111",
+  "force_not_verified": true,
+  "why_not": "The description says only \"Another Baha'i prayer set to the music and vocals of Joe Crone\"; no words.",
+  "confidence": "medium",
+  "flags": [
+   "match-from-title"
+  ],
+  "notes": "Prayer identified from the title."
+ },
+ {
+  "id": "zabihi-create-in-me-a-pure-heart",
+  "title": "Create In Me A Pure Heart",
+  "artist": "Negin Zabihi",
+  "lang": "en",
+  "links": [
+   [
+    "soundcloud",
+    "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-121",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102"
+ },
+ {
+  "id": "noll-create-in-me-a-pure-heart",
+  "title": "Create in Me a Pure Heart O My God",
+  "artist": "David Noll",
+  "lang": "en",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/track/6MxUrpCJ5JXr4mTFLmtQUK"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-121",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+  "force_not_verified": true,
+  "why_not": "Spotify pages cannot be read without a login or the app; no lyrics seen.",
+  "flags": [
+   "link-unread"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "slott-create-in-me-a-pure-heart",
+  "title": "Create In Me a Pure Heart",
+  "artist": "Luke Slott",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=priSx7SvZ5Q"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "bahai-prayers/general-121",
+    null
+   ]
+  ],
+  "inDaily": true,
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102"
+ },
+ {
+  "id": "grammer-my-calamity-is-my-providence",
+  "title": "Oh son of Man, My calamity is my providence …",
+  "artist": "Red Grammer",
+  "lang": "en",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=l0ii8U-pOCE"
+   ]
+  ],
+  "texts": [
+   [
+    "en",
+    "hidden-words/ar-51",
+    null
+   ]
+  ],
+  "news": [
+   "D-Q4"
+  ],
+  "origin": "songs-to-review.md #39",
+  "notes": "Sung text of News passage D-Q4."
+ },
+ {
+  "id": "silvestre-o-amigo",
+  "title": "Ó Amigo (O Friend)",
+  "artist": "Bruno Silvestre",
+  "lang": "pt",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=sT3Vi3ASV4Y"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/bahai-blog/o-amigo-o-friend-bruno-silvestre"
+   ]
+  ],
+  "texts": [
+   [
+    "pt",
+    "hidden-words/fa-3",
+    null
+   ]
+  ],
+  "origin": "discovery: Baha'i Blog Studio Sessions"
+ },
+ {
+  "id": "darab-ey-pesar-ensaf",
+  "title": "ای پسر انصاف (Hidden Words, Persian 4)",
+  "artist": "Afshin Darab",
+  "lang": "fa",
+  "form": "chant",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=SXDCg5fDE4M"
+   ]
+  ],
+  "texts": [
+   [
+    "fa",
+    "hidden-words/fa-4",
+    null
+   ]
+  ],
+  "origin": "discovery: YouTube search in Persian"
+ },
+ {
+  "id": "akhterjahan-remover-of-every-affliction-hi",
+  "title": "Remover of Every Affliction (प्रत्येक वेदना का हर्ता)",
+  "artist": "Arman and Gloria Akhterjahan",
+  "lang": "hi",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=K0keezU5HPE"
+   ]
+  ],
+  "texts": [
+   [
+    "hi",
+    "selections-bab/7.25",
+    null
+   ]
+  ],
+  "origin": "discovery: YouTube search in Hindi",
+  "notes": "The same prayer as the English \"Remover Of Every Anguish\" by Gloria Akhterjahan (Daily)."
+ },
+ {
+  "id": "jaberi-many-a-day-hath-ar",
+  "title": "Many a day hath … (Hidden Word, Arabic 62)",
+  "artist": "Saba Jaberi",
+  "lang": "ar",
+  "form": "chant",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=I7cLRtKdR60"
+   ]
+  ],
+  "texts": [
+   [
+    "ar",
+    "hidden-words/ar-62",
+    null
+   ]
+  ],
+  "origin": "discovery: Arabic Baha'i Prayers & Songs channel"
+ },
+ {
+  "id": "koay-remover-of-difficulties-zh",
+  "title": "Remover of difficulties 解除困难",
+  "artist": "Michelle Koay (with 86 friends from 10 countries)",
+  "lang": "zh",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=a5zlfdeT1Iw"
+   ]
+  ],
+  "texts": [
+   [
+    "zh",
+    "selections-bab/7.48",
+    null
+   ]
+  ],
+  "origin": "discovery: YouTube search in Chinese",
+  "force_not_verified": true,
+  "why_not": "Sung in Mandarin; the page prints the English words and an unofficial Chinese rendering; no official Chinese text is held yet.",
+  "flags": [
+   "text-not-held"
+  ],
+  "confidence": "high",
+  "notes": "English words on the page: \"Is there any Remover of difficulties save God?\"",
+  "evidence_extra": [
+   {
+    "kind": "quoted-text",
+    "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw",
+    "shows": "The page prints the English words of this passage (a full match with the English text of Selections from the Writings of the Báb 7.48), so the passage is certain. The Chinese words on the page are not from an official source and are not checked."
+   }
+  ]
+ },
+ {
+  "id": "radio-bahai-bolivia-contentate-conmigo",
+  "title": "Conténtate Conmigo (Palabras Ocultas)",
+  "artist": "Radio Bahá’í de Bolivia",
+  "lang": "es",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=We9wQ8W5W9Q"
+   ]
+  ],
+  "texts": [
+   [
+    "es",
+    "hidden-words/ar-17",
+    null
+   ]
+  ],
+  "origin": "discovery: YouTube search in Spanish",
+  "force_not_verified": true,
+  "why_not": "The description only introduces the Hidden Words; no lyrics.",
+  "flags": [
+   "match-from-title"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "smith-oh-dios-guiame",
+  "title": "¡Oh Dios! Guíame",
+  "artist": "Chad Stuart Smith",
+  "lang": "es",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/watch?v=3TAauRNg9eE"
+   ]
+  ],
+  "texts": [
+   [
+    "es",
+    "oraciones-bahais/149",
+    null
+   ]
+  ],
+  "origin": "discovery: YouTube search in Spanish (a song of bahaisongproject.com)",
+  "lyric_markers": [
+   "¡Oh Dios! Guíame",
+   "Tú eres el Fuerte"
+  ],
+  "lyric_note": "The four lines are not labelled as lyrics; they are line-broken like a song and do not follow the official wording, so they are taken as the sung lines.",
+  "flags": [
+   "lyrics-unlabelled"
+  ],
+  "confidence": "medium",
+  "notes": "Sung words adapt the official Spanish text: the line about the lamp is not in it."
+ }
+]

@@ -1,0 +1,525 @@
+[
+  {
+    "id": "norris-my-first-counsel",
+    "title": "My First Counsel",
+    "artist": "Cynthia Norris",
+    "year": 2024,
+    "yearBasis": "recorded, as the page says",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "by": "Baha'i Blog"},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "by": "Baha'i Blog"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "hidden-words", "section": "ar-1"}
+    ],
+    "verification": "verified",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "O Son of Spirit!"},
+      {"para": 0, "q": "O Son of Spirit!"},
+      {"para": 0, "q": "O Son of Spirit!"},
+      {"para": 1, "q": "My first counsel is this:"},
+      {"para": 1, "q": "Possess a pure,"},
+      {"para": 1, "q": "kindly and radiant heart,"},
+      {"para": 1, "q": "that thine may be a sovereignty ancient, imperishable and everlasting."},
+      {"para": 0, "q": "O Son of Spirit!"},
+      {"para": 0, "q": "O Son of Spirit!"},
+      {"para": 0, "q": "O Son of Spirit!"}
+    ],
+    "evidence": [
+      {"kind": "chart", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "Lyrics with chords in the page description: 10 sung lines in order, 10 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
+    ],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "bahai-song-project-morning-prayer",
+    "title": "Morning Prayer",
+    "artist": "bahá'í song project",
+    "year": 2023,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "by": "bahá'í song project"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "prayers-meditations", "section": "175"}
+    ],
+    "verification": "verified",
+    "confidence": "medium",
+    "spans": [
+      {"para": 0, "q": "I have risen this morning by Thy grace,"},
+      {"para": 0, "q": "O my God,"},
+      {"para": 0, "q": "O my God,"},
+      {"para": 0, "q": "and left my home trusting wholly in Thee,"},
+      {"para": 0, "q": "wholly in Thee,"},
+      {"para": 0, "q": "and committing myself to Thy care."},
+      {"para": 0, "q": "Send down, then, upon me,"},
+      {"para": 0, "q": "out of the heaven of Thy mercy,"},
+      {"para": 0, "q": "a blessing from Thy side,"},
+      {"para": 0, "q": "and enable me to return home in safety"},
+      {"para": 0, "q": "even as Thou didst enable me"},
+      {"para": 0, "q": "to set out under Thy protection"},
+      {"para": 0, "q": "with my thoughts fixed steadfastly upon Thee."},
+      {"para": 0, "q": "with my thoughts fixed steadfastly upon Thee."},
+      {"para": 1, "q": "There is none other God but Thee,"},
+      {"para": 1, "q": "the One, the Incomparable,"},
+      {"para": 1, "q": "the All-Knowing, the All-Wise."}
+    ],
+    "evidence": [
+      {"kind": "chart", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "shows": "Lyrics with chords in the page description: 17 sung lines in order, 17 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
+    ],
+    "flags": ["repeat-marks"],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "youssefi-ordain-for-me",
+    "title": "Ordain for Me",
+    "artist": "Ali Youssefi",
+    "year": 2021,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "by": "Ali Youssefi Music"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "selections-bab", "section": "7.20", "paras": [4, 5, 6, 7]}
+    ],
+    "verification": "verified",
+    "confidence": "high",
+    "spans": [
+      {"para": 4, "q": "Ordain for me, O my Lord, and for those who believe in Thee that which is deemed best for us in Thine estimation,"},
+      {"para": 4, "q": "for within the grasp of Thy hand Thou holdest the determined measures of all things."},
+      {"para": 5, "q": "We commit unto Thy care whatsoever Thou hast destined for us, and implore Thee to grant us all the good that Thy knowledge embraceth."},
+      {"para": 6, "q": "Whatever God hath willed hath been, and that which He hath not willed shall not be."}
+    ],
+    "evidence": [
+      {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "Lyrics in the page description: 4 sung lines in order, 4 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
+    ],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "haug-hidden-words-arabic-15",
+    "title": "The Hidden Words of Bahá’u’lláh: Arabic 15",
+    "artist": "Dan Haug",
+    "year": 2016,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "by": "Dan Haug"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "hidden-words", "section": "ar-15"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "O Son of Utterance!"},
+      {"para": 1, "q": "Turn thy face unto Mine and renounce all save Me; for My sovereignty endureth and My dominion perisheth not. If thou seekest another than Me, yea, if thou searchest the universe forevermore, thy quest will be in vain."}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "songs-to-review.md #6",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "goleta-make-mention-of-me",
+    "title": "Make Mention of Me / Love Me that I May Love Thee",
+    "artist": "Goleta, Kingsley, Sonya, Mesbah & Danika",
+    "year": 2023,
+    "yearBasis": "recorded, as the page says",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "by": "Baha'i Blog"},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "by": "Baha'i Blog"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "hidden-words", "section": "ar-43"},
+      {"lang": "en", "work": "hidden-words", "section": "ar-5"}
+    ],
+    "verification": "verified",
+    "confidence": "medium",
+    "spans": [
+      {"para": 0, "q": "O Son of Being!", "t": 0},
+      {"para": 1, "q": "Make mention of Me on My earth,", "t": 0},
+      {"para": 1, "q": "that in My heaven I may remember thee,", "t": 0},
+      {"para": 1, "q": "thus shall Mine eyes and thine be solaced.", "t": 0},
+      {"para": 1, "q": "thus shall Mine eyes and thine be solaced.", "t": 0},
+      {"para": 1, "q": "Love Me, that I may love thee.", "t": 1},
+      {"para": 1, "q": "If thou lovest Me not, My love can in", "t": 1},
+      {"para": 1, "q": "no wise reach thee.", "t": 1},
+      {"para": 1, "q": "no wise reach thee.", "t": 1},
+      {"para": 1, "q": "Know this, O servant.", "t": 1},
+      {"para": 1, "q": "Love Me,", "t": 1},
+      {"para": 1, "q": "that I may love thee.", "t": 1}
+    ],
+    "evidence": [
+      {"kind": "chart", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "Lyrics with chords in the page description: 12 sung lines in order, 12 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
+    ],
+    "flags": ["repeat-marks"],
+    "origin": "songs-to-review.md #32 and #37 (one recording, two Hidden Words)",
+    "notes": "Two Hidden Words sung as one song.",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "devine-thy-heart-is-my-home",
+    "title": "Thy Heart is My Home (Tu corazón es Mi morada)",
+    "artist": "Oisin Devine",
+    "year": 2018,
+    "yearBasis": "recorded, as the page says",
+    "lang": "es",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "by": "Baha'i Blog"},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "by": "Baha'i Blog"}
+    ],
+    "texts": [
+      {"lang": "es", "work": "hidden-words", "section": "ar-59"},
+      {"lang": "en", "work": "hidden-words", "section": "ar-59"}
+    ],
+    "verification": "verified",
+    "confidence": "medium",
+    "spans": [
+      {"para": 1, "q": "Tu corazón es Mi morada; santifícalo para Mi descenso.", "t": 0, "part": "Verse 1"},
+      {"extra": "Tu espíritu es el lugar de Mi revelación; purifícalo para Mi manifestación.", "kind": "translation", "part": "Chorus"},
+      {"para": 1, "q": "Thy heart is My home;", "t": 1, "part": "Verse 2"},
+      {"para": 0, "q": "O Son of Being!", "t": 1, "part": "Verse 2"},
+      {"para": 1, "q": "sanctify it for My descent.", "t": 1, "part": "Verse 2"},
+      {"para": 1, "q": "Thy spirit is My place of revelation; cleanse it for My manifestation.", "t": 1, "part": "Chorus 2"}
+    ],
+    "evidence": [
+      {"kind": "chart", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "Lyrics with chords in the page description: 4 sung lines in order, 3 found in the text, 1 not in the text.", "retrieved": "2026-12-12"}
+    ],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #44",
+    "notes": "Sung in Spanish and in English. The Spanish chorus is sung in another Spanish wording than the official Spanish text held (see the \"translation\" extra).",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "crone-make-firm-our-steps",
+    "title": "Make Firm Our Steps",
+    "artist": "Joe Crone",
+    "year": 2017,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "by": "yunanimuse"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "bahai-prayers", "section": "general-52"}
+    ],
+    "verification": "not-verified",
+    "confidence": "medium",
+    "spans": [],
+    "evidence": [
+      {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "retrieved": "2026-12-12", "shows": "The description says only \"Another Baha'i prayer set to the music and vocals of Joe Crone\"; no words."}
+    ],
+    "flags": ["match-from-title"],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #111",
+    "notes": "Prayer identified from the title.",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "zabihi-create-in-me-a-pure-heart",
+    "title": "Create In Me A Pure Heart",
+    "artist": "Negin Zabihi",
+    "year": 2018,
+    "yearBasis": "recorded, as the page says",
+    "lang": "en",
+    "links": [
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "by": "Baha'i Blog"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+    ],
+    "verification": "verified",
+    "confidence": "medium",
+    "spans": [
+      {"para": 0, "q": "Create in me a pure heart, O my God,"},
+      {"para": 0, "q": "and renew a tranquil conscience within me, O my Hope!"},
+      {"para": 0, "q": "Through the spirit of power confirm Thou me in Thy Cause,"},
+      {"para": 0, "q": "O my Best-Beloved,"},
+      {"para": 0, "q": "and by the light of Thy glory reveal unto me Thy path,"},
+      {"para": 0, "q": "O Thou the Goal of my desire!"},
+      {"para": 0, "q": "desire!"},
+      {"para": 0, "q": "Through the power of Thy transcendent might lift me up unto the heaven of Thy holiness, O Source of my"},
+      {"para": 0, "q": "O Source of my being,"},
+      {"para": 0, "q": "and by the breezes of Thine eternity gladden me, O Thou Who art my God!"},
+      {"para": 0, "q": "Who art my God!"},
+      {"para": 0, "q": "Let Thine everlasting melodies breathe tranquillity on me, O my Companion,"},
+      {"para": 0, "q": "and let the riches of Thine ancient countenance deliver me from all except Thee,"},
+      {"para": 0, "q": "O my Master,"},
+      {"para": 0, "q": "O my Master,"},
+      {"para": 0, "q": "O my Master,"},
+      {"para": 0, "q": "O my Master,"},
+      {"para": 0, "q": "Create in me a pure heart, O my God,"},
+      {"para": 0, "q": "and renew a tranquil conscience within me, O my Hope!"}
+    ],
+    "evidence": [
+      {"kind": "chart", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "shows": "Lyrics with chords in the page description: 16 sung lines in order, 16 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
+    ],
+    "flags": ["repeat-marks"],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "noll-create-in-me-a-pure-heart",
+    "title": "Create in Me a Pure Heart O My God",
+    "artist": "David Noll",
+    "lang": "en",
+    "links": [
+      {"platform": "spotify", "url": "https://open.spotify.com/track/6MxUrpCJ5JXr4mTFLmtQUK", "read": false}
+    ],
+    "texts": [
+      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+    ],
+    "verification": "not-verified",
+    "confidence": "medium",
+    "spans": [],
+    "evidence": [],
+    "flags": ["link-unread"],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "slott-create-in-me-a-pure-heart",
+    "title": "Create In Me a Pure Heart",
+    "artist": "Luke Slott",
+    "year": 2011,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "by": "Justin de Leon"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "Create in me a pure heart, O my God, and renew a tranquil conscience within me, O my Hope! Through the spirit of power confirm Thou me in Thy Cause, O my Best-Beloved, and by the light of Thy glory reveal unto me Thy path, O Thou the Goal of my desire! Through the power of Thy transcendent might lift me up unto the heaven of Thy holiness, O Source of my being, and by the breezes of Thine eternity gladden me, O Thou Who art my God! Let Thine everlasting melodies breathe tranquillity on me, O my Companion, and let the riches of Thine ancient countenance deliver me from all except Thee, O my Master, and let the tidings of the revelation of Thine incorruptible Essence bring me joy, O Thou Who art the most manifest of the manifest and the most hidden of the hidden!"}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "inDaily": true,
+    "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "grammer-my-calamity-is-my-providence",
+    "title": "Oh son of Man, My calamity is my providence …",
+    "artist": "Red Grammer",
+    "year": 2020,
+    "yearBasis": "first upload on YouTube",
+    "lang": "en",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "by": "Sheltering Branch"}
+    ],
+    "texts": [
+      {"lang": "en", "work": "hidden-words", "section": "ar-51"}
+    ],
+    "news": ["D-Q4"],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "O Son of Man!"},
+      {"para": 1, "q": "My calamity is My providence, outwardly it is fire and vengeance, but inwardly it is light and mercy. Hasten thereunto that thou mayest become an eternal light and an immortal spirit. This is My command unto thee, do thou observe it."}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "songs-to-review.md #39",
+    "notes": "Sung text of News passage D-Q4.",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "silvestre-o-amigo",
+    "title": "Ó Amigo (O Friend)",
+    "artist": "Bruno Silvestre",
+    "year": 2017,
+    "yearBasis": "recorded, as the page says",
+    "lang": "pt",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "by": "Baha'i Blog"},
+      {"platform": "soundcloud", "url": "https://soundcloud.com/bahai-blog/o-amigo-o-friend-bruno-silvestre", "read": false}
+    ],
+    "texts": [
+      {"lang": "pt", "work": "hidden-words", "section": "fa-3"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "Ó Amigo!"},
+      {"para": 1, "q": "No jardim de teu coração, nada plantes salvo a rosa do amor, e não te desprendas do rouxinol do afeto e do desejo. Estima a companhia dos justos e evita toda associação com os ímpios."}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "discovery: Baha'i Blog Studio Sessions",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "darab-ey-pesar-ensaf",
+    "title": "ای پسر انصاف (Hidden Words, Persian 4)",
+    "artist": "Afshin Darab",
+    "year": 2020,
+    "yearBasis": "first upload on YouTube",
+    "lang": "fa",
+    "form": "chant",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "by": "Afshin Darab"}
+    ],
+    "texts": [
+      {"lang": "fa", "work": "hidden-words", "section": "fa-4"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "ای پسر انصاف"},
+      {"para": 1, "q": "کدام عاشق جز در وطن معشوق محل گیرد و کدام طالب که بی‌مطلوب راحت جوید عاشق صادق را حیات در وصالست و موت در فراق صدرشان از صبر خالی و قلوبشان از اصطبار مقدّس از صدهزار جان درگذرند و بکوی جانان شتابند"}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "discovery: YouTube search in Persian",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "akhterjahan-remover-of-every-affliction-hi",
+    "title": "Remover of Every Affliction (प्रत्येक वेदना का हर्ता)",
+    "artist": "Arman and Gloria Akhterjahan",
+    "year": 2025,
+    "yearBasis": "first upload on YouTube",
+    "lang": "hi",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "by": "Baha'i Inspired"}
+    ],
+    "texts": [
+      {"lang": "hi", "work": "selections-bab", "section": "7.25"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "हे नाथ। तू प्रत्येक वेदना का हर्ता है और प्रत्येक व्याधि को दूर करने वाला है। तू वह है जो प्रत्येक शोक को निष्कासित करता है, प्रत्येक दास को मुक्त करता है, एवं प्रत्येक आत्मा का उद्धारकर्ता है। हे स्वामी! अपनी दया के द्वारा मुझे मुक्ति प्रदान कर और मुझे अपने ऐसे सेवकों में गिन जिन्‍होंने मोक्ष पा लिया है।"}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "discovery: YouTube search in Hindi",
+    "notes": "The same prayer as the English \"Remover Of Every Anguish\" by Gloria Akhterjahan (Daily).",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "jaberi-many-a-day-hath-ar",
+    "title": "Many a day hath … (Hidden Word, Arabic 62)",
+    "artist": "Saba Jaberi",
+    "year": 2019,
+    "yearBasis": "first upload on YouTube",
+    "lang": "ar",
+    "form": "chant",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "by": "Arabic Baha'i Prayers & Songs أدعية بهائية وأناشيد"}
+    ],
+    "texts": [
+      {"lang": "ar", "work": "hidden-words", "section": "ar-62"}
+    ],
+    "verification": "text-only",
+    "confidence": "high",
+    "spans": [
+      {"para": 0, "q": "یا ابن الانسان"},
+      {"para": 1, "q": "قد مضی علیک ایّام و اشتغلت فیها بما تهوی نفسک من الظّنون و الأوهام الی متی تکون راقداً علی بساطک ارفع رأسک عن النّوم انّ الشّمس ارتفعت فی وسط الزّوال لعلّ تشرق علیک بأنوار الجمال"}
+    ],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "origin": "discovery: Arabic Baha'i Prayers & Songs channel",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "koay-remover-of-difficulties-zh",
+    "title": "Remover of difficulties 解除困难",
+    "artist": "Michelle Koay (with 86 friends from 10 countries)",
+    "year": 2020,
+    "yearBasis": "first upload on YouTube",
+    "lang": "zh",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "by": "Michelle Koay"}
+    ],
+    "texts": [
+      {"lang": "zh", "work": "selections-bab", "section": "7.48"}
+    ],
+    "verification": "not-verified",
+    "confidence": "high",
+    "spans": [],
+    "evidence": [
+      {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "retrieved": "2026-12-12", "shows": "Sung in Mandarin; the page prints the English words and an unofficial Chinese rendering; no official Chinese text is held yet."},
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "shows": "The page prints the English words of this passage (a full match with the English text of Selections from the Writings of the Báb 7.48), so the passage is certain. The Chinese words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
+    ],
+    "flags": ["text-not-held"],
+    "origin": "discovery: YouTube search in Chinese",
+    "notes": "English words on the page: \"Is there any Remover of difficulties save God?\"",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "radio-bahai-bolivia-contentate-conmigo",
+    "title": "Conténtate Conmigo (Palabras Ocultas)",
+    "artist": "Radio Bahá’í de Bolivia",
+    "year": 2023,
+    "yearBasis": "first upload on YouTube",
+    "lang": "es",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "by": "Radio Bahá´í de Bolivia"}
+    ],
+    "texts": [
+      {"lang": "es", "work": "hidden-words", "section": "ar-17"}
+    ],
+    "verification": "not-verified",
+    "confidence": "medium",
+    "spans": [],
+    "evidence": [
+      {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "retrieved": "2026-12-12", "shows": "The description only introduces the Hidden Words; no lyrics."}
+    ],
+    "flags": ["match-from-title"],
+    "origin": "discovery: YouTube search in Spanish",
+    "review": {"status": "pending"}
+  },
+  {
+    "id": "smith-oh-dios-guiame",
+    "title": "¡Oh Dios! Guíame",
+    "artist": "Chad Stuart Smith",
+    "year": 2026,
+    "yearBasis": "first upload on YouTube",
+    "lang": "es",
+    "links": [
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "by": "Chad Stuart Smith Music"}
+    ],
+    "texts": [
+      {"lang": "es", "work": "oraciones-bahais", "section": "149"}
+    ],
+    "verification": "verified",
+    "confidence": "medium",
+    "spans": [
+      {"para": 0, "q": "¡Oh Dios! Guíame, protégeme,"},
+      {"extra": "Ilumina la lámpara de mi corazón", "kind": "addition"},
+      {"extra": "Y haz de mí una estrella brillante.", "kind": "addition"},
+      {"para": 0, "q": "Tú eres el Fuerte y el Poderoso."}
+    ],
+    "evidence": [
+      {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "Lyrics in the page description: 4 sung lines in order, 2 found in the text, 2 not in the text. The four lines are not labelled as lyrics; they are line-broken like a song and do not follow the official wording, so they are taken as the sung lines.", "retrieved": "2026-12-12"}
+    ],
+    "flags": ["lyrics-unlabelled"],
+    "origin": "discovery: YouTube search in Spanish (a song of bahaisongproject.com)",
+    "notes": "Sung words adapt the official Spanish text: the line about the lamp is not in it.",
+    "review": {"status": "pending"}
+  }
+]
