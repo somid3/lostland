@@ -66,11 +66,18 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
     // while the passage is saved (top right in every language: the passage is
     // an English page that opens at its top left)
     <div className={`daily-leaf${saved ? ' is-folded' : ''}${logic.isTurning(kind) ? ' is-turning' : ''}`}>
+      {/* Save is the corner that folds: pressing it turns the corner down,
+          pressing it again turns it back. It comes before the card, so the
+          keyboard meets it first, as the eye does; its description names
+          the card. */}
+      <button type="button" className="daily-save" aria-pressed={saved} aria-label={saved ? dict.removeBookmark : dict.bookmark} aria-describedby={`daily-label-${kind}`} title={saved ? dict.removeBookmark : dict.bookmark} onClick={() => logic.toggleSaved(kind)}>
+        <Icon d={ICON.bookmark} filled={saved} />
+      </button>
       <section className={`daily-card daily-card--${kind}`}>
         {GILT.map((corner) => (
           <span key={corner} className={`daily-gilt daily-gilt--${corner}`} aria-hidden="true" />
         ))}
-        <h2 className="daily-label">{label}</h2>
+        <h2 className="daily-label" id={`daily-label-${kind}`}>{label}</h2>
         {/* the day's prayer comes in three lengths; medium shows first */}
         {kind === 'prayer' && logic.prayerLength && (
           <div className="daily-lengths" role="radiogroup" aria-label={dict.lengthLabel}>
@@ -144,9 +151,6 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
         </div>
         <div className="daily-cite">
           <div className="daily-tools">
-            <button type="button" className={`daily-tool${saved ? ' is-on' : ''}`} aria-pressed={saved} aria-label={saved ? dict.removeBookmark : dict.bookmark} title={saved ? dict.removeBookmark : dict.bookmark} onClick={() => logic.toggleSaved(kind)}>
-              <Icon d={ICON.bookmark} filled={saved} />
-            </button>
             <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
               <Icon d={ICON.share} />
             </button>
