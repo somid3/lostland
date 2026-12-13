@@ -769,6 +769,10 @@
   flex: none;
   margin: 0 0.4em 0 0;
 }
+.daily-opening .free-initial {
+  float: none;
+  flex: none;
+}
 
 /* ---- the quote and prayer as pages of an old book ----
    Each card sits in a .daily-leaf with gilt corners (one drawing in
