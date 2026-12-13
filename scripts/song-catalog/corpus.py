@@ -1,10 +1,30 @@
 """Read every text Daily shows, in every language, into one lookup: .cache/song-catalog/corpus.json, keyed lang:work/section.
-SONG_CATALOG_DAILY: the checkout to read (default: this one)."""
+SONG_CATALOG_DAILY: the checkout to read (default: this one). Each text also gets `src` (the exact page it was downloaded from, the
+day it was downloaded and the place in it), read from scripts/daily/sources/<lang>.json of that checkout, where Daily keeps them."""
 import json,glob,os,collections
 import sys
 ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 ML=os.environ.get('SONG_CATALOG_DAILY',ROOT)   # a checkout with public/data/daily/<lang>/month-NN.json
 OUT=os.path.join(os.environ.get('SONG_CATALOG_CACHE',os.path.join(ROOT,'.cache','song-catalog')),'corpus.json')
+SOURCES = {}
+
+
+def source_of(year_lang, text_lang, ref):
+    """{url, fetched, at?} of one passage as Daily recorded it; None when Daily has no source file or no line for it."""
+    for lang in (text_lang, year_lang):
+        if lang not in SOURCES:
+            fp = f'{ML}/scripts/daily/sources/{lang}.json'
+            SOURCES[lang] = json.load(open(fp)) if os.path.exists(fp) else None
+        data = SOURCES[lang]
+        p = data and data['passages'].get(f"{ref['w']}/{ref['s']}")
+        if p:
+            out = {'url': p['url'], 'fetched': (data['files'].get(p['url']) or {}).get('fetched')}
+            if p.get('at'):
+                out['at'] = p['at']
+            return out
+    return None
+
+
 corpus={}  # key lang:work/section -> dict(paras, author, source, p?, lang)
 dups=collections.Counter()
 for lang in sorted(d for d in os.listdir(f'{ML}/public/data/daily') if os.path.isdir(f'{ML}/public/data/daily/{d}')):
@@ -20,7 +40,8 @@ for lang in sorted(d for d in os.listdir(f'{ML}/public/data/daily') if os.path.i
                 if not ref: continue
                 tl=t.get('lang') or lang
                 key=f"{tl}:{ref['w']}/{ref['s']}"
-                ent={'paras':t['paras'],'author':t.get('author'),'source':t.get('source'),'ref':ref,'kind':kind,'cr':t.get('cr'),'yearLang':lang}
+                ent={'paras':t['paras'],'author':t.get('author'),'source':t.get('source'),'ref':ref,'kind':kind,'cr':t.get('cr'),'yearLang':lang,
+                     'src':source_of(lang,tl,ref)}
                 if key in corpus:
                     dups[key]+=1
                     # the longer (whole) version wins; when equal, the copy from the text's own language's year

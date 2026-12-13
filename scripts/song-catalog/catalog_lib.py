@@ -289,7 +289,8 @@ def popularity_of(links):
 
 # ---------- writing recordings/*.json ----------
 ORDER = ['id', 'title', 'artist', 'year', 'yearBasis', 'lang', 'form', 'links', 'popularity', 'texts', 'news', 'verification',
-         'confidence', 'spans', 'evidence', 'flags', 'inDaily', 'origin', 'notes', 'review']
+         'confidence', 'spans', 'evidence', 'genres', 'voices', 'instruments', 'tempo', 'mood', 'flags', 'inDaily', 'origin', 'sources',
+         'notes', 'review']
 
 
 def j(x):
@@ -325,3 +326,23 @@ def text_keys_of(recordings):
 def prune_texts(texts, keep):
     """texts.json holds only the texts a record names: drop the others (an earlier run of a batch may have used them)."""
     return {k: v for k, v in texts.items() if k in keep}
+
+
+def dump_texts(texts):
+    """texts.json: one text per block, one paragraph per line."""
+    out = ['{']
+    keys = sorted(texts)
+    for ki, k in enumerate(keys):
+        t = texts[k]
+        out.append(f'  {j(k)}: {{')
+        names = ['lang', 'passage', 'daily', 'sameAs', 'author', 'source', 'url', 'fetched', 'at', 'credit', 'equivalence']
+        for n in names:
+            if n in t and t[n] is not None:
+                out.append(f'    {j(n)}: {j(t[n])},')
+        out.append('    "paras": [')
+        for pi, p in enumerate(t['paras']):
+            out.append('      ' + j(p) + (',' if pi < len(t['paras']) - 1 else ''))
+        out.append('    ]')
+        out.append('  }' + (',' if ki < len(keys) - 1 else ''))
+    out.append('}')
+    return '\n'.join(out) + '\n'

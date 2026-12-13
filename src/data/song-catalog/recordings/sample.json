@@ -12,7 +12,7 @@
     ],
     "popularity": 3500,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "high",
@@ -31,8 +31,18 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "Lyrics with chords in the page description: 10 sung lines in order, 10 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "shows": "genre field: \"Folk & Singer-Songwriter\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "artist field names 1 person: \"Cynthia Norris\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "read": "2026-12-12"},
+      {"for": ["recording", "sound"], "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -47,7 +57,7 @@
     ],
     "popularity": 3071,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "175"}
+      {"lang": "en", "work": "prayers-meditations", "section": "175", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -73,9 +83,18 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "shows": "Lyrics with chords in the page description: 17 sung lines in order, 17 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "shows": "tag: \"guitar\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -90,7 +109,7 @@
     ],
     "popularity": 37272,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.20", "paras": [4, 5, 6, 7]}
+      {"lang": "en", "work": "selections-bab", "section": "7.20", "paras": [4, 5, 6, 7], "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "high",
@@ -103,8 +122,17 @@
     "evidence": [
       {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "Lyrics in the page description: 4 sung lines in order, 4 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "credits name 1 singer (not counting backing vocals): Ali Youssefi"},
+    "instruments": {"values": ["guitar", "piano"], "basis": "stated", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "credit line: \"Ali Youssefi – Vocals, Guitar\"; credit line: \"Afshin Cohen - Piano\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -119,7 +147,7 @@
     ],
     "popularity": 237,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-15"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-15", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -130,7 +158,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "songs-to-review.md #6",
+    "sources": [
+      {"for": ["found-in"], "ref": "the early discovery sheet (songs-to-review.md #6); where it was found was not written down", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -146,8 +183,8 @@
     ],
     "popularity": 3004,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-43"},
-      {"lang": "en", "work": "hidden-words", "section": "ar-5"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-43", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"},
+      {"lang": "en", "work": "hidden-words", "section": "ar-5", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -168,8 +205,18 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "Lyrics with chords in the page description: 12 sung lines in order, 12 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "shows": "genre field: \"Folk & Singer-Songwriter\""},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "artist field names 5 people: \"Goleta, Kingsley, Sonya, Mesbah & Danika\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "origin": "songs-to-review.md #32 and #37 (one recording, two Hidden Words)",
+    "sources": [
+      {"for": ["found-in"], "ref": "the early discovery sheet (songs-to-review.md #32 and #37 (one recording, two Hidden Words)); where it was found was not written down", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "read": "2026-12-12"},
+      {"for": ["recording", "sound"], "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "read": "2026-12-12"}
+    ],
     "notes": "Two Hidden Words sung as one song.",
     "review": {"status": "pending"}
   },
@@ -186,8 +233,8 @@
     ],
     "popularity": 18874,
     "texts": [
-      {"lang": "es", "work": "hidden-words", "section": "ar-59"},
-      {"lang": "en", "work": "hidden-words", "section": "ar-59"}
+      {"lang": "es", "work": "hidden-words", "section": "ar-59", "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md", "fetched": "2026-12-11"},
+      {"lang": "en", "work": "hidden-words", "section": "ar-59", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -202,8 +249,18 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "Lyrics with chords in the page description: 4 sung lines in order, 3 found in the text, 1 not in the text.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "shows": "genre field: \"Folk & Singer-Songwriter\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "artist field names 1 person: \"Oisin Devine\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "credit line: \"Please note: The guitar in the video has an alternative tuning\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #44",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "read": "2026-12-12"},
+      {"for": ["recording", "sound"], "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "read": "2026-12-12"}
+    ],
     "notes": "Sung in Spanish and in English. The Spanish chorus is sung in another Spanish wording than the official Spanish text held (see the \"translation\" extra).",
     "review": {"status": "pending"}
   },
@@ -219,7 +276,7 @@
     ],
     "popularity": 2254,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-52"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-52", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -227,9 +284,18 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "retrieved": "2026-12-12", "shows": "The description says only \"Another Baha'i prayer set to the music and vocals of Joe Crone\"; no words."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "shows": "artist field names 1 person: \"Joe Crone\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #111",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "read": "2026-12-12"}
+    ],
     "notes": "Prayer identified from the title.",
     "review": {"status": "pending"}
   },
@@ -245,7 +311,7 @@
     ],
     "popularity": 716,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+      {"lang": "en", "work": "prayers-meditations", "section": "155", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -273,9 +339,18 @@
     "evidence": [
       {"kind": "chart", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "shows": "Lyrics with chords in the page description: 16 sung lines in order, 16 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "shows": "genre field: \"Folk & Singer-Songwriter\""},
+    "voices": {"values": ["solo", "female"], "basis": "inferred", "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "shows": "artist field names 1 person: \"Negin Zabihi\" (a lead singer with backing singers is still counted as one); tag: \"… prayer\" \"prayer song\" \"bahai germany\" \"female vocals\" \"bahai devotion\" \"bahai writings\" \"bah…\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://soundcloud.com/bahai-blog/create-in-me-a-pure-heart-negin-zabihi", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -288,15 +363,24 @@
     ],
     "popularity": null,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+      {"lang": "en", "work": "prayers-meditations", "section": "155", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["link-unread"],
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording"], "url": "https://open.spotify.com/track/6MxUrpCJ5JXr4mTFLmtQUK", "unread": true}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -311,7 +395,7 @@
     ],
     "popularity": 898603,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+      {"lang": "en", "work": "prayers-meditations", "section": "155", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -321,8 +405,17 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "shows": "tag: \"Guitar\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+    "sources": [
+      {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -337,7 +430,7 @@
     ],
     "popularity": 125,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-51"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-51", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "news": ["D-Q4"],
     "verification": "text-only",
@@ -349,7 +442,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "shows": "artist field names 1 person: \"Red Grammer\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "songs-to-review.md #39",
+    "sources": [
+      {"for": ["found-in"], "ref": "the early discovery sheet (songs-to-review.md #39); where it was found was not written down", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "read": "2026-12-12"}
+    ],
     "notes": "Sung text of News passage D-Q4.",
     "review": {"status": "pending"}
   },
@@ -366,7 +468,7 @@
     ],
     "popularity": 9698,
     "texts": [
-      {"lang": "pt", "work": "hidden-words", "section": "fa-3"}
+      {"lang": "pt", "work": "hidden-words", "section": "fa-3", "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -377,7 +479,17 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "shows": "artist field names 1 person: \"Bruno Silvestre\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: Baha'i Blog Studio Sessions",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: Baha'i Blog Studio Sessions (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "read": "2026-12-12"},
+      {"for": ["recording"], "url": "https://soundcloud.com/bahai-blog/o-amigo-o-friend-bruno-silvestre", "unread": true}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -393,7 +505,7 @@
     ],
     "popularity": 1236,
     "texts": [
-      {"lang": "fa", "work": "hidden-words", "section": "fa-4"}
+      {"lang": "fa", "work": "hidden-words", "section": "fa-4", "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -404,7 +516,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "shows": "artist field names 1 person: \"Afshin Darab\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: YouTube search in Persian",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: YouTube search in Persian (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -419,7 +540,7 @@
     ],
     "popularity": 248,
     "texts": [
-      {"lang": "hi", "work": "selections-bab", "section": "7.25"}
+      {"lang": "hi", "work": "selections-bab", "section": "7.25", "url": "https://library.bahai.in/wp-content/uploads/2021/04/Selections-from-the-Writings-of-the-Bab.docx", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -429,7 +550,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "shows": "artist field names 2 people: \"Arman and Gloria Akhterjahan\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: YouTube search in Hindi",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: YouTube search in Hindi (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "read": "2026-12-12"}
+    ],
     "notes": "The same prayer as the English \"Remover Of Every Anguish\" by Gloria Akhterjahan (Daily).",
     "review": {"status": "pending"}
   },
@@ -446,7 +576,7 @@
     ],
     "popularity": 5831,
     "texts": [
-      {"lang": "ar", "work": "hidden-words", "section": "ar-62"}
+      {"lang": "ar", "work": "hidden-words", "section": "ar-62", "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -457,7 +587,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["chant"], "basis": "stated", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "title: \"Many a day hath HW by Baha'u'llah (Chanted by Saba Jaberi)–من الكلمات المكنونة من آثار حضرة بهاءالله\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "artist field names 1 person: \"Saba Jaberi\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: Arabic Baha'i Prayers & Songs channel",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: Arabic Baha'i Prayers & Songs channel (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -472,7 +611,7 @@
     ],
     "popularity": 37719,
     "texts": [
-      {"lang": "zh", "work": "selections-bab", "section": "7.48"}
+      {"lang": "zh", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:selections-bab/7.48"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -481,8 +620,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "retrieved": "2026-12-12", "shows": "Sung in Mandarin; the page prints the English words and an unofficial Chinese rendering; no official Chinese text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "shows": "The page prints the English words of this passage (a full match with the English text of Selections from the Writings of the Báb 7.48), so the passage is certain. The Chinese words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "discovery: YouTube search in Chinese",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: YouTube search in Chinese (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "read": "2026-12-12"}
+    ],
     "notes": "English words on the page: \"Is there any Remover of difficulties save God?\"",
     "review": {"status": "pending"}
   },
@@ -498,7 +646,7 @@
     ],
     "popularity": 98,
     "texts": [
-      {"lang": "es", "work": "hidden-words", "section": "ar-17"}
+      {"lang": "es", "work": "hidden-words", "section": "ar-17", "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -506,8 +654,17 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "retrieved": "2026-12-12", "shows": "The description only introduces the Hidden Words; no lyrics."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "discovery: YouTube search in Spanish",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: YouTube search in Spanish (the search page was not kept)", "unknown": true},
+      {"for": ["recording"], "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -522,7 +679,7 @@
     ],
     "popularity": 142,
     "texts": [
-      {"lang": "es", "work": "oraciones-bahais", "section": "149"}
+      {"lang": "es", "work": "oraciones-bahais", "section": "149", "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W", "fetched": "2026-12-11"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -535,8 +692,17 @@
     "evidence": [
       {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "Lyrics in the page description: 4 sung lines in order, 2 found in the text, 2 not in the text. The four lines are not labelled as lyrics; they are line-broken like a song and do not follow the official wording, so they are taken as the sung lines.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "artist field names 1 person: \"Chad Stuart Smith\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["lyrics-unlabelled"],
     "origin": "discovery: YouTube search in Spanish (a song of bahaisongproject.com)",
+    "sources": [
+      {"for": ["found-in"], "ref": "discovery: YouTube search in Spanish (a song of bahaisongproject.com) (the search page was not kept)", "unknown": true},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "read": "2026-12-12"}
+    ],
     "notes": "Sung words adapt the official Spanish text: the line about the lamp is not in it.",
     "review": {"status": "pending"}
   }

@@ -1,16 +1,19 @@
 """Offline tests of the counting tools (no network, no cache needed):  python3 scripts/song-catalog/test_tools.py"""
-import copy, json, os, sys, unittest
+import copy, contextlib, importlib.util, io, json, os, shutil, sys, tempfile, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from catalog_lib import count_of, popularity_of, dump_records, text_keys_of, prune_texts  # noqa: E402
+from catalog_lib import count_of, popularity_of, dump_records, dump_texts, text_keys_of, prune_texts  # noqa: E402
 from harvest import blocked  # noqa: E402
 from refresh_counts import refresh  # noqa: E402
 from playlist import rounded, videos_of, token_of, playlist_id  # noqa: E402
 from make_entries import split_title, slug, existing_ids  # noqa: E402
 from align import _span, prepare  # noqa: E402
+from provenance import host_of, matches, add_source, only_from, partly_from, texts_from, is_excluded, classify, parts_on  # noqa: E402
+from sound import sound_of, coverage, album_credits  # noqa: E402
 
-SAMPLE = os.path.join(HERE, '..', '..', 'src', 'data', 'song-catalog', 'recordings', 'sample.json')
+CATALOG = os.path.join(HERE, '..', '..', 'src', 'data', 'song-catalog')
+SAMPLE = os.path.join(CATALOG, 'recordings', 'sample.json')
 
 
 def read_sample():
@@ -71,6 +74,15 @@ class Writer(unittest.TestCase):
     def test_the_committed_sample_is_written_back_exactly(self):
         text = read_sample()
         self.assertEqual(dump_records(json.loads(text)), text)
+
+    def test_every_generated_file_is_written_back_exactly(self):
+        for name in sorted(os.listdir(os.path.join(CATALOG, 'recordings'))):
+            with open(os.path.join(CATALOG, 'recordings', name), encoding='utf8') as f:
+                text = f.read()
+            self.assertEqual(dump_records(json.loads(text)), text, name)
+        with open(os.path.join(CATALOG, 'texts.json'), encoding='utf8') as f:
+            text = f.read()
+        self.assertEqual(dump_texts(json.loads(text)), text)
 
     def test_every_popularity_in_the_sample_is_the_sum_of_its_counts(self):
         for r in json.loads(read_sample()):
@@ -253,6 +265,222 @@ class SpanTests(unittest.TestCase):
         text = {'paras': ['Thou art my highest aspiration.']}
         toks = prepare([text])
         self.assertNotIn('nth', _span(0, 0, 0, 3, toks, [text]))
+
+
+def rec(id, sources, texts=None, links=None):
+    return {'id': id, 'title': id, 'popularity': 10, 'sources': sources, 'texts': texts or [], 'links': links or []}
+
+
+class Sources(unittest.TestCase):
+    def test_a_domain_covers_its_subdomains_but_not_a_longer_name(self):
+        self.assertEqual(host_of('https://www.Bahai.org/library/x'), 'bahai.org')
+        self.assertTrue(matches('https://www.bahai.org/library/x', 'bahai.org'))
+        self.assertTrue(matches('https://library.bahai.in/a', 'bahai.in'))
+        self.assertTrue(matches('https://soundcloud.com/bahai-blog/x', 'www.soundcloud.com'))
+        self.assertFalse(matches('https://notbahai.org/x', 'bahai.org'))
+        self.assertFalse(matches('https://bahai.org.br/x', 'bahai.org'))
+        self.assertFalse(matches(None, 'bahai.org'))
+
+    def test_an_address_covers_its_own_pages_and_those_below_it_only(self):
+        m = 'https://soundcloud.com/bahai-blog'
+        self.assertTrue(matches('https://soundcloud.com/bahai-blog', m))
+        self.assertTrue(matches('https://soundcloud.com/bahai-blog/a-song', m))
+        self.assertFalse(matches('https://soundcloud.com/bahai-blog-other/a-song', m))
+        v = 'https://www.youtube.com/watch?v=aaaaaaaaaaa'
+        self.assertTrue(matches(v, v))
+        self.assertTrue(matches(v + '&t=5', v))
+        self.assertFalse(matches('https://www.youtube.com/watch?v=aaaaaaaaaab', v))
+
+    def test_a_page_listed_twice_gains_the_use_instead_of_a_second_line(self):
+        src = []
+        add_source(src, 'sound', url='https://a.example/x', read='2026-12-12')
+        add_source(src, 'found-in', url='https://a.example/x', read='2026-12-12', at='position 3')
+        add_source(src, 'recording', url='https://a.example/x', read='2026-12-12')
+        self.assertEqual(src, [{'for': ['found-in', 'recording', 'sound'], 'url': 'https://a.example/x', 'read': '2026-12-12', 'at': 'position 3'}])
+
+    def test_a_link_never_opened_has_no_read_date(self):
+        src = []
+        add_source(src, 'recording', url='https://open.spotify.com/track/1', unread=True)
+        self.assertEqual(src, [{'for': ['recording'], 'url': 'https://open.spotify.com/track/1', 'unread': True}])
+
+    def test_only_from_means_every_page_is_inside_and_nothing_is_unknown(self):
+        a = rec('a', [{'for': ['found-in'], 'url': 'https://x.example/list', 'read': 'd'}, {'for': ['recording'], 'url': 'https://www.x.example/v', 'read': 'd'}])
+        self.assertTrue(only_from(a, 'x.example'))
+        self.assertFalse(partly_from(a, 'x.example'))
+        b = rec('b', [{'for': ['found-in'], 'url': 'https://x.example/list', 'read': 'd'}, {'for': ['recording'], 'url': 'https://y.example/v', 'read': 'd'}])
+        self.assertFalse(only_from(b, 'x.example'))
+        self.assertTrue(partly_from(b, 'x.example'))
+        owner = rec('o', [{'for': ['found-in'], 'ref': "the owner's list"}, {'for': ['recording'], 'url': 'https://x.example/v', 'read': 'd'}])
+        self.assertTrue(only_from(owner, 'x.example'))        # a list the owner supplied is not a second page
+        unknown = rec('u', [{'for': ['found-in'], 'unknown': True, 'ref': 'a search'}, {'for': ['recording'], 'url': 'https://x.example/v', 'read': 'd'}])
+        self.assertFalse(only_from(unknown, 'x.example'))     # nobody can say it came only from there
+        self.assertFalse(only_from(rec('n', []), 'x.example'))
+
+    def test_a_record_singing_a_text_from_the_source_goes_with_it(self):
+        t = {'lang': 'en', 'work': 'w', 'section': 's', 'url': 'https://bad.example/book.pdf', 'fetched': 'd'}
+        r = rec('r', [{'for': ['found-in'], 'url': 'https://ok.example/l', 'read': 'd'}], texts=[t])
+        self.assertEqual(texts_from(r, 'bad.example'), [t])
+        self.assertTrue(is_excluded(r, [{'match': 'bad.example', 'reason': 'x', 'added': 'd'}]))
+        self.assertIsNone(is_excluded(r, [{'match': 'other.example', 'reason': 'x', 'added': 'd'}]))
+        self.assertEqual(parts_on(r, 'bad.example'), [('text', 'https://bad.example/book.pdf', 'en:w/s')])
+
+    def test_classify_sorts_only_partly_and_texts(self):
+        only = rec('only', [{'for': ['recording'], 'url': 'https://x.example/1', 'read': 'd'}])
+        partly = rec('partly', [{'for': ['recording'], 'url': 'https://x.example/2', 'read': 'd'}, {'for': ['recording'], 'url': 'https://y.example/2', 'read': 'd'}])
+        none = rec('none', [{'for': ['recording'], 'url': 'https://y.example/3', 'read': 'd'}])
+        texts = {'en:w/1': {'url': 'https://x.example/t'}, 'en:w/2': {'url': 'https://y.example/t'}}
+        got = classify({'f.json': [only, partly, none]}, texts, 'x.example')
+        self.assertEqual([r['id'] for _, r, _ in got['only']], ['only'])
+        self.assertEqual([r['id'] for _, r, _ in got['partly']], ['partly'])
+        self.assertEqual(got['texts'], ['en:w/1'])
+
+
+def load_by_source():
+    spec = importlib.util.spec_from_file_location('by_source', os.path.join(HERE, 'by-source.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class BySource(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.dir, 'recordings'))
+        page = lambda u: {'for': ['found-in', 'recording'], 'url': u, 'read': '2026-12-12'}
+        text = lambda k, u: {'lang': 'en', 'work': 'w', 'section': k, 'url': u, 'fetched': '2026-12-03'}
+        self.records = [
+            {**rec('only-x', [page('https://x.example/a')], texts=[text('1', 'https://ok.example/t')]), 'title': 'Only X'},
+            {**rec('partly-x', [page('https://x.example/b'), page('https://y.example/b')], texts=[text('1', 'https://ok.example/t')]), 'title': 'Partly X'},
+            {**rec('sings-bad-text', [page('https://y.example/c')], texts=[text('2', 'https://x.example/book')]), 'title': 'Bad text'},
+            {**rec('untouched', [page('https://y.example/d')], texts=[text('1', 'https://ok.example/t')]), 'title': 'Untouched'},
+        ]
+        self.texts = {'en:w/1': {'paras': ['one'], 'url': 'https://ok.example/t', 'fetched': '2026-12-03'},
+                      'en:w/2': {'paras': ['two'], 'url': 'https://x.example/book', 'fetched': '2026-12-03'}}
+        with open(os.path.join(self.dir, 'recordings', 'a.json'), 'w', encoding='utf8') as f:
+            f.write(dump_records(self.records))
+        with open(os.path.join(self.dir, 'texts.json'), 'w', encoding='utf8') as f:
+            f.write(dump_texts(self.texts))
+        self.excluded = os.path.join(self.dir, 'excluded.json')
+        self.mod = load_by_source()
+
+    def tearDown(self):
+        shutil.rmtree(self.dir)
+
+    def run_cli(self, *args):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = self.mod.main(['--dir', self.dir, '--excluded', self.excluded, *args])
+        return code, out.getvalue()
+
+    def ids(self):
+        with open(os.path.join(self.dir, 'recordings', 'a.json'), encoding='utf8') as f:
+            return [r['id'] for r in json.load(f)]
+
+    def test_listing_changes_nothing(self):
+        code, out = self.run_cli('x.example')
+        self.assertEqual(code, 0)
+        self.assertIn('recordings only from it: 2', out)          # only-x, and sings-bad-text through its text
+        self.assertIn('recordings partly from it: 1', out)
+        self.assertIn('partly-x', out)
+        self.assertEqual(self.ids(), ['only-x', 'partly-x', 'sings-bad-text', 'untouched'])
+        self.assertFalse(os.path.exists(self.excluded))
+
+    def test_remove_takes_out_what_came_only_from_it_and_writes_the_strike(self):
+        code, out = self.run_cli('x.example', '--remove', 'not an authoritative source')
+        self.assertEqual(code, 0)
+        self.assertEqual(self.ids(), ['partly-x', 'untouched'])   # a record with another source stands
+        with open(os.path.join(self.dir, 'texts.json'), encoding='utf8') as f:
+            self.assertEqual(list(json.load(f)), ['en:w/1'])       # the text from the source left with its record
+        with open(self.excluded, encoding='utf8') as f:
+            strikes = json.load(f)
+        self.assertEqual([(e['match'], e['reason']) for e in strikes], [('x.example', 'not an authoritative source')])
+        self.assertRegex(strikes[0]['added'], r'^\d{4}-\d{2}-\d{2}$')
+        self.assertIn('partly from it were left', out)
+        self.run_cli('x.example', '--remove', 'again')            # a second run changes nothing and does not repeat the strike
+        with open(self.excluded, encoding='utf8') as f:
+            self.assertEqual(len(json.load(f)), 1)
+        self.assertEqual(self.ids(), ['partly-x', 'untouched'])
+
+    def test_a_reason_is_required(self):
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            self.run_cli('x.example', '--remove', '  ')
+        self.assertEqual(self.ids(), ['only-x', 'partly-x', 'sings-bad-text', 'untouched'])
+
+
+def page_of(**kw):
+    return {'url': 'https://www.youtube.com/watch?v=aaaaaaaaaaa', 'title': 'A Song', **kw}
+
+
+class Sound(unittest.TestCase):
+    def test_a_tag_states_a_genre_and_the_page_it_came_from_is_kept(self):
+        s = sound_of({'artist': 'Ann Lee'}, [page_of(keywords=['Folk', 'Bahai'])])
+        self.assertEqual((s['genres']['values'], s['genres']['basis']), (['folk'], 'stated'))
+        self.assertEqual(s['genres']['url'], 'https://www.youtube.com/watch?v=aaaaaaaaaaa')
+        self.assertIn('Folk', s['genres']['shows'])
+
+    def test_nothing_written_means_unknown_and_never_a_guess(self):
+        s = sound_of({'artist': 'Ann Lee'}, [page_of(description='A prayer set to music.')])
+        self.assertEqual(s['genres'], {'values': [], 'basis': 'unknown'})
+        self.assertEqual(s['instruments'], {'values': [], 'basis': 'unknown'})
+        self.assertEqual(s['tempo'], {'basis': 'unknown'})
+        self.assertEqual(s['mood'], {'values': [], 'basis': 'unknown'})
+
+    def test_bpm_only_when_a_page_states_it(self):
+        self.assertNotIn('bpm', sound_of({'artist': 'x'}, [page_of(description='Slow and prayerful.')])['tempo'])
+        t = sound_of({'artist': 'x'}, [page_of(title='A Song (slow, 72 bpm)')])['tempo']
+        self.assertEqual((t['value'], t['bpm'], t['basis']), ('slow', 72, 'stated'))
+        self.assertNotIn('bpm', sound_of({'artist': 'x'}, [page_of(description='Written in 3/4 time, 90 beats of waiting.')])['tempo'])
+
+    def test_credit_lines_state_instruments_and_name_the_singers(self):
+        d = 'Credits:\nAli Roe - Vocals, Guitar, Percussion\nBo Poe - Piano\nCy Moe - Backing vocals'
+        s = sound_of({'artist': 'Ali Roe'}, [page_of(description=d)])
+        self.assertEqual((s['instruments']['values'], s['instruments']['basis']), (['guitar', 'piano', 'percussion'], 'stated'))
+        self.assertEqual((s['voices']['values'], s['voices']['basis']), (['solo'], 'inferred'))      # backing vocals do not make a duet
+
+    def test_the_credits_of_an_album_say_nothing_about_this_song(self):
+        d = 'Musicians:\nLuke Roe - Vocals, Guitar\nDi Moe - Drums (1, 2, 5)\nEd Poe - Cello'
+        self.assertTrue(album_credits(page_of(description=d)))
+        s = sound_of({'artist': 'Luke Roe'}, [page_of(description=d)])
+        self.assertEqual(s['instruments'], {'values': [], 'basis': 'unknown'})
+
+    def test_a_line_of_the_text_is_not_a_credit(self):
+        from sound import lyric_triples
+        words = lyric_triples(['Praise the harp and the lute in the garden of delight'])
+        s = sound_of({'artist': 'x'}, [page_of(description='Praise the harp and the lute in the garden of delight')], words)
+        self.assertEqual(s['instruments']['values'], [])
+
+    def test_a_bass_voice_is_not_a_bass_guitar(self):
+        s = sound_of({'artist': 'x'}, [page_of(description='Ann Poe - Vocals\nRay Doe - Bass vocals')])
+        self.assertNotIn('bass', s['instruments']['values'])
+
+    def test_a_hashtag_in_the_title_states_a_choir(self):
+        s = sound_of({'artist': 'Ali Roe'}, [page_of(title='UNITE #virtualchoir #worldcollaboration')])
+        self.assertEqual((s['voices']['values'], s['voices']['basis']), (['choir'], 'stated'))
+
+    def test_the_artist_field_is_a_judgment_and_is_marked_so(self):
+        for artist, want in (('Ann Lee', 'solo'), ('Ann & Bo Lee', 'duet'), ('Ann, Bo & Cy', 'group')):
+            v = sound_of({'artist': artist}, [page_of()])['voices']
+            self.assertEqual((v['values'], v['basis']), ([want], 'inferred'), artist)
+            self.assertIn('artist field', v['shows'])
+
+    def test_a_name_that_may_be_a_band_gives_no_number_of_singers(self):
+        for artist in ('Rowshan', 'Turning Point', 'Bahaiism', 'Michelle Koay (with 86 friends from 10 countries)', 'Voices of Heaven',
+                       'Ann Lee (cover of a song by Bo Poe)'):
+            self.assertEqual(sound_of({'artist': artist}, [page_of()])['voices'], {'values': [], 'basis': 'unknown'}, artist)
+
+    def test_a_cappella_is_the_only_way_to_get_none(self):
+        s = sound_of({'artist': 'x'}, [page_of(title='A Song (a cappella)')])
+        self.assertEqual(s['instruments']['values'], ['none'])
+        self.assertEqual(s['genres']['values'], ['a cappella'])
+
+    def test_a_hand_written_value_replaces_the_computed_one(self):
+        mine = {'values': ['jazz'], 'basis': 'stated', 'url': 'https://a.example', 'shows': 'the liner notes'}
+        s = sound_of({'artist': 'x', 'sound': {'genres': mine}}, [page_of(keywords=['Folk'])])
+        self.assertEqual(s['genres'], mine)
+
+    def test_coverage_counts_each_basis(self):
+        c = coverage([{'genres': {'basis': 'stated'}}, {'genres': {'basis': 'unknown'}}, {}])
+        self.assertEqual(c['genres'], {'stated': 1, 'inferred': 0, 'unknown': 2})
 
 
 if __name__ == '__main__':

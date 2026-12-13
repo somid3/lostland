@@ -8,7 +8,9 @@ import json, sys, os, re, hashlib, copy, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from harvest import norm
 from align import analyse_description
-from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, j, text_keys_of, prune_texts
+from catalog_lib import tokens, words_only, count_of, popularity_of, dump_records, dump_texts, j, text_keys_of, prune_texts
+from provenance import add_source, load_excluded, is_excluded
+from sound import sound_of, lyric_triples
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -71,9 +73,22 @@ def held_text(lang, pid):
             elif words_only(tokens(paras[idx])) != words_only(tokens(v['paras'][k])):
                 raise SystemExit(f'copies of {pid} para {idx} in {lang} differ in words: {own}')
     v0 = found[0][2]
+    src = v0.get('src') or {}
     return {'paras': paras, 'daily': sorted({o for o, _, _ in found}), 'author': v0.get('author'), 'source': v0.get('source'),
+            'url': src.get('url'), 'fetched': src.get('fetched'), 'at': src.get('at'),
             'credit': v0.get('cr'), **({'equivalence': basis} if basis else {}),
             **({'sameAs': SAMEAS[(lang, pid)]} if (lang, pid) in SAMEAS else {})}
+
+
+def ident_text(pid):
+    """The held text the words of a song in a language Daily does not hold were compared with: the English one when Daily has it,
+    else the first language that has it. {'key', 'paras', 'url', 'fetched', 'at'} or None."""
+    langs = ['en'] + sorted({k.split(':', 1)[0] for k in CORPUS} - {'en'})
+    for lang in langs:
+        h = held_text(lang, pid)
+        if h:
+            return {'key': f'{lang}:{pid}', **h}
+    return None
 
 
 def page(url):
@@ -129,6 +144,10 @@ def build(entry, texts_out):
     # texts
     held = []
     trefs = []
+    idents = []
+    sources = []
+    for f in entry.get('foundIn', []):
+        add_source(sources, 'found-in', url=f.get('url'), read=f.get('read'), at=f.get('at'), ref=f.get('ref'), unknown=bool(f.get('unknown')))
     for (lang, pid, paras) in entry['texts']:
         pid, pp = passage_of(pid)
         if paras is None:
@@ -143,6 +162,15 @@ def build(entry, texts_out):
         tr = {'lang': lang, 'work': w, 'section': s}
         if paras is not None:
             tr['paras'] = paras
+        official = h if h is not None else ident_text(pid)      # the official page the words were compared with
+        if official and official.get('url'):
+            tr['url'] = official['url']
+            tr['fetched'] = official['fetched']
+            if official.get('at'):
+                tr['at'] = official['at']
+            if h is None:
+                tr['via'] = official['key']
+        idents.append(official)
         trefs.append(tr)
     links = []
     pages = []
@@ -156,10 +184,12 @@ def build(entry, texts_out):
             if c:
                 item['count'] = c
             pages.append(d)
+            add_source(sources, 'recording', url=item['url'], read=d.get('fetched') or RETRIEVED_FALLBACK)
         elif by:
             item['by'] = by
         if not d:
             item['read'] = False
+            add_source(sources, 'recording', url=item['url'], unread=True)
         links.append(item)
     # analysis
     best = None
@@ -260,34 +290,29 @@ def build(entry, texts_out):
     rec['confidence'] = confidence
     rec['spans'] = spans if verification != 'not-verified' else []
     rec['evidence'] = ev
+    for e in ev:
+        add_source(sources, 'recording' if e['kind'] == 'no-lyrics' else 'lyrics', url=e['url'], read=e['retrieved'])
+    lw = set()
+    for h, o in zip(held, idents):
+        t = h or o
+        if t:
+            lw |= lyric_triples(t['paras'])
+    snd = sound_of(entry, pages, lw or None)
+    read_of = {norm(d['url']): d.get('fetched') or RETRIEVED_FALLBACK for d in pages}
+    for f, v in snd.items():
+        if v.get('url'):
+            add_source(sources, 'sound', url=v['url'], read=read_of.get(norm(v['url'])) or RETRIEVED_FALLBACK)
+    rec.update(snd)
     if flags:
         rec['flags'] = sorted(set(flags))
     if entry.get('inDaily'):
         rec['inDaily'] = True
     rec['origin'] = entry['origin']
+    rec['sources'] = sources
     if entry.get('notes'):
         rec['notes'] = entry['notes']
     rec['review'] = {'status': 'pending'}
     return rec, best
-
-
-def dump_texts(texts):
-    out = ['{']
-    keys = sorted(texts)
-    for ki, k in enumerate(keys):
-        t = texts[k]
-        out.append(f'  {j(k)}: {{')
-        names = ['lang', 'passage', 'daily', 'sameAs', 'author', 'source', 'credit', 'equivalence']
-        for n in names:
-            if n in t and t[n] is not None:
-                out.append(f'    {j(n)}: {j(t[n])},')
-        out.append('    "paras": [')
-        for pi, p in enumerate(t['paras']):
-            out.append('      ' + j(p) + (',' if pi < len(t['paras']) - 1 else ''))
-        out.append('    ]')
-        out.append('  }' + (',' if ki < len(keys) - 1 else ''))
-    out.append('}')
-    return '\n'.join(out) + '\n'
 
 
 def main(entries_path, name):
@@ -295,11 +320,16 @@ def main(entries_path, name):
     sample = json.load(open(entries_path))
     texts = {}
     recs = []
+    excluded = load_excluded()
     for e in sample:
         e = dict(e)
         e['texts'] = [tuple(t) for t in e['texts']]
         e['links'] = [tuple(l) for l in e['links']]
         rec, best = build(e, texts)
+        out_by = is_excluded(rec, excluded)
+        if out_by:
+            print(f"left out {rec['id']}: came only from {out_by['match']} ({out_by.get('reason', '')})")
+            continue
         recs.append(rec)
         sp = rec['spans']
         nt = sum(1 for s in sp if 'q' in s)

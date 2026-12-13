@@ -22,7 +22,13 @@
    ]
   ],
   "inDaily": true,
-  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1"
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "bahai-song-project-morning-prayer",
@@ -43,7 +49,13 @@
    ]
   ],
   "inDaily": true,
-  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95"
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "youssefi-ordain-for-me",
@@ -64,7 +76,13 @@
    ]
   ],
   "inDaily": true,
-  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107"
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "haug-hidden-words-arabic-15",
@@ -84,7 +102,13 @@
     null
    ]
   ],
-  "origin": "songs-to-review.md #6"
+  "origin": "songs-to-review.md #6",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "the early discovery sheet (songs-to-review.md #6); where it was found was not written down"
+   }
+  ]
  },
  {
   "id": "goleta-make-mention-of-me",
@@ -114,7 +138,13 @@
    ]
   ],
   "origin": "songs-to-review.md #32 and #37 (one recording, two Hidden Words)",
-  "notes": "Two Hidden Words sung as one song."
+  "notes": "Two Hidden Words sung as one song.",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "the early discovery sheet (songs-to-review.md #32 and #37 (one recording, two Hidden Words)); where it was found was not written down"
+   }
+  ]
  },
  {
   "id": "devine-thy-heart-is-my-home",
@@ -148,7 +178,13 @@
   "notes": "Sung in Spanish and in English. The Spanish chorus is sung in another Spanish wording than the official Spanish text held (see the \"translation\" extra).",
   "fix_extra": {
    "Tu espíritu es el lugar": "translation"
-  }
+  },
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "crone-make-firm-our-steps",
@@ -176,7 +212,13 @@
   "flags": [
    "match-from-title"
   ],
-  "notes": "Prayer identified from the title."
+  "notes": "Prayer identified from the title.",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "zabihi-create-in-me-a-pure-heart",
@@ -197,7 +239,13 @@
    ]
   ],
   "inDaily": true,
-  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102"
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "noll-create-in-me-a-pure-heart",
@@ -224,7 +272,13 @@
   "flags": [
    "link-unread"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "slott-create-in-me-a-pure-heart",
@@ -245,7 +299,13 @@
    ]
   ],
   "inDaily": true,
-  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102"
+  "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
+  "foundIn": [
+   {
+    "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)",
+    "read": "2026-12-12"
+   }
+  ]
  },
  {
   "id": "grammer-my-calamity-is-my-providence",
@@ -269,7 +329,13 @@
    "D-Q4"
   ],
   "origin": "songs-to-review.md #39",
-  "notes": "Sung text of News passage D-Q4."
+  "notes": "Sung text of News passage D-Q4.",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "the early discovery sheet (songs-to-review.md #39); where it was found was not written down"
+   }
+  ]
  },
  {
   "id": "silvestre-o-amigo",
@@ -293,7 +359,13 @@
     null
    ]
   ],
-  "origin": "discovery: Baha'i Blog Studio Sessions"
+  "origin": "discovery: Baha'i Blog Studio Sessions",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: Baha'i Blog Studio Sessions (the search page was not kept)"
+   }
+  ]
  },
  {
   "id": "darab-ey-pesar-ensaf",
@@ -314,7 +386,13 @@
     null
    ]
   ],
-  "origin": "discovery: YouTube search in Persian"
+  "origin": "discovery: YouTube search in Persian",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: YouTube search in Persian (the search page was not kept)"
+   }
+  ]
  },
  {
   "id": "akhterjahan-remover-of-every-affliction-hi",
@@ -335,7 +413,13 @@
    ]
   ],
   "origin": "discovery: YouTube search in Hindi",
-  "notes": "The same prayer as the English \"Remover Of Every Anguish\" by Gloria Akhterjahan (Daily)."
+  "notes": "The same prayer as the English \"Remover Of Every Anguish\" by Gloria Akhterjahan (Daily).",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: YouTube search in Hindi (the search page was not kept)"
+   }
+  ]
  },
  {
   "id": "jaberi-many-a-day-hath-ar",
@@ -356,7 +440,13 @@
     null
    ]
   ],
-  "origin": "discovery: Arabic Baha'i Prayers & Songs channel"
+  "origin": "discovery: Arabic Baha'i Prayers & Songs channel",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: Arabic Baha'i Prayers & Songs channel (the search page was not kept)"
+   }
+  ]
  },
  {
   "id": "koay-remover-of-difficulties-zh",
@@ -390,6 +480,12 @@
     "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw",
     "shows": "The page prints the English words of this passage (a full match with the English text of Selections from the Writings of the Báb 7.48), so the passage is certain. The Chinese words on the page are not from an official source and are not checked."
    }
+  ],
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: YouTube search in Chinese (the search page was not kept)"
+   }
   ]
  },
  {
@@ -416,7 +512,13 @@
   "flags": [
    "match-from-title"
   ],
-  "confidence": "medium"
+  "confidence": "medium",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: YouTube search in Spanish (the search page was not kept)"
+   }
+  ]
  },
  {
   "id": "smith-oh-dios-guiame",
@@ -446,6 +548,12 @@
    "lyrics-unlabelled"
   ],
   "confidence": "medium",
-  "notes": "Sung words adapt the official Spanish text: the line about the lamp is not in it."
+  "notes": "Sung words adapt the official Spanish text: the line about the lamp is not in it.",
+  "foundIn": [
+   {
+    "unknown": true,
+    "ref": "discovery: YouTube search in Spanish (a song of bahaisongproject.com) (the search page was not kept)"
+   }
+  ]
  }
 ]

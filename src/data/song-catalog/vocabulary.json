@@ -1,0 +1,72 @@
+{
+  "about": "The only words a recording may use for genres, voices, instruments, tempo and mood. Filters are built from this file. To use a new word, add it here first; the check script rejects any other.",
+  "basis": {
+    "stated": "a page says it (the title, the description, the tags, the credits)",
+    "inferred": "judged from what is written (for example how many people the artist field names); the cue is kept in `shows`",
+    "unknown": "nothing written says it; left for a person who listens"
+  },
+  "genres": [
+    "a cappella",
+    "chant",
+    "children's",
+    "classical/choral",
+    "country",
+    "electronic/techno",
+    "folk",
+    "gospel",
+    "jazz",
+    "persian classical",
+    "pop",
+    "r&b",
+    "rap/hip-hop",
+    "reggae",
+    "rock",
+    "world"
+  ],
+  "voices": {
+    "ensemble": ["solo", "duet", "group", "choir", "instrumental"],
+    "voice": ["male", "female", "mixed", "children"]
+  },
+  "instruments": [
+    "none",
+    "guitar",
+    "bass",
+    "piano",
+    "keyboard",
+    "organ",
+    "synth",
+    "strings",
+    "violin",
+    "viola",
+    "cello",
+    "orchestra",
+    "ukulele",
+    "mandolin",
+    "banjo",
+    "harp",
+    "flute",
+    "trumpet",
+    "saxophone",
+    "accordion",
+    "harmonium",
+    "oud",
+    "santur",
+    "tar",
+    "setar",
+    "ney",
+    "kamancheh",
+    "daf/tombak",
+    "tabla",
+    "sitar",
+    "percussion",
+    "drums",
+    "steel drum",
+    "mbira",
+    "djembe"
+  ],
+  "families": {
+    "strings": ["violin", "viola", "cello"]
+  },
+  "tempo": ["slow", "medium", "fast"],
+  "mood": ["meditative", "joyful", "solemn"]
+}

@@ -48,8 +48,8 @@
   "skip": "The Fire Tablet read to music by Arlen Yanch (16:50); a reading, and Daily does not hold the Fire Tablet"
  },
  "B412Ij9IAnc": {
-  "kind": "not-bahai",
-  "skip": "Seals and Crofts, 'Hummingbird': a pop song, not a Bahá'í text and not about the Faith"
+  "kind": "faith-song",
+  "skip": "Seals and Crofts, 'Hummingbird' (album version): not a prayer or a passage of the Writings. The owner says it is about the Faith (relayed 2026-12-12), so it is kept as a song about the Faith: no passage to highlight"
  },
  "d433uae8PLY": {
   "kind": "faith-song",
@@ -96,8 +96,8 @@
   "skip": "'One Hundred Thousand Veils' (Luke Slott): original lyrics about the persecution of the Bahá'ís in Iran, composed for Human Rights Day; not a setting of a passage"
  },
  "2-n8sPkE6gE": {
-  "kind": "original-other",
-  "skip": "Dan Seals and the Voices of Bahá, 'We Are One': Dan Seals' own song, no passage"
+  "kind": "faith-song",
+  "skip": "Dan Seals and the Voices of Bahá, 'We Are One' (live, Slovakia, 2000): Dan Seals' own song, about the Faith according to the owner (relayed 2026-12-12); no passage to highlight"
  },
  "-_7AmMR3v0w": {
   "kind": "text-not-held",
@@ -124,8 +124,8 @@
   "skip": "The Long Healing Prayer, chanted by Nancy Ward (22:30); Daily does not hold the Long Healing Prayer"
  },
  "NRwyAwfuZiU": {
-  "kind": "unmatched",
-  "skip": "'We Are One' (usbahais): the page quotes 'Abdu'l-Bahá on the oneness of mankind but does not print the song's words; the title is that of Dan Seals' song"
+  "kind": "faith-song",
+  "skip": "'We Are One' (usbahais): the title and the tags (Dan, Seals) are those of Dan Seals' song, which the owner says is about the Faith (relayed 2026-12-12); the description quotes 'Abdu'l-Bahá but prints no words of the song, and it is not certain from the page that it is his recording"
  },
  "H5mUlLKWQfg": {
   "kind": "unmatched",
@@ -216,8 +216,8 @@
   "skip": "'Change the World' (Colby Jeffers and AWU): an original song with a music video"
  },
  "zX0rqvF1uyk": {
-  "kind": "original-other",
-  "skip": "Dan Seals, 'We Are One' (official video, Warner): Dan Seals' own song, no passage"
+  "kind": "faith-song",
+  "skip": "Dan Seals, 'We Are One' (official video, Warner): Dan Seals' own song, about the Faith according to the owner (relayed 2026-12-12); no passage to highlight"
  },
  "xLMzspc-Khw": {
   "kind": "text-not-held",
@@ -1203,9 +1203,12 @@
   ]
  },
  "quLPwLIbgtM": {
-  "sung": [
-   "el",
-   "Greek"
+  "texts": [
+   [
+    "el",
+    "hidden-words/ar-5",
+    null
+   ]
   ]
  },
  "iZIPlM-JcTg": {

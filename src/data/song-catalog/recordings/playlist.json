@@ -11,7 +11,7 @@
     ],
     "popularity": 1215960,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-184"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-184", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -19,7 +19,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=zfPzUZ_25yw", "shows": "The page credits the text to the Bahá'í Sacred Writings and prints it: \"Unite and bind together the hearts, join in accord all the souls. Oh Lord! Make these faces radiant through the light of Thy oneness\". Those lines are the words of this passage; the sung order is not given.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["choir"], "basis": "stated", "url": "https://www.youtube.com/watch?v=zfPzUZ_25yw", "shows": "title: \"Ali Youssefi - UNITE [Official Video]  choir  worldcollaboration\""},
+    "instruments": {"values": ["guitar", "bass", "piano", "flute", "steel drum"], "basis": "stated", "url": "https://www.youtube.com/watch?v=zfPzUZ_25yw", "shows": "credit line: \"Michael Gannon: Slide guitar, Bass\"; credit line: \"Afshin Toufighian: Piano\"; credit line: \"Jonathan Bryan: Flute\"; credit line: \"Nobuya Yamaguchi: Steel drum\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 2",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 2"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=zfPzUZ_25yw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -34,7 +43,7 @@
     ],
     "popularity": 1073193,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -45,7 +54,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=U141AajCCuA", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=U141AajCCuA", "shows": "artist field names 1 person: \"Shadi Toloui-Wallace\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 4",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 4"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=U141AajCCuA", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -60,7 +78,7 @@
     ],
     "popularity": 525935,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.33", "paras": [0]}
+      {"lang": "en", "work": "selections-bab", "section": "7.33", "paras": [0], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -94,7 +112,16 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=UqgAPRCjykk", "shows": "Lyrics with chords in the page description: 25 sung lines in order, 20 found in the text, 5 not in the text.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=UqgAPRCjykk", "shows": "artist field names 1 person: \"Calla Kinglit\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 16",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 16"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=UqgAPRCjykk", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -109,14 +136,23 @@
     ],
     "popularity": 507394,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.48"}
+      {"lang": "en", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=IQrWYGxtpdw", "shows": "credits name 2 singers (not counting backing vocals): Shidan, Shadi Toloui-Wallace"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 18",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 18"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=IQrWYGxtpdw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -131,7 +167,7 @@
     ],
     "popularity": 383793,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "158"}
+      {"lang": "en", "work": "prayers-meditations", "section": "158", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -141,7 +177,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=Q6YmC6V6U24", "retrieved": "2026-12-12", "shows": "The page prints 98% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Q6YmC6V6U24", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 22",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 22"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=Q6YmC6V6U24", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -156,13 +201,22 @@
     ],
     "popularity": 374187,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-117", "paras": [0, 1]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-117", "paras": [0, 1], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=bazXE504DLI", "shows": "artist field names 3 people: \"Christina, Julia & Jeffrey\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 23",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 23"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=bazXE504DLI", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -177,7 +231,7 @@
     ],
     "popularity": 351225,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.13"}
+      {"lang": "en", "work": "selections-bab", "section": "7.13", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -188,7 +242,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=P5BDsE2tH6g", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["chant"], "basis": "stated", "url": "https://www.youtube.com/watch?v=P5BDsE2tH6g", "shows": "tag: \"Chant\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=P5BDsE2tH6g", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 26",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 26"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=P5BDsE2tH6g", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -203,7 +266,7 @@
     ],
     "popularity": 257623,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.14"}
+      {"lang": "en", "work": "selections-bab", "section": "7.14", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -213,7 +276,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["folk"], "basis": "stated", "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "shows": "tag: \"Folk\""},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "shows": "credits name 2 singers (not counting backing vocals): Ali Youssefi, Shadi Youssefi"},
+    "instruments": {"values": ["guitar", "keyboard", "percussion"], "basis": "stated", "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "shows": "credit line: \"Ali Youssefi – Vocals, Guitar, Percussion, Keys\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": ["meditative"], "basis": "stated", "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "shows": "hashtags: \"meditative  devotional  bahai\""},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 36",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 36"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=G4FR1jxoE94", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -228,7 +300,7 @@
     ],
     "popularity": 252498,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+      {"lang": "en", "work": "prayers-meditations", "section": "155", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -238,7 +310,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=Zl9VEauCA10", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 38",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 38"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=Zl9VEauCA10", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -253,13 +334,22 @@
     ],
     "popularity": 165717,
     "texts": [
-      {"lang": "en", "work": "gleanings", "section": "7"}
+      {"lang": "en", "work": "gleanings", "section": "7", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=urJyeAmuem8", "shows": "artist field names 2 people: \"Nadia & Nura\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 54",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 54"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=urJyeAmuem8", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -274,7 +364,7 @@
     ],
     "popularity": 152485,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-42", "paras": [0]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-42", "paras": [0], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -284,7 +374,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=KNhPcp9iqSE", "retrieved": "2026-12-12", "shows": "The page prints 94% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["chant", "pop", "rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=KNhPcp9iqSE", "shows": "tag: \"Bahai Chant\"; tag: \"Bahai Pop\"; tag: \"Bahai Hip Hop\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=KNhPcp9iqSE", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": ["ukulele"], "basis": "stated", "url": "https://www.youtube.com/watch?v=KNhPcp9iqSE", "shows": "tag: \"Ukulele Song\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 57",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 57"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=KNhPcp9iqSE", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -299,7 +398,7 @@
     ],
     "popularity": 138934,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-48"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-48", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -310,7 +409,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=jrbk1RztX4w", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=jrbk1RztX4w", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 62",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 62"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=jrbk1RztX4w", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -325,14 +433,23 @@
     ],
     "popularity": 138314,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.48"}
+      {"lang": "en", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 63",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 63"},
+      {"for": ["recording"], "url": "https://www.youtube.com/watch?v=62uArNplugw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -347,7 +464,7 @@
     ],
     "popularity": 112914,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "170"}
+      {"lang": "en", "work": "prayers-meditations", "section": "170", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -357,7 +474,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=wdxkeK3NOrk", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=wdxkeK3NOrk", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 68",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 68"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=wdxkeK3NOrk", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -372,7 +498,7 @@
     ],
     "popularity": 108774,
     "texts": [
-      {"lang": "es", "work": "oraciones-bahais", "section": "54"}
+      {"lang": "es", "work": "oraciones-bahais", "section": "54", "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -381,7 +507,16 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=mB2BnMflfWw", "retrieved": "2026-12-12", "shows": "Sung in Spanish; the page prints the English words of the prayer only, not the Spanish words that are sung."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=mB2BnMflfWw", "shows": "The page prints the English words of the prayer ('Thy name is my healing, O my God...'), a full match with the English text of Bahá'í Prayers general-76; the Spanish text of Daily (Oraciones bahá'ís 54) is the same prayer. The Spanish words sung are not on the page.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=mB2BnMflfWw", "shows": "credits name 1 singer (not counting backing vocals): Vedad Theophilus"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=mB2BnMflfWw", "shows": "credit line: \"Vocals: Vedad Theophilus,  Guitar: Bob Clifton,  Camera: Scott Williams,  Audio: Jeff Gray\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 69",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 69"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=mB2BnMflfWw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -396,7 +531,7 @@
     ],
     "popularity": 107587,
     "texts": [
-      {"lang": "en", "work": "selections-abdul-baha", "section": "8", "paras": [8, 9, 10]}
+      {"lang": "en", "work": "selections-abdul-baha", "section": "8", "paras": [8, 9, 10], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -408,7 +543,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=B8p_cL8MHZQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=B8p_cL8MHZQ", "shows": "artist field names 3 people: \"Sophie, Siria & Ashkan\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 71",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 71"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=B8p_cL8MHZQ", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -423,7 +567,7 @@
     ],
     "popularity": 105118,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-26"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-26", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -435,7 +579,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=TTSbKECRJoc", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=TTSbKECRJoc", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 73",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 73"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=TTSbKECRJoc", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -450,7 +603,7 @@
     ],
     "popularity": 103324,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-22"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-22", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -461,7 +614,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=8YrU0-BFjKA", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=8YrU0-BFjKA", "shows": "artist field names 3 people: \"Naseem, Michele & Yasmin\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 74",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 74"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=8YrU0-BFjKA", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -476,7 +638,7 @@
     ],
     "popularity": 102940,
     "texts": [
-      {"lang": "fr", "work": "bahai-prayers", "section": "general-40"}
+      {"lang": "fr", "work": "bahai-prayers", "section": "general-40", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-40"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -485,8 +647,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=xucCjjTYwwE", "retrieved": "2026-12-12", "shows": "Sung in French; the page prints the French words and an English translation, but no official French text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=xucCjjTYwwE", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=xucCjjTYwwE", "shows": "artist field names 2 people: \"Edelo & Emma\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 75",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 75"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=xucCjjTYwwE", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -501,7 +672,7 @@
     ],
     "popularity": 87868,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-53", "paras": [1]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-53", "paras": [1], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -511,7 +682,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=JyF3mYowBdU", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["pop", "r&b", "rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=JyF3mYowBdU", "shows": "tag: \"pop\"; tag: \"r&b\"; tag: \"Baha'i Rap\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=JyF3mYowBdU", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 79",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 79"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=JyF3mYowBdU", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -526,7 +706,7 @@
     ],
     "popularity": 84102,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-18"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-18", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -537,7 +717,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=yMkYxv-jQvw", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["children's"], "basis": "stated", "url": "https://www.youtube.com/watch?v=yMkYxv-jQvw", "shows": "title: \"\"Enable Me To Grow\" Children's Prayer  ~ Nabil & Nasreen\""},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=yMkYxv-jQvw", "shows": "artist field names 2 people: \"Nabil & Nasreen\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 84",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 84"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=yMkYxv-jQvw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -552,7 +741,7 @@
     ],
     "popularity": 74467,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "172"}
+      {"lang": "en", "work": "prayers-meditations", "section": "172", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -564,7 +753,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=VzzzhXSEDns", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=VzzzhXSEDns", "shows": "artist field names 1 person: \"Nabil M.\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 86",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 86"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=VzzzhXSEDns", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -579,7 +777,7 @@
     ],
     "popularity": 54979,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-43"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-43", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -590,7 +788,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=l5_Dtuarvso", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 106",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 106"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=l5_Dtuarvso", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -605,7 +812,7 @@
     ],
     "popularity": 50579,
     "texts": [
-      {"lang": "ar", "work": "bahai-prayers", "section": "general-40"}
+      {"lang": "ar", "work": "bahai-prayers", "section": "general-40", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-40"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -613,8 +820,17 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=beT0dsg-UMM", "retrieved": "2026-12-12", "shows": "The page names the prayer ('a prayer by the Báb', Qul: Allah yakfi min kull shay') but does not print its words; the Arabic text is not held, the English (Bahá'í Prayers general-40) is."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=beT0dsg-UMM", "shows": "artist field names 1 person: \"Parvaneh Farid\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title", "text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 112",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 112"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=beT0dsg-UMM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -629,7 +845,7 @@
     ],
     "popularity": 50070,
     "texts": [
-      {"lang": "fr", "work": "hidden-words", "section": "ar-14"}
+      {"lang": "fr", "work": "hidden-words", "section": "ar-14", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03", "via": "en:hidden-words/ar-14"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -638,8 +854,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=-kdylKHkxLA", "retrieved": "2026-12-12", "shows": "Sung in French; the page prints the French words and an English translation, but no official French text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=-kdylKHkxLA", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-14 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=-kdylKHkxLA", "shows": "artist field names 1 person: \"Firoozeh Moghbel-Naderi\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 113",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 113"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=-kdylKHkxLA", "read": "2026-12-12"}
+    ],
     "notes": "Sung in French and Persian; the page prints the French words and an English translation of Hidden Words Arabic 14.",
     "review": {"status": "pending"}
   },
@@ -655,7 +880,7 @@
     ],
     "popularity": 49364,
     "texts": [
-      {"lang": "fr", "work": "selections-bab", "section": "7.42"}
+      {"lang": "fr", "work": "selections-bab", "section": "7.42", "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml", "fetched": "2026-12-03", "via": "en:selections-bab/7.42"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -664,8 +889,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=lXKkD_kBs6c", "retrieved": "2026-12-12", "shows": "Sung in French; the page prints the French words and an English translation, but no official French text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=lXKkD_kBs6c", "shows": "The page prints an English translation of the words; it matches the English text of en:selections-bab/7.42 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=lXKkD_kBs6c", "shows": "artist field names 3 people: \"Mona, Dibo & Nachidah\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 115",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 115"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=lXKkD_kBs6c", "read": "2026-12-12"}
+    ],
     "notes": "A medley of short quotations: the Báb's 'Glorified art Thou, O Lord my God! Thou art in truth the King of kings' is recorded; the opening words of a prayer of Bahá'u'llah ('O God, my God', 'My Adored One', 'My Heart's Desire') occur in more than one prayer and are not recorded.",
     "review": {"status": "pending"}
   },
@@ -681,7 +915,7 @@
     ],
     "popularity": 49050,
     "texts": [
-      {"lang": "xh", "work": "bahai-prayers", "section": "general-14"}
+      {"lang": "xh", "work": "bahai-prayers", "section": "general-14", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-14"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -690,8 +924,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=JgnK2wpFTYk", "retrieved": "2026-12-12", "shows": "Sung in isiXhosa; the page prints the isiXhosa words and an English translation, but no official isiXhosa text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=JgnK2wpFTYk", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14 in Daily, so the passage is certain. The isiXhosa words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["choir"], "basis": "stated", "url": "https://www.youtube.com/watch?v=JgnK2wpFTYk", "shows": "title: \"\"O Thixo\" by the Joburg Baha'i Choir\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 116",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 116"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=JgnK2wpFTYk", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -706,7 +949,7 @@
     ],
     "popularity": 44703,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.24"}
+      {"lang": "en", "work": "selections-bab", "section": "7.24", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -720,7 +963,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=tmNOBK3rzec", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=tmNOBK3rzec", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 121",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 121"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=tmNOBK3rzec", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -735,7 +987,7 @@
     ],
     "popularity": 42950,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "3.1", "paras": [1]}
+      {"lang": "en", "work": "selections-bab", "section": "3.1", "paras": [1], "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -745,7 +997,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=my3osMxC-CY", "retrieved": "2026-12-12", "shows": "The page prints 97% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=my3osMxC-CY", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 124",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 124"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=my3osMxC-CY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -760,7 +1021,7 @@
     ],
     "popularity": 41098,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-9"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-9", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -771,7 +1032,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=eMJDPba1Y0s", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=eMJDPba1Y0s", "shows": "artist field names 1 person: \"Shadi Toloui-Wallace\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 126",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 126"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=eMJDPba1Y0s", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -786,7 +1056,7 @@
     ],
     "popularity": 40545,
     "texts": [
-      {"lang": "ar", "work": "selections-bab", "section": "7.48"}
+      {"lang": "ar", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -796,7 +1066,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=ovDzOhvw3y4", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 127",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 127"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=ovDzOhvw3y4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -811,7 +1090,7 @@
     ],
     "popularity": 33579,
     "texts": [
-      {"lang": "fr", "work": "gleanings", "section": "144", "paras": [0]}
+      {"lang": "fr", "work": "gleanings", "section": "144", "paras": [0], "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml", "fetched": "2026-12-03", "via": "en:gleanings/144"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -820,8 +1099,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=7g_SewZwtQ4", "retrieved": "2026-12-12", "shows": "Sung in French; the page prints the French words and an English translation, but no official French text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=7g_SewZwtQ4", "shows": "The page prints an English translation of the words; it matches the English text of en:gleanings/144 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=7g_SewZwtQ4", "shows": "artist field names 3 people: \"Gus, Emma & Edelo\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 134",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 134"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=7g_SewZwtQ4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -836,7 +1124,7 @@
     ],
     "popularity": 32449,
     "texts": [
-      {"lang": "sw", "work": "selections-bab", "section": "7.48"}
+      {"lang": "sw", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:selections-bab/7.48"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -845,8 +1133,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "retrieved": "2026-12-12", "shows": "Sung in Swahili; the page prints the Swahili words and an English translation, but no official Swahili text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170 in Daily, so the passage is certain. The Swahili words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "shows": "tag: \"guitar\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 136",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 136"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -861,7 +1158,7 @@
     ],
     "popularity": 31609,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-26"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-26", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -873,7 +1170,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=oPyS0u61tg4", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=oPyS0u61tg4", "shows": "artist field names 1 person: \"Naseem Bahraini\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 138",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 138"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=oPyS0u61tg4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -888,7 +1194,7 @@
     ],
     "popularity": 30087,
     "texts": [
-      {"lang": "fr", "work": "hidden-words", "section": "ar-2"}
+      {"lang": "fr", "work": "hidden-words", "section": "ar-2", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03", "via": "en:hidden-words/ar-2"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -897,8 +1203,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=gNI7gp9HEbI", "retrieved": "2026-12-12", "shows": "Sung in French; the page prints the French words and an English translation, but no official French text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=gNI7gp9HEbI", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-2 in Daily, so the passage is certain. The French words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=gNI7gp9HEbI", "shows": "artist field names 2 people: \"Nicolas & Louis\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 139",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 139"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=gNI7gp9HEbI", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -913,7 +1228,7 @@
     ],
     "popularity": 29790,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-15"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-15", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -924,7 +1239,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=c_XXc3ve7AQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=c_XXc3ve7AQ", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 140",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 140"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=c_XXc3ve7AQ", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -939,7 +1263,7 @@
     ],
     "popularity": 29644,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.37"}
+      {"lang": "en", "work": "selections-bab", "section": "7.37", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -950,7 +1274,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=lL7-99hdID0", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=lL7-99hdID0", "shows": "artist field names 2 people: \"Nahal & Bakang\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 142",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 142"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=lL7-99hdID0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -965,7 +1298,7 @@
     ],
     "popularity": 28455,
     "texts": [
-      {"lang": "ss", "work": "hidden-words", "section": "fa-3", "paras": [1]}
+      {"lang": "ss", "work": "hidden-words", "section": "fa-3", "paras": [1], "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03", "via": "en:hidden-words/fa-3"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -974,8 +1307,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=AZpXKA_UgZU", "retrieved": "2026-12-12", "shows": "Sung in siSwati; the page prints the siSwati words and an English translation, but no official siSwati text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=AZpXKA_UgZU", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-3 in Daily, so the passage is certain. The siSwati words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=AZpXKA_UgZU", "shows": "artist field names 2 people: \"Sanele & Xolani\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 143",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 143"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=AZpXKA_UgZU", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -990,14 +1332,23 @@
     ],
     "popularity": 25005,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "158"}
+      {"lang": "en", "work": "prayers-meditations", "section": "158", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=jiyzxNxxOT4", "shows": "artist field names 1 person: \"James Alexander\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": ["guitar", "violin"], "basis": "stated", "url": "https://www.youtube.com/watch?v=jiyzxNxxOT4", "shows": "tag: \"guitar\"; tag: \"violin\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 150",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 150"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=jiyzxNxxOT4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1012,7 +1363,7 @@
     ],
     "popularity": 24483,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-13"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-13", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1022,7 +1373,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=iFdGW0gR_5M", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=iFdGW0gR_5M", "shows": "artist field names 4 people: \"Geoffrey, Sarah, Shadi & Hoda\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 153",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 153"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=iFdGW0gR_5M", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1037,7 +1397,7 @@
     ],
     "popularity": 22667,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-19"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-19", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1048,7 +1408,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=0sxv1fIDhYM", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=0sxv1fIDhYM", "shows": "artist field names 1 person: \"Paul Parrish\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 158",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 158"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=0sxv1fIDhYM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1063,7 +1432,7 @@
     ],
     "popularity": 22219,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-52", "paras": [0]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-52", "paras": [0], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "medium",
@@ -1073,7 +1442,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=R_7CUB9_yzs", "retrieved": "2026-12-12", "shows": "The page prints 42% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=R_7CUB9_yzs", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 159",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 159"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=R_7CUB9_yzs", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1088,17 +1466,27 @@
     ],
     "popularity": 22090,
     "texts": [
-      {"lang": "el", "work": "hidden-words", "section": "ar-5"}
+      {"lang": "el", "work": "hidden-words", "section": "ar-5", "url": "https://www.bahai.gr/wp-content/uploads/2026/03/apokrufa-logia.pdf", "fetched": "2026-12-12"}
     ],
-    "verification": "not-verified",
+    "verification": "text-only",
     "confidence": "high",
-    "spans": [],
-    "evidence": [
-      {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=quLPwLIbgtM", "retrieved": "2026-12-12", "shows": "Sung in Greek; the page prints the Greek words and an English translation, but no official Greek text is held yet."},
-      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=quLPwLIbgtM", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-5 in Daily, so the passage is certain. The Greek words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
+    "spans": [
+      {"para": 0, "q": "Ο ΥΙΕ ΤΗΣ ΥΠΑΡΞΗΣ!"},
+      {"para": 1, "q": "Αγάπα Με, για να σε αγαπώ. Αν δε Με αγαπάς, η αγάπη Μου δεν μπορεί να σε φτάσει με κανέναν τρόπο. Γνώριζέ το αυτό, ω υπηρέτη."}
     ],
-    "flags": ["text-not-held"],
+    "evidence": [
+      {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=quLPwLIbgtM", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
+    ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=quLPwLIbgtM", "shows": "artist field names 1 person: \"Anis Mirra\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 160",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 160"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=quLPwLIbgtM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1113,7 +1501,7 @@
     ],
     "popularity": 21147,
     "texts": [
-      {"lang": "bi", "work": "hidden-words", "section": "fa-31"}
+      {"lang": "bi", "work": "hidden-words", "section": "fa-31", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03", "via": "en:hidden-words/fa-31"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -1122,8 +1510,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=iZIPlM-JcTg", "retrieved": "2026-12-12", "shows": "Sung in Bislama; the page prints the Bislama words and an English translation, but no official Bislama text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=iZIPlM-JcTg", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/fa-31 in Daily, so the passage is certain. The Bislama words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 165",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 165"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=iZIPlM-JcTg", "read": "2026-12-12"}
+    ],
     "notes": "A medley: besides the Hidden Word ('O Son of Earth') it sets other quotations of Bahá'u'lláh and 'Abdu'l-Bahá, which are not recorded here.",
     "review": {"status": "pending"}
   },
@@ -1139,7 +1536,7 @@
     ],
     "popularity": 20944,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-44"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-44", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1150,7 +1547,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=kkYNUIHXV_Y", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=kkYNUIHXV_Y", "shows": "artist field names 1 person: \"Grant Hindin Miller\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 166",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 166"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=kkYNUIHXV_Y", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1165,13 +1571,22 @@
     ],
     "popularity": 19077,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-183"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-183", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "stated", "url": "https://www.youtube.com/watch?v=5ivCNbvkbX8", "shows": "credit line: \"Solo vocals by Sarah Maloney\""},
+    "instruments": {"values": ["guitar", "keyboard"], "basis": "stated", "url": "https://www.youtube.com/watch?v=5ivCNbvkbX8", "shows": "credit line: \"Guitar & guitar arrangements Larry Staudt\"; credit line: \"Keyboard Ray Maloney\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": ["meditative"], "basis": "stated", "url": "https://www.youtube.com/watch?v=5ivCNbvkbX8", "shows": "tag: \"meditative\""},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 175",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 175"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=5ivCNbvkbX8", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1186,7 +1601,7 @@
     ],
     "popularity": 19005,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-131"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-131", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1196,7 +1611,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=M1zSwNF2SpU", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=M1zSwNF2SpU", "shows": "artist field names 4 people: \"Yasmin, Sarah, Nava & Sahar\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": ["ukulele"], "basis": "stated", "url": "https://www.youtube.com/watch?v=M1zSwNF2SpU", "shows": "credit line: \"Intro uke: D/ Dsus2/ D/ Dsus4/ D/ Dsus4/ D5/ Dsus4/ D/ Dsus4 / D / Dsus2 )\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 176",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 176"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=M1zSwNF2SpU", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1211,14 +1635,23 @@
     ],
     "popularity": 18011,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-98"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-98", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": ["classical/choral"], "basis": "stated", "url": "https://www.youtube.com/watch?v=7RLdKq9cSXY", "shows": "tag: \"classical vocals\""},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=7RLdKq9cSXY", "shows": "artist field names 1 person: \"Barry Brown\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 177",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 177"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=7RLdKq9cSXY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1233,7 +1666,7 @@
     ],
     "popularity": 17648,
     "texts": [
-      {"lang": "en", "work": "selections-abdul-baha", "section": "217"}
+      {"lang": "en", "work": "selections-abdul-baha", "section": "217", "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -1246,8 +1679,17 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=x-9NFO7RM6o", "shows": "Lyrics with chords in the page description: 4 sung lines in order, 4 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=x-9NFO7RM6o", "shows": "artist field names 1 person: \"Nadia Affolter\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 179",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 179"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=x-9NFO7RM6o", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1262,7 +1704,7 @@
     ],
     "popularity": 17612,
     "texts": [
-      {"lang": "ne", "work": "prayers-meditations", "section": "170"}
+      {"lang": "ne", "work": "prayers-meditations", "section": "170", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:prayers-meditations/170"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -1270,8 +1712,17 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=fUc9u2PAAqo", "retrieved": "2026-12-12", "shows": "The title is Nepali for 'Thy name is my healing', the first words of the healing prayer; the page prints no words."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=fUc9u2PAAqo", "shows": "artist field names 1 person: \"Surendra Mukhiya (album Nau thunga phool)\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title", "text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 180",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 180"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=fUc9u2PAAqo", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1286,7 +1737,7 @@
     ],
     "popularity": 16437,
     "texts": [
-      {"lang": "ja", "work": "prayers-meditations", "section": "170"}
+      {"lang": "ja", "work": "prayers-meditations", "section": "170", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:prayers-meditations/170"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1295,8 +1746,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=wUX3xu65B-0", "retrieved": "2026-12-12", "shows": "Sung in Japanese; the page prints the Japanese words and an English translation, but no official Japanese text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=wUX3xu65B-0", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-76 in Daily, so the passage is certain. The Japanese words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=wUX3xu65B-0", "shows": "artist field names 2 people: \"Yoshie & Aleksandar\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 182",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 182"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=wUX3xu65B-0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1311,7 +1771,7 @@
     ],
     "popularity": 15165,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-16"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-16", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1322,7 +1782,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=uFQKt00VeGc", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=uFQKt00VeGc", "shows": "artist field names 3 people: \"Mona, Dibo & Nachidah\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 184",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 184"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=uFQKt00VeGc", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1337,7 +1806,7 @@
     ],
     "popularity": 13689,
     "texts": [
-      {"lang": "es", "work": "hidden-words", "section": "fa-40", "paras": [1]}
+      {"lang": "es", "work": "hidden-words", "section": "fa-40", "paras": [1], "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1347,7 +1816,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=ZEQGLjslCT4", "retrieved": "2026-12-12", "shows": "The page prints 92% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=ZEQGLjslCT4", "shows": "tag: \"Baha'i Rap\""},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=ZEQGLjslCT4", "shows": "artist field names 3 people: \"Nabil & Karim feat. Juneyt\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 196",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 196"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=ZEQGLjslCT4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1362,13 +1840,22 @@
     ],
     "popularity": 12833,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.24"}
+      {"lang": "en", "work": "selections-bab", "section": "7.24", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=rGOrvxJeQe8", "shows": "artist field names 1 person: \"Elina Kuitunen\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 200",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 200"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=rGOrvxJeQe8", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1383,7 +1870,7 @@
     ],
     "popularity": 12184,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-55"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-55", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "verified",
     "confidence": "medium",
@@ -1404,8 +1891,17 @@
     "evidence": [
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=DZSKupO6wjM", "shows": "Lyrics with chords in the page description: 12 sung lines in order, 12 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=DZSKupO6wjM", "shows": "artist field names 2 people: \"Seaon & Saman\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 203",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 203"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=DZSKupO6wjM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1420,7 +1916,7 @@
     ],
     "popularity": 11051,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-5", "paras": [0]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-5", "paras": [0], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1430,7 +1926,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=WooEERIgeNY", "retrieved": "2026-12-12", "shows": "The page prints 98% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 206",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 206"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=WooEERIgeNY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1445,14 +1950,23 @@
     ],
     "popularity": 10971,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.14"}
+      {"lang": "en", "work": "selections-bab", "section": "7.14", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=UIVDFtgZgg0", "shows": "tag: \"Guitar\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 207",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 207"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=UIVDFtgZgg0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1467,7 +1981,7 @@
     ],
     "popularity": 10960,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-40"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-40", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1475,8 +1989,17 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=2c058Un8Pss", "retrieved": "2026-12-12", "shows": "The title names the prayer ('Say God Sufficeth: A Prayer revealed by the Bab'); the page has no description."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=2c058Un8Pss", "shows": "artist field names 1 person: \"ICE CUBE\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 208",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 208"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=2c058Un8Pss", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1491,7 +2014,7 @@
     ],
     "popularity": 10791,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-9"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-9", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1502,7 +2025,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=opbv7BX1Z8Q", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=opbv7BX1Z8Q", "shows": "artist field names 1 person: \"Jordan Raj\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 209",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 209"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=opbv7BX1Z8Q", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1517,7 +2049,7 @@
     ],
     "popularity": 10483,
     "texts": [
-      {"lang": "fa", "work": "hidden-words", "section": "fa-38"}
+      {"lang": "fa", "work": "hidden-words", "section": "fa-38", "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1526,7 +2058,16 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=Q4rbY_UvaME", "retrieved": "2026-12-12", "shows": "The page gives the Persian words only as a link and prints an English translation; the translation matches the passage word for word, so the passage is certain, but no sung words could be compared."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=Q4rbY_UvaME", "shows": "The page prints an English translation of the words ('Burst thy cage asunder, and even as the phoenix of love soar into the firmament of holiness...') that matches the English text of Hidden Words Persian 38, so the passage is certain. The Persian words are linked, not printed.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Q4rbY_UvaME", "shows": "artist field names 3 people: \"Seaon, Sasha & Sam\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 210",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 210"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=Q4rbY_UvaME", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1541,7 +2082,7 @@
     ],
     "popularity": 10413,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "147", "paras": [1]}
+      {"lang": "en", "work": "prayers-meditations", "section": "147", "paras": [1], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1551,7 +2092,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=9jlSR2rTrUU", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=9jlSR2rTrUU", "shows": "artist field names 1 person: \"Richard Leigh\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 213",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 213"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=9jlSR2rTrUU", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1566,14 +2116,23 @@
     ],
     "popularity": 10334,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.48"}
+      {"lang": "en", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=gbltR8CNH18", "shows": "artist field names 1 person: \"James Alexander\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 214",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 214"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=gbltR8CNH18", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1588,7 +2147,7 @@
     ],
     "popularity": 9542,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "155"}
+      {"lang": "en", "work": "prayers-meditations", "section": "155", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "medium",
@@ -1598,7 +2157,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=H78h5_PXuNc", "retrieved": "2026-12-12", "shows": "The page prints 35% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=H78h5_PXuNc", "shows": "artist field names 5 people: \"Elina, Mea, Nader, Pedram & Annika\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 217",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 217"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=H78h5_PXuNc", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1613,14 +2181,23 @@
     ],
     "popularity": 9336,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "fa-32"}
+      {"lang": "en", "work": "hidden-words", "section": "fa-32", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 219",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 219"},
+      {"for": ["recording"], "url": "https://www.youtube.com/watch?v=ji2bZUwnns0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1635,7 +2212,7 @@
     ],
     "popularity": 9298,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-131"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-131", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1645,7 +2222,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=zjTQTdec6G0", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=zjTQTdec6G0", "shows": "artist field names 4 people: \"Sofia, Avinash, Goleta & Pradheep\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 220",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 220"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=zjTQTdec6G0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1660,7 +2246,7 @@
     ],
     "popularity": 9166,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "166"}
+      {"lang": "en", "work": "prayers-meditations", "section": "166", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1671,7 +2257,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=uL5ypZu7QKw", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=uL5ypZu7QKw", "shows": "artist field names 1 person: \"Michele Jubilee Davey-Hatcher\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 222",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 222"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=uL5ypZu7QKw", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1686,7 +2281,7 @@
     ],
     "popularity": 8690,
     "texts": [
-      {"lang": "de", "work": "bahai-prayers", "section": "general-40"}
+      {"lang": "de", "work": "bahai-prayers", "section": "general-40", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-40"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1695,8 +2290,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=oHhihAc04XM", "retrieved": "2026-12-12", "shows": "Sung in German; the page prints the German words and an English translation, but no official German text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=oHhihAc04XM", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-40 in Daily, so the passage is certain. The German words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=oHhihAc04XM", "shows": "artist field names 1 person: \"Colin Shoemaker\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 226",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 226"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=oHhihAc04XM", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1711,7 +2315,7 @@
     ],
     "popularity": 8137,
     "texts": [
-      {"lang": "sv", "work": "bahai-prayers", "section": "general-14"}
+      {"lang": "sv", "work": "bahai-prayers", "section": "general-14", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-14"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1720,8 +2324,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=bi3G430MlYo", "retrieved": "2026-12-12", "shows": "Sung in Swedish; the page prints the Swedish words and an English translation, but no official Swedish text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=bi3G430MlYo", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-14 in Daily, so the passage is certain. The Swedish words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=bi3G430MlYo", "shows": "artist field names 4 people: \"Ann-Sofie, Rasmus, Sasha & Nora\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 231",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 231"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=bi3G430MlYo", "read": "2026-12-12"}
+    ],
     "notes": "Sung in Swedish and English.",
     "review": {"status": "pending"}
   },
@@ -1737,7 +2350,7 @@
     ],
     "popularity": 7806,
     "texts": [
-      {"lang": "fi", "work": "selections-bab", "section": "7.48"}
+      {"lang": "fi", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:selections-bab/7.48"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1746,8 +2359,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=leOIH8K-hG4", "retrieved": "2026-12-12", "shows": "Sung in Finnish; the page prints the Finnish words and an English translation, but no official Finnish text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=leOIH8K-hG4", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-170 in Daily, so the passage is certain. The Finnish words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=leOIH8K-hG4", "shows": "artist field names 3 people: \"Alda, Elina & Annika\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 234",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 234"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=leOIH8K-hG4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1762,7 +2384,7 @@
     ],
     "popularity": 7333,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "170"}
+      {"lang": "en", "work": "prayers-meditations", "section": "170", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1773,7 +2395,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=LltE6b18CV0", "retrieved": "2026-12-12", "shows": "The page prints 84% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 239",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 239"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=LltE6b18CV0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1788,7 +2419,7 @@
     ],
     "popularity": 6191,
     "texts": [
-      {"lang": "ru", "work": "bahai-prayers", "section": "general-14"}
+      {"lang": "ru", "work": "bahai-prayers", "section": "general-14", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-14"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
@@ -1797,8 +2428,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=6B-aScmCC_c", "retrieved": "2026-12-12", "shows": "Sung in Russian; the page prints the Russian words ('O God, guide me, protect me, kindle a light in my heart and make me a shining star. Thou art the Mighty and the Powerful'), which are not from an official source and are not checked."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=6B-aScmCC_c", "shows": "The Russian words on the page are a rendering of the prayer of Bahá'í Prayers general-14 ('O God, guide me, protect me, make of me a shining lamp and a brilliant star. Thou art the Mighty and the Powerful'); identified by comparing them with the English text, not by an exact match.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=6B-aScmCC_c", "shows": "artist field names 1 person: \"Artin R\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-less-certain", "text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 247",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 247"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=6B-aScmCC_c", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1813,7 +2453,7 @@
     ],
     "popularity": 5069,
     "texts": [
-      {"lang": "cy", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "cy", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03", "via": "en:hidden-words/ar-1"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1822,8 +2462,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=-EKrsBjyQJY", "retrieved": "2026-12-12", "shows": "Sung in Welsh; the page prints the Welsh words and an English translation, but no official Welsh text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=-EKrsBjyQJY", "shows": "The page prints an English translation of the words; it matches the English text of en:hidden-words/ar-1 in Daily, so the passage is certain. The Welsh words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=-EKrsBjyQJY", "shows": "artist field names 2 people: \"Fleur & Tessa\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 256",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 256"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=-EKrsBjyQJY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1838,7 +2487,7 @@
     ],
     "popularity": 5068,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1849,7 +2498,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=Fe7RlbpX49Q", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": ["chant", "children's", "rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=Fe7RlbpX49Q", "shows": "tag: \"Baha'i Chant\"; tag: \"Bahai Childrens Classes\"; tag: \"Baha'i Rap\""},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 257",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 257"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=Fe7RlbpX49Q", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1864,13 +2522,22 @@
     ],
     "popularity": 4582,
     "texts": [
-      {"lang": "es", "work": "oraciones-bahais", "section": "105", "paras": [2]}
+      {"lang": "es", "work": "oraciones-bahais", "section": "105", "paras": [2], "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "medium",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "stated", "url": "https://www.youtube.com/watch?v=P1KUsDPMgPU", "shows": "title: \"The Bahá'i Trio - \"Dame Un Corazón\"\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 261",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 261"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=P1KUsDPMgPU", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1885,7 +2552,7 @@
     ],
     "popularity": 4561,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-117", "paras": [7]}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-117", "paras": [7], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1895,7 +2562,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=mLjkUmAaU_4", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=mLjkUmAaU_4", "shows": "artist field names 1 person: \"Marie Celeste Kennedy\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 262",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 262"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=mLjkUmAaU_4", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1910,7 +2586,7 @@
     ],
     "popularity": 3869,
     "texts": [
-      {"lang": "ar", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "ar", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -1921,7 +2597,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=YOxze5Jxg9A", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 271",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 271"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=YOxze5Jxg9A", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1936,7 +2621,7 @@
     ],
     "popularity": 3528,
     "texts": [
-      {"lang": "lo", "work": "bahai-prayers", "section": "general-40"}
+      {"lang": "lo", "work": "bahai-prayers", "section": "general-40", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-40"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1944,8 +2629,17 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=DosPXTLwl_g", "retrieved": "2026-12-12", "shows": "Sung in Lao; the title ('Say God Sufficeth') names the Báb's prayer, but the page prints no words and no official Lao text is held."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=DosPXTLwl_g", "shows": "artist field names 2 people: \"Khonesavahn Keopanya & Sam Intharaphithak\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title", "text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 275",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 275"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=DosPXTLwl_g", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1960,7 +2654,7 @@
     ],
     "popularity": 3488,
     "texts": [
-      {"lang": "en", "work": "prayers-meditations", "section": "59"}
+      {"lang": "en", "work": "prayers-meditations", "section": "59", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "medium",
@@ -1970,7 +2664,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=kH34cDUYBD0", "retrieved": "2026-12-12", "shows": "The page prints 34% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "stated", "url": "https://www.youtube.com/watch?v=kH34cDUYBD0", "shows": "title: \"The Bahá'i Trio - \"Illumine\"\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 276",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 276"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=kH34cDUYBD0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -1985,7 +2688,7 @@
     ],
     "popularity": 2940,
     "texts": [
-      {"lang": "es", "work": "hidden-words", "section": "ar-6"}
+      {"lang": "es", "work": "hidden-words", "section": "ar-6", "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -1994,7 +2697,16 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=cnd1J4oyVzk", "retrieved": "2026-12-12", "shows": "The page prints the Spanish words in a wording that differs from the official Spanish text, and an English translation that equals the official English text; the passage is certain but the sung words could not be compared with the official Spanish."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=cnd1J4oyVzk", "shows": "The page prints Hidden Words Arabic 6 in English ('O SON OF BEING! Thy Paradise is My love; thy heavenly home, reunion with Me...'), word for word as in Daily, and in a Spanish rendering that differs from Daily's official Spanish text.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 283",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 283"},
+      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=cnd1J4oyVzk", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2009,7 +2721,7 @@
     ],
     "popularity": 2277,
     "texts": [
-      {"lang": "en", "work": "bahai-prayers", "section": "general-48"}
+      {"lang": "en", "work": "bahai-prayers", "section": "general-48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2019,7 +2731,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=gchFHPwVw4A", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "stated", "url": "https://www.youtube.com/watch?v=gchFHPwVw4A", "shows": "title: \"The Baha'i Trio - \"Most Great Dispensation\"\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 290",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 290"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=gchFHPwVw4A", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2034,7 +2755,7 @@
     ],
     "popularity": 2087,
     "texts": [
-      {"lang": "de", "work": "bahai-prayers", "section": "general-74"}
+      {"lang": "de", "work": "bahai-prayers", "section": "general-74", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-74"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -2043,8 +2764,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=3_ntui5Ckeg", "retrieved": "2026-12-12", "shows": "Sung in German; the page prints the German words, which follow 'Abdu'l-Bahá's prayer sentence by sentence, but no official German text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=3_ntui5Ckeg", "shows": "The page prints the German words ('O Gott! Banne alles, was zu Zwietracht führt, und bereite uns, was Einheit und Einigkeit fördert...') and names 'Abdu'l-Bahá; they correspond sentence by sentence to the English prayer 'O God! Dispel all those elements which are the cause of discord...' (Bahá'í Prayers, general-74). The German words are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "stated", "url": "https://www.youtube.com/watch?v=3_ntui5Ckeg", "shows": "title: \"The Bahá'i Trio - \"Banne Alles\"\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 296",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 296"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=3_ntui5Ckeg", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2059,7 +2789,7 @@
     ],
     "popularity": 1956,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-51"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-51", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2070,7 +2800,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=msDEJm57r1A", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "stated", "url": "https://www.youtube.com/watch?v=msDEJm57r1A", "shows": "title: \"The Bahá'i Trio - \"My Providence\"\""},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 298",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 298"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=msDEJm57r1A", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2085,7 +2824,7 @@
     ],
     "popularity": 1838,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-1"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-1", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2096,7 +2835,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=aPZlzVWG2uQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=aPZlzVWG2uQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 300",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 300"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=aPZlzVWG2uQ", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2111,7 +2859,7 @@
     ],
     "popularity": 1746,
     "texts": [
-      {"lang": "zh", "work": "bahai-prayers", "section": "general-12", "paras": [1, 2]}
+      {"lang": "zh", "work": "bahai-prayers", "section": "general-12", "paras": [1, 2], "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03", "via": "en:bahai-prayers/general-12"}
     ],
     "verification": "not-verified",
     "confidence": "high",
@@ -2120,8 +2868,17 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=EbPJ6kCN9Og", "retrieved": "2026-12-12", "shows": "Sung in Chinese; the page prints the Chinese words and an English translation, but no official Chinese text is held yet."},
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=EbPJ6kCN9Og", "shows": "The page prints an English translation of the words; it matches the English text of en:bahai-prayers/general-12 in Daily, so the passage is certain. The Chinese words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown"},
+    "instruments": {"values": ["ukulele"], "basis": "stated", "url": "https://www.youtube.com/watch?v=EbPJ6kCN9Og", "shows": "title: \"我是一名幼童 - Chinese Baha’i song with ukulele (Je suis un petit enfant)\""},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 301",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 301"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=EbPJ6kCN9Og", "read": "2026-12-12"}
+    ],
     "notes": "A cover with ukulele of a Chinese song (composer Liang Heping, lead singer Zhao Li) from the album 'Illumine my heart'.",
     "review": {"status": "pending"}
   },
@@ -2137,14 +2894,23 @@
     ],
     "popularity": 1640,
     "texts": [
-      {"lang": "fa", "work": "hidden-words", "section": "fa-38"}
+      {"lang": "fa", "work": "hidden-words", "section": "fa-38", "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-11"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=bpHlwHOxeGY", "shows": "artist field names 1 person: \"Ezzatollah Rohani\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 305",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 305"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=bpHlwHOxeGY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2159,7 +2925,7 @@
     ],
     "popularity": 726,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-53"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-53", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2170,7 +2936,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=xuH-y4g6KTY", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=xuH-y4g6KTY", "shows": "artist field names 1 person: \"Goleta Burriston\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 323",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 323"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=xuH-y4g6KTY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2185,14 +2960,23 @@
     ],
     "popularity": 609,
     "texts": [
-      {"lang": "en", "work": "selections-bab", "section": "7.48"}
+      {"lang": "en", "work": "selections-bab", "section": "7.48", "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "not-verified",
     "confidence": "high",
     "spans": [],
     "evidence": [],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Hb8k6YrJGZ0", "shows": "artist field names 2 people: \"Lisa & Mitra (Derry Bahá'ís)\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 328",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 328"},
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=Hb8k6YrJGZ0", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2207,7 +2991,7 @@
     ],
     "popularity": 581,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-70"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-70", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2218,7 +3002,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=FA8a4OKNaXQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=FA8a4OKNaXQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 329",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 329"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=FA8a4OKNaXQ", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2233,7 +3026,7 @@
     ],
     "popularity": 510,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-53"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-53", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2244,7 +3037,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=CgH7VzNfk1M", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=CgH7VzNfk1M", "shows": "artist field names 1 person: \"Sigurður Ingi Ásgeirsson\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 330",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 330"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=CgH7VzNfk1M", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2259,7 +3061,7 @@
     ],
     "popularity": 458,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-9"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-9", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2270,7 +3072,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=cvuPe9A7NiI", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=cvuPe9A7NiI", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 332",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 332"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=cvuPe9A7NiI", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2285,7 +3096,7 @@
     ],
     "popularity": 434,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-64"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-64", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2296,7 +3107,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=eaVuXz-PzTc", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=eaVuXz-PzTc", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 333",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 333"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=eaVuXz-PzTc", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   },
   {
@@ -2311,7 +3131,7 @@
     ],
     "popularity": 406,
     "texts": [
-      {"lang": "en", "work": "hidden-words", "section": "ar-55"}
+      {"lang": "en", "work": "hidden-words", "section": "ar-55", "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}
     ],
     "verification": "text-only",
     "confidence": "high",
@@ -2322,7 +3142,16 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=tO7HIUesroY", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
+    "genres": {"values": [], "basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=tO7HIUesroY", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
+    "instruments": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown"},
+    "mood": {"values": [], "basis": "unknown"},
     "origin": "the owner's YouTube playlist \"Top 300 Baha'i music\", position 334",
+    "sources": [
+      {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLzCfZ3Nigdcpeuvo1", "read": "2026-12-12", "at": "position 334"},
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=tO7HIUesroY", "read": "2026-12-12"}
+    ],
     "review": {"status": "pending"}
   }
 ]

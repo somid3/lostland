@@ -5,6 +5,8 @@
     "daily": ["hidden-words/ar-1"],
     "author": "حضرة بهاءالله",
     "source": "الكلمات المكنونة العربية، ١",
+    "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-11",
     "paras": [
       "یا ابن الرّوح",
       "فی اوّل القول املک قلباً جیّداً حسناً منیراً لتملک ملکاً دائماً باقیاً ازلاً قدیماً"
@@ -16,6 +18,8 @@
     "daily": ["hidden-words/ar-62"],
     "author": "حضرة بهاءالله",
     "source": "الكلمات المكنونة العربية، ٦٢",
+    "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-11",
     "paras": [
       "یا ابن الانسان",
       "قد مضی علیک ایّام و اشتغلت فیها بما تهوی نفسک من الظّنون و الأوهام الی متی تکون راقداً علی بساطک ارفع رأسک عن النّوم انّ الشّمس ارتفعت فی وسط الزّوال لعلّ تشرق علیک بأنوار الجمال"
@@ -27,8 +31,24 @@
     "daily": ["selections-bab/7.48"],
     "author": "حضرة الباب",
     "source": "منتخبات آيات من آثار حضرة النقطة الأولى",
+    "url": "https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+    "fetched": "2026-12-11",
     "paras": [
       "هل من مفرّج غير اللّه قل سبحان اللّه هو اللّه كلّ عباد له وكلّ بامره قائمون"
+    ]
+  },
+  "el:hidden-words/ar-5": {
+    "lang": "el",
+    "passage": "hidden-words/ar-5",
+    "daily": ["hidden-words/ar-5"],
+    "author": "Μπαχαολλά",
+    "source": "Απόκρυφα Λόγια, από τα Αραβικά, 5",
+    "url": "https://www.bahai.gr/wp-content/uploads/2026/03/apokrufa-logia.pdf",
+    "fetched": "2026-12-12",
+    "credit": "apokrufa-logia",
+    "paras": [
+      "Ο ΥΙΕ ΤΗΣ ΥΠΑΡΞΗΣ!",
+      "Αγάπα Με, για να σε αγαπώ. Αν δε Με αγαπάς, η αγάπη Μου δεν μπορεί να σε φτάσει με κανέναν τρόπο. Γνώριζέ το αυτό, ω υπηρέτη."
     ]
   },
   "en:bahai-prayers/general-117": {
@@ -37,6 +57,8 @@
     "daily": ["bahai-prayers/general-117"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Thou kind and loving Providence! The east is astir and the west surgeth even as the eternal billows of the sea. The gentle breezes of holiness are diffused and, from the Unseen Kingdom, the rays of the Orb of Truth shine forth resplendent. The anthems of divine unity are being chanted and the ensigns of celestial might are waving. The angelic Voice is raised and, even as the roaring of the leviathan, soundeth the call to selflessness and evanescence. The triumphal cry Yá Bahá’u’l-Abhá resoundeth on every side, and the call Yá ‘Alíyyu’l‑A‘lá⁠ ringeth throughout all regions. No stir is there in the world save that of the Glory of the One Ravisher of Hearts, and no tumult is there save the surging of the love of Him, the Incomparable, the Well-Beloved.",
       "The beloved of the Lord, with their musk-scented breath, burn like bright candles in every clime, and the friends of the All-Merciful, even as unfolding flowers, can be found in all regions. Not for a moment do they rest; they breathe not but in remembrance of Thee, and crave naught but to serve Thy Cause. In the meadows of truth they are as sweet-singing nightingales, and in the flower garden of guidance they are even as brightly-colored blossoms. With mystic flowers they adorn the walks of the Garden of Reality; as swaying cypresses they line the riverbanks of the Divine Will. Above the horizon of being they shine as radiant stars; in the firmament of the world they gleam as resplendent orbs. Manifestations of celestial grace are they, and daysprings of the light of divine assistance.",
@@ -54,6 +76,8 @@
     "daily": ["bahai-prayers/general-13"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "He is God! O God, my God! Bestow upon me a pure heart, like unto a pearl."
     ]
@@ -64,6 +88,8 @@
     "daily": ["bahai-prayers/general-131"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O my Lord! O my Lord! This is a lamp lighted by the fire of Thy love and ablaze with the flame which is ignited in the tree of Thy mercy. O my Lord! Increase his enkindlement, heat and flame, with the fire which is kindled in the Sinai of Thy Manifestation. Verily, Thou art the Confirmer, the Assister, the Powerful, the Generous, the Loving."
     ]
@@ -74,6 +100,8 @@
     "daily": ["bahai-prayers/general-18"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Lord! I am a child; enable me to grow beneath the shadow of Thy loving-kindness. I am a tender plant; cause me to be nurtured through the outpourings of the clouds of Thy bounty. I am a sapling of the garden of love; make me into a fruitful tree.",
       "Thou art the Mighty and the Powerful, and Thou art the All-Loving, the All-Knowing, the All-Seeing."
@@ -85,6 +113,8 @@
     "daily": ["bahai-prayers/general-183"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O my God! O my God! Unite the hearts of Thy servants, and reveal to them Thy great purpose. May they follow Thy commandments and abide in Thy law. Help them, O God, in their endeavor, and grant them strength to serve Thee. O God! Leave them not to themselves, but guide their steps by the light of Thy knowledge, and cheer their hearts by Thy love. Verily, Thou art their Helper and their Lord."
     ]
@@ -95,6 +125,8 @@
     "daily": ["bahai-prayers/general-184"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O my God! O my God! Verily, I invoke Thee and supplicate before Thy threshold, asking Thee that all Thy mercies may descend upon these souls. Specialize them for Thy favor and Thy truth.",
       "O Lord! Unite and bind together the hearts, join in accord all the souls, and exhilarate the spirits through the signs of Thy sanctity and oneness. O Lord! Make these faces radiant through the light of Thy oneness. Strengthen the loins of Thy servants in the service of Thy kingdom.",
@@ -109,6 +141,8 @@
     "daily": ["bahai-prayers/general-26"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O my God! O Thou forgiver of sins, bestower of gifts, dispeller of afflictions!",
       "Verily, I beseech Thee to forgive the sins of such as have abandoned the physical garment and have ascended to the spiritual world.",
@@ -121,6 +155,8 @@
     "daily": ["bahai-prayers/general-40"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Say: God sufficeth all things above all things, and nothing in the heavens or in the earth but God sufficeth. Verily, He is in Himself the Knower, the Sustainer, the Omnipotent."
     ]
@@ -131,6 +167,8 @@
     "daily": ["bahai-prayers/general-42"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O God, my God! Fill up for me the cup of detachment from all things, and in the assembly of Thy splendors and bestowals, rejoice me with the wine of loving Thee. Free me from the assaults of passion and desire, break off from me the shackles of this nether world, draw me with rapture unto Thy supernal realm, and refresh me amongst the handmaids with the breathings of Thy holiness.",
       "O Lord, brighten Thou my face with the lights of Thy bestowals, light Thou mine eyes with beholding the signs of Thine all-subduing might; delight my heart with the glory of Thy knowledge that encompasseth all things, gladden Thou my soul with Thy soul-reviving tidings of great joy, O Thou King of this world and the Kingdom above, O Thou Lord of dominion and might, that I may spread abroad Thy signs and tokens, and proclaim Thy Cause, and promote Thy Teachings, and serve Thy Law and exalt Thy Word.",
@@ -143,6 +181,8 @@
     "daily": ["bahai-prayers/general-48"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Lord! In this Most Great Dispensation Thou dost accept the intercession of children in behalf of their parents. This is one of the special infinite bestowals of this Dispensation. Therefore, O Thou kind Lord, accept the request of this Thy servant at the threshold of Thy singleness and submerge his father in the ocean of Thy grace, because this son hath arisen to render Thee service and is exerting effort at all times in the pathway of Thy love. Verily, Thou art the Giver, the Forgiver and the Kind!"
     ]
@@ -153,6 +193,8 @@
     "daily": ["bahai-prayers/general-5"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Lord! Pitiful are we, grant us Thy favor; poor, bestow upon us a share from the ocean of Thy wealth; needy, do Thou satisfy us; abased, give us Thy glory. The fowls of the air and the beasts of the field receive their meat each day from Thee, and all beings partake of Thy care and loving-kindness.",
       "Deprive not this feeble one of Thy wondrous grace and vouchsafe by Thy might unto this helpless soul Thy bounty.",
@@ -165,6 +207,8 @@
     "daily": ["bahai-prayers/general-52"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Make firm our steps, O Lord, in Thy path and strengthen Thou our hearts in Thine obedience. Turn our faces toward the beauty of Thy oneness, and gladden our bosoms with the signs of Thy divine unity. Adorn our bodies with the robe of Thy bounty, and remove from our eyes the veil of sinfulness, and give us the chalice of Thy grace; that the essence of all beings may sing Thy praise before the vision of Thy grandeur. Reveal then Thyself, O Lord, by Thy merciful utterance and the mystery of Thy divine being, that the holy ecstasy of prayer may fill our souls—a prayer that shall rise above words and letters and transcend the murmur of syllables and sounds—that all things may be merged into nothingness before the revelation of Thy splendor.",
       "Lord! These are servants that have remained fast and firm in Thy Covenant and Thy Testament, that have held fast unto the cord of constancy in Thy Cause and clung unto the hem of the robe of Thy grandeur. Assist them, O Lord, with Thy grace, confirm them with Thy power and strengthen their loins in obedience to Thee.",
@@ -177,6 +221,8 @@
     "daily": ["bahai-prayers/general-53"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O compassionate God! Thanks be to Thee for Thou hast awakened and made me conscious. Thou hast given me a seeing eye and favored me with a hearing ear, hast led me to Thy kingdom and guided me to Thy path. Thou hast shown me the right way and caused me to enter the ark of deliverance. O God! Keep me steadfast and make me firm and staunch. Protect me from violent tests and preserve and shelter me in the strongly fortified fortress of Thy Covenant and Testament. Thou art the Powerful. Thou art the Seeing. Thou art the Hearing.",
       "O Thou the Compassionate God. Bestow upon me a heart which, like unto a glass, may be illumined with the light of Thy love, and confer upon me thoughts which may change this world into a rose garden through the outpourings of heavenly grace.",
@@ -189,6 +235,8 @@
     "daily": ["bahai-prayers/general-98"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O God, my God, my Beloved, my heart’s Desire."
     ]
@@ -199,6 +247,8 @@
     "daily": ["gleanings/7"],
     "author": "Bahá’u’lláh",
     "source": "Gleanings from the Writings of Bahá’u’lláh, VII",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/gleanings-writings-bahaullah.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Verily I say, this is the Day in which mankind can behold the Face, and hear the Voice, of the Promised One. The Call of God hath been raised, and the light of His countenance hath been lifted up upon men. It behooveth every man to blot out the trace of every idle word from the tablet of his heart, and to gaze, with an open and unbiased mind, on the signs of His Revelation, the proofs of His Mission, and the tokens of His glory."
     ]
@@ -209,6 +259,8 @@
     "daily": ["hidden-words/ar-1"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 1",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Spirit!",
       "My first counsel is this: Possess a pure, kindly and radiant heart, that thine may be a sovereignty ancient, imperishable and everlasting."
@@ -220,6 +272,8 @@
     "daily": ["hidden-words/ar-15"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 15",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Utterance!",
       "Turn thy face unto Mine and renounce all save Me; for My sovereignty endureth and My dominion perisheth not. If thou seekest another than Me, yea, if thou searchest the universe forevermore, thy quest will be in vain."
@@ -231,6 +285,8 @@
     "daily": ["hidden-words/ar-16"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 16",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Light!",
       "Forget all save Me and commune with My spirit. This is of the essence of My command, therefore turn unto it."
@@ -242,6 +298,8 @@
     "daily": ["hidden-words/ar-19"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 19",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of the Wondrous Vision!",
       "I have breathed within thee a breath of My own Spirit, that thou mayest be My lover. Why hast thou forsaken Me and sought a beloved other than Me?"
@@ -253,6 +311,8 @@
     "daily": ["hidden-words/ar-22"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 22",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Spirit!",
       "Noble have I created thee, yet thou hast abased thyself. Rise then unto that for which thou wast created."
@@ -264,6 +324,8 @@
     "daily": ["hidden-words/ar-43"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 43",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "Make mention of Me on My earth, that in My heaven I may remember thee, thus shall Mine eyes and thine be solaced."
@@ -275,6 +337,8 @@
     "daily": ["hidden-words/ar-44"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 44",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of the Throne!",
       "Thy hearing is My hearing, hear thou therewith. Thy sight is My sight, do thou see therewith, that in thine inmost soul thou mayest testify unto My exalted sanctity, and I within Myself may bear witness unto an exalted station for thee."
@@ -286,6 +350,8 @@
     "daily": ["hidden-words/ar-48"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 48",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Man!",
       "For everything there is a sign. The sign of love is fortitude under My decree and patience under My trials."
@@ -297,6 +363,8 @@
     "daily": ["hidden-words/ar-5"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 5",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "Love Me, that I may love thee. If thou lovest Me not, My love can in no wise reach thee. Know this, O servant."
@@ -308,6 +376,8 @@
     "daily": ["hidden-words/ar-51"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 51",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Man!",
       "My calamity is My providence, outwardly it is fire and vengeance, but inwardly it is light and mercy. Hasten thereunto that thou mayest become an eternal light and an immortal spirit. This is My command unto thee, do thou observe it."
@@ -319,6 +389,8 @@
     "daily": ["hidden-words/ar-53"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 53",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "If poverty overtake thee, be not sad; for in time the Lord of wealth shall visit thee. Fear not abasement, for glory shall one day rest on thee."
@@ -330,6 +402,8 @@
     "daily": ["hidden-words/ar-55"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 55",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "Busy not thyself with this world, for with fire We test the gold, and with gold We test Our servants."
@@ -341,6 +415,8 @@
     "daily": ["hidden-words/ar-59"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 59",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "Thy heart is My home; sanctify it for My descent. Thy spirit is My place of revelation; cleanse it for My manifestation."
@@ -352,6 +428,8 @@
     "daily": ["hidden-words/ar-64"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 64",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Man!",
       "My eternity is My creation, I have created it for thee. Make it the garment of thy temple. My unity is My handiwork; I have wrought it for thee; clothe thyself therewith, that thou mayest be to all eternity the revelation of My everlasting being."
@@ -363,6 +441,8 @@
     "daily": ["hidden-words/ar-70"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 70",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Him that Stood by His Own Entity in the Kingdom of His Self!",
       "Know thou, that I have wafted unto thee all the fragrances of holiness, have fully revealed to thee My word, have perfected through thee My bounty and have desired for thee that which I have desired for My Self. Be then content with My pleasure and thankful unto Me."
@@ -374,6 +454,8 @@
     "daily": ["hidden-words/ar-9"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Arabic no. 9",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Son of Being!",
       "My love is My stronghold; he that entereth therein is safe and secure, and he that turneth away shall surely stray and perish."
@@ -385,6 +467,8 @@
     "daily": ["hidden-words/fa-32"],
     "author": "Bahá’u’lláh",
     "source": "The Hidden Words, Persian no. 32",
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Befriended Stranger!",
       "The candle of thine heart is lighted by the hand of My power, quench it not with the contrary winds of self and passion. The healer of all thine ills is remembrance of Me, forget it not. Make My love thy treasure and cherish it even as thy very sight and life."
@@ -396,6 +480,8 @@
     "daily": ["bahai-prayers/general-80"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Thou art He, O my God, through Whose names the sick are healed and the ailing are restored, and the thirsty are given drink, and the sore-vexed are tranquilized, and the wayward are guided, and the abased are exalted, and the poor are enriched, and the ignorant are enlightened, and the gloomy are illumined, and the sorrowful are cheered, and the chilled are warmed, and the downtrodden are raised up. Through Thy name, O my God, all created things were stirred up, and the heavens were spread, and the earth was established, and the clouds were raised and made to rain upon the earth. This, verily, is a token of Thy grace unto all Thy creatures.",
       "I implore Thee, therefore, by Thy name through which Thou didst manifest Thy Godhead, and didst exalt Thy Cause above all creation, and by each of Thy most excellent titles and most august attributes, and by all the virtues wherewith Thy transcendent and most exalted Being is extolled, to send down this night from the clouds of Thy mercy the rains of Thy healing upon this suckling, whom Thou hast related unto Thine all-glorious Self in the kingdom of Thy creation. Clothe him, then, O my God, by Thy grace, with the robe of well-being and health, and guard him, O my Beloved, from every affliction and disorder, and from whatsoever is obnoxious unto Thee. Thy might, verily, is equal to all things. Thou, in truth, art the Most Powerful, the Self-Subsisting. Send down, moreover, upon him, O my God, the good of this world and of the next, and the good of the former and latter generations. Thy might and Thy wisdom are, verily, equal unto this."
@@ -407,6 +493,8 @@
     "daily": ["bahai-prayers/general-121"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Create in me a pure heart, O my God, and renew a tranquil conscience within me, O my Hope! Through the spirit of power confirm Thou me in Thy Cause, O my Best-Beloved, and by the light of Thy glory reveal unto me Thy path, O Thou the Goal of my desire! Through the power of Thy transcendent might lift me up unto the heaven of Thy holiness, O Source of my being, and by the breezes of Thine eternity gladden me, O Thou Who art my God! Let Thine everlasting melodies breathe tranquillity on me, O my Companion, and let the riches of Thine ancient countenance deliver me from all except Thee, O my Master, and let the tidings of the revelation of Thine incorruptible Essence bring me joy, O Thou Who art the most manifest of the manifest and the most hidden of the hidden!"
     ]
@@ -417,6 +505,8 @@
     "daily": ["bahai-prayers/general-92"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "I have wakened in Thy shelter, O my God, and it becometh him that seeketh that shelter to abide within the Sanctuary of Thy protection and the Stronghold of Thy defense. Illumine my inner being, O my Lord, with the splendors of the Dayspring of Thy Revelation, even as Thou didst illumine my outer being with the morning light of Thy favor."
     ]
@@ -427,6 +517,8 @@
     "daily": ["bahai-prayers/general-1"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Thou Whose face is the object of my adoration, Whose beauty is my sanctuary, Whose habitation is my goal, Whose praise is my hope, Whose providence is my companion, Whose love is the cause of my being, Whose mention is my solace, Whose nearness is my desire, Whose presence is my dearest wish and highest aspiration, I entreat Thee not to withhold from me the things Thou didst ordain for the chosen ones among Thy servants. Supply me, then, with the good of this world and of the next.",
       "Thou, truly, art the King of all men. There is no God but Thee, the Ever-Forgiving, the Most Generous."
@@ -438,6 +530,8 @@
     "daily": ["bahai-prayers/general-76"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Thy name is my healing, O my God, and remembrance of Thee is my remedy. Nearness to Thee is my hope, and love for Thee is my companion. Thy mercy to me is my healing and my succor in both this world and the world to come. Thou, verily, art the All-Bountiful, the All-Knowing, the All-Wise."
     ]
@@ -448,6 +542,8 @@
     "daily": ["bahai-prayers/general-44"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "How can I choose to sleep, O God, my God, when the eyes of them that long for Thee are wakeful because of their separation from Thee; and how can I lie down to rest whilst the souls of Thy lovers are sore vexed in their remoteness from Thy presence?",
       "I have committed, O my Lord, my spirit and my entire being into the right hand of Thy might and Thy protection, and I lay my head on my pillow through Thy power, and lift it up according to Thy will and Thy good pleasure. Thou art, in truth, the Preserver, the Keeper, the Almighty, the Most Powerful.",
@@ -460,6 +556,8 @@
     "daily": ["bahai-prayers/general-93"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "I have risen this morning by Thy grace, O my God, and left my home trusting wholly in Thee, and committing myself to Thy care. Send down, then, upon me, out of the heaven of Thy mercy, a blessing from Thy side, and enable me to return home in safety even as Thou didst enable me to set out under Thy protection with my thoughts fixed steadfastly upon Thee.",
       "There is none other God but Thee, the One, the Incomparable, the All-Knowing, the All-Wise."
@@ -471,6 +569,8 @@
     "daily": ["bahai-prayers/general-101"],
     "author": "Bahá’u’lláh",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "All praise, O my God, be to Thee Who art the Source of all glory and majesty, of greatness and honor, of sovereignty and dominion, of loftiness and grace, of awe and power. Whomsoever Thou willest Thou causest to draw nigh unto the Most Great Ocean, and on whomsoever Thou desirest Thou conferrest the honor of recognizing Thy Most Ancient Name. Of all who are in heaven and on earth, none can withstand the operation of Thy sovereign Will. From all eternity Thou didst rule the entire creation, and Thou wilt continue for evermore to exercise Thy dominion over all created things. There is none other God but Thee, the Almighty, the Most Exalted, the All-Powerful, the All-Wise.",
       "Illumine, O Lord, the faces of Thy servants, that they may behold Thee; and cleanse their hearts that they may turn unto the court of Thy heavenly favors, and recognize Him Who is the Manifestation of Thy Self and the Dayspring of Thine Essence. Verily, Thou art the Lord of all worlds. There is no God but Thee, the Unconstrained, the All-Subduing."
@@ -482,6 +582,8 @@
     "daily": ["selections-abdul-baha/217"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Selections from the Writings of ‘Abdu’l‑Bahá, no. 217",
+    "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/selections-writings-abdul-baha.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "The teacher, when teaching, must be himself fully enkindled, so that his utterance, like unto a flame of fire, may exert influence and consume the veil of self and passion. He must also be utterly humble and lowly so that others may be edified, and be totally self-effaced and evanescent so that he may teach with the melody of the Concourse on high—otherwise his teaching will have no effect."
     ]
@@ -492,6 +594,8 @@
     "daily": ["bahai-prayers/general-134"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       null,
       null,
@@ -512,6 +616,8 @@
     "daily": ["selections-bab/3.1"],
     "author": "The Báb",
     "source": "Selections from the Writings of the Báb",
+    "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "It is better to guide one soul than to possess all that is on earth, for as long as that guided soul is under the shadow of the Tree of Divine Unity, he and the one who hath guided him will both be recipients of God’s tender mercy, whereas possession of earthly things will cease at the time of death. The path to guidance is one of love and compassion, not of force and coercion. This hath been God’s method in the past, and shall continue to be in the future! He causeth him whom He pleaseth to enter the shadow of His Mercy. Verily, He is the Supreme Protector, the All-Generous.",
       "There is no paradise more wondrous for any soul than to be exposed to God’s Manifestation in His Day, to hear His verses and believe in them, to attain His presence, which is naught but the presence of God, to sail upon the sea of the heavenly kingdom of His good-pleasure, and to partake of the choice fruits of the paradise of His divine Oneness. II, 16."
@@ -523,6 +629,8 @@
     "daily": ["bahai-prayers/general-64"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "I am aware, O Lord, that my trespasses have covered my face with shame in Thy presence, and have burdened my back before Thee, have intervened between me and Thy beauteous countenance, have compassed me from every direction and have hindered me on all sides from gaining access unto the revelations of Thy celestial power.",
       "O Lord! If Thou forgivest me not, who is there then to grant pardon, and if Thou hast no mercy upon me who is capable of showing compassion? Glory be unto Thee, Thou didst create me when I was non-existent and Thou didst nourish me while I was devoid of any understanding. Praise be unto Thee, every evidence of bounty proceedeth from Thee and every token of grace emanateth from the treasuries of Thy decree."
@@ -534,6 +642,8 @@
     "daily": ["bahai-prayers/general-62"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "I beg Thee to forgive me, O my Lord, for every mention but the mention of Thee, and for every praise but the praise of Thee, and for every delight but delight in Thy nearness, and for every pleasure but the pleasure of communion with Thee, and for every joy but the joy of Thy love and of Thy good-pleasure, and for all things pertaining unto me which bear no relationship unto Thee, O Thou Who art the Lord of lords, He Who provideth the means and unlocketh the doors."
     ]
@@ -544,6 +654,8 @@
     "daily": ["bahai-prayers/general-112", "bahai-prayers/general-178", "selections-bab/7.20"],
     "author": "The Báb",
     "source": "Selections from the Writings of the Báb",
+    "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/selections-writings-bab.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Glory be unto Thee, O Lord! Although Thou mayest cause a person to be destitute of all earthly possessions, and from the beginning of his life until his ascension unto Thee he may be reduced to poverty through the operation of Thy decree, yet wert Thou to have brought him forth from the Tree of Thy love, such a bounty would indeed be far better for him than all the things Thou hast created in heaven and earth and whatsoever lieth between them; inasmuch as he will inherit the heavenly home, through the revelation of Thy favors, and will partake of the goodly gifts Thou hast provided therein; for the things which are with Thee are inexhaustible. This indeed is Thy blessing which according to the good-pleasure of Thy Will Thou dost bestow on those who tread the path of Thy love.",
       "How numerous the souls who in former times were put to death for Thy sake, and in whose names all men now pride themselves; and how vast the number of those whom Thou didst enable to acquire earthly fortunes, and who amassed them while they were deprived of Thy Truth, and who in this day have passed into oblivion. Theirs is a grievous chastisement and a dire punishment.",
@@ -561,6 +673,8 @@
     "daily": ["bahai-prayers/general-39"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O Lord! Unto Thee I repair for refuge, and toward all Thy signs I set my heart.",
       "O Lord! Whether traveling or at home, and in my occupation or in my work, I place my whole trust in Thee.",
@@ -575,6 +689,8 @@
     "daily": ["bahai-prayers/general-97"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "O my God! There is no one but Thee to allay the anguish of my soul, and Thou art my highest aspiration, O my God. My heart is wedded to none save Thee and such as Thou dost love. I solemnly declare that my life and death are both for Thee. Verily Thou art incomparable and hast no partner.",
       "O my Lord! I beg Thee to forgive me for shutting myself out from Thee. By Thy glory and majesty, I have failed to befittingly recognize Thee and to worship Thee, while Thou dost make Thyself known unto me and callest me to remembrance as beseemeth Thy station. Grievous woe would betide me, O my Lord, wert Thou to take hold of me by reason of my misdeeds and trespasses. No helper do I know of other than Thee. No refuge do I have to flee to save Thee. None among Thy creatures can dare to intercede with Thyself without Thy leave. I hold fast to Thy love before Thy court, and, according to Thy bidding, I earnestly pray unto Thee as befitteth Thy glory. I beg Thee to heed my call as Thou hast promised me. Verily Thou art God; no God is there but Thee. Alone and unaided, Thou art independent of all created things. Neither can the devotion of Thy lovers profit Thee, nor the evil doings of the faithless harm Thee. Verily Thou art my God, He Who will never fail in His promise.",
@@ -587,6 +703,8 @@
     "daily": ["bahai-prayers/general-172"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "I adjure Thee by Thy might, O my God!",
       "Let no harm beset me in times of tests, and in moments of heedlessness guide my steps aright through Thine inspiration. Thou art God, potent art Thou to do what Thou desirest. No one can withstand Thy Will or thwart Thy Purpose."
@@ -598,6 +716,8 @@
     "daily": ["bahai-prayers/general-170"],
     "author": "The Báb",
     "source": "Bahá’í Prayers",
+    "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/bahai-prayers.xhtml",
+    "fetched": "2026-12-03",
     "paras": [
       "Is there any Remover of difficulties save God? Say: Praised be God! He is God! All are His servants, and all abide by His bidding!"
     ]
@@ -608,6 +728,8 @@
     "daily": ["hidden-words/ar-17"],
     "author": "Bahá’u’lláh",
     "source": "Las Palabras Ocultas, del árabe, n.º 17",
+    "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md",
+    "fetched": "2026-12-11",
     "paras": [
       "¡OH HIJO DEL HOMBRE!",
       "Conténtate conmigo y no busques a otro para ayudarte. Porque nadie, salvo Yo, podrá nunca bastarte."
@@ -619,6 +741,8 @@
     "daily": ["hidden-words/ar-59"],
     "author": "Bahá’u’lláh",
     "source": "Las Palabras Ocultas, del árabe, n.º 59",
+    "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md",
+    "fetched": "2026-12-11",
     "paras": [
       "¡OH HIJO DEL SER!",
       "Tu corazón es Mi morada; santifícalo para Mi descenso. Tu espíritu es la sede de Mi revelación; purifícalo para que en él Me manifieste."
@@ -630,6 +754,8 @@
     "daily": ["hidden-words/ar-6"],
     "author": "Bahá’u’lláh",
     "source": "Las Palabras Ocultas, del árabe, n.º 6",
+    "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md",
+    "fetched": "2026-12-11",
     "paras": [
       "¡OH HIJO DEL SER!",
       "Mi amor es tu paraíso, y la reunión conmigo, tu morada celestial. Entra, no te demores. Esto es lo que ha sido destinado para ti en Nuestro reino de lo alto y en Nuestro exaltado dominio."
@@ -641,6 +767,8 @@
     "daily": ["hidden-words/fa-40"],
     "author": "Bahá’u’lláh",
     "source": "Las Palabras Ocultas, del persa, n.º 40",
+    "url": "https://www.bibliotecabahai.es/leer/palabras-ocultas.md",
+    "fetched": "2026-12-11",
     "paras": [
       "¡OH SIERVO MÍO!",
       "Libérate de las cadenas de este mundo y redime tu alma de la prisión del yo. Aprovecha tu oportunidad, pues no volverá a ti nunca más."
@@ -652,6 +780,8 @@
     "daily": ["oraciones-bahais/105"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Oraciones Bahá’ís",
+    "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W",
+    "fetched": "2026-12-11",
     "credit": "panel-es",
     "paras": [
       "¡Oh Dios compasivo! Te doy gracias por haberme despertado y hecho consciente. Tú me has dado ojos que ven y me has favorecido con oídos que oyen, me has conducido a Tu reino y me has guiado hacia Tu sendero. Me has indicado el camino correcto y me has hecho entrar en el arca de la liberación.",
@@ -667,6 +797,8 @@
     "sameAs": ["en:bahai-prayers/general-14"],
     "author": "‘Abdu’l‑Bahá",
     "source": "Oraciones Bahá’ís",
+    "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W",
+    "fetched": "2026-12-11",
     "credit": "panel-es",
     "paras": [
       "¡Oh Dios! Guíame, protégeme, haz de mí una lámpara brillante y una estrella resplandeciente. Tú eres el Fuerte y el Poderoso."
@@ -678,6 +810,8 @@
     "daily": ["oraciones-bahais/54"],
     "author": "Bahá’u’lláh",
     "source": "Oraciones Bahá’ís",
+    "url": "https://drive.google.com/uc?export=download&id=1XMcVz73huSdwKq62nwvQ3SS6K0eNAd5W",
+    "fetched": "2026-12-11",
     "credit": "panel-es",
     "paras": [
       "Tu nombre es mi curación, oh mi Dios, y el recuerdo de Ti es mi remedio. La proximidad a Ti es mi esperanza y el amor por Ti es mi compañero. Tu misericordia hacia mí es mi curación y mi socorro, tanto en este mundo como en el venidero. Tú, verdaderamente, eres el Todogeneroso, el Omnisciente, el Sapientísimo."
@@ -689,6 +823,8 @@
     "daily": ["hidden-words/fa-38"],
     "author": "حضرت بهاءالله",
     "source": "کلمات مکنونهٔ فارسی، ۳۸",
+    "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-11",
     "paras": [
       "ای پسر روح",
       "قفس بشکن و چون همای عشق در هواء قدس پرواز کن و از نفس بگذر و با نفس رحمانی در فضای قدس ربّانی بیارام"
@@ -700,6 +836,8 @@
     "daily": ["hidden-words/fa-4"],
     "author": "حضرت بهاءالله",
     "source": "کلمات مکنونهٔ فارسی، ۴",
+    "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fetched": "2026-12-11",
     "paras": [
       "ای پسر انصاف",
       "کدام عاشق جز در وطن معشوق محل گیرد و کدام طالب که بی‌مطلوب راحت جوید عاشق صادق را حیات در وصالست و موت در فراق صدرشان از صبر خالی و قلوبشان از اصطبار مقدّس از صدهزار جان درگذرند و بکوی جانان شتابند"
@@ -711,6 +849,8 @@
     "daily": ["selections-bab/hi:7.25"],
     "author": "बाब",
     "source": "बाब के पावन लेखों का संकलन",
+    "url": "https://library.bahai.in/wp-content/uploads/2021/04/Selections-from-the-Writings-of-the-Bab.docx",
+    "fetched": "2026-12-11",
     "equivalence": "The Hindi text Daily names selections-bab/hi:7.25 is the Báb's prayer that English calls 7.25: the recording page prints the English words of 7.25 beside this Hindi.",
     "paras": [
       "हे नाथ। तू प्रत्येक वेदना का हर्ता है और प्रत्येक व्याधि को दूर करने वाला है। तू वह है जो प्रत्येक शोक को निष्कासित करता है, प्रत्येक दास को मुक्त करता है, एवं प्रत्येक आत्मा का उद्धारकर्ता है। हे स्वामी! अपनी दया के द्वारा मुझे मुक्ति प्रदान कर और मुझे अपने ऐसे सेवकों में गिन जिन्‍होंने मोक्ष पा लिया है।"
@@ -722,6 +862,8 @@
     "daily": ["hidden-words/fa-3"],
     "author": "Bahá’u’lláh",
     "source": "As Palavras Ocultas, do persa, n.º 3",
+    "url": "https://bahai.org.br/wp-content/uploads/2023/03/As-Palavras-Ocultas_simples.pdf",
+    "fetched": "2026-12-11",
     "paras": [
       "Ó Amigo!",
       "No jardim de teu coração, nada plantes salvo a rosa do amor, e não te desprendas do rouxinol do afeto e do desejo. Estima a companhia dos justos e evita toda associação com os ímpios."

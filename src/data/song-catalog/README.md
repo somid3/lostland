@@ -2,14 +2,16 @@
 
 One record for every recording of the Bahá'í writings set to music, on any platform and in any language, tied to the words of the official text that it sings. The aim: show a song beside the exact words it sings, highlight a phrase the song repeats, and let a reader of one language find the songs of the same passage in other languages.
 
-This folder is data only. Nothing in the site reads it yet. It holds a **sample** (18 recordings) to test the format and a first fill from the owner's YouTube playlist "Top 300 Baha'i music" (`recordings/playlist.json`: the songs that sing a text Daily holds; `PLAYLIST.md` says what became of every video of that list); the full catalog comes after the owner has reviewed these.
+This folder is data only. Nothing in the site reads it yet. It holds a **sample** (18 recordings) to test the format and a first fill from the owner's YouTube playlist "Top 300 Baha'i music" (`recordings/playlist.json`: the songs that sing a text Daily holds; `PLAYLIST.md` says what became of every video of that list; `OWNER-PICKS.md` does the same for songs the owner picked one by one); the full catalog comes after the owner has reviewed these.
 
 | File | What it is |
 |---|---|
 | `recordings/*.json` | the records, one array per file (`sample.json`, `playlist.json`) |
 | `texts.json` | the official texts the records point at: a snapshot of what Daily shows, so a record can be checked without the site |
+| `vocabulary.json` | the words the sound fields may use (genres, voices, instruments, tempo, mood), in one place; the check enforces them |
 | `REVIEW.md` | generated sheet for the owner: every recording with the words it sings, in order |
 | `PLAYLIST.md` | generated sheet: every video of the owner's playlist and what became of it (a record, or why not), with the views its page showed |
+| `OWNER-PICKS.md` | the same sheet for songs the owner picked one by one (not on a list) |
 | `types.ts` | the types (and `index.ts`: typed data, `recordingsOf`, `locateSpan`) |
 | `../../../scripts/check-song-catalog.mjs` | the check; `--review` writes `REVIEW.md` |
 
@@ -34,7 +36,8 @@ node scripts/check-song-catalog.mjs --review   # and rewrite REVIEW.md
      "count": {"metric": "plays", "n": 108, "read": "2026-12-12"}}
   ],
   "popularity": 3500,                       // the number to sort by: 3,392 views + 108 plays
-  "texts": [{"lang": "en", "work": "hidden-words", "section": "ar-1"}],   // what it sings
+  "texts": [{"lang": "en", "work": "hidden-words", "section": "ar-1",   // what it sings, and the official page of it
+             "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml", "fetched": "2026-12-03"}],
   "verification": "verified",               // verified | text-only | not-verified
   "confidence": "high",                     // that it is a setting of this text
   "spans": [                                // the words sung, in order
@@ -48,8 +51,20 @@ node scripts/check-song-catalog.mjs --review   # and rewrite REVIEW.md
     {"para": 0, "q": "O Son of Spirit!"}, {"para": 0, "q": "O Son of Spirit!"}, {"para": 0, "q": "O Son of Spirit!"}
   ],
   "evidence": [{"kind": "chart", "url": "…", "shows": "Lyrics with chords in the page description: …", "retrieved": "2026-12-12"}],
+  "genres": {"values": ["folk"], "basis": "stated",        // what it sounds like, from written sources only (see below)
+             "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "shows": "genre field: \"Folk & Singer-Songwriter\""},
+  "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU",
+             "shows": "artist field names 1 person: \"Cynthia Norris\" (a lead singer with backing singers is still counted as one)"},
+  "instruments": {"values": [], "basis": "unknown"},       // nothing written says it: left unknown, never guessed
+  "tempo": {"basis": "unknown"},
+  "mood": {"values": [], "basis": "unknown"},
   "inDaily": true,                          // live in Daily's song list
   "origin": "daily-songs …; songs-to-review.md #1",
+  "sources": [                              // every page it was learned from, with the day it was read (see below)
+    {"for": ["found-in"], "read": "2026-12-12", "ref": "Daily's song list: src/data/daily-songs.ts (branch claude/daily-multilingual-d84231)"},
+    {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "read": "2026-12-12"},
+    {"for": ["recording", "sound"], "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "read": "2026-12-12"}
+  ],
   "review": {"status": "pending"}           // the owner sets: approved | fix | rejected (+ "note")
 }
 ```
@@ -60,9 +75,11 @@ Other fields: `form` (`song` or `chant`), `news` (News passage ids sung, e.g. `[
 
 `texts[]` names each passage as Daily names it: the passage's one name (`passageOf` in `src/lib/daily-texts.ts` and `daily-alignment.json`), in the language of the words sung. So Hidden Words Arabic 1 is `hidden-words/ar-1` in every language, and the prayer book's "Create in me a pure heart" is `prayers-meditations/155`, not the prayer-book number. `paras` (0-based) says which paragraphs of the passage a song sings, as Daily's songs do (Ali Youssefi's "Ordain for Me" sings paragraphs 4 to 7 of `selections-bab/7.20`).
 
-Each text is in `texts.json` under `lang:work/section` with its paragraphs, author, source line and the names Daily gives it (`daily`). Paragraph numbers in `spans` count the passage's paragraphs; a paragraph Daily does not show is `null`. A language with its own prayer book has its own ids (Spanish `oraciones-bahais/149`); `sameAs` ties such a text to the same passage in another language (`en:bahai-prayers/general-14`). These texts are only what Daily already holds, from the official sources named in `scripts/daily/README.md`; nothing is translated.
+Each text is in `texts.json` under `lang:work/section` with its paragraphs, author, source line, the names Daily gives it (`daily`) and `url` and `fetched`: the exact page it was downloaded from and the day, as Daily records them (`scripts/daily/sources/<lang>.json`; the page is the official site, or the edition Daily names for a language the official site lacks). Paragraph numbers in `spans` count the passage's paragraphs; a paragraph Daily does not show is `null`. A language with its own prayer book has its own ids (Spanish `oraciones-bahais/149`); `sameAs` ties such a text to the same passage in another language (`en:bahai-prayers/general-14`). These texts are only what Daily already holds, from the official sources named in `scripts/daily/README.md`; nothing is translated.
 
 A song in two languages has two texts (Oisin Devine's Hidden Word 59 in Spanish and English); a span's `t` says which.
+
+Each entry of a record's `texts` repeats the `url` and `fetched` of its text, so a record is complete on its own. A text that is not held (flag `text-not-held`: a song in a language Daily has no text for) has `via`, the held text of the same passage the page's words were compared with (`en:bahai-prayers/general-40`), and `url` is that text's page.
 
 ## The words sung: `spans`
 
@@ -87,6 +104,51 @@ A chart's repeat marks (`||: :||`, `x2`, `(REPEAT)`) are **not expanded**: each 
 
 `confidence` is about the match, not the words: `high` when the page prints the text or the lyrics; `medium` when the lyrics have repeat marks, the lyrics were not labelled, or the match rests on a title; `low` when it needs a second look.
 
+## Where everything came from: `sources`
+
+Every record keeps the pages it was learned from, because sources will be audited and anything from a site that is not authoritative must be removable:
+
+```jsonc
+"sources": [
+  {"for": ["found-in"], "url": "https://www.youtube.com/playlist?list=PL…", "read": "2026-12-12", "at": "position 62"},   // where it was found
+  {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=…", "read": "2026-12-12"},            // its own page, the lyrics, the sound facts
+  {"for": ["recording"], "url": "https://open.spotify.com/track/…", "unread": true},                                      // a link whose page was never opened
+  {"for": ["found-in"], "ref": "chosen by the owner (their own pick, relayed 2026-12-13)"},                               // something the owner supplied: no page
+  {"for": ["found-in"], "unknown": true, "ref": "…"}                                                                       // could not be recovered: kept, never dropped
+]
+```
+
+One entry per page, with every use of it: `found-in` (where the recording was found), `recording` (its page: title, artist, year, how often it was heard), `lyrics` (where the words were read), `sound` (where a genre, voice, instrument, tempo or mood was read). Every address used anywhere in the record (the links, the evidence pages, the sound facts) is in `sources`, and each text carries the official page it was compared with (`texts[].url`). The check fails for a record without `sources` and for an address used but not listed. A source that cannot be recovered is written `unknown`, never left out: 10 of the 110 records have one (the early discovery sheet did not keep the search that found them; each still has its recording page).
+
+To see or remove everything that came from one site or page:
+
+```
+python3 scripts/song-catalog/by-source.py soundcloud.com                         # list: only from it / partly from it / texts from it
+python3 scripts/song-catalog/by-source.py soundcloud.com --remove "why"          # strike it off
+```
+
+*Only from it*: every page of the record is on that site (a list the owner supplied is not a page; a source marked unknown means nobody can say). They are removed. A record that sings a text whose official page is on that site is removed too, and the text with it. *Partly from it*: another site's page also stands; they are listed with the parts that rest on the site and never changed by the script. `--remove` also writes `scripts/song-catalog/excluded-sources.json` (`{match, reason, added}`), so that a rebuild leaves the same things out, and the check fails while anything struck off is left. To undo, delete the entry and rebuild the batches.
+
+## What it sounds like: `genres`, `voices`, `instruments`, `tempo`, `mood`
+
+Each field says how it is known (`basis`) and where (`url`, and `shows`: the words of the page it rests on):
+
+| `basis` | meaning |
+|---|---|
+| `stated` | a page says it: a tag (`Folk`), a genre field, a title, a credit line (`Ali Youssefi – Vocals, Guitar`) |
+| `inferred` | judged from what a page says, and `shows` says how: an artist field that names three people is a `group` |
+| `unknown` | nothing written says it; the values are empty. **Nothing is guessed, and `bpm` only when a page states it** |
+
+No one listened and no audio was downloaded: the values come from written sources only (title, channel, the uploader's tags, SoundCloud's genre field, hashtag lines and short credit lines of a description). The credits of an album (a line naming the tracks a musician plays on) say nothing about one song and are not used. A line that carries the words of the text is not a credit. The words are those of `vocabulary.json`, which the check enforces:
+
+- `genres`: a cappella, chant, children's, classical/choral, country, electronic/techno, folk, gospel, jazz, persian classical, pop, r&b, rap/hip-hop, reggae, rock, world.
+- `voices`: at most one of `solo`, `duet`, `group`, `choir`, `instrumental`; then at most one of `male`, `female`, `mixed`, and `children`. An instrumental recording has no voice words. A named lead with backing singers counts as one.
+- `instruments`: the list in `vocabulary.json`; `none` means a cappella and stands alone.
+- `tempo`: `slow`, `medium` or `fast`, and `bpm` (a whole number) only when a page states it.
+- `mood` (optional): `meditative`, `joyful`, `solemn`.
+
+Most values are still `unknown`; the coverage (stated / inferred / unknown) is printed by the check script and by `python3 scripts/song-catalog/sound.py --coverage`. A person who listens, or an album note, can set a field by hand: put `"sound": {"genres": {...}}` in the entry, and the record takes that value instead of the computed one (it still needs `url` and `shows`).
+
 ## How often it was heard: `count` and `popularity`
 
 The site lists a passage's songs most-heard first, so every recording carries one number to sort by, and every link carries the count it comes from.
@@ -104,7 +166,7 @@ Every verified or text-only record names the page that shows the words (`evidenc
 
 ## What the check proves
 
-`node scripts/check-song-catalog.mjs` confirms that every quoted span is found, word for word, in the paragraph of the text it names (and that `nth` exists), that every text a record names is in `texts.json` (or is flagged `text-not-held`), that verified records have evidence and spans and not-verified ones have none, and that ids and links are unique and the enums are valid, and that the counts on the links are well formed and add up to each recording's `popularity`. It warns when a quote matches only by words (punctuation or spelling differs). `--site <checkout>` also compares `texts.json` with the Daily texts of that checkout.
+`node scripts/check-song-catalog.mjs` confirms that every quoted span is found, word for word, in the paragraph of the text it names (and that `nth` exists), that every text a record names is in `texts.json` (or is flagged `text-not-held`), that verified records have evidence and spans and not-verified ones have none, and that ids and links are unique and the enums are valid, and that the counts on the links are well formed and add up to each recording's `popularity`. It also fails when a record has no `sources` (or uses an address it does not list), when a text has no official page (`url`, `fetched`), when a sound field uses a word outside `vocabulary.json` or states something without the page and words it rests on, and when anything struck off in `excluded-sources.json` is still in the catalog. It warns when a quote matches only by words (punctuation or spelling differs), and prints how many sources are unknown and how many records have each sound field stated, inferred or unknown. `--site <checkout>` also compares `texts.json` with the Daily texts of that checkout (and each text's page with the one Daily records).
 
 It proves the quotes are in the text. It does **not** prove the recording sings them: that rests on the evidence page, which is why `review.status` starts as `pending`.
 

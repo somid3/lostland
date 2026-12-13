@@ -41,6 +41,17 @@ export interface SungText {
   work: string;
   section: string;
   paras?: number[];
+  /** The official page of the passage the words were compared with, as Daily recorded it (scripts/daily/sources). */
+  url: string;
+  /** The day that page was downloaded (YYYY-MM-DD). */
+  fetched: string;
+  /** Where in that page the passage starts, when Daily records it. */
+  at?: string;
+  /**
+   * Only on a text that is not held (flag `text-not-held`): the held text of the same passage, `lang:work/section`,
+   * that the page's words were compared with. `url` is then that text's page.
+   */
+  via?: string;
 }
 
 /** Words sung that are in the text: a quoted stretch of one paragraph. */
@@ -108,6 +119,54 @@ export type Flag =
 
 export type ReviewStatus = 'pending' | 'approved' | 'fix' | 'rejected';
 
+/**
+ * Where a fact about a recording was learned from. One entry per page (a page used twice lists both uses). Every address
+ * used anywhere in the record is listed, so that everything that came from one website can be found and removed:
+ * `python3 scripts/song-catalog/by-source.py <domain>`.
+ */
+export interface Source {
+  /** found-in: where the recording was found; recording: its own page; lyrics: where the words were read; sound: where a genre, voice, instrument, tempo or mood was read. */
+  for: ('found-in' | 'recording' | 'lyrics' | 'sound')[];
+  /** The page. Missing for something the owner supplied that has no page (see `ref`) and for a source that is `unknown`. */
+  url?: string;
+  /** The day the page was read (YYYY-MM-DD). */
+  read?: string;
+  /** A link that was never opened (its page could not be read): there is no `read` date. */
+  unread?: true;
+  /** Where in the page (a playlist position). */
+  at?: string;
+  /** A list or shortlist the owner or Daily supplied, in words; or, for an unknown source, what is known of it. */
+  ref?: string;
+  /** The source could not be recovered. Never left out: it is counted and reported. */
+  unknown?: true;
+}
+
+export type Basis = 'stated' | 'inferred' | 'unknown';
+
+/**
+ * One kind of sound fact about a recording (genres, voices, instruments, mood). The words are those of vocabulary.json.
+ * No one listened and no audio was fetched: a value comes from a written source only. `stated`: a page says it;
+ * `inferred`: judged from what a page says (an artist field naming three people is a group), `shows` says how;
+ * `unknown`: nothing written says it, `values` is empty.
+ */
+export interface SoundField {
+  values: string[];
+  basis: Basis;
+  /** The page the value was read from (when basis is not unknown). */
+  url?: string;
+  /** The words of that page it rests on. */
+  shows?: string;
+}
+
+export interface TempoField {
+  value?: 'slow' | 'medium' | 'fast';
+  /** Beats per minute, only when a page states it (basis stated); never guessed. */
+  bpm?: number;
+  basis: Basis;
+  url?: string;
+  shows?: string;
+}
+
 export interface Recording {
   /** Unique, lowercase words joined by hyphens: artist-title. */
   id: string;
@@ -134,11 +193,22 @@ export interface Recording {
   confidence: Confidence;
   spans: Span[];
   evidence: Evidence[];
+  /** Style of music: a cappella, chant, folk, pop, r&b, rap/hip-hop ... (the vocabulary file has the list). */
+  genres: SoundField;
+  /** One of solo, duet, group, choir, instrumental; then male, female or mixed, and children where written. */
+  voices: SoundField;
+  /** What is played; `none` means a cappella. */
+  instruments: SoundField;
+  tempo: TempoField;
+  /** Optional: meditative, joyful or solemn, where a page says it. */
+  mood?: SoundField;
   flags?: Flag[];
   /** Live in Daily's song list at the time of the catalog. */
   inDaily?: true;
-  /** Where the recording was found. */
+  /** Where the recording was found, in a few words (the pages are in `sources`). */
   origin: string;
+  /** Every page this record was learned from. At least one entry; see `Source`. */
+  sources: Source[];
   notes?: string;
   /** The owner's decision. */
   review: { status: ReviewStatus; note?: string };
@@ -155,6 +225,11 @@ export interface CatalogText {
   sameAs?: string[];
   author?: string;
   source?: string;
+  /** The exact page this text was downloaded from (the one Daily records for it), and the day. */
+  url: string;
+  fetched: string;
+  /** Where in that page the passage starts, when Daily records it. */
+  at?: string;
   credit?: string;
   /** Why a text numbered differently is taken as this passage. */
   equivalence?: string;

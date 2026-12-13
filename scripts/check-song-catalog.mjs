@@ -8,7 +8,9 @@
  *   node scripts/check-song-catalog.mjs --dir DIR  check another copy of the catalog folder (for trying changes)
  *
  * The main check: every quoted span (`q`) of every recording is found, word for word, in the paragraph of the
- * official text it names (texts.json). Other checks keep the records well formed. See src/data/song-catalog/README.md.
+ * official text it names (texts.json). Other checks keep the records well formed: every record keeps the pages it was learned
+ * from (`sources`) and the official page of each text; the sound fields use only the words of vocabulary.json; nothing struck
+ * off in scripts/song-catalog/excluded-sources.json is left. See src/data/song-catalog/README.md.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -29,6 +31,10 @@ const EVIDENCE_KINDS = ['chart', 'lyrics', 'quoted-text', 'artist-site', 'listen
 const REVIEW_STATUS = ['pending', 'approved', 'fix', 'rejected'];
 const FORMS = ['song', 'chant'];
 const FLAGS = ['repeat-marks', 'match-from-title', 'link-unread', 'text-not-held', 'ai-suspected', 'match-less-certain', 'lyrics-unlabelled'];
+const SOURCE_USES = ['found-in', 'recording', 'lyrics', 'sound'];
+const BASES = ['stated', 'inferred', 'unknown'];
+const SOUND_FIELDS = ['genres', 'voices', 'instruments', 'tempo', 'mood'];
+const REQUIRED_SOUND = ['genres', 'voices', 'instruments', 'tempo']; // mood is optional
 
 // ---------- words: the same folding the building tools use ----------
 const ARA = { 'ي': 'ی', 'ك': 'ک', 'ى': 'ی', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ۀ': 'ه', 'ؤ': 'و', 'ئ': 'ی' };
@@ -114,6 +120,18 @@ const readJson = (f) => {
 };
 
 const texts = readJson(path.join(DIR, 'texts.json')) ?? {};
+const VOCAB = readJson(path.join(DIR, 'vocabulary.json')) ?? { genres: [], voices: { ensemble: [], voice: [] }, instruments: [], tempo: [], mood: [] };
+const excludedFile = path.join(ROOT, 'scripts/song-catalog/excluded-sources.json');
+const EXCLUDED = fs.existsSync(excludedFile) ? readJson(excludedFile) ?? [] : [];
+const hostOf = (u) => (/^https?:\/\//.test(u ?? '') ? new URL(u).hostname.replace(/^www\./, '').toLowerCase() : null);
+/** The address is inside `match`: a URL prefix when match starts with http, otherwise a domain and its subdomains. */
+const inside = (u, match) => {
+  const h = hostOf(u);
+  if (!h || !match) return false;
+  if (/^https?:\/\//.test(match)) return u === match || (u.startsWith(match) && ('/?&#'.includes(match.at(-1)) || '/?&#'.includes(u[match.length])));
+  const m = match.toLowerCase().replace(/^www\./, '');
+  return h === m || h.endsWith(`.${m}`);
+};
 const recDir = path.join(DIR, 'recordings');
 const files = fs.existsSync(recDir) ? fs.readdirSync(recDir).filter((f) => f.endsWith('.json')).sort() : [];
 const records = [];
@@ -134,6 +152,8 @@ for (const [key, t] of Object.entries(texts)) {
   else if (t.paras.every((p) => p === null)) err(w, 'no paragraph held');
   else t.paras.forEach((p, i) => { if (p !== null && (typeof p !== 'string' || !p.trim())) err(w, `paragraph ${i} must be text or null`); });
   if (!t.source) warn(w, 'no source line');
+  if (!/^https:\/\//.test(t.url ?? '')) err(w, 'needs "url": the exact page of the official text (from Daily\'s scripts/daily/sources)');
+  if (!isDate(t.fetched)) err(w, 'needs "fetched": the date that page was downloaded (YYYY-MM-DD)');
   for (const o of t.sameAs ?? []) if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]+)?:[^/]+\/.+$/.test(o)) err(w, `sameAs "${o}" must look like lang:work/section`);
 }
 
@@ -155,11 +175,83 @@ function checkCount(where, l) {
   }
 }
 
+// ---------- where each record was learned from ----------
+function checkSources(where, r) {
+  const srcs = r.sources;
+  if (!Array.isArray(srcs) || srcs.length === 0) { err(where, '"sources" is missing or empty: a record must keep the pages it was learned from (or mark the source unknown)'); return; }
+  const byUrl = new Map();
+  let unknownHere = false;
+  srcs.forEach((s, i) => {
+    const sw = `sources[${i}]`;
+    if (!Array.isArray(s.for) || !s.for.length || s.for.some((u) => !SOURCE_USES.includes(u))) err(where, `${sw}.for must list uses from ${SOURCE_USES}`);
+    if (s.url !== undefined) {
+      if (!/^https:\/\//.test(s.url)) err(where, `${sw}.url must be an https address`);
+      else if (byUrl.has(s.url)) err(where, `${sw}: ${s.url} is listed twice (list a page once, with all its uses)`);
+      else { byUrl.set(s.url, s); sourceStats.pages.add(s.url); }
+      if (s.unread === true) {
+        if (s.read !== undefined) err(where, `${sw} is unread: it has no "read" date`);
+      } else if (!isDate(s.read)) err(where, `${sw} needs "read", the date the page was read (YYYY-MM-DD), or unread: true for a link never opened`);
+      else if (s.read > LATEST_READ) err(where, `${sw}.read ${s.read} is in the future`);
+    } else if (s.unknown === true) {
+      unknownHere = true;
+      if (typeof s.ref !== 'string' || !s.ref) err(where, `${sw} is unknown: say in "ref" what is known about where it came from`);
+    } else if (typeof s.ref === 'string' && s.ref) {
+      sourceStats.owner++;
+      if (s.read !== undefined && !isDate(s.read)) err(where, `${sw}.read must be a date`);
+    } else err(where, `${sw} needs a "url", or a "ref" (something the owner supplied), or unknown: true`);
+  });
+  if (unknownHere) { sourceStats.unknown += srcs.filter((s) => s.unknown === true).length; sourceStats.unknownRecords++; }
+  const need = (u, use, what) => {
+    const s = byUrl.get(u);
+    if (!s) err(where, `${what} ${u} is not in "sources"`);
+    else if (!s.for?.includes(use)) err(where, `${what} ${u} is in "sources" but not for "${use}"`);
+  };
+  for (const l of r.links ?? []) need(l.url, 'recording', 'link');
+  for (const e of r.evidence ?? []) need(e.url, e.kind === 'no-lyrics' ? 'recording' : 'lyrics', `evidence (${e.kind})`);
+  for (const f of SOUND_FIELDS) if (r[f]?.url) need(r[f].url, 'sound', `${f} page`);
+  if (!srcs.some((s) => s.for?.includes('found-in'))) err(where, 'no source says where the recording was found ("found-in"): list the page, or mark it unknown');
+}
+
+// ---------- genres, voices, instruments, tempo, mood ----------
+function checkSound(where, r) {
+  for (const f of REQUIRED_SOUND) if (r[f] === undefined) err(where, `"${f}" is missing (write {"basis": "unknown"} when nothing written says it)`);
+  const allowed = { genres: VOCAB.genres, instruments: VOCAB.instruments, tempo: VOCAB.tempo, mood: VOCAB.mood, voices: [...VOCAB.voices.ensemble, ...VOCAB.voices.voice] };
+  for (const f of SOUND_FIELDS) {
+    const d = r[f];
+    if (d === undefined) { if (f === 'mood') soundStats.mood.unknown++; continue; }
+    if (d === null || typeof d !== 'object' || Array.isArray(d)) { err(where, `${f} must be an object {values, basis, url, shows}`); continue; }
+    if (!BASES.includes(d.basis)) { err(where, `${f}.basis must be one of ${BASES}`); continue; }
+    soundStats[f][d.basis]++;
+    const vals = f === 'tempo' ? (d.value === undefined ? [] : [d.value]) : d.values;
+    if (f !== 'tempo' && !Array.isArray(vals)) { err(where, `${f}.values must be a list`); continue; }
+    for (const v of vals) if (!allowed[f].includes(v)) err(where, `${f} "${v}" is not in vocabulary.json`);
+    if (d.basis === 'unknown') {
+      if (vals.length || d.bpm !== undefined) err(where, `${f} is unknown but has a value`);
+      continue;
+    }
+    if (!vals.length && !(f === 'tempo' && d.bpm !== undefined)) err(where, `${f} is ${d.basis} but names nothing`);
+    if (!/^https:\/\//.test(d.url ?? '')) err(where, `${f} is ${d.basis}: needs "url", the page it was read from`);
+    if (!d.shows) err(where, `${f} is ${d.basis}: needs "shows", the words it rests on`);
+  }
+  const vs = r.voices?.values ?? [];
+  if (vs.filter((v) => VOCAB.voices.ensemble.includes(v)).length > 1) err(where, `voices has more than one of ${VOCAB.voices.ensemble}`);
+  if (vs.filter((v) => ['male', 'female', 'mixed'].includes(v)).length > 1) err(where, 'voices has more than one of male, female, mixed');
+  if (vs.includes('instrumental') && vs.some((v) => VOCAB.voices.voice.includes(v))) err(where, 'an instrumental recording has no voices');
+  const ins = r.instruments?.values ?? [];
+  if (ins.includes('none') && ins.length > 1) err(where, 'instruments: "none" (a cappella) cannot be listed with an instrument');
+  if (r.tempo?.bpm !== undefined) {
+    if (!Number.isInteger(r.tempo.bpm) || r.tempo.bpm < 20 || r.tempo.bpm > 300) err(where, 'tempo.bpm must be a whole number of beats per minute');
+    if (r.tempo.basis !== 'stated') err(where, 'tempo.bpm only when a source states it (basis "stated")');
+  }
+}
+
 const ids = new Map();
 const urls = new Map();
 const stats = { verified: 0, 'text-only': 0, 'not-verified': 0 };
 const spanStats = { text: 0, extra: 0, repeats: 0, loose: 0 };
 const heardStats = { counted: 0, none: 0, total: 0, stale: 0, oldest: TODAY };
+const sourceStats = { pages: new Set(), unknown: 0, unknownRecords: 0, owner: 0 };
+const soundStats = Object.fromEntries(SOUND_FIELDS.map((f) => [f, { stated: 0, inferred: 0, unknown: 0 }]));
 
 for (const { r, file, i } of records) {
   const where = `${file}[${i}] ${r.id ?? '?'}`;
@@ -202,12 +294,22 @@ for (const { r, file, i } of records) {
     if (!e.retrieved) err(where, 'evidence needs "retrieved" (the date the page was read)');
   }
 
+  checkSources(where, r);
+  checkSound(where, r);
+
   // texts the recording sings
   const held = [];
   if (!Array.isArray(r.texts) || r.texts.length === 0) err(where, 'needs at least one text');
   (r.texts ?? []).forEach((t, ti) => {
     const key = `${t.lang}:${t.work}/${t.section}`;
     const entry = texts[key];
+    if (!/^https:\/\//.test(t.url ?? '')) err(where, `texts[${ti}] needs "url": the official page of the passage the words were compared with`);
+    if (!isDate(t.fetched)) err(where, `texts[${ti}] needs "fetched": the date that page was downloaded (YYYY-MM-DD)`);
+    if (entry) {
+      if (t.url !== entry.url) err(where, `texts[${ti}].url differs from texts.json ${key}`);
+      if (t.fetched !== entry.fetched) err(where, `texts[${ti}].fetched differs from texts.json ${key}`);
+      if (t.via !== undefined) err(where, `texts[${ti}] has "via" but its text is held`);
+    } else if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]+)?:[^/]+\/.+$/.test(t.via ?? '')) err(where, `texts[${ti}] ${key} is not held: needs "via", the held text of the same passage (lang:work/section) the words were compared with`);
     if (!entry) {
       if (!(r.flags ?? []).includes('text-not-held')) err(where, `texts[${ti}] ${key} is not in texts.json (flag "text-not-held" if the official text is not held yet)`);
       held.push(null);
@@ -267,6 +369,18 @@ for (const { r, file, i } of records) {
   });
 }
 
+// ---------- nothing struck off may remain ----------
+for (const e of EXCLUDED) {
+  if (!e?.match) { err('excluded-sources.json', 'every entry needs "match" (a domain or an address)'); continue; }
+  for (const { r, file, i } of records) {
+    const where = `${file}[${i}] ${r.id ?? '?'}`;
+    const pages = (r.sources ?? []).filter((x) => x.url);
+    if (pages.length && !(r.sources ?? []).some((x) => x.unknown === true) && pages.every((x) => inside(x.url, e.match))) err(where, `came only from ${e.match}, which is struck off: python3 scripts/song-catalog/by-source.py ${e.match} --remove`);
+    for (const t of r.texts ?? []) if (inside(t.url, e.match)) err(where, `sings a text from ${e.match}, which is struck off`);
+  }
+  for (const [key, t] of Object.entries(texts)) if (inside(t.url, e.match)) err(`texts.json ${key}`, `comes from ${e.match}, which is struck off`);
+}
+
 // ---------- compare the snapshot with the site's Daily texts (optional) ----------
 if (SITE) {
   const base = path.join(SITE, 'public/data/daily');
@@ -293,6 +407,11 @@ if (SITE) {
         const b = theirs.flatMap((p) => tokens(p).map((x) => x.f)).join(' ');
         if (!a.includes(b) && !b.includes(a)) err(`texts.json ${key}`, `differs from Daily ${ref} in words`);
       }
+      const sf = path.join(SITE, 'scripts/daily/sources', `${t.lang}.json`);
+      if (fs.existsSync(sf)) {
+        const theirs = JSON.parse(fs.readFileSync(sf, 'utf8')).passages?.[(t.daily ?? [])[0]];
+        if (theirs && theirs.url !== t.url) err(`texts.json ${key}`, `url differs from the one Daily records for ${t.daily[0]}`);
+      }
     }
   }
 }
@@ -302,6 +421,9 @@ const total = records.length;
 console.log(`song catalog: ${total} recordings in ${files.length} file(s), ${Object.keys(texts).length} texts`);
 console.log(`  verified ${stats.verified}, text-only ${stats['text-only']}, not-verified ${stats['not-verified']}`);
 console.log(`  spans: ${spanStats.text} quoted (${spanStats.repeats} of them repeats), ${spanStats.extra} sung words outside the text; ${spanStats.loose} found by words only`);
+const pct = (f) => `${f} ${soundStats[f].stated}/${soundStats[f].inferred}/${soundStats[f].unknown}`;
+console.log(`  sources: ${sourceStats.pages.size} page addresses; ${sourceStats.unknown} source(s) in ${sourceStats.unknownRecords} record(s) marked unknown; ${sourceStats.owner} from the owner's own lists`);
+console.log(`  sound (stated/inferred/unknown): ${SOUND_FIELDS.map(pct).join(', ')}`);
 console.log(`  heard: ${heardStats.counted} of ${heardStats.counted + heardStats.none} recordings have a public count (${fmt(heardStats.total)} in all); ${heardStats.none} ${heardStats.none === 1 ? 'has' : 'have'} none`);
 if (heardStats.stale) warnings.push(`counts: ${heardStats.stale} count(s) were read more than ${STALE_DAYS} days ago (oldest ${heardStats.oldest}); refresh them with python3 scripts/song-catalog/refresh_counts.py`);
 for (const w of warnings) console.log(`warning: ${w}`);
@@ -355,6 +477,15 @@ function writeReview() {
     }).join('; ')}`);
     L();
     for (const e of r.evidence ?? []) L(`Evidence — ${e.kind}: ${e.shows} ([page](${e.url}), read ${e.retrieved})`);
+    L();
+    const sound = SOUND_FIELDS.map((f) => {
+      const d = r[f];
+      const v = f === 'tempo' ? [d?.value, d?.bpm !== undefined ? `${d.bpm} bpm` : null].filter(Boolean).join(' ') : (d?.values ?? []).join(', ');
+      return `${f} ${v ? `${v} (${d.basis})` : '—'}`;
+    });
+    L(`Sound (written sources only; — = unknown): ${sound.join(' · ')}`);
+    L();
+    L(`Sources: ${(r.sources ?? []).map((x) => `${x.url ? `[${hostOf(x.url) ?? x.url}](${x.url})` : `${x.unknown ? 'unknown — ' : ''}${x.ref}`} ${x.for.join('/')}${x.at ? ` (${x.at})` : ''}${x.unread ? ' (not opened)' : ''}${x.read ? ` read ${x.read}` : ''}`).join('; ')}`);
     if (r.notes) L(`\nNote: ${r.notes}`);
     L();
     const spans = r.spans ?? [];
