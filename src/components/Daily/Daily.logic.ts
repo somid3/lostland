@@ -63,6 +63,17 @@ export interface DailyLogic {
   songOpen: Kind | null;
   openSong: (kind: Kind) => void;
   closeSong: () => void;
+  /** True while the card's sung words are highlighted: its ♪ is hovered or
+   *  focused, tapped once on a touch screen, or its Listen card is open. */
+  isSongLit: (kind: Kind) => boolean;
+  /** Hover (or keyboard focus) on the card's ♪ lights the words; leaving
+   *  puts the light out unless a tap or the Listen card holds it. */
+  lightSong: (kind: Kind) => void;
+  dimSong: (kind: Kind) => void;
+  /** A click on the ♪. With a mouse or the keyboard it opens the Listen
+   *  card; on a touch screen the first tap lights the words and a second
+   *  tap opens it. */
+  tapSong: (kind: Kind, touch: boolean) => void;
   /** Bookmarks. */
   savedCount: number;
   isSaved: (kind: Kind) => boolean;
@@ -126,7 +137,27 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   const [tipsOpen, setTipsOpen] = useState(false);
   const [songOpen, setSongOpen] = useState<Kind | null>(null);
-  useEffect(() => setSongOpen(null), [offset]); // a new day closes the player
+  // the ♪'s highlight: lit by hover or focus, or held by a first tap
+  const [songLit, setSongLit] = useState<Kind | null>(null);
+  const [songHeld, setSongHeld] = useState<Kind | null>(null);
+  useEffect(() => {
+    // a new day closes the player and puts the light out
+    setSongOpen(null);
+    setSongLit(null);
+    setSongHeld(null);
+  }, [offset]);
+  useEffect(() => {
+    // a tap anywhere but on a ♪ lets go of the held light (iOS does not
+    // blur a button when the page is tapped)
+    if (!songHeld) return;
+    const onDown = (e: PointerEvent) => {
+      if ((e.target as Element | null)?.closest?.('.daily-songmark')) return;
+      setSongHeld(null);
+      setSongLit(null);
+    };
+    document.addEventListener('pointerdown', onDown);
+    return () => document.removeEventListener('pointerdown', onDown);
+  }, [songHeld]);
   const [sourceOpen, setSourceOpen] = useState<Kind | null>(null);
   const [picked, setPicked] = useState<PrayerLength | null>(null);
   useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
@@ -271,6 +302,8 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       if (e.key !== 'Escape') return;
       setTipsOpen(false);
       setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
@@ -299,12 +332,34 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setPicked(length);
       setSourceOpen(null);
       setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
       setTurning(null);
     },
     songFor: (kind) => (ready ? songLinks(ready.pair[kind].paras) : null),
     songOpen,
     openSong: setSongOpen,
-    closeSong: () => setSongOpen(null),
+    closeSong: () => {
+      setSongOpen(null);
+      setSongLit(null);
+      setSongHeld(null);
+    },
+    isSongLit: (kind) => songLit === kind || songOpen === kind,
+    lightSong: (kind) => setSongLit(kind),
+    dimSong: (kind) => {
+      if (songHeld === kind || songOpen === kind) return;
+      setSongLit((lit) => (lit === kind ? null : lit));
+    },
+    tapSong: (kind, touch) => {
+      if (touch && songHeld !== kind) {
+        setSongHeld(kind);
+        setSongLit(kind);
+        return;
+      }
+      setSongHeld(null);
+      setSongLit(kind);
+      setSongOpen(kind);
+    },
     savedCount: bookmarks.items.length,
     isSaved,
     toggleSaved,
