@@ -19,11 +19,13 @@ const ALIASES: Record<string, string> = {
   prs: 'fa', // Dari, the Persian of Afghanistan
   no: 'nb', // Norwegian: Daily's texts are in Bokmål
   nn: 'nb',
-  zh: 'zh-hans', // Chinese: Daily's texts are in simplified characters
+  zh: 'zh-hans', // Chinese in simplified characters (never for the tags below)
 };
+/** Chinese in traditional characters: its readers are not sent to the simplified texts. */
+const TRADITIONAL = /^zh-(hant|tw|hk|mo)(-|$)/;
 
 /**
- * The Daily language a BCP 47 tag ("pt-br", "ar", "zh-hant") is read in, if
+ * The Daily language a BCP 47 tag ("pt-br", "ar", "zh-hans") is read in, if
  * Daily has it: the tag itself, else its language alone ("pt"), each also
  * under another name it goes by. Tags are matched without regard to case.
  */
@@ -31,7 +33,7 @@ export function dailyCodeFor(tag: string | null | undefined): string | null {
   if (!tag) return null;
   const t = tag.trim().toLowerCase();
   const base = t.split('-')[0];
-  for (const c of [t, ALIASES[t], base, ALIASES[base]]) {
+  for (const c of [t, ALIASES[t], base, TRADITIONAL.test(t) ? undefined : ALIASES[base]]) {
     const hit = c && DAILY_LANGUAGES.find((l) => l.code.toLowerCase() === c);
     if (hit) return hit.code;
   }

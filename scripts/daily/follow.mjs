@@ -40,7 +40,9 @@ const median = (a) => {
  * the paragraph itself is the unit.
  */
 const ENDS = /[.!?؟।॥”’»"…)。！？」』）։።፧။]$/u;
-const standsAlone = (t) => ENDS.test(t.paras[0]) || !/[.!?؟।॥。！？։።፧။]/u.test(t.paras.join(' '));
+/** Greek asks with ";" (its question mark, the same character once normalised). */
+const ends = (p) => ENDS.test(p) || (/;$/.test(p) && /\p{Script=Greek}/u.test(p));
+const standsAlone = (t) => ends(t.paras[0]) || !/[.!?؟।॥。！？։።፧။]/u.test(t.paras.join(' '));
 
 /**
  * @param english  { year, corpus } from buildEnglish

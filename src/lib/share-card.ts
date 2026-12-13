@@ -69,6 +69,35 @@ async function loadSvg(url: string, width: number, height: number): Promise<HTML
   }
 }
 
+/** Scripts written without spaces between words: lines break between words found by the browser. */
+const UNSPACED = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
+
+/**
+ * A paragraph cut where a line may end, each piece with the space after
+ * it: at spaces, or — in a script without them — between words (with
+ * the punctuation that follows a word kept on its line, and an opening
+ * bracket or quotation mark kept with the word it opens).
+ */
+function breakable(para: string, lang: string | undefined): string[] {
+  if (!UNSPACED.test(para)) return para.split(/\s+/).filter(Boolean).map((w) => `${w} `);
+  const pieces: string[] = [];
+  const segments =
+    typeof Intl !== 'undefined' && 'Segmenter' in Intl
+      ? [...new Intl.Segmenter(lang, { granularity: 'word' }).segment(para)].map((s) => ({ text: s.segment, word: s.isWordLike ?? true }))
+      : [...para].map((ch) => ({ text: ch, word: /\p{L}/u.test(ch) })); // older browsers: any letter may end a line
+  let opening = '';
+  for (const s of segments) {
+    if (!s.word && /^[\p{Ps}\p{Pi}]+$/u.test(s.text)) opening += s.text;
+    else if (!s.word && pieces.length && !opening) pieces[pieces.length - 1] += s.text;
+    else {
+      pieces.push(opening + s.text);
+      opening = '';
+    }
+  }
+  if (opening) pieces.push(opening);
+  return pieces;
+}
+
 interface Line {
   text: string;
   /** From the left margin: lines beside the illuminated letter move right. */
@@ -96,6 +125,7 @@ function setPassage(
   size: number,
   tile: 'none' | 'wrap' | 'opening',
   leading = 1.5,
+  lang?: string,
 ): Layout {
   const lead = Math.round(size * leading);
   const edge = Math.round(size * 2.6);
@@ -109,16 +139,16 @@ function setPassage(
     const first = lines.length;
     let line = '';
     let x = fixedX ?? besideTile(y);
-    for (const word of para.split(/\s+/)) {
-      const next = line ? `${line} ${word}` : word;
-      if (line && ctx.measureText(next).width > W - PAD * 2 - x) {
-        lines.push({ text: line, x, y });
+    for (const piece of breakable(para, lang)) {
+      const next = line + piece;
+      if (line.trim() && ctx.measureText(next.trimEnd()).width > W - PAD * 2 - x) {
+        lines.push({ text: line.trimEnd(), x, y });
         y += lead;
-        line = word;
+        line = piece.trimStart();
         x = fixedX ?? besideTile(y);
       } else line = next;
     }
-    lines.push({ text: line, x, y });
+    lines.push({ text: line.trimEnd(), x, y });
     y += lead;
     return lines.slice(first);
   };
@@ -177,7 +207,7 @@ export async function createShareCard(content: ShareContent): Promise<ShareCard>
   canvas.dir = rtl ? 'rtl' : 'ltr';
   await document.fonts?.load(`${size}px ${serif}`, first.slice(0, 40)).catch(() => undefined);
   ctx.font = `${size}px ${serif}`;
-  const passage = setPassage(ctx, paras, size, !tile ? 'none' : paras.length > 1 && first.length <= 60 ? 'opening' : 'wrap', leading);
+  const passage = setPassage(ctx, paras, size, !tile ? 'none' : paras.length > 1 && first.length <= 60 ? 'opening' : 'wrap', leading, content.lang);
   const citeH = 150;
   const footH = 96;
   const need = BAND + 150 + passage.height + citeH + footH;
