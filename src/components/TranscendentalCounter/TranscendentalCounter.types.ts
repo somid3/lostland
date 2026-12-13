@@ -132,6 +132,10 @@ export interface TranscendentalCounterLogic {
   /** The (i) privacy note beside the mic button. */
   micInfoOpen: boolean;
   toggleMicInfo: () => void;
+  /** The (i) at the end of the tagline: what the practice is, for visitors
+      new to the Bahá’í Faith (separate from the mic's privacy note). */
+  practiceInfoOpen: boolean;
+  togglePracticeInfo: () => void;
   /** Mic sensitivity 0–1 (whisper ↔ out loud), live while listening. */
   setMicSensitivity: (v: number) => void;
   /** Post-session journal: written note + an explicitly recorded clip. */

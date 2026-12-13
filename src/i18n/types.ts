@@ -269,6 +269,13 @@ export interface Dictionary {
     micErr: string;
     /** The (i) privacy note: on-device analysis, nothing leaves the phone. */
     micInfo: string;
+    /** The (i) at the end of the tagline, for visitors new to the Bahá’í
+        Faith: its aria-label ("About this practice") and the short note it
+        opens (the daily ninety-five "Alláh-u-Abhá", said slowly; thoughts
+        set aside as if in a small box). The phrase stays in Latin script in
+        Latin-script languages; fa, ar and hi write it in their own script. */
+    practiceInfoLabel: string;
+    practiceInfo: string;
     /** "More settings" group legends. */
     secCounting: string;
     secSound: string;

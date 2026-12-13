@@ -181,6 +181,9 @@ export const en: Dictionary = {
     micErr: 'Microphone unavailable',
     micInfo:
       'Audio is never sent outside the device. All analysis for counting is done on the phone and discarded when the meditation ends.',
+    practiceInfoLabel: 'About this practice',
+    practiceInfo:
+      'Each day, Bahá’ís repeat “Alláh-u-Abhá” (God is the Most Glorious) ninety-five times. To clear the mind, repeat it slowly, ninety-five times. If thoughts come, place them aside, as if in a small box, and continue to clear the mind.',
     secCounting: 'Counting',
     secSound: 'Sound',
     micSensLabel: 'Microphone sensitivity',

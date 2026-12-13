@@ -179,6 +179,9 @@ export const es: Dictionary = {
     micErr: 'Micrófono no disponible',
     micInfo:
       'El audio nunca sale del dispositivo. Todo el análisis se hace en el teléfono y se descarta al terminar la meditación.',
+    practiceInfoLabel: 'Sobre esta práctica',
+    practiceInfo:
+      'Cada día, los bahá’ís repiten «Alláh-u-Abhá» (Dios es el Más Glorioso) noventa y cinco veces. Para despejar la mente, repítelo despacio, noventa y cinco veces. Si surgen pensamientos, déjalos a un lado, como guardados en una cajita, y sigue despejando la mente.',
     secCounting: 'Conteo',
     secSound: 'Sonido',
     micSensLabel: 'Sensibilidad del micrófono',
