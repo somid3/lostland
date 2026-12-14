@@ -14,6 +14,7 @@ export const GENERATED_COVERS: string[] = [
   'exile-trails',
   'feast-ala',
   'feast-asma',
+  'feast-ayyamiha',
   'feast-azamat',
   'feast-baha',
   'feast-ilm',

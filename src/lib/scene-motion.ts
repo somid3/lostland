@@ -29,7 +29,7 @@ const fallback: Effect = (c, w, h, p, u) => {
   rising(c, w, h, p, u, 6, (x, y, i, a) => heart(c, x, y, (10 + 8 * rnd(i)) * u, PASTELS[0], 0.6 * a));
 };
 
-/** One effect per month, in calendar order (index 0 = Bahá). */
+/** One effect per month, in calendar order (index 0 = Bahá), then Ayyám-i-Há. */
 const EFFECTS: Effect[] = [
   /* 1 Bahá — Splendour: the sunrise turns its rays; golden motes lift. */
   (c, w, h, p, u) => {
@@ -53,7 +53,7 @@ const EFFECTS: Effect[] = [
   /* 4 'Aẓamat — Grandeur: a belt of cloud slides by; a bird soars. */
   (c, w, h, p, u) => {
     drifting(c, w, h, p, u, 6, 0.25, 0.7, 2.6, 0.6);
-    bird(c, w * (0.5 + 0.34 * wave(p)), h * (0.28 + 0.1 * wave(p * 2 + 0.2)), 26 * u, wave(p * 6), '59,70,104', 0.8);
+    bird(c, w * (0.5 + 0.34 * wave(p)), h * (0.28 + 0.1 * wave(p * 2 + 0.2)), 26 * u, wave(p * 6), '214,96,110', 0.8);
   },
   /* 5 Núr — Light: fireflies rising into the night. */
   (c, w, h, p, u) =>
@@ -124,7 +124,7 @@ const EFFECTS: Effect[] = [
   (c, w, h, p, u) => {
     for (let i = 0; i < 4; i++) {
       const ang = TAU * (i / 4 + p / 2);
-      bird(c, w / 2 + Math.cos(ang) * w * 0.34, h * 0.3 + Math.sin(ang) * h * 0.16, (16 + 8 * (0.5 + 0.5 * Math.sin(ang))) * u, wave(p * 8 + i / 4), '59,70,104', 0.75);
+      bird(c, w / 2 + Math.cos(ang) * w * 0.34, h * 0.3 + Math.sin(ang) * h * 0.16, (16 + 8 * (0.5 + 0.5 * Math.sin(ang))) * u, wave(p * 8 + i / 4), '110,150,220', 0.75);
     }
     falling(c, w, h, p, u, 12, (x, y, i, a) => petal(c, x, y, (8 + 6 * rnd(i, 3)) * u, (p * 2 + rnd(i, 4)) * TAU, i % 2 ? '111,189,127' : '163,214,157', 0.85 * a));
   },
@@ -223,7 +223,7 @@ const EFFECTS: Effect[] = [
     }),
   /* 15 Masá'il — Questions: mist drifts over the path; fireflies wander. */
   (c, w, h, p, u) => {
-    drifting(c, w, h, p, u, 5, 0.4, 0.9, 5, 0.32);
+    drifting(c, w, h, p, u, 5, 0.4, 0.9, 5, 0.14);
     for (let i = 0; i < 14; i++) {
       const x = w * (rnd(i) + 0.09 * wave(p + rnd(i, 2)));
       const y = h * (0.15 + 0.75 * rnd(i, 3) + 0.1 * wave(p * 2 + rnd(i, 4)));
@@ -277,7 +277,7 @@ const EFFECTS: Effect[] = [
     for (let i = 0; i < 5; i++) {
       const side = i === 0 ? 0 : (i % 2 ? 1 : -1) * Math.ceil(i / 2);
       const x = -160 * u + p * (w + 320 * u) - Math.abs(side) * 34 * u;
-      bird(c, x, h * (0.22 - 0.04 * wave(p)) + side * 20 * u, 15 * u, wave(p * 7 + i * 0.13), '59,70,104', 0.75 * edge(p, 0.08));
+      bird(c, x, h * (0.22 - 0.04 * wave(p)) + side * 20 * u, 15 * u, wave(p * 7 + i * 0.13), '226,128,70', 0.75 * edge(p, 0.08));
     }
   },
   /* 19 'Alá' — Loftiness: quiet snow over the peaks; a star falls. */
@@ -285,9 +285,14 @@ const EFFECTS: Effect[] = [
     falling(c, w, h, p, u, 44, (x, y, i, a) => dot(c, x, y, (2.5 + 4 * rnd(i, 3)) * u, WHITE, (0.5 + 0.45 * rnd(i, 4)) * a));
     shootingStar(c, w, h, p, u, 0.3, 0.2, 0.04);
   },
+  /* Ayyám-i-Há — days of giving: bright petals drift down like gentle confetti; the garlands twinkle. */
+  (c, w, h, p, u) => {
+    twinkles(c, w, h, p, u, 10, (i) => PASTELS[i % PASTELS.length], 0.6);
+    falling(c, w, h, p, u, 24, (x, y, i, a) => petal(c, x, y, (7 + 6 * rnd(i, 3)) * u, (p * (2 + (i % 2)) + rnd(i, 4)) * TAU, PASTELS[i % PASTELS.length], 0.85 * a));
+  },
 ];
 
-const MONTH_SLUGS = ['baha', 'jalal', 'jamal', 'azamat', 'nur', 'rahmat', 'kalimat', 'kamal', 'asma', 'izzat', 'mashiyyat', 'ilm', 'qudrat', 'qawl', 'masail', 'sharaf', 'sultan', 'mulk', 'ala'];
+const MONTH_SLUGS = ['baha', 'jalal', 'jamal', 'azamat', 'nur', 'rahmat', 'kalimat', 'kamal', 'asma', 'izzat', 'mashiyyat', 'ilm', 'qudrat', 'qawl', 'masail', 'sharaf', 'sultan', 'mulk', 'ala', 'ayyamiha'];
 
 function effectFor(art: string | null): Effect {
   const slug = art?.match(/feast-([a-z]+)\.svg/)?.[1];
