@@ -12,7 +12,7 @@
   <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#125c7c"/><stop offset="1" stop-color="#0b5075"/></linearGradient>
   <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#887b65"/><stop offset="1" stop-color="#877251"/></linearGradient>
   <style>
-    .spin{animation:spin 120s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    .gl{animation:gl 9s ease-in-out infinite}@keyframes gl{50%{opacity:.7}}
     .bob{animation:bob 10s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-3px)}}
     .cl{animation:cl 34s ease-in-out infinite alternate}@keyframes cl{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
     .sway{animation:sway 7s ease-in-out infinite}@keyframes sway{50%{transform:rotate(2.2deg)}}

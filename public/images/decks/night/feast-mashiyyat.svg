@@ -13,7 +13,7 @@
   <g id="fl2"><ellipse cy="-3.2" rx="2" ry="3" fill="#915426" transform="rotate(0)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#915426" transform="rotate(72)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#915426" transform="rotate(144)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#915426" transform="rotate(216)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#915426" transform="rotate(288)"/><circle r="1.5" fill="#e6c27a"/></g>
   <g id="fl3"><ellipse cy="-3.2" rx="2" ry="3" fill="#838590" transform="rotate(0)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#838590" transform="rotate(72)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#838590" transform="rotate(144)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#838590" transform="rotate(216)"/><ellipse cy="-3.2" rx="2" ry="3" fill="#838590" transform="rotate(288)"/><circle r="1.5" fill="#e6c27a"/></g>
   <style>
-    .spin{animation:spin 120s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    .gl{animation:gl 9s ease-in-out infinite}@keyframes gl{50%{opacity:.7}}
     .bob{animation:bob 10s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-3px)}}
     .cl{animation:cl 34s ease-in-out infinite alternate}@keyframes cl{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
     .sway{animation:sway 7s ease-in-out infinite}@keyframes sway{50%{transform:rotate(2.2deg)}}
