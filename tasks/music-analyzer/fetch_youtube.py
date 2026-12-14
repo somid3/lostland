@@ -34,7 +34,7 @@ ID_RE = re.compile(r'^[A-Za-z0-9_-]{11}$')
 HOSTS = {'youtube.com', 'www.youtube.com', 'm.youtube.com', 'music.youtube.com', 'youtu.be', 'www.youtu.be',
          'youtube-nocookie.com', 'www.youtube-nocookie.com'}
 SAFE_ID = re.compile(r'^[a-z0-9][a-z0-9._-]{0,120}$')
-DEFAULT_DELAY, MIN_DELAY, DEFAULT_LIMIT, DEFAULT_MAX_MINUTES, TIMEOUT = 10.0, 3.0, 40, 20, 900
+DEFAULT_DELAY, MIN_DELAY, DEFAULT_LIMIT, DEFAULT_MAX_MINUTES, TIMEOUT = 10.0, 3.0, 40, 60, 1800
 MIN_BYTES = 20_000                       # anything smaller is not a song
 STOP_NOW = ('bot', 'rate', 'tool', 'ffmpeg')               # the same would happen to every other video
 STOP_AFTER_THREE = ('network', 'broken', 'timeout', 'nofile', 'unknown')    # three in a row: something is wrong

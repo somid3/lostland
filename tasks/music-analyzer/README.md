@@ -56,7 +56,7 @@ analyzer.py fetch --dry-run ...                              # what would be fet
 | `--dry-run` | say what would be fetched and skipped; contact nothing, write nothing (needs no yt-dlp) |
 | `--delay S` | seconds to wait between videos (default 10, never below 3) |
 | `--limit N` | at most N videos per run (default 40; 0 for no limit); run the same command again for the rest |
-| `--max-minutes M` | do not take a video longer than M minutes, or a live stream (default 20) |
+| `--max-minutes M` | do not take a video longer than M minutes, or a live stream (default 60) |
 | `--force` | fetch again what was fetched, is in the inbox or `done/`, or is measured already (it never replaces a file this command did not fetch) |
 | `--verbose`, `-v` | show the yt-dlp command and what it says |
 | `--inbox DIR` | another inbox folder (or `LOSTLAND_MUSIC_INBOX`) |
