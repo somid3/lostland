@@ -23,9 +23,9 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "shows": "The page says \"Music video generated using Google Veo 3\" and \"Music Produced using an AI Music Studio\".", "retrieved": "2026-12-13"}
     ],
     "genres": {"values": ["r&b", "rap/hip-hop"], "basis": "stated", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "shows": "title: \"Blessed is the spot | Hip Hop & R&B | New Music\""},
-    "voices": {"values": [], "basis": "unknown"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "13198f1827fa0972aea6279b3adadf4c56509acb153f6991f5122acd0fda1214", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "confidences": {"female": 0.602}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "13198f1827fa0972aea6279b3adadf4c56509acb153f6991f5122acd0fda1214", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "confidences": {"piano": 0.33, "guitar": 0.261}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "13198f1827fa0972aea6279b3adadf4c56509acb153f6991f5122acd0fda1214", "url": "https://www.youtube.com/watch?v=qOvwy3I4qY0", "bpm": 134.9, "confidence": 0.505, "value": "fast", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["ai-suspected"],
     "origin": "the owner's own picks, position 1",

@@ -3335,14 +3335,31 @@ fi''')
 # ---------- the checker ----------
 @unittest.skipUnless(HAVE['node'], 'needs node')
 class Checker(unittest.TestCase):
-    """The checker on a copy of the real catalog with one recording measured, and on copies broken in one way each."""
+    """The checker on a copy of the real catalog with one recording measured, and on copies broken in one way each. The copy is taken back
+    to before anything was measured first: the real catalog holds the measurements of the real songs, and these tests make their own."""
     RID = 'karim-rushdy-the-fire-tablet'
+
+    @staticmethod
+    def unmeasure(d):
+        """Every sound field of every recording of the catalog copy `d` as it was before any measurement was applied; measurements.json is
+        left for the caller to write."""
+        for fn in sorted(os.listdir(os.path.join(d, 'recordings'))):
+            p = os.path.join(d, 'recordings', fn)
+            with open(p, encoding='utf-8') as f:
+                recs = json.load(f)
+            for r in recs:
+                for field in measured.FIELDS:
+                    if field in r:
+                        r[field] = measured.undo(r[field])
+            with open(p, 'w', encoding='utf-8') as f:
+                f.write(dump_records(recs))
 
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp()
         cls.base = os.path.join(cls.tmp, 'base')
         shutil.copytree(CATALOG, cls.base, ignore=shutil.ignore_patterns('*.md'))
+        cls.unmeasure(cls.base)
         recs, path = cls.load(cls.base)
         r = [x for x in recs if x['id'] == cls.RID][0]
         e = entry(url=r['links'][0]['url'], audio={'seconds': 200.0}, tempo=tempo_block(68.4, 0.82),

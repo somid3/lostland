@@ -32,9 +32,9 @@
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "Lyrics with chords in the page description: 10 sung lines in order, 10 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/my-first-counsel-cynthia-norris", "shows": "genre field: \"Folk & Singer-Songwriter\""},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "artist field names 1 person: \"Cynthia Norris\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "shows": "artist field names 1 person: \"Cynthia Norris\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "3aa4b14ad03b675a29cb2c14c3628bcb737a31c852bc110ab11ddd325f16c3d1", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "confidences": {"female": 0.791}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "3aa4b14ad03b675a29cb2c14c3628bcb737a31c852bc110ab11ddd325f16c3d1", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "confidences": {"piano": 0.302}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "3aa4b14ad03b675a29cb2c14c3628bcb737a31c852bc110ab11ddd325f16c3d1", "url": "https://www.youtube.com/watch?v=Zs6RCQR_ImU", "bpm": 130.7, "confidence": 0.45, "value": "fast", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #1",
@@ -86,8 +86,8 @@
     "genres": {"values": [], "basis": "unknown"},
     "voices": {"values": [], "basis": "unknown"},
     "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "shows": "tag: \"guitar\""},
-    "tempo": {"basis": "unknown"},
-    "mood": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "012ccb153e2fd515dc36c6ae2c076146cf48ef3e42f603d8cc1b334b72b6e561", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "bpm": 94.8, "confidence": 0.449, "value": "medium", "why": "below the minimum confidence 0.6"}]},
+    "mood": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_moodtheme-discogs-effnet-1", "date": "2026-12-13", "sha256": "012ccb153e2fd515dc36c6ae2c076146cf48ef3e42f603d8cc1b334b72b6e561", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "confidences": {"meditative": 0.295}, "why": "below the minimum confidence 0.5"}]},
     "flags": ["repeat-marks"],
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #95",
@@ -123,9 +123,9 @@
       {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "Lyrics in the page description: 4 sung lines in order, 4 found in the text, 0 not in the text.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "credits name 1 singer (not counting backing vocals): Ali Youssefi"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "credits name 1 singer (not counting backing vocals): Ali Youssefi", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "72706d4be2669e50a0cf46ef25be2615cca249af010b250c61edbe2cfea75556", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "confidences": {"female": 0.65}, "why": "below the minimum confidence 0.8"}]},
     "instruments": {"values": ["guitar", "piano"], "basis": "stated", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "shows": "credit line: \"Ali Youssefi – Vocals, Guitar\"; credit line: \"Afshin Cohen - Piano\""},
-    "tempo": {"basis": "unknown"},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "72706d4be2669e50a0cf46ef25be2615cca249af010b250c61edbe2cfea75556", "url": "https://www.youtube.com/watch?v=536xmHw1cP4", "bpm": 112.4, "confidence": 0.492, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #107",
@@ -158,10 +158,10 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
-    "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "genres": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "genre_discogs400-discogs-effnet-1", "date": "2026-12-13", "sha256": "ddc76ac5f98b59f8c8924e9f2d45ee928b844cb857421366c9e58e78a2601d54", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "confidences": {"folk": 0.304}, "why": "below the minimum confidence 0.45"}]},
+    "voices": {"values": ["solo", "male"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one); plus measured from the audio, not read from a page: male 0.86 (essentia 2.1-beta6-dev, gender-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "ddc76ac5f98b59f8c8924e9f2d45ee928b844cb857421366c9e58e78a2601d54", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "confidences": {"male": 0.86}}], "was": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "shows": "artist field names 1 person: \"Dan Haug\" (a lead singer with backing singers is still counted as one)"}},
+    "instruments": {"values": ["guitar"], "basis": "measured", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "shows": "measured from the audio, not read from a page: guitar 0.54 (essentia 2.1-beta6-dev, mtg_jamendo_instrument-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "ddc76ac5f98b59f8c8924e9f2d45ee928b844cb857421366c9e58e78a2601d54", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "confidences": {"guitar": 0.543}}], "was": {"values": [], "basis": "unknown"}},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "ddc76ac5f98b59f8c8924e9f2d45ee928b844cb857421366c9e58e78a2601d54", "url": "https://www.youtube.com/watch?v=8k4nSRkkmkQ", "bpm": 100.0, "confidence": 0.483, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "origin": "songs-to-review.md #6",
     "sources": [
@@ -206,9 +206,9 @@
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "Lyrics with chords in the page description: 12 sung lines in order, 12 found in the text, 0 not in the text. The chart has repeat marks (||: :||, x2, x4, REPEAT) that are not expanded: each line is listed once as printed.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/make-mention-of-melove-me-that-i-may-love-thee", "shows": "genre field: \"Folk & Singer-Songwriter\""},
-    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "artist field names 5 people: \"Goleta, Kingsley, Sonya, Mesbah & Danika\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["group"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "shows": "artist field names 5 people: \"Goleta, Kingsley, Sonya, Mesbah & Danika\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "ce19a4f7cb6d2f860ff9d62ecc3e54bf0eda4b21dbf32c267b640504e2a9181e", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "confidences": {"male": 0.72}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "ce19a4f7cb6d2f860ff9d62ecc3e54bf0eda4b21dbf32c267b640504e2a9181e", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "confidences": {"guitar": 0.469, "drums": 0.259, "bass": 0.254}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "ce19a4f7cb6d2f860ff9d62ecc3e54bf0eda4b21dbf32c267b640504e2a9181e", "url": "https://www.youtube.com/watch?v=tn37TUmglXg", "bpm": 121.3, "confidence": 0.49, "value": "fast", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["repeat-marks"],
     "origin": "songs-to-review.md #32 and #37 (one recording, two Hidden Words)",
@@ -250,9 +250,9 @@
       {"kind": "chart", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "Lyrics with chords in the page description: 4 sung lines in order, 3 found in the text, 1 not in the text.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": ["folk"], "basis": "stated", "url": "https://soundcloud.com/bahai-blog/thy-heart-is-my-home-oisin-devine", "shows": "genre field: \"Folk & Singer-Songwriter\""},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "artist field names 1 person: \"Oisin Devine\" (a lead singer with backing singers is still counted as one)"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "artist field names 1 person: \"Oisin Devine\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "bf1594b3ff3626552f3b1b09df5f381a8b69c7768b4ef34b43c95bbeade99fbe", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "confidences": {"female": 0.555}, "why": "below the minimum confidence 0.8"}]},
     "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "shows": "credit line: \"Please note: The guitar in the video has an alternative tuning\""},
-    "tempo": {"basis": "unknown"},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "bf1594b3ff3626552f3b1b09df5f381a8b69c7768b4ef34b43c95bbeade99fbe", "url": "https://www.youtube.com/watch?v=W_BflddqUN4", "bpm": 93.5, "confidence": 0.511, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #44",
@@ -285,9 +285,9 @@
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "retrieved": "2026-12-12", "shows": "The description says only \"Another Baha'i prayer set to the music and vocals of Joe Crone\"; no words."}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "shows": "artist field names 1 person: \"Joe Crone\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "shows": "artist field names 1 person: \"Joe Crone\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "d50243795e56f76f5a1052d08c060ede7c44794dfe24013b87da546dcc50bee2", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "confidences": {"female": 0.711}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "d50243795e56f76f5a1052d08c060ede7c44794dfe24013b87da546dcc50bee2", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "confidences": {"guitar": 0.32, "drums": 0.287, "synth": 0.279}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "d50243795e56f76f5a1052d08c060ede7c44794dfe24013b87da546dcc50bee2", "url": "https://www.youtube.com/watch?v=YCzrt5UiiQc", "bpm": 105.0, "confidence": 0.5, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "inDaily": true,
@@ -406,9 +406,9 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "shows": "artist field names 1 person: \"Luke Slott\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "5362c712cddd171bb9f8e133ffe0014a7b5ebeee1c02c010570917c16c3e2e38", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "confidences": {"male": 0.724}, "why": "below the minimum confidence 0.8"}]},
     "instruments": {"values": ["guitar"], "basis": "stated", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "shows": "tag: \"Guitar\""},
-    "tempo": {"basis": "unknown"},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "5362c712cddd171bb9f8e133ffe0014a7b5ebeee1c02c010570917c16c3e2e38", "url": "https://www.youtube.com/watch?v=priSx7SvZ5Q", "bpm": 117.0, "confidence": 0.453, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "inDaily": true,
     "origin": "daily-songs (branch claude/daily-multilingual-d84231); songs-to-review.md #102",
@@ -444,8 +444,8 @@
     ],
     "genres": {"values": [], "basis": "unknown"},
     "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "shows": "artist field names 1 person: \"Red Grammer\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "9b38e76e416ec9086270a145cdacb51ca207674cc3b92b698639ea2070ee87ee", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "confidences": {"guitar": 0.373}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "9b38e76e416ec9086270a145cdacb51ca207674cc3b92b698639ea2070ee87ee", "url": "https://www.youtube.com/watch?v=l0ii8U-pOCE", "bpm": 111.8, "confidence": 0.461, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "origin": "songs-to-review.md #39",
     "sources": [
@@ -480,9 +480,9 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "shows": "artist field names 1 person: \"Bruno Silvestre\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["solo", "male"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "shows": "artist field names 1 person: \"Bruno Silvestre\" (a lead singer with backing singers is still counted as one); plus measured from the audio, not read from a page: male 0.90 (essentia 2.1-beta6-dev, gender-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "4495409deffb3f0ba8c26308a5709ab97110141d47126966ef0b9648ec084adc", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "confidences": {"male": 0.902}}], "was": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "shows": "artist field names 1 person: \"Bruno Silvestre\" (a lead singer with backing singers is still counted as one)"}},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "4495409deffb3f0ba8c26308a5709ab97110141d47126966ef0b9648ec084adc", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "confidences": {"guitar": 0.373}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "4495409deffb3f0ba8c26308a5709ab97110141d47126966ef0b9648ec084adc", "url": "https://www.youtube.com/watch?v=sT3Vi3ASV4Y", "bpm": 129.5, "confidence": 0.52, "value": "fast", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: Baha'i Blog Studio Sessions",
     "sources": [
@@ -517,9 +517,9 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "shows": "artist field names 1 person: \"Afshin Darab\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "shows": "artist field names 1 person: \"Afshin Darab\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "3b202513750bc6ed16be61bd97a14b431b8b50f3d45e359cc31904c5593652be", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "confidences": {"male": 0.57}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "3b202513750bc6ed16be61bd97a14b431b8b50f3d45e359cc31904c5593652be", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "confidences": {"synth": 0.277}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "3b202513750bc6ed16be61bd97a14b431b8b50f3d45e359cc31904c5593652be", "url": "https://www.youtube.com/watch?v=SXDCg5fDE4M", "bpm": 113.7, "confidence": 0.453, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "origin": "discovery: YouTube search in Persian",
     "sources": [
@@ -550,11 +550,11 @@
     "evidence": [
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
-    "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "shows": "artist field names 2 people: \"Arman and Gloria Akhterjahan\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
-    "mood": {"values": [], "basis": "unknown"},
+    "genres": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "genre_discogs400-discogs-effnet-1", "date": "2026-12-13", "sha256": "d1e4a33d702e2125d983aa779d3b4dc7af1a2c5652d1a02f8bb812983acdb714", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "confidences": {"folk": 0.311}, "why": "below the minimum confidence 0.45"}]},
+    "voices": {"values": ["duet"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "shows": "artist field names 2 people: \"Arman and Gloria Akhterjahan\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "d1e4a33d702e2125d983aa779d3b4dc7af1a2c5652d1a02f8bb812983acdb714", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "confidences": {"male": 0.791}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": ["guitar"], "basis": "measured", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "shows": "measured from the audio, not read from a page: guitar 0.53 (essentia 2.1-beta6-dev, mtg_jamendo_instrument-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "d1e4a33d702e2125d983aa779d3b4dc7af1a2c5652d1a02f8bb812983acdb714", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "confidences": {"guitar": 0.528}}], "was": {"values": [], "basis": "unknown"}},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "d1e4a33d702e2125d983aa779d3b4dc7af1a2c5652d1a02f8bb812983acdb714", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "bpm": 149.9, "confidence": 0.484, "value": "fast", "why": "below the minimum confidence 0.6"}]},
+    "mood": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_moodtheme-discogs-effnet-1", "date": "2026-12-13", "sha256": "d1e4a33d702e2125d983aa779d3b4dc7af1a2c5652d1a02f8bb812983acdb714", "url": "https://www.youtube.com/watch?v=K0keezU5HPE", "confidences": {"meditative": 0.3}, "why": "below the minimum confidence 0.5"}]},
     "origin": "discovery: YouTube search in Hindi",
     "sources": [
       {"for": ["found-in"], "ref": "discovery: YouTube search in Hindi (the search page was not kept)", "unknown": true},
@@ -588,10 +588,10 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "retrieved": "2026-12-12", "shows": "The page prints 100% of the words of the text; it does not give the order or repeats of the singing."}
     ],
     "genres": {"values": ["chant"], "basis": "stated", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "title: \"Many a day hath HW by Baha'u'llah (Chanted by Saba Jaberi)–من الكلمات المكنونة من آثار حضرة بهاءالله\""},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "artist field names 1 person: \"Saba Jaberi\" (a lead singer with backing singers is still counted as one)"},
+    "voices": {"values": ["solo", "female"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "artist field names 1 person: \"Saba Jaberi\" (a lead singer with backing singers is still counted as one); plus measured from the audio, not read from a page: female 0.84 (essentia 2.1-beta6-dev, gender-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "6edfa12acd16e96355974a2854c4e18f4821daf80aa0a3e3a800a1e7c9cde33a", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "confidences": {"female": 0.844}}], "was": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "shows": "artist field names 1 person: \"Saba Jaberi\" (a lead singer with backing singers is still counted as one)"}},
     "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
-    "mood": {"values": [], "basis": "unknown"},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "6edfa12acd16e96355974a2854c4e18f4821daf80aa0a3e3a800a1e7c9cde33a", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "bpm": 123.4, "confidence": 0.492, "value": "fast", "why": "below the minimum confidence 0.6"}]},
+    "mood": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_moodtheme-discogs-effnet-1", "date": "2026-12-13", "sha256": "6edfa12acd16e96355974a2854c4e18f4821daf80aa0a3e3a800a1e7c9cde33a", "url": "https://www.youtube.com/watch?v=I7cLRtKdR60", "confidences": {"meditative": 0.263}, "why": "below the minimum confidence 0.5"}]},
     "origin": "discovery: Arabic Baha'i Prayers & Songs channel",
     "sources": [
       {"for": ["found-in"], "ref": "discovery: Arabic Baha'i Prayers & Songs channel (the search page was not kept)", "unknown": true},
@@ -621,15 +621,15 @@
       {"kind": "quoted-text", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "shows": "The page prints the English words of this passage (a full match with the English text of Selections from the Writings of the Báb 7.48), so the passage is certain. The Chinese words on the page are not from an official source and are not checked.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": [], "basis": "unknown"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["female"], "basis": "measured", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "shows": "measured from the audio, not read from a page: female 0.82 (essentia 2.1-beta6-dev, gender-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "8ec1315ccc5f51c734f80aff7744ff5ec3d174e739d424de1facbe56c1216817", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "confidences": {"female": 0.82}}], "was": {"values": [], "basis": "unknown"}},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "8ec1315ccc5f51c734f80aff7744ff5ec3d174e739d424de1facbe56c1216817", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "confidences": {"piano": 0.425}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "8ec1315ccc5f51c734f80aff7744ff5ec3d174e739d424de1facbe56c1216817", "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "bpm": 83.9, "confidence": 0.504, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["text-not-held"],
     "origin": "discovery: YouTube search in Chinese",
     "sources": [
       {"for": ["found-in"], "ref": "discovery: YouTube search in Chinese (the search page was not kept)", "unknown": true},
-      {"for": ["recording", "lyrics"], "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "read": "2026-12-12"}
+      {"for": ["recording", "lyrics", "sound"], "url": "https://www.youtube.com/watch?v=a5zlfdeT1Iw", "read": "2026-12-12"}
     ],
     "notes": "English words on the page: \"Is there any Remover of difficulties save God?\"",
     "review": {"status": "pending"}
@@ -654,16 +654,16 @@
     "evidence": [
       {"kind": "no-lyrics", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "retrieved": "2026-12-12", "shows": "The description only introduces the Hidden Words; no lyrics."}
     ],
-    "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": [], "basis": "unknown"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "genres": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "genre_discogs400-discogs-effnet-1", "date": "2026-12-13", "sha256": "6e093e8e8d2dafa1bc0bc1e87bf225775271d982ac7832e1fa95598fe27e511c", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "confidences": {"folk": 0.275}, "why": "below the minimum confidence 0.45"}]},
+    "voices": {"values": ["female"], "basis": "measured", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "shows": "measured from the audio, not read from a page: female 0.88 (essentia 2.1-beta6-dev, gender-discogs-effnet-1, 2026-12-13)", "measured": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "6e093e8e8d2dafa1bc0bc1e87bf225775271d982ac7832e1fa95598fe27e511c", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "confidences": {"female": 0.882}}], "was": {"values": [], "basis": "unknown"}},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "6e093e8e8d2dafa1bc0bc1e87bf225775271d982ac7832e1fa95598fe27e511c", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "confidences": {"guitar": 0.284, "drums": 0.258}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "6e093e8e8d2dafa1bc0bc1e87bf225775271d982ac7832e1fa95598fe27e511c", "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "bpm": 87.7, "confidence": 0.511, "value": "medium", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["match-from-title"],
     "origin": "discovery: YouTube search in Spanish",
     "sources": [
       {"for": ["found-in"], "ref": "discovery: YouTube search in Spanish (the search page was not kept)", "unknown": true},
-      {"for": ["recording"], "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "read": "2026-12-12"}
+      {"for": ["recording", "sound"], "url": "https://www.youtube.com/watch?v=We9wQ8W5W9Q", "read": "2026-12-12"}
     ],
     "review": {"status": "pending"}
   },
@@ -693,9 +693,9 @@
       {"kind": "lyrics", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "Lyrics in the page description: 4 sung lines in order, 2 found in the text, 2 not in the text. The four lines are not labelled as lyrics; they are line-broken like a song and do not follow the official wording, so they are taken as the sung lines.", "retrieved": "2026-12-12"}
     ],
     "genres": {"values": [], "basis": "unknown"},
-    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "artist field names 1 person: \"Chad Stuart Smith\" (a lead singer with backing singers is still counted as one)"},
-    "instruments": {"values": [], "basis": "unknown"},
-    "tempo": {"basis": "unknown"},
+    "voices": {"values": ["solo"], "basis": "inferred", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "shows": "artist field names 1 person: \"Chad Stuart Smith\" (a lead singer with backing singers is still counted as one)", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "gender-discogs-effnet-1", "date": "2026-12-13", "sha256": "abf7e7be05499de4043d59f7fe6615c6415be74b0cd9b7fe329010a03ff286da", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "confidences": {"male": 0.546}, "why": "below the minimum confidence 0.8"}]},
+    "instruments": {"values": [], "basis": "unknown", "suggested": [{"tool": "essentia", "version": "2.1-beta6-dev", "model": "mtg_jamendo_instrument-discogs-effnet-1", "date": "2026-12-13", "sha256": "abf7e7be05499de4043d59f7fe6615c6415be74b0cd9b7fe329010a03ff286da", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "confidences": {"guitar": 0.259}, "why": "below the minimum confidence 0.5"}]},
+    "tempo": {"basis": "unknown", "suggested": [{"tool": "librosa", "version": "0.10.2.post1", "model": "beat_track", "date": "2026-12-13", "sha256": "abf7e7be05499de4043d59f7fe6615c6415be74b0cd9b7fe329010a03ff286da", "url": "https://www.youtube.com/watch?v=3TAauRNg9eE", "bpm": 132.2, "confidence": 0.378, "value": "fast", "why": "below the minimum confidence 0.6"}]},
     "mood": {"values": [], "basis": "unknown"},
     "flags": ["lyrics-unlabelled"],
     "origin": "discovery: YouTube search in Spanish (a song of bahaisongproject.com)",
