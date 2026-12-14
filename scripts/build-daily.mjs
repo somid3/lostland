@@ -59,7 +59,7 @@ function pageOf(src) {
   const url = src?.url;
   if (!url || !/^https?:\/\//.test(url)) return null;
   const { hostname, pathname, search } = new URL(url);
-  if (hostname === 'drive.google.com' || pathname.includes('/api/') || /[?&](json|export)=/.test(search)) return null;
+  if (hostname === 'drive.google.com' || pathname.includes('/api/') || /[?&](json|export)=|[?&]format=(epub|mobi)\b/.test(search)) return null;
   const ext = pathname.match(/\.([a-z0-9]+)$/i)?.[1]?.toLowerCase();
   return !ext || ['html', 'htm', 'xhtml', 'php', 'pdf'].includes(ext) ? url : null;
 }

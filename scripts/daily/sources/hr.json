@@ -1,0 +1,2275 @@
+{
+ "lang": "hr",
+ "files": {
+  "https://www.bahai.hr/resources/skrivene-rijeci/": {
+   "fetched": "2026-12-14"
+  },
+  "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/": {
+   "fetched": "2026-12-14"
+  },
+  "https://www.bahai.hr/resources/molitve/": {
+   "fetched": "2026-12-14"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://www.bahai.hr/resources/skrivene-rijeci/"
+  },
+  "gleanings/1": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/12": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/13": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/14": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/15": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/17": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/18": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/19": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/20": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/21": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/22": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/23": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/24": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/25": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/26": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/28": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/30": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/33": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/34": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/35": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/36": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/37": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/38": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/39": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/40": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/41": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/42": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/43": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/44": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/45": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/46": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/47": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/49": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/50": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/52": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/54": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/55": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/56": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/57": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/58": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/59": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/60": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/61": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/62": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/63": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/64": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/65": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/66": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/67": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/68": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/70": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/71": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/72": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/73": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/77": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/84": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/85": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/86": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/87": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/88": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/89": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/90": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/92": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/93": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/94": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/95": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/96": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/97": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/98": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/99": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/100": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/101": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/102": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/104": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/105": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/106": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/107": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/108": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/109": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/110": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/114": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/115": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/116": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/119": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/120": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/121": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/122": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/124": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/125": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/126": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/127": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/128": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/129": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/130": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/131": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/132": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/133": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/134": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/135": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/136": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/137": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/138": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/139": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/140": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/141": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/142": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/143": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/144": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/145": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/146": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/147": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/148": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/150": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/151": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/152": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/153": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/154": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/156": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/157": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/158": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/159": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/160": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/161": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/162": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/163": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/164": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/165": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "gleanings/166": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "molitve/1": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/6": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/7": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/8": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/9": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/10": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/11": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/12": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/13": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/14": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/15": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/16": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/17": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/18": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/22": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/23": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/25": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/26": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/27": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/28": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/29": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/31": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/32": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/33": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/34": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/35": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/36": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/38": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/39": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/40": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/41": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/42": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/43": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/44": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/45": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/46": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/47": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/49": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/50": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/52": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/53": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/54": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/55": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/56": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/58": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/59": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/60": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/61": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/62": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/63": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/64": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/66": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/69": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/70": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/71": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/72": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/73": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/74": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/76": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/77": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/78": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/79": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/80": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/81": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/83": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/90": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/98": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/99": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/100": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/101": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/103": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/104": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/105": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/106": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/107": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/108": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/109": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/110": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/112": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/113": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/114": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/115": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/116": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/117": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/118": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/119": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/120": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/121": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/124": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/125": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/126": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/127": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/128": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/129": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/130": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/131": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/132": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/133": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/135": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/136": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/137": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "molitve/153": {
+   "url": "https://www.bahai.hr/resources/molitve/"
+  },
+  "ulomci/3.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/5.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/5.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/6.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/10.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/11.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/11.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/13.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/14.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/14.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.15": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.16": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.18": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.19": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/14.20": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/15.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/15.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/15.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/15.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/16.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/16.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/17.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/17.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/17.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/17.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/18.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/18.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/18.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/18.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/19.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/22.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/23.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/23.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/27.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/27.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/28.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/29.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/29.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/32.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/33.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/34.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/34.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/34.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/35.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/36.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/36.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/37.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/43.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/43.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/43.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/43.11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/44.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/52.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/52.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/55.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/56.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/56.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/57.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/57.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/59.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/60.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/62.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/63.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/64.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/64.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/65.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/65.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/65.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/65.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/65.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/65.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/66.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/66.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/66.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/66.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/66.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/66.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/66.12": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/67.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/67.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/67.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/69.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/70.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/71.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/71.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/72.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/72.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/72.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/75.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/76.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/76.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/76.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/84.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/85.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/85.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/85.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/86.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/86.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/87.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/87.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/89.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/91.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/93.13": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/94.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/96.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/96.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/98.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/98.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/98.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/100.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/100.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/100.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/100.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/100.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/103.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/103.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/103.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/105.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/105.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/105.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/105.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/106.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/109.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/113.12": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.13": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/113.14": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.17": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/113.21": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/113.23": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/114.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/114.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.12": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.13": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/114.14": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/114.16": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.17": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/114.18": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/114.21": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/115.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/115.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/115.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/115.11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/115.13": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/116.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/116.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/116.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/118.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/118.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/118.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/118.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/118.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/118.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/118.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/119.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/119.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/119.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/120.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/121.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/121.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/124.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/125.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/125.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/125.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/125.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/126.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/126.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/127.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/127.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/128.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.9": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/128.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/129.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.10": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.11": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/129.12": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/131.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/131.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/134.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/135.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/135.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/136.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/136.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/136.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/136.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/136.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/137.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/137.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/137.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/137.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/138.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/138.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/139.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/139.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/139.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/139.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/140.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/140.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/141.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/141.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/141.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/141.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/141.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/142.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/142.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/142.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/142.7": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/142.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/143.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/143.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/147.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/151.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/151.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/151.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/153.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/153.5": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/153.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/153.8": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/154.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/155.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/155.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/155.6": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/157.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/"
+  },
+  "ulomci/157.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/159.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/159.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/160.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/161.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/161.3": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/164.2": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  },
+  "ulomci/164.4": {
+   "url": "https://www.bahai.hr/resources/ulomci-iz-spisa-bahaullaha/",
+   "unused": true
+  }
+ }
+}

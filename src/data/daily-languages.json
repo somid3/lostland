@@ -165,6 +165,21 @@
   }
  },
  {
+  "code": "hr",
+  "name": "Hrvatski",
+  "dir": "ltr",
+  "credit": "bahai-hr",
+  "credits": {
+   "bahai-hr": {
+    "name": "Bahá’í spisi i tekstovi",
+    "publisher": "Bahá’í zajednica Hrvatske",
+    "url": "https://www.bahai.hr/resources/",
+    "label": "bahai.hr",
+    "notice": "Copyright © Bahá’í zajednica Hrvatske"
+   }
+  }
+ },
+ {
   "code": "is",
   "name": "Íslenska",
   "dir": "ltr",
@@ -498,6 +513,21 @@
     "url": "https://www.bahai.bg/library",
     "label": "bahai.bg",
     "notice": "© 2008-2026 Национален духовен съвет на бахаите в България"
+   }
+  }
+ },
+ {
+  "code": "ru",
+  "name": "Русский",
+  "dir": "ltr",
+  "credit": "bahai-ru",
+  "credits": {
+   "bahai-ru": {
+    "name": "Библиотека Бахаи",
+    "publisher": "Община последователей веры Бахаи в России",
+    "url": "https://bahai.ru/library/",
+    "label": "bahai.ru",
+    "notice": "© 2026 Священные Писания Бахаи. Все права защищены."
    }
   }
  },

@@ -385,7 +385,7 @@ export const Daily = (props: DailyProps) => {
         </div>
       </div>
 
-      {/* the quiet tool row: back to today, text size, saved passages */}
+      {/* the quiet tool row: back to today, text size, reading language, saved passages */}
       <div className="daily-bar">
         <div className="daily-bar-side">
           <button type="button" className={`daily-chip daily-chip--icon${logic.tipsOpen ? ' is-on' : ''}`} aria-label={dict.tips} title={dict.tips} aria-expanded={logic.tipsOpen} onClick={logic.toggleTips}>
@@ -406,31 +406,30 @@ export const Daily = (props: DailyProps) => {
           </button>
         </div>
         <div className="daily-bar-side daily-bar-side--end">
+          {/* the language the texts are read in, apart from the site's */}
+          <div className="daily-readin">
+            <label htmlFor="daily-readin">{dict.readIn}</label>
+            <span className="daily-readin-pick">
+              <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
+                {/* languages read in before come first, as their own group */}
+                {readIn.recent.length ? (
+                  <>
+                    <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
+                    <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
+                  </>
+                ) : (
+                  readIn.rest.map(languageOption)
+                )}
+              </select>
+              <Icon d={ICON.down} />
+            </span>
+          </div>
           <Link className="daily-chip" href={savedHref(props.locale)}>
             <Icon d={ICON.bookmark} />
             {dict.saved}
             {logic.savedCount > 0 && <span className="daily-count">{logic.savedCount}</span>}
           </Link>
         </div>
-      </div>
-
-      {/* the language the texts are read in, apart from the site's */}
-      <div className="daily-readin">
-        <label htmlFor="daily-readin">{dict.readIn}</label>
-        <span className="daily-readin-pick">
-          <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
-            {/* languages read in before come first, as their own group */}
-            {readIn.recent.length ? (
-              <>
-                <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
-                <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
-              </>
-            ) : (
-              readIn.rest.map(languageOption)
-            )}
-          </select>
-          <Icon d={ICON.down} />
-        </span>
       </div>
 
       {logic.pair ? (

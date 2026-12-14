@@ -1,0 +1,2984 @@
+{
+ "lang": "ru",
+ "files": {
+  "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub": {
+   "fetched": "2026-12-14"
+  },
+  "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub": {
+   "fetched": "2026-12-14"
+  },
+  "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub": {
+   "fetched": "2026-12-14"
+  },
+  "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub": {
+   "fetched": "2026-12-14"
+  },
+  "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub": {
+   "fetched": "2026-12-14"
+  }
+ },
+ "passages": {
+  "hidden-words/ar-1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-40": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-41": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-42": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-43": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-44": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-45": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-46": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-47": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-48": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-49": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-50": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-51": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-52": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-53": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-54": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-55": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-56": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-57": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-58": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-59": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-60": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-61": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-62": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-63": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-64": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-65": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-66": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-67": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-68": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-69": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-70": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/ar-71": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-40": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-41": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-42": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-43": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-44": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-45": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-46": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-47": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-48": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-49": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-50": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-51": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-52": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-53": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-54": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-55": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-56": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-57": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-58": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-59": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-60": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-61": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-62": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-63": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-64": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-65": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-66": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-67": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-68": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-69": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-70": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-71": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-72": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-73": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-74": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-75": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-76": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-77": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-78": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-79": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-80": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-81": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "hidden-words/fa-82": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=1&language_code=ru&format=epub"
+  },
+  "gleanings/1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/40": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/41": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/42": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/43": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/44": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/45": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/46": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/47": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/48": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/49": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/50": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/51": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/52": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/53": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/54": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/55": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/56": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/57": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/58": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/59": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/60": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/61": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/62": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/63": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/64": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/65": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/66": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/67": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/68": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/69": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/70": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/71": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/72": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/73": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/74": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/75": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/76": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/77": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/78": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/79": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/80": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/81": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/82": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/83": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/84": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/85": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/86": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/87": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/88": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/89": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/90": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/91": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/92": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/93": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/94": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/95": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/96": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/97": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/98": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/99": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/100": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/101": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/102": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/103": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/104": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/105": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/106": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/107": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/108": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/109": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/110": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/111": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/112": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/113": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/114": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/115": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/116": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/117": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/118": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/119": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/120": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/121": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/122": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/123": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/124": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/125": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/126": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/127": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/128": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/129": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/130": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/131": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/132": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/133": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/134": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/135": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/136": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/137": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/138": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/139": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/140": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/141": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/142": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/143": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/144": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/145": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/146": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/147": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/148": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/149": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/150": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/151": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/152": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/153": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/154": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/155": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/156": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/157": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/158": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/159": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/160": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/161": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub",
+   "unused": true
+  },
+  "gleanings/162": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/163": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/164": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/165": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "gleanings/166": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=3&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/40": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/41": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/42": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/43": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/44": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/45": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/46": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/47": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/48": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/49": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/50": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/51": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/52": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/53": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/54": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/55": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/56": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/57": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/58": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/59": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/60": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/61": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/62": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/63": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/64": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/65": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/66": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/67": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/68": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/69": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/70": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/71": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/72": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/73": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/74": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/75": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/76": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/77": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/78": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/79": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/80": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/81": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/82": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/83": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/84": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/85": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/86": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/87": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/88": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/89": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/90": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/91": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/92": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/93": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/94": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/95": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/96": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/97": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/98": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/99": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/100": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/101": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/102": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/103": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/104": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/105": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/106": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/107": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/108": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/109": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/110": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/111": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/112": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/113": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/114": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/115": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/116": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/117": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/118": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/119": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/120": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/121": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/122": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/123": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/124": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/125": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/126": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/127": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/128": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/129": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/130": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/131": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/132": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/133": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/134": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/135": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/136": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/137": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/138": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/139": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/140": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/141": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/142": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/143": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/144": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/145": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/146": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/147": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/148": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/149": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/150": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/151": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/152": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/153": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/154": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/155": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/156": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/157": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/159": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/160": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/161": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/162": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/163": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/164": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/165": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/166": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/167": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/168": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/169": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/170": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/171": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/172": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/173": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/174": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/175": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/176": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/177": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/178": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/179": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/180": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/181": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/182": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/183": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/184": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/185": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/186": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/187": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/188": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/189": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/190": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/191": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/192": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/193": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/194": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/195": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/196": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/197": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/198": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/199": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/200": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/201": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/202": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/203": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/204": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/205": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/207": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/208": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/209": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/210": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/211": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/212": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/213": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/214": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/215": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/216": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/217": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/218": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/219": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/220": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/221": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/222": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/223": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/224": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/225": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/226": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/228": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/229": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/230": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/231": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/232": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/233": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/234": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/235": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub"
+  },
+  "selections-abdul-baha/236": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-abdul-baha/237": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=23&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/3.38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/3.39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/4.3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/4.5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/4.9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/4.10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/5.3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/5.5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/5.7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/5.17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/5.19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/5.21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/ru:6.417": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/ru:6.418": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/6.13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/6.15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.1": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.2": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.3": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.4": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.5": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.6": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.7": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.8": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.9": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.10": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.11": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.12": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.13": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.14": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.15": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.16": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.17": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.18": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.19": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.20": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.21": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.22": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.23": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.24": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.25": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.26": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.27": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.28": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.29": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.30": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.31": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.32": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.33": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.34": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.35": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.36": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.37": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.38": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.39": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.40": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.41": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.42": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.43": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.44": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "selections-bab/7.45": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.46": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.47": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub"
+  },
+  "selections-bab/7.48": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=10&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/690": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/691": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/694": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/696": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/697": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/698": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/699": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/700": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/701": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/702": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/703": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/704": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/705": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/706": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6171": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6175": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6176": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6178": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6179": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6180": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6181": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6183": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6187": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/708": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/709": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/710": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/711": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/712": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/713": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/714": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/715": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/716": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/717": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/719": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/720": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/721": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/722": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/723": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6170": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6172": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6177": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6182": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/728": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/729": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/730": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/731": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/733": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/734": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/735": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/736": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/738": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/739": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/741": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/742": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/743": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/746": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/747": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/748": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/752": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/755": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/756": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/757": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/758": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/762": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6084": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/764": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/765": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/766": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/768": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/769": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/772": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/773": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/775": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6079": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/776": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/777": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/778": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/779": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/780": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/781": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/783": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6085": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6174": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/786": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/787": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/788": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/789": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/790": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/794": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/796": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/797": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6184": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/799": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/801": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/805": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6165": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/810": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/814": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/816": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/817": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/818": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/819": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/820": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/821": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/823": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/824": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/825": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/826": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6166": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6169": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/828": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/829": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/831": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/832": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/833": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6186": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/841": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/842": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/844": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/845": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/846": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6173": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/850": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/852": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/854": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/855": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/856": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6076": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/865": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/866": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/867": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6185": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/869": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/876": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/877": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/878": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/879": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/880": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/881": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/882": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/883": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/885": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/886": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6088": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6089": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6090": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6091": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6092": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6093": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6094": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6095": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6096": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6097": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6098": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6099": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6100": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6151": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6152": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6153": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6154": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6155": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6156": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6157": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6158": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6159": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6160": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6161": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6162": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6163": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6164": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6102": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6103": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6104": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6110": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6111": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6116": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6121": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6125": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6126": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6127": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6128": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6129": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6130": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6131": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6132": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6133": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6134": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6135": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6136": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub",
+   "unused": true
+  },
+  "molitvy/6137": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6138": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6139": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6140": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6142": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6143": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6144": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6145": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6146": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6147": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6148": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6149": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6150": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  },
+  "molitvy/6168": {
+   "url": "https://bahai.ru/library/ebook_api.php?book_id=13&language_code=ru&format=epub"
+  }
+ }
+}

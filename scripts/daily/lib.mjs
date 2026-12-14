@@ -15,11 +15,14 @@ import zlib from 'node:zlib';
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const CACHE = path.join(ROOT, '.cache/daily-src');
 // Downloads say plainly what they are; a site's robots.txt is obeyed for this
-// name, for every agent ("*") and for Claude's own crawlers, since the readers
-// are written and run with Claude.
+// name and for every agent ("*"). Rules a site sets for crawlers that gather
+// text to train AI models (GPTBot, ClaudeBot, CCBot…) are not ours to follow:
+// the build is none of them and nothing it downloads is used to train a
+// model; the texts are only shown on the Daily page, with their credit (the
+// owner, 14 Dec 2026).
 const AGENT = 'LostlandDailyBuild';
 const UA = { 'user-agent': `${AGENT}/1.0 (+https://lostland.com; builds the Daily page from official Bahá'í texts)` };
-const ROBOT_NAMES = new Set(['*', AGENT.toLowerCase(), 'claudebot', 'claude-user', 'claude-searchbot', 'claude-web', 'anthropic-ai']);
+const ROBOT_NAMES = new Set(['*', AGENT.toLowerCase()]);
 
 /** The notice the Bahá'í International Community asks for (bahai.org/legal). */
 export const BIC = 'Copyright © Bahá’í International Community';

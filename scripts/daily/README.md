@@ -146,6 +146,7 @@ is `{ url: 'unknown' }` — never a guess.
 `npm run daily:sources -- <domain or URL>` lists a source's passages in
 every language; with `--remove "reason"` it strikes the source off
 (`scripts/daily/excluded-sources.json`), and the next build fills those days
-from the rest. Downloads obey robots.txt (for every agent, this build's own
-name and Claude's crawlers) and say plainly what they are; a source that
+from the rest. Downloads obey robots.txt (for every agent and this build's own
+name; not the rules a site sets for AI-training crawlers, which the build
+is not: nothing it downloads trains a model) and say plainly what they are; a source that
 can only be fetched by pretending otherwise is not used.

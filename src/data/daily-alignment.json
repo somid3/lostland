@@ -59,6 +59,15 @@
    "selections-abdul-baha/221",
    "selections-abdul-baha/70"
   ],
+  "hr": [
+   "gleanings/13",
+   "gleanings/14",
+   "gleanings/160",
+   "gleanings/52",
+   "hidden-words/fa-19",
+   "hidden-words/fa-36",
+   "hidden-words/fa-47"
+  ],
   "is": [
    "gleanings/160",
    "selections-bab/3.1",
@@ -351,6 +360,49 @@
    "selections-abdul-baha/218",
    "selections-abdul-baha/221",
    "selections-abdul-baha/70"
+  ],
+  "ru": [
+   "gleanings/160",
+   "selections-abdul-baha/111",
+   "selections-abdul-baha/115",
+   "selections-abdul-baha/12",
+   "selections-abdul-baha/134",
+   "selections-abdul-baha/137",
+   "selections-abdul-baha/164",
+   "selections-abdul-baha/167",
+   "selections-abdul-baha/176",
+   "selections-abdul-baha/182",
+   "selections-abdul-baha/183",
+   "selections-abdul-baha/184",
+   "selections-abdul-baha/188",
+   "selections-abdul-baha/194",
+   "selections-abdul-baha/2",
+   "selections-abdul-baha/203",
+   "selections-abdul-baha/204",
+   "selections-abdul-baha/210",
+   "selections-abdul-baha/220",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/225",
+   "selections-abdul-baha/235",
+   "selections-abdul-baha/236",
+   "selections-abdul-baha/27",
+   "selections-abdul-baha/35",
+   "selections-abdul-baha/4",
+   "selections-abdul-baha/50",
+   "selections-abdul-baha/61",
+   "selections-abdul-baha/67",
+   "selections-abdul-baha/70",
+   "selections-abdul-baha/84",
+   "selections-abdul-baha/88",
+   "selections-abdul-baha/9",
+   "selections-abdul-baha/90",
+   "selections-bab/3.29",
+   "selections-bab/4.1",
+   "selections-bab/4.8",
+   "selections-bab/4.9",
+   "selections-bab/5.1",
+   "selections-bab/6.1",
+   "selections-bab/6.11"
   ],
   "uk": [
    "selections-abdul-baha/186",
@@ -861,6 +913,470 @@
     ]
    }
   },
+  "hr": {
+   "ulomci/10.2": {
+    "id": "gleanings/10",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/103.4": {
+    "id": "gleanings/103",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/103.6": {
+    "id": "gleanings/103",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/105.6": {
+    "id": "gleanings/105",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/106.2": {
+    "id": "gleanings/106",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/11.5": {
+    "id": "gleanings/11",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/113.11": {
+    "id": "gleanings/113",
+    "p": [
+     10
+    ]
+   },
+   "ulomci/113.13": {
+    "id": "gleanings/113",
+    "p": [
+     12
+    ]
+   },
+   "ulomci/113.17": {
+    "id": "gleanings/113",
+    "p": [
+     16
+    ]
+   },
+   "ulomci/114.13": {
+    "id": "gleanings/114",
+    "p": [
+     12
+    ]
+   },
+   "ulomci/114.14": {
+    "id": "gleanings/114",
+    "p": [
+     13
+    ]
+   },
+   "ulomci/114.17": {
+    "id": "gleanings/114",
+    "p": [
+     16
+    ]
+   },
+   "ulomci/114.2": {
+    "id": "gleanings/114",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/114.3": {
+    "id": "gleanings/114",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/115.8": {
+    "id": "gleanings/115",
+    "p": [
+     7
+    ]
+   },
+   "ulomci/116.3": {
+    "id": "gleanings/116",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/116.4": {
+    "id": "gleanings/116",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/118.4": {
+    "id": "gleanings/118",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/118.7": {
+    "id": "gleanings/118",
+    "p": [
+     6
+    ]
+   },
+   "ulomci/119.2": {
+    "id": "gleanings/119",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/121.9": {
+    "id": "gleanings/121",
+    "p": [
+     8
+    ]
+   },
+   "ulomci/125.8": {
+    "id": "gleanings/125",
+    "p": [
+     7
+    ]
+   },
+   "ulomci/126.4": {
+    "id": "gleanings/126",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/128.2": {
+    "id": "gleanings/128",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/129.4": {
+    "id": "gleanings/129",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/134.3": {
+    "id": "gleanings/134",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/136.2": {
+    "id": "gleanings/136",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/136.5": {
+    "id": "gleanings/136",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/136.6": {
+    "id": "gleanings/136",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/137.4": {
+    "id": "gleanings/137",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/139.5": {
+    "id": "gleanings/139",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/139.8": {
+    "id": "gleanings/139",
+    "p": [
+     7
+    ]
+   },
+   "ulomci/14.20": {
+    "id": "gleanings/14",
+    "p": [
+     19
+    ]
+   },
+   "ulomci/14.3": {
+    "id": "gleanings/14",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/14.8": {
+    "id": "gleanings/14",
+    "p": [
+     7
+    ]
+   },
+   "ulomci/140.3": {
+    "id": "gleanings/140",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/140.4": {
+    "id": "gleanings/140",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/141.5": {
+    "id": "gleanings/141",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/141.6": {
+    "id": "gleanings/141",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/142.5": {
+    "id": "gleanings/142",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/142.6": {
+    "id": "gleanings/142",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/15.5": {
+    "id": "gleanings/15",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/157.2": {
+    "id": "gleanings/157",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/16.2": {
+    "id": "gleanings/16",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/16.3": {
+    "id": "gleanings/16",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/17.3": {
+    "id": "gleanings/17",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/17.4": {
+    "id": "gleanings/17",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/17.6": {
+    "id": "gleanings/17",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/17.7": {
+    "id": "gleanings/17",
+    "p": [
+     6
+    ]
+   },
+   "ulomci/18.4": {
+    "id": "gleanings/18",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/18.7": {
+    "id": "gleanings/18",
+    "p": [
+     6
+    ]
+   },
+   "ulomci/27.2": {
+    "id": "gleanings/27",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/32.2": {
+    "id": "gleanings/32",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/33.2": {
+    "id": "gleanings/33",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/36.2": {
+    "id": "gleanings/36",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/36.3": {
+    "id": "gleanings/36",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/43.9": {
+    "id": "gleanings/43",
+    "p": [
+     8
+    ]
+   },
+   "ulomci/55.4": {
+    "id": "gleanings/55",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/57.5": {
+    "id": "gleanings/57",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/59.5": {
+    "id": "gleanings/59",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/60.3": {
+    "id": "gleanings/60",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/64.4": {
+    "id": "gleanings/64",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/65.3": {
+    "id": "gleanings/65",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/65.6": {
+    "id": "gleanings/65",
+    "p": [
+     5
+    ]
+   },
+   "ulomci/65.8": {
+    "id": "gleanings/65",
+    "p": [
+     7
+    ]
+   },
+   "ulomci/66.12": {
+    "id": "gleanings/66",
+    "p": [
+     11
+    ]
+   },
+   "ulomci/66.3": {
+    "id": "gleanings/66",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/67.4": {
+    "id": "gleanings/67",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/69.4": {
+    "id": "gleanings/69",
+    "p": [
+     3
+    ]
+   },
+   "ulomci/75.3": {
+    "id": "gleanings/75",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/76.3": {
+    "id": "gleanings/76",
+    "p": [
+     2
+    ]
+   },
+   "ulomci/84.2": {
+    "id": "gleanings/84",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/85.2": {
+    "id": "gleanings/85",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/85.5": {
+    "id": "gleanings/85",
+    "p": [
+     4
+    ]
+   },
+   "ulomci/89.2": {
+    "id": "gleanings/89",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/98.2": {
+    "id": "gleanings/98",
+    "p": [
+     1
+    ]
+   },
+   "ulomci/98.3": {
+    "id": "gleanings/98",
+    "p": [
+     2
+    ]
+   }
+  },
   "hu": {
    "bahai-imak/113": {
     "id": "selections-abdul-baha/203",
@@ -909,6 +1425,195 @@
    },
    "bahai-boner/95": {
     "id": "selections-abdul-baha/203",
+    "p": [
+     2,
+     3
+    ]
+   }
+  },
+  "ru": {
+   "molitvy/6088": {
+    "id": "gleanings/57",
+    "p": [
+     7
+    ]
+   },
+   "molitvy/6089": {
+    "id": "gleanings/68",
+    "p": [
+     4,
+     5,
+     6
+    ]
+   },
+   "molitvy/6090": {
+    "id": "gleanings/142",
+    "p": [
+     5,
+     6,
+     7
+    ]
+   },
+   "molitvy/6103": {
+    "id": "selections-bab/7.1",
+    "p": [
+     3
+    ]
+   },
+   "molitvy/6104": {
+    "id": "selections-bab/7.2",
+    "p": [
+     1
+    ]
+   },
+   "molitvy/6110": {
+    "id": "selections-bab/7.10",
+    "p": [
+     0,
+     1
+    ]
+   },
+   "molitvy/6111": {
+    "id": "selections-bab/7.10",
+    "p": [
+     2,
+     3,
+     4
+    ]
+   },
+   "molitvy/6121": {
+    "id": "selections-bab/7.39",
+    "p": [
+     0,
+     1,
+     2
+    ]
+   },
+   "molitvy/6137": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     8,
+     9,
+     10
+    ]
+   },
+   "molitvy/6138": {
+    "id": "selections-abdul-baha/17",
+    "p": [
+     8
+    ]
+   },
+   "molitvy/6139": {
+    "id": "selections-abdul-baha/35",
+    "p": [
+     14,
+     15,
+     16
+    ]
+   },
+   "molitvy/6140": {
+    "id": "selections-abdul-baha/37",
+    "p": [
+     4,
+     5
+    ]
+   },
+   "molitvy/6142": {
+    "id": "selections-abdul-baha/87",
+    "p": [
+     2,
+     3
+    ]
+   },
+   "molitvy/6143": {
+    "id": "selections-abdul-baha/129",
+    "p": [
+     11
+    ]
+   },
+   "molitvy/6145": {
+    "id": "selections-abdul-baha/188",
+    "p": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "molitvy/6146": {
+    "id": "selections-abdul-baha/190",
+    "p": [
+     0,
+     1
+    ]
+   },
+   "molitvy/6148": {
+    "id": "selections-abdul-baha/218",
+    "p": [
+     15,
+     16,
+     17
+    ]
+   },
+   "molitvy/6149": {
+    "id": "selections-abdul-baha/233",
+    "p": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "molitvy/6150": {
+    "id": "selections-abdul-baha/233",
+    "p": [
+     8
+    ]
+   },
+   "molitvy/721": {
+    "id": "selections-abdul-baha/19",
+    "p": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "molitvy/779": {
+    "id": "selections-abdul-baha/193",
+    "p": [
+     13,
+     14
+    ]
+   },
+   "molitvy/781": {
+    "id": "selections-abdul-baha/233",
+    "p": [
+     16
+    ]
+   },
+   "molitvy/783": {
+    "id": "selections-abdul-baha/236",
+    "p": [
+     0,
+     1,
+     2
+    ]
+   },
+   "molitvy/790": {
+    "id": "gleanings/138",
+    "p": [
+     4
+    ]
+   },
+   "molitvy/797": {
+    "id": "selections-abdul-baha/7",
+    "p": [
+     5
+    ]
+   },
+   "molitvy/829": {
+    "id": "selections-bab/7.20",
     "p": [
      2,
      3
