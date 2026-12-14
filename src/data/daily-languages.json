@@ -114,6 +114,42 @@
   }
  },
  {
+  "code": "fil",
+  "name": "Filipino",
+  "dir": "ltr",
+  "credit": "mga-dalanging-bahai",
+  "credits": {
+   "natatagong-mga-salita": {
+    "name": "Ang Natatagong mga Salita",
+    "publisher": "National Spiritual Assembly of the Bahá’ís of the Philippines",
+    "url": "https://www.bahai.org.ph/Literature/Bahaullah/Ang%20Natatagong%20mga%20Salita.docx",
+    "label": "bahai.org.ph",
+    "notice": "Karapatang-ari © 1965, 1989, 2008, 2017 ng National Spiritual Assembly of the Bahá’ís of the Philippines, Inc."
+   },
+   "mga-dalanging-bahai": {
+    "name": "Mga Dalanging Bahai",
+    "publisher": "National Spiritual Assembly of the Bahá’ís of the Philippines",
+    "url": "https://www.bahai.org.ph/Literature/Prayers/Mga%20Dalanging%20Bahai.docx",
+    "label": "bahai.org.ph",
+    "notice": "© 2008 by the National Spiritual Assembly of the Bahá’ís of the Philippines, Inc. All Rights Reserved"
+   },
+   "mga-pinili-abdul-baha": {
+    "name": "Mga Pinili mula sa mga Kasulatan ni ‘Abdu’l‑Bahá",
+    "publisher": "Bahá’ís of the Philippines",
+    "url": "https://www.bahai.org.ph/Literature/%E2%80%98Abdu%E2%80%99l%E2%80%91Bah%C3%A1/Mga%20Pinili%20mula%20sa%20mga%20Kasulatan%20ni%20%E2%80%98Abdu%E2%80%99l%E2%80%91Bah%C3%A1.docx",
+    "label": "bahai.org.ph",
+    "notice": "© 2017 Bahá’ís of the Philippines"
+   },
+   "mga-dalangin-at-mga-pagninilay": {
+    "name": "Mga Dalangin at mga Pagninilay ni Bahá’u’lláh",
+    "publisher": "Bahá’ís of the Philippines",
+    "url": "https://www.bahai.org.ph/Literature/Bahaullah/Mga%20Dalangin%20at%20mga%20Pagninilay%20ni%20Bah%C3%A1%E2%80%99u%E2%80%99ll%C3%A1h.docx",
+    "label": "bahai.org.ph",
+    "notice": "© 2017 Bahá’ís of the Philippines"
+   }
+  }
+ },
+ {
   "code": "fr",
   "name": "Français",
   "dir": "ltr",

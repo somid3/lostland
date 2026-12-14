@@ -43,6 +43,13 @@
    "selections-bab/7.41",
    "selections-bab/7.9"
   ],
+  "fil": [
+   "prayers-meditations/180",
+   "prayers-meditations/30",
+   "selections-abdul-baha/218",
+   "selections-abdul-baha/221",
+   "selections-abdul-baha/70"
+  ],
   "fr": [
    "additional-prayers-abdul-baha/51",
    "prayers-meditations/46",
@@ -585,6 +592,272 @@
      1,
      2,
      3
+    ]
+   }
+  },
+  "fil": {
+   "mga-pinili-abdul-baha/1.6": {
+    "id": "selections-abdul-baha/1",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/103.6": {
+    "id": "selections-abdul-baha/103",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/129.2": {
+    "id": "selections-abdul-baha/129",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/133.3": {
+    "id": "selections-abdul-baha/133",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/138.4": {
+    "id": "selections-abdul-baha/138",
+    "p": [
+     3
+    ]
+   },
+   "mga-pinili-abdul-baha/139.5": {
+    "id": "selections-abdul-baha/139",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/142.5": {
+    "id": "selections-abdul-baha/142",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/143.2": {
+    "id": "selections-abdul-baha/143",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/145.6": {
+    "id": "selections-abdul-baha/145",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/148.2": {
+    "id": "selections-abdul-baha/148",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/184.3": {
+    "id": "selections-abdul-baha/184",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/186.3": {
+    "id": "selections-abdul-baha/186",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/188.12": {
+    "id": "selections-abdul-baha/188",
+    "p": [
+     11
+    ]
+   },
+   "mga-pinili-abdul-baha/188.22": {
+    "id": "selections-abdul-baha/188",
+    "p": [
+     21
+    ]
+   },
+   "mga-pinili-abdul-baha/188.9": {
+    "id": "selections-abdul-baha/188",
+    "p": [
+     8
+    ]
+   },
+   "mga-pinili-abdul-baha/195.9": {
+    "id": "selections-abdul-baha/195",
+    "p": [
+     8
+    ]
+   },
+   "mga-pinili-abdul-baha/202.4": {
+    "id": "selections-abdul-baha/202",
+    "p": [
+     3
+    ]
+   },
+   "mga-pinili-abdul-baha/205.5": {
+    "id": "selections-abdul-baha/205",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/207.6": {
+    "id": "selections-abdul-baha/207",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/210.3": {
+    "id": "selections-abdul-baha/210",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/218.15": {
+    "id": "selections-abdul-baha/218",
+    "p": [
+     14
+    ]
+   },
+   "mga-pinili-abdul-baha/218.7": {
+    "id": "selections-abdul-baha/218",
+    "p": [
+     6
+    ]
+   },
+   "mga-pinili-abdul-baha/218.8": {
+    "id": "selections-abdul-baha/218",
+    "p": [
+     7
+    ]
+   },
+   "mga-pinili-abdul-baha/221.9": {
+    "id": "selections-abdul-baha/221",
+    "p": [
+     8
+    ]
+   },
+   "mga-pinili-abdul-baha/225.14": {
+    "id": "selections-abdul-baha/225",
+    "p": [
+     13
+    ]
+   },
+   "mga-pinili-abdul-baha/230.2": {
+    "id": "selections-abdul-baha/230",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/24.5": {
+    "id": "selections-abdul-baha/24",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/29.2": {
+    "id": "selections-abdul-baha/29",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/29.4": {
+    "id": "selections-abdul-baha/29",
+    "p": [
+     3
+    ]
+   },
+   "mga-pinili-abdul-baha/29.5": {
+    "id": "selections-abdul-baha/29",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/33.3": {
+    "id": "selections-abdul-baha/33",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/33.4": {
+    "id": "selections-abdul-baha/33",
+    "p": [
+     3
+    ]
+   },
+   "mga-pinili-abdul-baha/33.5": {
+    "id": "selections-abdul-baha/33",
+    "p": [
+     4
+    ]
+   },
+   "mga-pinili-abdul-baha/33.6": {
+    "id": "selections-abdul-baha/33",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/33.7": {
+    "id": "selections-abdul-baha/33",
+    "p": [
+     6
+    ]
+   },
+   "mga-pinili-abdul-baha/40.2": {
+    "id": "selections-abdul-baha/40",
+    "p": [
+     1
+    ]
+   },
+   "mga-pinili-abdul-baha/63.13": {
+    "id": "selections-abdul-baha/63",
+    "p": [
+     12
+    ]
+   },
+   "mga-pinili-abdul-baha/63.14": {
+    "id": "selections-abdul-baha/63",
+    "p": [
+     13
+    ]
+   },
+   "mga-pinili-abdul-baha/63.8": {
+    "id": "selections-abdul-baha/63",
+    "p": [
+     7
+    ]
+   },
+   "mga-pinili-abdul-baha/64.3": {
+    "id": "selections-abdul-baha/64",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/8.3": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     2
+    ]
+   },
+   "mga-pinili-abdul-baha/8.4": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     3
+    ]
+   },
+   "mga-pinili-abdul-baha/8.6": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     5
+    ]
+   },
+   "mga-pinili-abdul-baha/8.8": {
+    "id": "selections-abdul-baha/8",
+    "p": [
+     7
     ]
    }
   },
