@@ -16,6 +16,206 @@
     "fastFrom": 120,
     "about": "slow: under 76 beats per minute (adagio and slower); medium: 76 up to 120 (andante to moderato); fast: 120 and over (allegro and faster). A tracker can report double the felt pulse for a slow song, so the tempo confidence is lowered when the double tempo is as strong as the chosen one."
   },
+  "language": {
+    "about": "What the singing is compared with the `lang` of a record (a note in the run's report; the record is never changed). The language heard is the one most of the listened-to stretches vote for (`agreement`), with the model's own probability (`confidence`). The vote is restricted to the languages the catalog uses (restrictToCatalog): the model is much surer among a few dozen languages than among its hundred, and a stretch with less than minCandidateShare of its probability among them does not vote (the model hears something else: `open` keeps the vote without the restriction). It disagrees only at minConfidence and minAgreement or above, and only when the model can name the stated language at all (`engines`: Whisper has no word for Zulu, Xhosa, Swati or Bislama): then the record's language is not checked. A language of the same group in closeLanguages (spoken or sung alike, often taken for each other) is only a suggestion. A recording the voice model hears as instrumental at ignoreWhenInstrumentalFrom or above is not compared. None of these numbers has been calibrated on real songs yet: look at the first run's report before trusting them.",
+    "restrictToCatalog": true,
+    "minCandidateShare": 0.3,
+    "minConfidence": 0.6,
+    "minAgreement": 0.5,
+    "ignoreWhenInstrumentalFrom": 0.8,
+    "engines": [
+      {
+        "match": "whisper",
+        "languages": [
+          "en",
+          "zh",
+          "de",
+          "es",
+          "ru",
+          "ko",
+          "fr",
+          "ja",
+          "pt",
+          "tr",
+          "pl",
+          "ca",
+          "nl",
+          "ar",
+          "sv",
+          "it",
+          "id",
+          "hi",
+          "fi",
+          "vi",
+          "he",
+          "uk",
+          "el",
+          "ms",
+          "cs",
+          "ro",
+          "da",
+          "hu",
+          "ta",
+          "no",
+          "th",
+          "ur",
+          "hr",
+          "bg",
+          "lt",
+          "la",
+          "mi",
+          "ml",
+          "cy",
+          "sk",
+          "te",
+          "fa",
+          "lv",
+          "bn",
+          "sr",
+          "az",
+          "sl",
+          "kn",
+          "et",
+          "mk",
+          "br",
+          "eu",
+          "is",
+          "hy",
+          "ne",
+          "mn",
+          "bs",
+          "kk",
+          "sq",
+          "sw",
+          "gl",
+          "mr",
+          "pa",
+          "si",
+          "km",
+          "sn",
+          "yo",
+          "so",
+          "af",
+          "oc",
+          "ka",
+          "be",
+          "tg",
+          "sd",
+          "gu",
+          "am",
+          "yi",
+          "lo",
+          "uz",
+          "fo",
+          "ht",
+          "ps",
+          "tk",
+          "nn",
+          "mt",
+          "sa",
+          "lb",
+          "my",
+          "bo",
+          "tl",
+          "mg",
+          "as",
+          "tt",
+          "haw",
+          "ln",
+          "ha",
+          "ba",
+          "jw",
+          "su",
+          "yue"
+        ]
+      }
+    ],
+    "closeLanguages": [
+      [
+        "hi",
+        "ur",
+        "pa"
+      ],
+      [
+        "es",
+        "pt",
+        "ca",
+        "gl"
+      ],
+      [
+        "fa",
+        "tg",
+        "ps"
+      ],
+      [
+        "id",
+        "ms",
+        "jw",
+        "su"
+      ],
+      [
+        "hr",
+        "sr",
+        "bs"
+      ],
+      [
+        "no",
+        "nn",
+        "da",
+        "sv"
+      ],
+      [
+        "af",
+        "nl"
+      ]
+    ]
+  },
+  "lyrics": {
+    "about": "What the sung words are compared with: the texts the record names (`texts`) and the texts of texts.json in the language heard. Only scores and text keys are stored, never a word that was heard. A text resembles the singing from resemblesFrom (the share of its rarest character sequences that the singing has); a record's own text differs when another text beats it by beatsBy; minGrams is the least the singing must have in common with any text for the comparison to count; keep is how many closest texts are stored. Calibrated on the held texts with simulated recognition errors only, not on real transcripts: look at the first run's report.",
+    "resemblesFrom": 0.35,
+    "beatsBy": 0.15,
+    "minGrams": 40,
+    "keep": 3
+  },
+  "scores": {
+    "about": "Numbers the Essentia models give about the sound as a whole, stored in measurements.json (essentia.scores) beside the words and never turned into a word of vocabulary.json: no filter uses them yet. Each is the model's own output averaged over the recording, on the scale given. `head` is the model of essentia_worker.py that makes it and `label` the class (or output) that is the number. The models were trained on mostly Western popular music and none has been checked on devotional music; people of different countries agree on how happy or sad a song is only moderately, so valence is not to be relied on. Arousal (calm to lively) is the one to trust most.",
+    "acoustic": {
+      "head": "acoustic",
+      "label": "acoustic",
+      "scale": [
+        0,
+        1
+      ],
+      "about": "probability that the recording is acoustic (as against electronic or produced)"
+    },
+    "danceability": {
+      "head": "danceability",
+      "label": "danceable",
+      "scale": [
+        0,
+        1
+      ],
+      "about": "probability that the recording is danceable"
+    },
+    "arousal": {
+      "head": "arousal_valence",
+      "label": "arousal",
+      "scale": [
+        1,
+        9
+      ],
+      "about": "how calm (1) or lively (9) it sounds; Pearson 0.77 with listeners on DEAM, Western music"
+    },
+    "valence": {
+      "head": "arousal_valence",
+      "label": "valence",
+      "scale": [
+        1,
+        9
+      ],
+      "about": "how sad (1) or happy (9) it sounds; Pearson 0.74 on DEAM, Western music; not reliable across cultures"
+    }
+  },
   "labelMapAbout": "model label -> a word of vocabulary.json, per field. A label is matched exactly (any capitals), else by its group: \"Rock---*\" covers every style of the group Rock; an exact entry wins over a group; null means no word (stops the group's word). A label that matches nothing is never stored: it is listed in the run's report. Confidence of a word = the highest activation among the labels that map to it. Not measurable with these models, so never produced: a cappella, chant, persian classical, the Persian instruments, solo/duet/group/choir, mixed and children voices, solemn.",
   "labelMap": {
     "genres": {

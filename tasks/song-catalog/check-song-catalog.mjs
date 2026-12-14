@@ -345,6 +345,44 @@ function checkRules() {
   }
   const c = RULES.tempoClasses ?? {};
   if (!(c.slowBelow > 0 && c.slowBelow < c.fastFrom)) err(w, 'tempoClasses: slowBelow must be above 0 and below fastFrom');
+  const share = (where, v) => { if (typeof v !== 'number' || !(v > 0 && v <= 1)) err(w, `${where} must be a number above 0 and up to 1`); };
+  const langCode = /^[a-z]{2,3}$/;
+  const g = RULES.language;
+  if (g !== undefined) {
+    if (g === null || typeof g !== 'object') err(w, 'language must be an object');
+    else {
+      for (const k of ['minConfidence', 'minAgreement', 'ignoreWhenInstrumentalFrom', 'minCandidateShare']) share(`language.${k}`, g[k]);
+      if (typeof g.restrictToCatalog !== 'boolean') err(w, 'language.restrictToCatalog must be true or false');
+      for (const [i, e] of (Array.isArray(g.engines) ? g.engines : []).entries()) {
+        if (typeof e?.match !== 'string' || !e.match.trim()) err(w, `language.engines[${i}].match must name the engine (a part of its tool or model name)`);
+        if (!Array.isArray(e?.languages) || !e.languages.length || e.languages.some((x) => !langCode.test(x))) err(w, `language.engines[${i}].languages must be a list of language codes`);
+      }
+      if (g.engines !== undefined && !Array.isArray(g.engines)) err(w, 'language.engines must be a list');
+      for (const [i, grp] of (Array.isArray(g.closeLanguages) ? g.closeLanguages : []).entries()) {
+        if (!Array.isArray(grp) || grp.length < 2 || grp.some((x) => !langCode.test(x))) err(w, `language.closeLanguages[${i}] must be a list of at least two language codes`);
+      }
+      if (g.closeLanguages !== undefined && !Array.isArray(g.closeLanguages)) err(w, 'language.closeLanguages must be a list');
+    }
+  }
+  const y = RULES.lyrics;
+  if (y !== undefined) {
+    if (y === null || typeof y !== 'object') err(w, 'lyrics must be an object');
+    else {
+      for (const k of ['resemblesFrom', 'beatsBy']) share(`lyrics.${k}`, y[k]);
+      if (!Number.isInteger(y.minGrams) || y.minGrams < 1) err(w, 'lyrics.minGrams must be a whole number from 1');
+      if (!Number.isInteger(y.keep) || y.keep < 1 || y.keep > 5) err(w, 'lyrics.keep must be a whole number from 1 to 5 (a lyrics block holds at most 5 closest texts)');
+    }
+  }
+  const sc = RULES.scores;
+  if (sc !== undefined) {
+    if (sc === null || typeof sc !== 'object') err(w, 'scores must be an object');
+    else for (const [name, spec] of Object.entries(sc)) {
+      if (name === 'about') { if (typeof spec !== 'string' || !spec.trim()) err(w, 'scores.about must say what the scores are'); continue; }
+      if (spec === null || typeof spec !== 'object') { err(w, `scores.${name} must be an object`); continue; }
+      for (const k of ['head', 'label', 'about']) if (typeof spec[k] !== 'string' || !spec[k].trim()) err(w, `scores.${name}.${k} must be a text`);
+      if (!Array.isArray(spec.scale) || spec.scale.length !== 2 || spec.scale.some((x) => typeof x !== 'number') || !(spec.scale[0] < spec.scale[1])) err(w, `scores.${name}.scale must be [lowest, highest]`);
+    }
+  }
   for (const f of ['genres', 'instruments', 'mood', 'voices']) {
     const map = RULES.labelMap?.[f];
     if (map === null || typeof map !== 'object') { err(w, `labelMap.${f} is missing`); continue; }
@@ -577,6 +615,91 @@ const storeStats = { n: 0 };
           if (typeof m?.model !== 'string' || m.labels === null || typeof m.labels !== 'object') { err(w, `essentia.models.${key} needs a model name and labels`); continue; }
           for (const [label, v] of Object.entries(m.labels)) if (!inUnit(v)) err(w, `essentia.models.${key} label "${label}": activation must be from 0 to 1`);
         }
+      }
+      // the blocks of the listeners that come with a tool, a version, a model or method and a day, and hold numbers and words of a fixed kind: nothing else
+      const header = (name, b) => {
+        if (b === null || typeof b !== 'object' || Array.isArray(b)) { err(w, `${name} must be an object`); return false; }
+        for (const k of ['tool', 'version', 'model']) if (typeof b[k] !== 'string' || !b[k].trim()) err(w, `${name}.${k} must say ${k === 'tool' ? 'which tool measured it' : k === 'version' ? 'which version of the tool' : 'which model or method'}`);
+        if (!isDate(b.date)) err(w, `${name}.date must be a date (YYYY-MM-DD)`);
+        return true;
+      };
+      const only = (name, b, keys) => { const extra = Object.keys(b).filter((k) => !keys.includes(k)); if (extra.length) err(w, `${name} has unknown key(s): ${extra.join(', ')}`); };
+      const code = /^[a-z]{2,3}$/;
+      if (e.essentia !== undefined && e.essentia !== null && typeof e.essentia === 'object') {
+        const x = e.essentia;
+        only('essentia', x, ['version', 'date', 'models', 'scores']);
+        if (x.scores !== undefined) { // numbers that are no word of the vocabulary: acoustic, danceability, arousal, valence; the rules say which exist and their scale
+          if (x.scores === null || typeof x.scores !== 'object' || Array.isArray(x.scores)) err(w, 'essentia.scores must be an object: score name -> {model, value}');
+          else for (const [name, sc] of Object.entries(x.scores)) {
+            const spec = RULES.scores?.[name];
+            if (name === 'about' || spec === undefined || spec === null || typeof spec !== 'object') { err(w, `essentia.scores.${name} is not a score of measurement-rules.json`); continue; }
+            if (typeof sc?.model !== 'string' || !sc.model.trim()) err(w, `essentia.scores.${name} must name the model that made it`);
+            if (!(typeof sc?.value === 'number' && sc.value >= spec.scale[0] && sc.value <= spec.scale[1])) err(w, `essentia.scores.${name}.value must be a number from ${spec.scale[0]} to ${spec.scale[1]}`);
+            if (sc !== null && typeof sc === 'object') only(`essentia.scores.${name}`, sc, ['model', 'value']);
+          }
+        }
+      }
+      if (e.loudness !== undefined && header('loudness', e.loudness)) { // EBU R128, from ffmpeg's ebur128 filter
+        const l = e.loudness;
+        if (!(typeof l.lufs === 'number' && l.lufs > -70 && l.lufs <= 5)) err(w, 'loudness.lufs must be a number above -70 and at most 5 (integrated loudness, LUFS)');
+        if (l.lra !== null && !(typeof l.lra === 'number' && l.lra >= 0 && l.lra <= 70)) err(w, 'loudness.lra must be a number from 0 to 70 (loudness range, LU) or null');
+        if (l.truePeak !== null && !(typeof l.truePeak === 'number' && l.truePeak >= -150 && l.truePeak <= 12)) err(w, 'loudness.truePeak must be a number in dBFS, or null');
+        only('loudness', l, ['tool', 'version', 'model', 'date', 'lufs', 'lra', 'truePeak']);
+      }
+      const note = /^[A-G][#b]?$/;
+      if (e.key !== undefined && header('key', e.key)) { // the key of the music: a tonic and a mode only where the key profiles agree
+        const k = e.key;
+        if (k.tonic !== null && !note.test(k.tonic ?? '')) err(w, 'key.tonic must be a note name (C, C#, Db, ...), or null when the profiles do not agree on one');
+        if (k.mode !== null && !['major', 'minor'].includes(k.mode)) err(w, 'key.mode must be major, minor, or null when the profiles do not agree on the mode');
+        if (k.tonic === null && k.mode !== null) err(w, 'key.mode is given but key.tonic is null');
+        if (!inUnit(k.confidence)) err(w, 'key.confidence must be a number from 0 to 1');
+        if (k.profiles === null || typeof k.profiles !== 'object' || Array.isArray(k.profiles) || !Object.keys(k.profiles ?? {}).length) err(w, 'key.profiles must be an object: key profile -> {tonic, mode, strength}');
+        else for (const [name, p] of Object.entries(k.profiles)) {
+          if (!note.test(p?.tonic ?? '')) err(w, `key.profiles.${name}.tonic must be a note name`);
+          if (!['major', 'minor'].includes(p?.mode)) err(w, `key.profiles.${name}.mode must be major or minor`);
+          if (!inUnit(p?.strength)) err(w, `key.profiles.${name}.strength must be a number from 0 to 1`);
+          if (p !== null && typeof p === 'object') only(`key.profiles.${name}`, p, ['tonic', 'mode', 'strength']);
+        }
+        only('key', k, ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'profiles']);
+      }
+      if (e.language !== undefined && header('language', e.language)) { // the language heard in the singing; compared with `lang`, never written over it
+        const g = e.language;
+        if (!Number.isInteger(g.windows) || g.windows < 1) err(w, 'language.windows must be a whole number from 1 (the stretches of the recording listened to)');
+        if (!Number.isInteger(g.voiced) || g.voiced < 0 || g.voiced > (g.windows ?? 0)) err(w, 'language.voiced must be a whole number from 0 to windows (the stretches in which a voice was heard)');
+        if (g.languages === null || typeof g.languages !== 'object' || Array.isArray(g.languages)) err(w, 'language.languages must be an object: language code -> average probability');
+        else for (const [c, p] of Object.entries(g.languages)) {
+          if (!code.test(c)) err(w, `language.languages: "${c}" is not a language code`);
+          if (!inUnit(p)) err(w, `language.languages "${c}": probability must be from 0 to 1`);
+        }
+        if (g.detected !== null && !code.test(g.detected ?? '')) err(w, 'language.detected must be a language code, or null when no singing was heard');
+        if (g.detected === null && g.voiced > 0 && g.restrictedTo === undefined) err(w, 'language.detected is null but a voice was heard in some stretches');
+        for (const k of ['confidence', 'agreement']) if (!inUnit(g[k])) err(w, `language.${k} must be a number from 0 to 1`);
+        if (g.restrictedTo !== undefined) { // the vote was restricted to these languages (those the catalog uses); `open` is the vote without the restriction
+          if (!Array.isArray(g.restrictedTo) || !g.restrictedTo.length || g.restrictedTo.some((c) => !code.test(c))) err(w, 'language.restrictedTo must be a list of language codes');
+          else if (g.detected !== null && !g.restrictedTo.includes(g.detected)) err(w, 'language.detected is not one of the languages the vote was restricted to');
+          if (!Number.isInteger(g.voted) || g.voted < 0 || g.voted > (g.voiced ?? 0)) err(w, 'language.voted must be a whole number from 0 to voiced (the stretches that voted)');
+          if (g.open !== undefined && (g.open === null || typeof g.open !== 'object' || (g.open.detected !== null && !code.test(g.open.detected ?? '')) || !inUnit(g.open.confidence))) err(w, 'language.open must be {detected: language code, confidence: 0 to 1}');
+          if (g.voiced > 0 && g.open === undefined) err(w, 'language.open is missing: a restricted vote keeps the answer without the restriction');
+          if (g.open !== undefined && g.open !== null && typeof g.open === 'object') only('language.open', g.open, ['detected', 'confidence']);
+        } else for (const k of ['voted', 'open']) if (g[k] !== undefined) err(w, `language.${k} belongs to a restricted vote (restrictedTo)`);
+        only('language', g, ['tool', 'version', 'model', 'date', 'windows', 'voiced', 'voted', 'languages', 'detected', 'confidence', 'agreement', 'open', 'restrictedTo']);
+      }
+      if (e.lyrics !== undefined && header('lyrics', e.lyrics)) { // how much the sung words look like the held texts: scores and keys only, never a word that was heard
+        const y = e.lyrics;
+        if (!code.test(y.language ?? '')) err(w, 'lyrics.language must be the language code of the words that were heard');
+        for (const k of ['windows', 'grams']) if (!Number.isInteger(y[k]) || y[k] < 0) err(w, `lyrics.${k} must be a whole number from 0`);
+        if (!['resembles', 'differs', 'none', 'unclear'].includes(y.verdict)) err(w, 'lyrics.verdict must be resembles, differs, none or unclear');
+        const held = (k, where) => { if (!Object.hasOwn(texts, k)) err(w, `lyrics.${where}: "${k}" is not a text of texts.json`); };
+        if (y.stated === null || typeof y.stated !== 'object' || Array.isArray(y.stated)) err(w, 'lyrics.stated must be an object: text key -> score');
+        else for (const [k, v] of Object.entries(y.stated)) { held(k, 'stated'); if (!inUnit(v)) err(w, `lyrics.stated "${k}": the score must be from 0 to 1`); }
+        if (!Array.isArray(y.closest) || y.closest.length > 5) err(w, 'lyrics.closest must be a list of at most 5 {text, score}');
+        else for (const c of y.closest) {
+          if (c === null || typeof c !== 'object') { err(w, 'lyrics.closest: each must be {text, score}'); continue; }
+          held(c.text, 'closest');
+          if (!inUnit(c.score)) err(w, `lyrics.closest "${c.text}": the score must be from 0 to 1`);
+          only('lyrics.closest', c, ['text', 'score']);
+        }
+        only('lyrics', y, ['tool', 'version', 'model', 'date', 'language', 'windows', 'grams', 'verdict', 'stated', 'closest']);
       }
       for (const sha of measuredShas.get(id) ?? []) if (sha !== e.sha256) err(w, `the recording's measurements name another audio file (${sha.slice(0, 12)}…): run python3 tasks/music-analyzer/analyzer.py apply`);
     }

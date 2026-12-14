@@ -1,0 +1,11 @@
+# faster-whisper, for the language that is sung and, with --lyrics, the comparison of the words with the texts (optional), in a SEPARATE
+# virtual environment from requirements.txt: the analyzer never imports it, whisper_worker.py does, in a process of its own. Python 3.12
+# on Apple Silicon: ctranslate2 4.9.3 has a macOS arm64 wheel for it, and runs on the CPU (8-bit), with no PyTorch. Checked in PyPI's
+# metadata, not installed. The two lines pin what the analyzer was written against; faster-whisper's own small dependencies (huggingface_hub,
+# tokenizers, onnxruntime, av, tqdm, numpy) are chosen by pip within its limits: after the first install run
+#   ~/Lostland/whisper-venv/bin/pip freeze > ~/Lostland/whisper-venv/freeze.txt
+# to keep the exact set that worked.
+#   python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt
+# The model comes separately (a download of about 3.1 GB, once): bash tasks/music-analyzer/fetch-whisper-model.sh
+faster-whisper==1.2.1
+ctranslate2==4.9.3

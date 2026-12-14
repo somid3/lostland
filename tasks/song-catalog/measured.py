@@ -158,6 +158,85 @@ def derive(entry, rules):
     return out
 
 
+# ---------- what the audio says about the record's other claims: the sung language, the words ----------
+def _instrumental(entry):
+    """The probability that Essentia's voice model hears the recording as instrumental, or None when it was not asked."""
+    m = ((entry.get('essentia') or {}).get('models') or {}).get('voice')
+    p = (m or {}).get('labels', {}).get('instrumental') if m else None
+    return float(p) if p is not None else None
+
+
+def engine_languages(block, r):
+    """The language codes the engine that made a `language` block can name (rules `engines`, matched on the tool and the model), or None when it is not known."""
+    who = f"{block.get('tool', '')} {block.get('model', '')}".lower()
+    for e in r.get('engines') or []:
+        if e['match'].lower() in who:
+            return e['languages']
+    return None
+
+
+def language_notes(rec, entry, rules, ctx):
+    """Notes (never a change to the record) comparing the language heard in the singing with the record's stated `lang`.
+    agrees; disagrees (heard clearly, and not a language close to the stated one); suggested (heard, but too uncertain to call a mismatch
+    or a close language, or a language outside the ones the catalog uses). Nothing when no singing was heard, when Essentia hears an
+    instrumental, or when the engine has no word for the stated language (it can then not be checked)."""
+    b, r = entry.get('language'), rules.get('language') or {}
+    stated = rec.get('lang')
+    if not b or not stated or not b.get('voiced'):
+        return []
+    if (_instrumental(entry) or 0.0) >= r.get('ignoreWhenInstrumentalFrom', 0.8):
+        return []
+    known = engine_languages(b, r)
+    who = f"{b['tool']} {b['model']}"
+    opened = b.get('open') or {}
+    count = f"{b.get('voted', b.get('voiced', '?'))} of {b.get('windows', '?')} windows"
+    det = b.get('detected')
+    if not det:
+        # a voice was heard but no stretch could vote: the model hears a language that is none of those the catalog uses
+        o = opened.get('detected')
+        if o and o != stated and (known is None or stated in known):
+            return [_note(ctx, 'lang', 'suggested', f'the catalog says "{stated}"; the singing sounds "{o}" ({o} {float(opened.get("confidence") or 0):.2f}, {who}), '
+                          'a language that is none of those the catalog uses')]
+        return []
+    conf, agree = float(b.get('confidence') or 0.0), float(b.get('agreement') or 0.0)
+    heard = f'{det} {conf:.2f}, {who}, {count}'
+    if opened.get('detected') and opened['detected'] != det:
+        heard += f'; with every language open the model hears {opened["detected"]} {float(opened.get("confidence") or 0):.2f}'
+    if det == stated:
+        return [_note(ctx, 'lang', 'agrees', f'the singing sounds {det} ({heard}), as the catalog says')]
+    if known is not None and stated not in known:
+        return []
+    close = any(stated in g and det in g for g in r.get('closeLanguages') or [])
+    if conf >= r.get('minConfidence', 0.6) and agree >= r.get('minAgreement', 0.5) and not close:
+        return [_note(ctx, 'lang', 'disagrees', f'the catalog says "{stated}"; the singing sounds "{det}" ({heard}); the catalog is not changed')]
+    return [_note(ctx, 'lang', 'suggested', f'the catalog says "{stated}"; the singing sounds "{det}" ({heard})'
+                  + (', a language close to it' if close else ', too uncertain to call a mismatch'))]
+
+
+def lyrics_notes(rec, entry, rules, ctx):
+    """Notes comparing the sung words (scored against the held texts, never kept) with the texts the record names."""
+    b, r = entry.get('lyrics'), rules.get('lyrics') or {}
+    if not b:
+        return []
+    names = [f"{t['lang']}:{t['work']}/{t['section']}" for t in rec.get('texts') or []]
+    stated = {k: v for k, v in (b.get('stated') or {}).items() if k in names}
+    closest = (b.get('closest') or [{}])[0]
+    who = f"{b['tool']} {b['model']}"
+    v = b.get('verdict')
+    shown = lambda d: ', '.join(f'{k} {x:.2f}' for k, x in d.items())
+    if v == 'resembles' and stated:
+        return [_note(ctx, 'texts', 'agrees', f'the sung words resemble the stated text ({shown(stated)}; {who})')]
+    if v == 'differs' and names:
+        return [_note(ctx, 'texts', 'disagrees', f'the record names {shown(stated) or ", ".join(names)}; the sung words look more like '
+                      f'{closest.get("text")} ({closest.get("score", 0):.2f}); {who}; the record is not changed')]
+    if v == 'none' and names:
+        return [_note(ctx, 'texts', 'suggested', f'no text the catalog holds resembles the sung words (best {closest.get("score", 0):.2f}, {who}): '
+                      'the recognition may be poor, or the song sings words that are not held')]
+    if v == 'unclear' and not names and closest.get('score', 0) >= r.get('resemblesFrom', 0.35):
+        return [_note(ctx, 'texts', 'suggested', f'the record names no text; the sung words resemble {closest["text"]} ({closest["score"]:.2f}; {who}): a lead for a person')]
+    return []
+
+
 # ---------- the merge ----------
 def undo(field):
     """The field as it was before any measurement was applied to it."""
@@ -413,6 +492,7 @@ def apply_to_record(rec, entry, rules, vocab):
         else:
             rec[f] = new
             touched = touched or bool(new.get('measured') or new.get('suggested'))
+    notes += language_notes(rec, entry, rules, ctx) + lyrics_notes(rec, entry, rules, ctx)
     if touched:
         add_source(rec.setdefault('sources', []), 'sound', url=entry['url'], read=entry.get('measuredOn'))
     return notes

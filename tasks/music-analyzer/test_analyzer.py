@@ -3,7 +3,7 @@
 Everything runs without audio models. Tests that need a tool skip when it is missing, and say so: numpy (the audio arithmetic),
 ffmpeg and ffprobe (decoding, embedded tags), node (the checker), and librosa (the tempo tests on generated click tracks).
 The tests of `fetch` start a stand-in program in place of yt-dlp: they never touch the network and need neither yt-dlp nor ffmpeg."""
-import argparse, contextlib, copy, csv, importlib.util, io, json, os, shlex, shutil, subprocess, sys, tempfile, time, types, unittest, wave
+import argparse, contextlib, copy, csv, importlib.util, io, json, os, re, shlex, shutil, subprocess, sys, tempfile, time, types, unittest, wave
 from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +13,13 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
 import analyzer, matching, measured  # noqa: E402
 import fetch_youtube as FY  # noqa: E402
+import essentia_worker as EW  # noqa: E402
 import measure_essentia as ME  # noqa: E402
+import measure_loudness as ML2  # noqa: E402
+import lyrics_match as LM  # noqa: E402
+import language_vote as LV  # noqa: E402
+import measure_whisper as MW  # noqa: E402
+import whisper_worker as WW  # noqa: E402
 from catalog_lib import dump_records  # noqa: E402
 
 HAVE = {m: importlib.util.find_spec(m) is not None for m in ('numpy', 'librosa')}
@@ -45,6 +51,12 @@ def stated(values, where='tag: "x"'):
 
 def entry(**blocks):
     return {'sha256': SHA, 'measuredOn': TODAY, 'url': URL, **blocks}
+
+
+def key_block(tonic, mode, confidence, **over):
+    profile = lambda strength: {'tonic': tonic, 'mode': mode, 'strength': strength}
+    return {'tool': 'essentia', 'version': '2.1b6.dev1389', 'model': 'KeyExtractor temperley+edma', 'date': TODAY, 'tonic': tonic, 'mode': mode,
+            'confidence': confidence, 'profiles': {'temperley': profile(0.71), 'edma': profile(0.64)}, **over}
 
 
 def tempo_block(bpm, conf):
@@ -433,7 +445,7 @@ class Measurers:
     def __init__(self, bpm=68.4, conf=0.82, fail_on=None):
         self.audio_calls, self.essentia_calls, self.bpm, self.conf, self.fail_on = [], [], bpm, conf, fail_on
 
-    def audio(self, path):
+    def audio(self, path, here=None):
         self.audio_calls.append(os.path.basename(path))
         if self.fail_on and self.fail_on in path:
             raise RuntimeError('cannot decode this file')
@@ -442,8 +454,10 @@ class Measurers:
 
     def essentia(self, path):
         self.essentia_calls.append(os.path.basename(path))
-        return ({'version': '2.1b6.dev1389', 'date': TODAY, 'models': {'genres': genres({'Folk, World, & Country---Folk': 0.7})}},
-                [{'field': 'genres', 'model': 'genre_discogs400-discogs-effnet-1', 'label': 'Non-Music---Religious', 'confidence': 0.55}])
+        return {'essentia': {'version': '2.1b6.dev1389', 'date': TODAY, 'models': {'genres': genres({'Folk, World, & Country---Folk': 0.7})},
+                             'scores': {'acoustic': {'model': 'mood_acoustic-discogs-effnet-1', 'value': 0.91}}},
+                'unmapped': [{'field': 'genres', 'model': 'genre_discogs400-discogs-effnet-1', 'label': 'Non-Music---Religious', 'confidence': 0.55}],
+                'key': key_block('D', 'minor', 0.64), 'warnings': []}
 
 
 class Run(unittest.TestCase):
@@ -627,7 +641,7 @@ class Run(unittest.TestCase):
 
     def test_a_recording_with_no_steady_beat_has_no_tempo_and_is_still_recorded(self):
         fake_audio(self.inbox, 'alpha-band-first-song.mp3', b'one')
-        self.m.audio = lambda p: {'audio': {'seconds': 5.0, 'rmsDb': -20.0, 'peakDb': -3.0, 'dynamicRangeDb': 4.0}, 'tempo': None}
+        self.m.audio = lambda p, here=None: {'audio': {'seconds': 5.0, 'rmsDb': -20.0, 'peakDb': -3.0, 'dynamicRangeDb': 4.0}, 'tempo': None}
         self.run_()
         self.assertNotIn('tempo', self.store()['alpha-band-first-song'])
         self.assertEqual(self.record('alpha-band-first-song')['tempo'], {'basis': 'unknown'})
@@ -1626,9 +1640,10 @@ class FetchCommandLine(FetchCase):
         out = io.StringIO()
         with mock.patch.object(FY, 'find_tool', lambda name, **kw: found.get(name)), mock.patch.object(FY, 'tool_version', lambda p, run=None: version), \
                 mock.patch.object(FY, 'find_js_runtime', lambda *a, **k: js), mock.patch.object(FY, 'ejs_state', lambda p: ejs), \
-                mock.patch.object(ME, 'native_ready', lambda cfg: (False, 'not looked at here')), mock.patch.object(ME, 'docker_ready', lambda cfg: (False, 'not looked at here')), \
+                mock.patch.object(ME, 'native_check', lambda cfg: (None, 'not looked at here')), mock.patch.object(ME, 'docker_check', lambda cfg: (None, 'not looked at here')), \
+                mock.patch.object(MW, 'check', lambda cfg: (None, 'not looked at here')), \
                 mock.patch.object(analyzer, 'CATALOG', self.cat), contextlib.redirect_stdout(out):
-            analyzer.cmd_doctor(argparse.Namespace(inbox=self.inbox, essentia=None, models=None))
+            analyzer.cmd_doctor(argparse.Namespace(inbox=self.inbox, essentia=None, models=None, whisper=None, whisper_models=None, whisper_model=None))
         return out.getvalue()
 
     def test_doctor_says_whether_yt_dlp_and_ffmpeg_are_there_and_how_to_install_what_is_not(self):
@@ -1656,13 +1671,1596 @@ class FetchCommandLine(FetchCase):
         boom = mock.Mock(side_effect=AssertionError('only fetch may download'))
         self.put(f'{ALPHA}.mp3', b'one')
         with mock.patch.object(FY, 'download', boom), mock.patch.object(FY, 'run_fetch', boom), mock.patch.object(FY, 'build_command', boom), \
-                mock.patch.object(ME, 'native_ready', lambda cfg: (False, 'x')), mock.patch.object(ME, 'docker_ready', lambda cfg: (False, 'x')):
+                mock.patch.object(ME, 'native_check', lambda cfg: (None, 'x')), mock.patch.object(ME, 'docker_check', lambda cfg: (None, 'x')), \
+                mock.patch.object(MW, 'check', lambda cfg: (None, 'x')):
             code, out, err = self.main('ids', '--out', '-')
             self.assertEqual(code, 0, err)
             self.assertIn(ALPHA, out)
             self.assertEqual(self.main('apply')[0], 0)
             self.assertIn('optional: fetch', self.main('doctor')[1])
         boom.assert_not_called()
+
+
+# ---------- loudness (EBU R128) ----------
+SUMMARY_8 = """[Parsed_ebur128_0 @ 0x74f9009140] Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         5.4 LU
+    Threshold: -34.4 LUFS
+    LRA low:   -19.0 LUFS
+    LRA high:  -12.9 LUFS
+
+  True peak:
+    Peak:       -0.3 dBFS
+[out#0/null @ 0x74f9008a80] video:0KiB audio:5625KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+"""
+
+
+class Loudness(unittest.TestCase):
+    def test_the_summary_of_ffmpeg_is_read_into_lufs_range_and_true_peak(self):
+        self.assertEqual(ML2.parse_summary(SUMMARY_8), {'lufs': -14.2, 'lra': 5.4, 'truePeak': -0.3})
+
+    def test_only_the_last_summary_counts_and_the_frame_lines_before_it_are_ignored(self):
+        older = ('[Parsed_ebur128_0 @ 0x1] t: 0.1 M: -20.0 S: -120.7 I: -70.0 LUFS LRA: 0.0 LU FTPK: -3.0 dBFS TPK: -3.0 dBFS\n'
+                 '[Parsed_ebur128_0 @ 0x1] t: 0.2 M: -19.0 S: -120.7 I: -19.0 LUFS LRA: 0.0 LU FTPK: -3.0 dBFS TPK: -3.0 dBFS\n' + SUMMARY_8)
+        self.assertEqual(ML2.parse_summary(older)['lufs'], -14.2)
+
+    def test_silence_a_too_short_file_and_no_summary_have_no_loudness(self):
+        silent = SUMMARY_8.replace('-14.2 LUFS', '-70.0 LUFS').replace('-0.3 dBFS', '-inf dBFS')     # what ffmpeg prints for nothing above the gate
+        self.assertIsNone(ML2.parse_summary(silent))
+        self.assertIsNone(ML2.parse_summary('no summary here'))
+        self.assertIsNone(ML2.parse_summary(''))
+        self.assertIsNone(ML2.parse_summary(None))
+
+    def test_a_range_or_a_peak_that_cannot_be_read_is_none_and_the_loudness_stays(self):
+        got = ML2.parse_summary(SUMMARY_8.replace('-0.3 dBFS', '-inf dBFS').replace('5.4 LU', 'nan LU'))
+        self.assertEqual(got, {'lufs': -14.2, 'lra': None, 'truePeak': None})
+
+    def run_stub(self, stderr='', code=0, version='ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers\nbuilt with Apple clang'):
+        calls = []
+
+        def run(cmd, **kw):
+            calls.append(cmd)
+            if '-version' in cmd:
+                return types.SimpleNamespace(returncode=0, stdout=version, stderr='')
+            return types.SimpleNamespace(returncode=code, stdout='', stderr=stderr)
+        run.calls = calls
+        return run
+
+    def test_a_measurement_names_the_tool_its_version_the_model_and_the_day(self):
+        run = self.run_stub(SUMMARY_8)
+        with mock.patch('shutil.which', return_value='/x/ffmpeg'):
+            got = ML2.measure('/music/a.mp3', today='2026-12-14', run=run)
+        self.assertEqual(got, {'tool': 'ffmpeg', 'version': '8.0.1', 'model': 'ebur128', 'date': '2026-12-14', 'lufs': -14.2, 'lra': 5.4, 'truePeak': -0.3})
+        cmd = [c for c in run.calls if '-version' not in c][0]
+        self.assertIn('ebur128=peak=true:dualmono=true', cmd)                    # the file as it is, a mono one as it sounds on two speakers
+        self.assertNotIn('-ac', cmd)                                             # no downmix
+        self.assertEqual(cmd[cmd.index('-i') + 1], '/music/a.mp3')
+
+    def test_a_file_ffmpeg_cannot_read_is_an_error_a_silent_one_is_none_and_a_missing_ffmpeg_says_how_to_install_it(self):
+        with mock.patch('shutil.which', return_value='/x/ffmpeg'):
+            with self.assertRaises(ML2.LoudnessError) as c:
+                ML2.measure('/music/a.mp3', run=self.run_stub('a.mp3: Invalid data found when processing input', code=1))
+            self.assertIn('could not measure a.mp3', str(c.exception))
+            self.assertIsNone(ML2.measure('/music/a.mp3', run=self.run_stub(SUMMARY_8.replace('-14.2', '-70.0'))))
+        with mock.patch('shutil.which', return_value=None), self.assertRaises(ML2.LoudnessError) as c:
+            ML2.measure('/music/a.mp3')
+        self.assertIn('brew install ffmpeg', str(c.exception))
+
+    def test_the_ebur128_filter_is_found_in_the_list_of_filters_or_reported_missing(self):
+        listing = ' ... aresample        A->A       Resample audio data.\n ... ebur128           N->N       EBU R128 scanner.\n ... volume            A->A       Change input volume.\n'
+        stub = lambda text: (lambda cmd, **kw: types.SimpleNamespace(returncode=0, stdout=text, stderr=''))
+        self.assertTrue(ML2.has_filter(run=stub(listing)))
+        self.assertFalse(ML2.has_filter(run=stub(listing.replace('ebur128', 'volumedetect'))))
+        self.assertFalse(ML2.has_filter(run=stub('')))
+        self.assertFalse(ML2.has_filter(ffmpeg='/no/such/ffmpeg'))
+
+    @unittest.skipUnless(HAVE['ffmpeg'], 'needs ffmpeg')
+    def test_real_ffmpeg_reads_a_tone_and_a_tone_20_db_lower_20_lu_lower(self):
+        with tempfile.TemporaryDirectory() as d:
+            loud, quiet, silent = (os.path.join(d, n) for n in ('loud.wav', 'quiet.wav', 'silent.wav'))
+            for path, vol in ((loud, '-6dB'), (quiet, '-26dB')):
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'sine=frequency=997:duration=8:sample_rate=48000', '-af', f'volume={vol}',
+                                '-ac', '2', path], check=True)
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-t', '3', silent], check=True)
+            a, b = ML2.measure(loud, today=TODAY), ML2.measure(quiet, today=TODAY)
+            self.assertAlmostEqual(a['lufs'] - b['lufs'], 20.0, delta=0.3)
+            self.assertLess(a['truePeak'], 0.0)
+            self.assertAlmostEqual(a['lra'], 0.0, delta=0.5)                      # a steady tone has no range
+            self.assertIsNone(ML2.measure(silent))
+
+    @unittest.skipUnless(HAVE['ffmpeg'], 'needs ffmpeg')
+    def test_real_ffmpeg_reads_a_mono_file_like_the_same_sound_in_both_channels(self):
+        with tempfile.TemporaryDirectory() as d:
+            mono, both = os.path.join(d, 'mono.wav'), os.path.join(d, 'both.wav')
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'sine=frequency=997:duration=8:sample_rate=48000', '-af', 'volume=-14dB',
+                            '-ac', '1', mono], check=True)
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mono, '-af', 'pan=stereo|c0=c0|c1=c0', both], check=True)      # full level in both channels
+            self.assertAlmostEqual(ML2.measure(mono)['lufs'], ML2.measure(both)['lufs'], delta=0.2)      # without dualmono the mono file reads 3 LU lower
+
+
+# ---------- the words heard, compared with the texts ----------
+TEXTS = {
+    'en:prayers/one': {'lang': 'en', 'paras': ['O God, guide me to the shore of the endless sea and make my heart a lamp for the pilgrims who wander in the night',
+                                               None]},
+    'en:prayers/two': {'lang': 'en', 'paras': ['Blessed is the spot and the house and the place and the city where mention of God hath been made and glorified is His name']},
+    'en:prayers/three': {'lang': 'en', 'paras': ['Praise be to Thee who hast opened the gates of mercy upon the faces of the weary and clothed the earth with the dawn']},
+    'es:oraciones/uno': {'lang': 'es', 'paras': ['Dios mio guiame a la orilla del mar infinito y haz de mi corazon una lampara para los peregrinos que caminan en la noche']},
+}
+SUNG_ONE = ' '.join(TEXTS['en:prayers/one']['paras'][0:1])
+
+
+def ref(key):
+    lang, rest = key.split(':')
+    work, section = rest.split('/')
+    return {'lang': lang, 'work': work, 'section': section, 'paras': [0]}
+
+
+class LyricsMatching(unittest.TestCase):
+    def setUp(self):
+        self.c = LM.Corpus(TEXTS)
+
+    def test_the_words_of_the_stated_text_resemble_it_and_nothing_else_does(self):
+        r = self.c.compare(SUNG_ONE, [ref('en:prayers/one')], lang='en')
+        self.assertEqual(r['verdict'], 'resembles')
+        self.assertEqual(r['closest'][0]['text'], 'en:prayers/one')
+        self.assertGreater(r['stated']['en:prayers/one'], 0.9)
+        self.assertLess(r['closest'][1]['score'], 0.25)
+
+    def test_a_chorus_sung_three_times_scores_like_one_and_a_garbled_line_still_resembles(self):
+        once = self.c.compare(SUNG_ONE, [ref('en:prayers/one')], lang='en')['stated']['en:prayers/one']
+        thrice = self.c.compare(' '.join([SUNG_ONE] * 3), [ref('en:prayers/one')], lang='en')['stated']['en:prayers/one']
+        self.assertAlmostEqual(once, thrice, delta=0.02)
+        garbled = 'O Gad guide me to the shore of the endles see and mak my hart a lamp for the pilgrims who wonder in the nite'
+        r = self.c.compare(garbled, [ref('en:prayers/one')], lang='en')
+        self.assertEqual(r['verdict'], 'resembles')
+        self.assertGreater(r['stated']['en:prayers/one'], 0.5)
+
+    def test_words_that_look_like_another_text_than_the_stated_one_are_said_to_differ(self):
+        r = self.c.compare(TEXTS['en:prayers/two']['paras'][0], [ref('en:prayers/one')], lang='en')
+        self.assertEqual((r['verdict'], r['closest'][0]['text']), ('differs', 'en:prayers/two'))
+        self.assertLess(r['stated']['en:prayers/one'], 0.3)
+
+    def test_words_that_are_in_no_text_resemble_none_and_a_record_that_names_no_text_only_gets_a_lead(self):
+        talk = 'we went down to the market on a rainy day and bought some bread and cheese for the picnic by the river'
+        self.assertEqual(self.c.compare(talk, [ref('en:prayers/one')], lang='en')['verdict'], 'none')
+        r = self.c.compare(SUNG_ONE, [], lang='en')
+        self.assertEqual((r['verdict'], r['closest'][0]['text'], r['stated']), ('unclear', 'en:prayers/one', {}))
+
+    def test_too_little_heard_proves_nothing_and_nothing_heard_is_none(self):
+        r = self.c.compare('O God guide me', [ref('en:prayers/one')], lang='en')
+        self.assertEqual(r['verdict'], 'unclear')
+        self.assertIsNone(self.c.compare('', [], lang='en'))
+        self.assertIsNone(self.c.compare('...', [], lang='en'))
+
+    def test_only_texts_of_the_language_heard_are_candidates_but_a_named_text_is_always_compared(self):
+        r = self.c.compare(TEXTS['es:oraciones/uno']['paras'][0], [ref('en:prayers/one')], lang='es')
+        self.assertEqual(r['closest'][0]['text'], 'es:oraciones/uno')
+        self.assertIn('en:prayers/one', r['stated'])                           # the record names an English text; it is compared and scores low
+        self.assertEqual({c['text'] for c in r['closest']}, {'es:oraciones/uno', 'en:prayers/one'})
+
+    def test_a_paragraph_the_catalog_does_not_hold_is_ignored_and_a_text_the_record_names_that_is_missing_is_skipped(self):
+        r = self.c.compare(SUNG_ONE, [ref('en:prayers/one'), ref('en:prayers/missing')], lang='en')
+        self.assertEqual(list(r['stated']), ['en:prayers/one'])
+
+    def test_nothing_of_the_transcript_is_in_the_answer(self):
+        transcript = 'zebra quiver ' + SUNG_ONE + ' xylophone'
+        r = self.c.compare(transcript, [ref('en:prayers/one')], lang='en')
+        text = json.dumps(r)
+        for word in ('zebra', 'quiver', 'xylophone', 'shore', 'pilgrims'):
+            self.assertNotIn(word, text)
+        self.assertEqual(set(r), {'grams', 'closest', 'stated', 'verdict'})
+
+    def test_a_long_text_does_not_contain_a_sentence_by_chance(self):
+        long_text = ' '.join(f'{w} of the {w2} and the {w}' for w, w2 in zip('abcdefghij' * 40, 'klmnopqrst' * 40))
+        c = LM.Corpus({**TEXTS, 'en:prayers/long': {'lang': 'en', 'paras': [long_text, SUNG_ONE]}})
+        talk = 'we went down to the market on a rainy day and bought some bread and cheese for the picnic by the river'
+        self.assertEqual(c.compare(talk, [], lang='en')['verdict'], 'none')
+
+    def test_the_rules_of_the_file_move_the_lines(self):
+        garbled = 'O Gad guide me to the shore of the endles see and mak my hart a lamp'
+        self.assertEqual(self.c.compare(garbled, [ref('en:prayers/one')], lang='en', rules={'resemblesFrom': 0.99, 'minGrams': 10})['verdict'], 'none')
+
+    def test_with_forty_percent_of_the_words_wrong_the_catalogs_own_texts_are_still_recognised(self):
+        texts = read_json(os.path.join(CATALOG, 'texts.json'))
+        corpus = LM.Corpus(texts)
+        import random
+        rng = random.Random(11)
+        picked = [k for k, v in texts.items() if v['lang'] == 'en' and len(LM.words(LM.text_of(v))) >= 30][:12]
+        hits = 0
+        for k in picked:
+            sung = ' '.join(LM.text_of(texts[k]).split()[:70])
+            noisy = ' '.join(w for w in sung.split() if rng.random() > 0.2)                  # a fifth of the words lost ...
+            noisy = ' '.join((w[:-2] + 'es') if len(w) > 3 and rng.random() < 0.2 else w for w in noisy.split())   # ... and a fifth garbled
+            r = corpus.compare(noisy + ' ' + noisy[:len(noisy) // 2], [ref(k)], lang='en')
+            hits += r['verdict'] == 'resembles'
+        self.assertEqual(hits, len(picked))
+        self.assertEqual(corpus.compare('hello world this is a song about nothing in particular at all and we sing la la la about the weather today',
+                                        [], lang='en')['verdict'], 'none')
+
+
+# ---------- more than one listener per file: blocks measured in the process, and listeners with a worker of their own ----------
+def lang_block(**over):
+    return {'tool': 'whisper.cpp', 'version': '1.8.0', 'model': 'large-v3-turbo', 'date': TODAY, 'windows': 5, 'voiced': 4,
+            'languages': {'en': 0.93}, 'detected': 'en', 'confidence': 0.93, 'agreement': 1.0, **over}
+
+
+class RunMore(unittest.TestCase):
+    setUp, tearDown, run_, store, record, tree = Run.setUp, Run.tearDown, Run.run_, Run.store, Run.record, Run.tree
+
+    def song(self, content=b'one'):
+        return fake_audio(self.inbox, 'alpha-band-first-song.mp3', content)
+
+    def with_loudness(self, lufs=-14.2, bpm=68.4):
+        self.m.audio = lambda p, here=None: {'audio': {'seconds': 200.0, 'rmsDb': -18.0, 'peakDb': -1.0, 'dynamicRangeDb': 9.0},
+                                  'loudness': {'tool': 'ffmpeg', 'version': '8.0.1', 'model': 'ebur128', 'date': TODAY, 'lufs': lufs, 'lra': 5.4, 'truePeak': -0.3},
+                                  'tempo': tempo_block(bpm, 0.82)}
+
+    def test_loudness_is_stored_between_the_audio_and_the_tempo_in_a_fixed_order(self):
+        self.with_loudness()
+        self.song()
+        self.run_(measure_blocks=('audio', 'loudness'))
+        self.assertEqual(list(self.store()['alpha-band-first-song']), ['sha256', 'measuredOn', 'url', 'audio', 'loudness', 'tempo'])
+        self.assertEqual(self.store()['alpha-band-first-song']['loudness']['lufs'], -14.2)
+
+    def test_a_block_added_later_is_added_alone_and_what_was_measured_before_is_not_replaced(self):
+        self.song()
+        self.run_()                                                            # the first run knew no loudness
+        self.assertNotIn('loudness', self.store()['alpha-band-first-song'])
+        self.with_loudness(bpm=140.0)                                          # a tempo the next listening would say: it must not replace the first
+        self.song()
+        result, _ = self.run_(measure_blocks=('audio', 'loudness'))
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual(result['files'][0]['status'], 'measured')
+        self.assertEqual((e['loudness']['lufs'], e['tempo']['bpm']), (-14.2, 68.4))
+        self.assertEqual(list(e), ['sha256', 'measuredOn', 'url', 'audio', 'loudness', 'tempo'])
+        self.song()
+        result, _ = self.run_(measure_blocks=('audio', 'loudness'))
+        self.assertEqual(result['files'][0]['status'], 'skipped')              # nothing lacks now
+
+    def test_the_measuring_function_is_told_which_blocks_to_make_so_a_backfill_does_not_run_the_beat_tracker_again(self):
+        seen = []
+        loud = {'tool': 'ffmpeg', 'version': '8.0.1', 'model': 'ebur128', 'date': TODAY, 'lufs': -14.2, 'lra': 5.4, 'truePeak': -0.3}
+
+        def measure(path, here):
+            seen.append(list(here))
+            got = {'loudness': loud} if 'loudness' in here else {}
+            if 'audio' in here:
+                got.update(audio={'seconds': 200.0, 'rmsDb': -18.0, 'peakDb': -1.0, 'dynamicRangeDb': 9.0}, tempo=tempo_block(68.4, 0.82))
+            return got
+        self.song()
+        self.run_(measure_fn=measure, measure_blocks=('audio', 'loudness'))
+        self.assertEqual(seen, [['audio', 'loudness']])
+        s = measured.load_store(self.cat)
+        del s['records']['alpha-band-first-song']['loudness']                    # measured before loudness was known
+        measured.write_text_atomic(os.path.join(self.cat, 'measurements.json'), measured.dump_store(s))
+        self.song()
+        self.run_(measure_fn=measure, measure_blocks=('audio', 'loudness'))
+        self.assertEqual(seen, [['audio', 'loudness'], ['loudness']])
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual((e['loudness']['lufs'], e['tempo']['bpm'], e['audio']['seconds']), (-14.2, 68.4, 200.0))
+        self.song()
+        self.run_(measure_fn=measure, measure_blocks=('audio', 'loudness'), force=True)
+        self.assertEqual(seen[-1], ['audio', 'loudness'])                          # forced: everything again
+
+    def test_a_listener_with_a_worker_stores_its_block_once_and_runs_again_only_when_forced(self):
+        calls = []
+
+        def language(path, record):
+            calls.append((os.path.basename(path), record['id']))
+            return lang_block()
+        self.song()
+        self.run_(extras={'language': language})
+        self.assertEqual(calls, [('alpha-band-first-song.mp3', 'alpha-band-first-song')])
+        self.assertEqual(list(self.store()['alpha-band-first-song']), ['sha256', 'measuredOn', 'url', 'audio', 'tempo', 'language'])
+        self.song()
+        self.assertEqual(self.run_(extras={'language': language})[0]['files'][0]['status'], 'skipped')
+        self.song()
+        self.run_(extras={'language': language}, force=True)
+        self.assertEqual(len(calls), 2)
+
+    def test_one_listening_can_make_two_blocks_and_is_asked_only_for_the_ones_a_file_still_lacks(self):
+        calls = []
+
+        def whisper(path, record, need):
+            calls.append(list(need))
+            return {n: (lang_block() if n == 'language' else lyrics_block('resembles', {'en:prayers/one': 0.9}, [{'text': 'en:prayers/one', 'score': 0.9}])) for n in need}
+        self.song()
+        self.run_(extras={('language', 'lyrics'): whisper})
+        self.assertEqual(calls, [['language', 'lyrics']])
+        self.assertEqual(list(self.store()['alpha-band-first-song']), ['sha256', 'measuredOn', 'url', 'audio', 'tempo', 'language', 'lyrics'])
+        s = measured.load_store(self.cat)
+        del s['records']['alpha-band-first-song']['lyrics']                      # the language was listened to earlier; the words were not
+        measured.write_text_atomic(os.path.join(self.cat, 'measurements.json'), measured.dump_store(s))
+        self.song()
+        self.run_(extras={('language', 'lyrics'): whisper})
+        self.assertEqual(calls, [['language', 'lyrics'], ['lyrics']])
+        self.song()
+        self.assertEqual(self.run_(extras={('language', 'lyrics'): whisper})[0]['files'][0]['status'], 'skipped')
+        self.assertEqual(len(calls), 2)
+
+    def test_a_listener_that_finds_nothing_leaves_no_block_and_no_complaint(self):
+        self.song()
+        result, _ = self.run_(extras={'language': lambda p, r: None})
+        self.assertNotIn('language', self.store()['alpha-band-first-song'])
+        self.assertNotIn('partial', result['files'][0])
+
+    def test_a_listener_that_fails_costs_only_its_own_block_and_the_file_stays_for_the_next_run(self):
+        def boom(path, record):
+            raise RuntimeError('the model was not found')
+        self.song()
+        result, report = self.run_(extras={'language': boom})
+        f = result['files'][0]
+        self.assertEqual(f['status'], 'measured')
+        self.assertEqual(f['partial'], ['language: RuntimeError: the model was not found'])
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual((e['audio']['seconds'], e['tempo']['bpm'], 'language' in e), (200.0, 68.4, False))
+        self.assertTrue(os.path.exists(os.path.join(self.inbox, 'alpha-band-first-song.mp3')))      # not moved
+        self.assertIn('## Measured in part', report)
+        self.assertIn('language: RuntimeError: the model was not found', report)
+        calls = len(self.m.audio_calls)
+        result, report = self.run_(extras={'language': lambda p, r: lang_block()})                  # fixed: only the missing block is made
+        self.assertEqual(len(self.m.audio_calls), calls)
+        self.assertEqual(self.store()['alpha-band-first-song']['language']['detected'], 'en')
+        self.assertFalse(os.path.exists(os.path.join(self.inbox, 'alpha-band-first-song.mp3')))
+        self.assertTrue(os.path.exists(os.path.join(self.inbox, 'done', 'alpha-band-first-song.mp3')))
+        self.assertNotIn('Measured in part', report)
+
+    def test_essentia_that_fails_costs_only_its_own_block_too(self):
+        self.m.essentia = mock.Mock(side_effect=RuntimeError('Essentia (native) failed'))
+        self.song()
+        result, _ = self.run_(essentia=True)
+        self.assertEqual(result['files'][0]['partial'], ['essentia, key: RuntimeError: Essentia (native) failed'])
+        self.assertEqual(self.store()['alpha-band-first-song']['tempo']['bpm'], 68.4)
+        self.assertEqual({'essentia', 'key'} & set(self.store()['alpha-band-first-song']), set())
+
+    def test_essentia_and_the_key_come_from_one_listening_and_are_stored_in_a_fixed_order(self):
+        self.song()
+        result, report = self.run_(essentia=True)
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual(list(e), ['sha256', 'measuredOn', 'url', 'audio', 'tempo', 'key', 'essentia'])
+        self.assertEqual(self.m.essentia_calls, ['alpha-band-first-song.mp3'])
+        self.assertEqual((e['key']['tonic'], e['key']['mode'], e['essentia']['scores']['acoustic']['value']), ('D', 'minor', 0.91))
+        self.assertIn('| alpha-band-first-song | - | D minor (0.64) | acoustic 0.91 | - | - |', report)           # the report says what was heard
+        self.assertIn('Non-Music---Religious', report)
+
+    def test_a_key_the_worker_could_not_find_is_left_out_with_a_warning_and_essentia_is_not_asked_again_for_it(self):
+        calls = []
+
+        def essentia(path):
+            calls.append(path)
+            return {'essentia': {'version': '2.1b6.dev1389', 'date': TODAY, 'models': {'genres': genres({'Folk, World, & Country---Folk': 0.7})}}, 'unmapped': [],
+                    'key': None, 'warnings': ['Essentia left out key: ValueError: no pitch']}
+        self.song()
+        _, report = self.run_(essentia_fn=essentia)
+        self.assertNotIn('key', self.store()['alpha-band-first-song'])
+        self.assertIn('## Warnings', report)
+        self.assertIn('- Essentia left out key: ValueError: no pitch', report)
+        self.song()
+        result, _ = self.run_(essentia_fn=essentia)
+        self.assertEqual((result['files'][0]['status'], len(calls)), ('skipped', 1))
+
+    def test_an_essentia_function_that_returns_the_old_pair_still_works_and_makes_no_key(self):
+        pair = lambda path: ({'version': '2.1b6.dev1389', 'date': TODAY, 'models': {'genres': genres({'Folk, World, & Country---Folk': 0.7})}},
+                             [{'field': 'genres', 'model': 'm', 'label': 'Non-Music---Religious', 'confidence': 0.55}])
+        self.song()
+        _, report = self.run_(essentia_fn=pair)
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual(('essentia' in e, 'key' in e), (True, False))
+        self.assertIn('Non-Music---Religious', report)
+
+    def test_the_warnings_of_a_run_are_those_of_the_fetch_manifest_and_those_of_essentia_together_and_each_once(self):
+        with open(os.path.join(self.inbox, 'fetched.json'), 'w') as f:
+            f.write('{broken')
+        warn = lambda path: {'essentia': None, 'unmapped': [], 'key': None, 'warnings': ['Essentia left out danceability: RuntimeError: x']}
+        self.song()
+        self.song(b'two')
+        fake_audio(self.inbox, 'beta-choir-second-song.mp3', b'three')
+        result, report = self.run_(essentia_fn=warn)
+        self.assertEqual(len(result['warnings']), 2)
+        self.assertEqual(report.count('Essentia left out danceability'), 1)
+        self.assertIn('Where fetched files came from is not recorded this time', report)
+
+    def test_a_later_listener_adds_its_block_to_an_entry_without_losing_where_the_file_was_fetched_from(self):
+        p = self.song()
+        fetched = {'url': 'https://www.youtube.com/watch?v=AAAAAAAAAAA', 'on': '2026-12-01', 'by': 'yt-dlp 2026.12.01'}
+        store = {'records': {'alpha-band-first-song': {'sha256': analyzer.sha256_of(p), 'measuredOn': TODAY, 'url': fetched['url'], 'fetched': fetched,
+                                                       'audio': {'seconds': 200.0}, 'tempo': tempo_block(130.0, 0.8)}}}
+        with open(os.path.join(self.cat, 'measurements.json'), 'w', encoding='utf-8') as f:
+            f.write(measured.dump_store(store))
+        result, _ = self.run_(extras={'language': lambda p, r: lang_block()})                    # a folder without fetched.json: a backfill
+        e = self.store()['alpha-band-first-song']
+        self.assertEqual((result['files'][0]['status'], e['fetched'], e['language']['detected'], e['tempo']['bpm']), ('measured', fetched, 'en', 130.0))
+
+    def test_the_key_cell_of_the_report_says_a_key_a_tonic_alone_no_clear_key_and_none(self):
+        cell = lambda **kw: analyzer.heard(entry(**kw), rec())[1]
+        self.assertEqual(cell(key=key_block('D', 'minor', 0.64)), 'D minor (0.64)')
+        self.assertEqual(cell(key=key_block('D', None, 0.32)), 'D, mode unclear (0.32)')
+        self.assertEqual(cell(key={**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None}), 'no clear key')
+        self.assertEqual(cell(), '-')
+        self.assertEqual(analyzer.heard(entry(essentia={**ess(), 'scores': {'acoustic': {'model': 'm', 'value': 0.912}, 'arousal': {'model': 'm', 'value': 3.0}}}), rec())[2], 'acoustic 0.91, arousal 3')
+
+    def test_the_report_lists_what_was_heard_names_the_listeners_and_repeats_a_disagreeing_language_with_both_sides(self):
+        self.with_loudness()
+        self.song()
+        result, report = self.run_(measure_blocks=('audio', 'loudness'), listening=('language: whisper.cpp large-v3-turbo',),
+                                   extras={'language': lambda p, r: lang_block(detected='es', confidence=0.88),
+                                           'lyrics': lambda p, r: lyrics_block('none', {}, [{'text': 'en:prayers/two', 'score': 0.2}])})
+        self.assertIn('; language: whisper.cpp large-v3-turbo. After a file is handled', report)
+        self.assertIn('## What was heard', report)
+        self.assertIn('| alpha-band-first-song | -14.2 LUFS, range 5.4 LU | - | - | es 0.88 (stated en) | none (best en:prayers/two 0.20) |', report)
+        self.assertIn('## Disagrees with a stated value', report)
+        self.assertRegex(report, r'\| alpha-band-first-song \| lang \| the catalog says "en"; the singing sounds "es"')
+        self.assertEqual(self.record('alpha-band-first-song')['lang'], 'en')
+
+    def test_a_report_with_nothing_of_the_new_kinds_has_no_table_of_what_was_heard(self):
+        self.song()
+        _, report = self.run_()
+        self.assertNotIn('What was heard', report)
+
+    def test_a_dry_run_says_which_blocks_it_would_add(self):
+        self.song()
+        self.run_()
+        self.song()
+        result, report = self.run_(dry_run=True, extras={'language': lambda p, r: lang_block()}, measure_blocks=('audio', 'loudness'))
+        self.assertEqual(result['files'][0]['plan'], 'add loudness, language')
+        self.assertIn('would add loudness, language', report)
+        self.assertNotIn('language', self.store()['alpha-band-first-song'])
+
+    def test_a_different_file_for_the_record_drops_the_blocks_of_the_old_one_even_when_a_listener_is_off(self):
+        self.song(b'one')
+        self.run_(extras={'language': lambda p, r: lang_block()})
+        self.song(b'two')
+        self.run_()                                                            # the language listener is not on this time
+        self.assertNotIn('language', self.store()['alpha-band-first-song'])
+
+
+# ---------- what the sung language and the sung words say about the record ----------
+CTX = {'id': 'test-song', 'url': URL, 'sha256': SHA}
+LANG_RULES = {'language': {'minConfidence': 0.6, 'minAgreement': 0.5, 'ignoreWhenInstrumentalFrom': 0.8,
+                           'engines': [{'match': 'whisper', 'languages': ['en', 'es', 'fa', 'ar', 'hi', 'ur', 'pt']}], 'closeLanguages': [['hi', 'ur'], ['es', 'pt']]}}
+
+
+class SungLanguage(unittest.TestCase):
+    def notes(self, stated, block, **more):
+        r = rec(lang=stated)
+        before = copy.deepcopy(r)
+        out = measured.language_notes(r, entry(language=block, **more), LANG_RULES, CTX)
+        self.assertEqual(r, before)                                            # a note, never a change
+        return out
+
+    def test_the_language_heard_that_is_the_stated_one_agrees(self):
+        n = self.notes('en', lang_block())
+        self.assertEqual(kinds(n), ['agrees'])
+        self.assertIn('as the catalog says', n[0]['text'])
+
+    def test_a_clear_other_language_is_a_disagreement_with_both_languages_and_the_proof_in_the_note(self):
+        n = self.notes('en', lang_block(detected='es', confidence=0.88, languages={'es': 0.88, 'en': 0.05}))
+        self.assertEqual((kinds(n), n[0]['field']), (['disagrees'], 'lang'))
+        for part in ('"en"', '"es"', '0.88', 'whisper.cpp large-v3-turbo', '4 of 5 windows', 'the catalog is not changed'):
+            self.assertIn(part, n[0]['text'])
+
+    def test_an_uncertain_or_a_close_language_is_only_a_suggestion(self):
+        self.assertEqual(kinds(self.notes('en', lang_block(detected='es', confidence=0.45))), ['suggested'])
+        self.assertEqual(kinds(self.notes('en', lang_block(detected='es', confidence=0.9, agreement=0.4))), ['suggested'])
+        close = self.notes('ur', lang_block(detected='hi', confidence=0.95))
+        self.assertEqual(kinds(close), ['suggested'])
+        self.assertIn('close to it', close[0]['text'])
+
+    def test_nothing_is_said_when_nothing_was_sung_the_recording_is_instrumental_or_the_engine_lacks_the_stated_language(self):
+        self.assertEqual(self.notes('en', lang_block(detected=None, confidence=0.0, voiced=0)), [])
+        instrumental = {'essentia': ess(voice={'model': 'voice_instrumental-discogs-effnet-1', 'labels': {'instrumental': 0.93, 'voice': 0.07}})}
+        self.assertEqual(self.notes('en', lang_block(detected='es', confidence=0.9), **instrumental), [])
+        self.assertEqual(self.notes('zu', lang_block(detected='sw', confidence=0.9)), [])           # Zulu: the engine cannot name it
+        self.assertEqual(self.notes('en', lang_block(detected='en')) != [], True)
+        self.assertEqual(measured.language_notes(rec(lang=None), entry(language=lang_block()), LANG_RULES, CTX), [])
+        self.assertEqual(measured.language_notes(rec(), entry(), LANG_RULES, CTX), [])
+
+    def test_the_engine_is_found_by_a_part_of_its_tool_or_model_name_and_an_unknown_engine_is_compared_with_every_language(self):
+        for tool, model in (('whisper.cpp', 'ggml-large-v3-turbo'), ('faster-whisper', 'large-v3'), ('mlx-whisper', 'mlx-community/x'), ('x', 'Whisper-small')):
+            self.assertEqual(measured.engine_languages({'tool': tool, 'model': model}, LANG_RULES['language']), ['en', 'es', 'fa', 'ar', 'hi', 'ur', 'pt'])
+        self.assertIsNone(measured.engine_languages({'tool': 'speechbrain', 'model': 'voxlingua107'}, LANG_RULES['language']))
+        n = measured.language_notes(rec(lang='zu'), entry(language=lang_block(tool='speechbrain', model='voxlingua107', detected='sw', confidence=0.9)), LANG_RULES, CTX)
+        self.assertEqual(kinds(n), ['disagrees'])                                  # this engine was not said to lack Zulu: it is compared
+
+    def test_the_rules_of_the_catalog_say_what_whisper_can_name_and_a_stated_zulu_is_not_checked(self):
+        eng = RULES['language']['engines'][0]
+        self.assertEqual(eng['match'], 'whisper')
+        self.assertEqual(len(eng['languages']), 100)
+        for code in ('en', 'es', 'fa', 'ar', 'hi', 'ur', 'zh', 'ja', 'sw', 'cy', 'lo', 'ne'):
+            self.assertIn(code, eng['languages'])
+        for code in ('zu', 'xh', 'ss', 'bi'):
+            self.assertNotIn(code, eng['languages'])                              # the languages of the catalog Whisper cannot name
+        b = lang_block(detected='sw', confidence=0.95)
+        self.assertEqual(measured.language_notes(rec(lang='zu'), entry(language=b), RULES, CTX), [])
+        self.assertEqual(kinds(measured.language_notes(rec(lang='en'), entry(language=b), RULES, CTX)), ['disagrees'])
+
+    def test_a_record_with_a_language_and_a_language_block_comes_out_of_apply_unchanged(self):
+        r = rec(lang='en')
+        before = copy.deepcopy(r)
+        notes = measured.apply_to_record(r, entry(language=lang_block(detected='es', confidence=0.9)), RULES, VOCAB)
+        self.assertEqual(r, before)
+        self.assertEqual([n['kind'] for n in notes if n['field'] == 'lang'], ['disagrees'])
+
+
+def lyrics_block(verdict, stated=None, closest=None, **over):
+    return {'tool': 'whisper.cpp', 'version': '1.8.0', 'model': 'large-v3-turbo', 'date': TODAY, 'language': 'en', 'windows': 5, 'grams': 210, 'verdict': verdict,
+            'stated': stated or {}, 'closest': closest or [], **over}
+
+
+class SungWords(unittest.TestCase):
+    ONE = {'lang': 'en', 'work': 'prayers', 'section': 'one', 'paras': [0]}
+
+    def notes(self, block, texts=(ONE,)):
+        r = rec(texts=list(texts))
+        before = copy.deepcopy(r)
+        out = measured.lyrics_notes(r, entry(lyrics=block), RULES, CTX)
+        self.assertEqual(r, before)
+        return out
+
+    def test_words_that_resemble_the_stated_text_agree(self):
+        n = self.notes(lyrics_block('resembles', {'en:prayers/one': 0.82}, [{'text': 'en:prayers/one', 'score': 0.82}]))
+        self.assertEqual((kinds(n), n[0]['field']), (['agrees'], 'texts'))
+
+    def test_words_that_look_more_like_another_text_disagree_naming_both(self):
+        n = self.notes(lyrics_block('differs', {'en:prayers/one': 0.12}, [{'text': 'en:prayers/two', 'score': 0.91}]))
+        self.assertEqual(kinds(n), ['disagrees'])
+        for part in ('en:prayers/one 0.12', 'en:prayers/two', '0.91', 'the record is not changed'):
+            self.assertIn(part, n[0]['text'])
+
+    def test_no_resemblance_to_a_named_text_is_a_suggestion_to_look_and_none_to_a_record_that_names_no_text(self):
+        self.assertEqual(kinds(self.notes(lyrics_block('none', {'en:prayers/one': 0.05}, [{'text': 'en:prayers/three', 'score': 0.2}]))), ['suggested'])
+        self.assertEqual(self.notes(lyrics_block('none', {}, []), texts=()), [])
+
+    def test_a_record_that_names_no_text_gets_a_lead_when_the_closest_text_is_close(self):
+        n = self.notes(lyrics_block('unclear', {}, [{'text': 'en:prayers/two', 'score': 0.7}]), texts=())
+        self.assertEqual(kinds(n), ['suggested'])
+        self.assertIn('names no text', n[0]['text'])
+        self.assertEqual(self.notes(lyrics_block('unclear', {}, [{'text': 'en:prayers/two', 'score': 0.2}]), texts=()), [])
+        self.assertEqual(self.notes(lyrics_block('unclear', {'en:prayers/one': 0.2}, [])), [])
+
+    def test_no_word_that_was_sung_is_in_a_note_or_a_block(self):
+        r = rec(texts=[self.ONE])
+        notes = measured.lyrics_notes(r, entry(lyrics=lyrics_block('differs', {'en:prayers/one': 0.1}, [{'text': 'en:prayers/two', 'score': 0.9}])), RULES, CTX)
+        self.assertEqual(set(lyrics_block('resembles')) & {'text', 'transcript', 'words', 'lyrics'}, set())
+        self.assertNotIn('"words"', json.dumps(notes))
+
+
+# ---------- listening for the language: the vote, the worker (with a stand-in engine) and the analyzer's side (with a stand-in program) ----------
+def win(voice, **probs):
+    return {'voice': voice, 'probs': probs}
+
+
+class LanguageVote(unittest.TestCase):
+    def test_a_short_recording_is_one_stretch_and_a_long_one_gets_five_that_do_not_overlap_and_stay_inside(self):
+        self.assertEqual(LV.plan_windows(0), [])
+        self.assertEqual(LV.plan_windows(None), [])
+        self.assertEqual(LV.plan_windows(20), [(0.0, 20.0)])
+        self.assertEqual(LV.plan_windows(36), [(0.0, 36.0)])
+        self.assertEqual(LV.plan_windows(40), [(5.0, 30.0)])
+        self.assertEqual(LV.plan_windows(100), [(10.0, 30.0), (35.0, 30.0), (60.0, 30.0)])
+        long = LV.plan_windows(240)
+        self.assertEqual(len(long), 5)
+        for (a, la), (b, _) in zip(long, long[1:]):
+            self.assertLessEqual(a + la, b)
+        self.assertGreaterEqual(long[0][0], 24.0)
+        self.assertLessEqual(long[-1][0] + long[-1][1], 216.0)
+
+    def test_no_stretch_ever_lies_outside_the_recording(self):
+        for seconds in list(range(1, 130)) + [200, 301, 600, 1800]:
+            for start, length in LV.plan_windows(seconds):
+                self.assertGreaterEqual(start, 0.0, seconds)
+                self.assertLessEqual(start + length, seconds + 0.06, seconds)
+
+    def test_stretches_that_agree_give_a_clear_winner_with_full_agreement(self):
+        got = LV.vote([win(20, en=0.9, es=0.05), win(18, en=0.8, es=0.1), win(25, en=0.95, de=0.02)])
+        self.assertEqual((got['detected'], got['confidence'], got['agreement'], got['windows'], got['voiced']), ('en', 0.883, 1.0, 3, 3))
+        self.assertEqual(list(got), ['windows', 'voiced', 'languages', 'detected', 'confidence', 'agreement'])
+        self.assertEqual(got['languages']['en'], 0.883)
+
+    def test_a_split_vote_is_won_by_the_higher_mean_probability_and_agreement_says_how_split(self):
+        got = LV.vote([win(20, en=0.9), win(20, en=0.8), win(20, en=0.7), win(20, es=0.95), win(20, es=0.9)])
+        self.assertEqual((got['detected'], got['agreement']), ('en', 0.6))
+        self.assertAlmostEqual(got['confidence'], 0.48, places=2)                 # the mean over the five stretches, the others counting 0
+
+    def test_a_stretch_without_enough_voice_does_not_vote_and_without_any_there_is_no_language(self):
+        got = LV.vote([win(2.0, cy=0.9), win(30, en=0.7), win(4.9, nn=0.99)])
+        self.assertEqual((got['windows'], got['voiced'], got['detected']), (3, 1, 'en'))
+        none = LV.vote([win(0.0, cy=0.9), win(3.0, la=0.8)])
+        self.assertEqual(none, {'windows': 2, 'voiced': 0, 'languages': {}, 'detected': None, 'confidence': 0.0, 'agreement': 0.0})
+        self.assertEqual(LV.vote([])['detected'], None)
+        self.assertEqual(LV.vote([{'voice': 30, 'probs': {}}, {'voice': 30}])['voiced'], 0)          # a stretch the model said nothing about
+
+    def test_the_languages_kept_are_the_five_likeliest_over_one_percent_and_ties_go_by_code(self):
+        got = LV.vote([win(30, en=0.4, es=0.2, fr=0.15, de=0.1, it=0.08, pt=0.05, nl=0.004)])
+        self.assertEqual(list(got['languages']), ['en', 'es', 'fr', 'de', 'it'])
+        tie = LV.vote([win(30, fa=0.5, ar=0.5)])
+        self.assertEqual(tie['detected'], 'ar')
+
+
+class FakeEngine:
+    """What the worker asks of a speech model, answered from a table: no model, no audio."""
+
+    def __init__(self, voice, probs, words=None):
+        self.voice, self.probs, self.said, self.asked = list(voice), list(probs), list(words or []), []
+
+    def voice_seconds(self, chunk):
+        return self.voice.pop(0)
+
+    def languages(self, chunk):
+        return self.probs.pop(0)
+
+    def words(self, chunk, language):
+        self.asked.append(language)
+        return self.said.pop(0)
+
+
+class Samples:
+    """A recording that is only its length: a slice says which seconds it is."""
+
+    def __init__(self, seconds):
+        self.n = int(seconds * WW.RATE)
+
+    def __getitem__(self, s):
+        return (s.start / WW.RATE, s.stop / WW.RATE)
+
+
+class WhisperWorker(unittest.TestCase):
+    def listen(self, engine, seconds=100, **kw):
+        return WW.listen(engine, Samples(seconds), seconds, **kw)
+
+    def test_each_stretch_is_asked_for_its_voice_and_its_languages_and_no_words_without_lyrics(self):
+        e = FakeEngine([20.0, 0.4, 28.3], [{'en': 0.9}, {'cy': 0.3}, {'en': 0.8, 'es': 0.1}])
+        got = self.listen(e)
+        self.assertEqual([(w['start'], w['length'], w['voice']) for w in got['windows']], [(10.0, 30.0, 20.0), (35.0, 30.0, 0.4), (60.0, 30.0, 28.3)])
+        self.assertEqual(got['windows'][2]['probs'], {'en': 0.8, 'es': 0.1})
+        self.assertTrue(all('text' not in w for w in got['windows']))
+        self.assertIsNone(got['lyricsLanguage'])
+        self.assertEqual(e.asked, [])
+
+    def test_with_lyrics_the_words_of_the_stretches_with_a_voice_are_written_down_in_the_language_voted(self):
+        e = FakeEngine([20.0, 0.4, 28.3], [{'es': 0.9}, {'cy': 0.3}, {'es': 0.8}], words=['uno dos', 'tres cuatro'])
+        got = self.listen(e, lyrics=True, hint='en')
+        self.assertEqual((got['lyricsLanguage'], e.asked), ('es', ['es', 'es']))
+        self.assertEqual([w.get('text') for w in got['windows']], ['uno dos', None, 'tres cuatro'])
+
+    def test_when_the_vote_is_not_clear_the_language_the_catalog_states_is_used_and_without_one_nothing_is_written_down(self):
+        unsure = lambda: FakeEngine([20.0, 20.0], [{'en': 0.3, 'es': 0.2}, {'cy': 0.4}], words=['a b', 'c d'])
+        e = unsure()
+        got = self.listen(e, seconds=70, lyrics=True, hint='fa')
+        self.assertEqual((got['lyricsLanguage'], e.asked), ('fa', ['fa', 'fa']))
+        e = unsure()
+        got = self.listen(e, seconds=70, lyrics=True)
+        self.assertEqual((got['lyricsLanguage'], e.asked), (None, []))
+        self.assertTrue(all('text' not in w for w in got['windows']))
+
+    def test_the_worker_names_the_sentinel_the_default_model_and_reads_only_a_16khz_mono_wav(self):
+        self.assertEqual((WW.SENTINEL, WW.DEFAULT_MODEL), ('WHISPER-RESULT ', 'large-v3'))
+        self.assertEqual((MW.SENTINEL, MW.DEFAULTS['model']), (WW.SENTINEL, WW.DEFAULT_MODEL))
+        if not HAVE['numpy']:
+            self.skipTest('needs numpy')
+        with tempfile.TemporaryDirectory() as d:
+            good, bad = os.path.join(d, 'good.wav'), os.path.join(d, 'bad.wav')
+            write_wav(good, 0.25 * np.sin(2 * np.pi * 220 * np.arange(16000 * 2) / 16000), 16000)
+            write_wav(bad, 0.25 * np.sin(2 * np.pi * 220 * np.arange(22050) / 22050), 22050)
+            samples, seconds = WW.read_wav(good)
+            self.assertAlmostEqual(seconds, 2.0, places=3)
+            self.assertEqual(samples.dtype, np.float32)
+            self.assertLessEqual(abs(float(samples.max())), 0.26)
+            with self.assertRaises(ValueError):
+                WW.read_wav(bad)
+
+    def test_a_worker_without_faster_whisper_says_so_and_never_tries_the_network(self):
+        with mock.patch.dict(sys.modules, {'faster_whisper': None}):
+            found, fw = WW.problems('/nowhere', 'large-v3-turbo')
+        self.assertEqual(len(found), 1)
+        self.assertIn('faster-whisper cannot be imported', found[0])
+        self.assertIsNone(fw)
+        with open(os.path.join(HERE, 'whisper_worker.py'), encoding='utf-8') as f:
+            text = f.read()
+        self.assertIn('local_files_only=True', text)                           # the model is loaded from the folder, never fetched
+
+
+def fake_wav(src, out, sr, ffmpeg='ffmpeg'):
+    with open(out, 'wb') as f:
+        f.write(b'wav')
+
+
+STAND_IN = r'''
+import json, os, sys
+args = sys.argv[1:]
+if '--check' in args:
+    print('WHISPER-RESULT ' + json.dumps({'ok': MODE_OK, 'faster-whisper': '1.2.3', 'problems': PROBLEMS}))
+    sys.exit(0)
+if FAIL:
+    print('the words heard: ' + SECRET)                      # the answer that must never reach an error message
+    print('RuntimeError: the model broke', file=sys.stderr)
+    sys.exit(3)
+windows = [{'start': 10.0, 'length': 30.0, 'voice': 25.0, 'probs': {'es': 0.9, 'en': 0.05}}, {'start': 60.0, 'length': 30.0, 'voice': 2.0, 'probs': {'cy': 0.3}}]
+if '--lyrics' in args:
+    windows[0]['text'] = SECRET
+print('noise before')
+print('WHISPER-RESULT ' + json.dumps({'tool': 'faster-whisper', 'version': '1.2.3', 'model': args[args.index('--model') + 1], 'seconds': 100.0, 'took': 1.0,
+                                      'windows': windows, 'lyricsLanguage': 'es' if '--lyrics' in args else None, 'argv': args,
+                                      'env': {k: os.environ.get(k) for k in ('HF_HUB_OFFLINE', 'HF_HUB_DISABLE_TELEMETRY')}}))
+'''
+
+
+class MeasureWhisper(unittest.TestCase):
+    SECRET = 'O Dios guiame a la orilla del mar infinito'
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.worker = os.path.join(self.tmp, 'stand_in.py')
+        self.cfg = MW.settings(python=sys.executable, models=os.path.join(self.tmp, 'models'), model='tiny')
+        self.patches = [mock.patch.object(MW, 'WORKER', self.worker), mock.patch.object(MW, 'ffmpeg_wav', fake_wav)]
+        for p in self.patches:
+            p.start()
+        self.stand_in()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        shutil.rmtree(self.tmp)
+
+    def stand_in(self, ok=True, problems=(), fail=False):
+        with open(self.worker, 'w', encoding='utf-8') as f:
+            f.write(STAND_IN.replace('MODE_OK', repr(ok)).replace('PROBLEMS', repr(list(problems))).replace('FAIL', repr(fail)).replace('SECRET', repr(self.SECRET)))
+
+    def test_ready_when_the_worker_says_so_and_why_not_when_it_does_not(self):
+        self.assertEqual(MW.ready(self.cfg), (True, ''))
+        self.stand_in(ok=False, problems=['the model tiny is not in /x'])
+        self.assertEqual(MW.ready(self.cfg), (False, 'the model tiny is not in /x'))
+        self.assertEqual(MW.ready({**self.cfg, 'mode': 'off'}), (False, 'Whisper is switched off'))
+        ok, why = MW.ready({**self.cfg, 'python': os.path.join(self.tmp, 'no-such-python')})
+        self.assertFalse(ok)
+        self.assertIn('no Python for Whisper at', why)
+        self.assertIn('SETUP-MAC.md', why)
+        self.stand_in()
+        with open(self.worker, 'w') as f:
+            f.write('print("hello")\n')
+        ok, why = MW.ready(self.cfg)
+        self.assertFalse(ok)
+        self.assertIn('did not answer', why)
+
+    def test_the_settings_come_from_the_defaults_then_the_environment_then_the_caller(self):
+        s = MW.settings()
+        self.assertTrue(s['python'].endswith(os.path.join('Lostland', 'whisper-venv', 'bin', 'python')))
+        self.assertTrue(s['models'].endswith(os.path.join('Lostland', 'whisper-models')))
+        with mock.patch.dict(os.environ, {'LOSTLAND_WHISPER': 'off', 'LOSTLAND_WHISPER_MODEL': 'small', 'LOSTLAND_WHISPER_MODELS': '~/w'}):
+            s = MW.settings()
+            self.assertEqual((s['mode'], s['model'], s['models']), ('off', 'small', os.path.expanduser('~/w')))
+            self.assertEqual(MW.settings(model='medium', mode=None)['model'], 'medium')
+
+    def test_listening_passes_the_options_and_leaves_no_file_behind(self):
+        work = os.path.join(self.tmp, 'inbox')
+        os.makedirs(work)
+        raw = MW.listen(self.cfg, '/music/a.mp3', lyrics=True, hint='fa', work_dir=work)
+        argv = raw['argv']
+        self.assertEqual(argv[argv.index('--model') + 1], 'tiny')
+        self.assertEqual(argv[argv.index('--windows') + 1], '5')
+        self.assertEqual(argv[argv.index('--hint') + 1], 'fa')
+        self.assertIn('--lyrics', argv)
+        self.assertEqual(os.path.basename(argv[-1]), 'audio.wav')
+        self.assertEqual(os.listdir(work), [])
+        raw = MW.listen(self.cfg, '/music/a.mp3')
+        self.assertNotIn('--lyrics', raw['argv'])
+        self.assertNotIn('--hint', raw['argv'])
+
+    def test_the_worker_is_started_offline_and_without_telemetry(self):
+        self.assertEqual(MW.listen(self.cfg, '/music/a.mp3')['env'], {'HF_HUB_OFFLINE': '1', 'HF_HUB_DISABLE_TELEMETRY': '1'})
+
+    def test_the_candidates_go_to_the_worker_only_when_the_words_are_written_down(self):
+        argv = MW.listen(self.cfg, '/music/a.mp3', lyrics=True, hint='fa', candidates=['fa', 'en'])['argv']
+        self.assertEqual(argv[argv.index('--candidates') + 1], 'fa,en')
+        self.assertNotIn('--candidates', MW.listen(self.cfg, '/music/a.mp3', candidates=['fa', 'en'])['argv'])
+        self.assertNotIn('--candidates', MW.listen(self.cfg, '/music/a.mp3', lyrics=True)['argv'])
+
+    def test_a_restricted_language_block_keeps_what_the_vote_was_restricted_to_and_the_answer_without_it(self):
+        b = MW.language_block(MW.listen(self.cfg, '/music/a.mp3'), TODAY, candidates=['es', 'en'])
+        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'windows', 'voiced', 'voted', 'languages', 'detected', 'confidence', 'agreement', 'restrictedTo', 'open'])
+        self.assertEqual((b['detected'], b['confidence'], b['voted'], b['restrictedTo']), ('es', 0.947, 1, ['en', 'es']))
+        self.assertEqual(b['open'], {'detected': 'es', 'confidence': 0.9})
+        self.assertNotIn('restrictedTo', MW.language_block(MW.listen(self.cfg, '/music/a.mp3'), TODAY))
+
+    def test_the_check_gives_the_workers_answer_and_ready_is_made_from_it(self):
+        got, why = MW.check(self.cfg)
+        self.assertEqual((got['ok'], got['faster-whisper'], why), (True, '1.2.3', ''))
+        self.assertEqual(MW.check({**self.cfg, 'mode': 'off'}), (None, 'Whisper is switched off'))
+        self.assertIsNone(MW.check({**self.cfg, 'python': os.path.join(self.tmp, 'no-such-python')})[0])
+
+    def test_the_lines_doctor_prints_are_the_ones_the_scripts_take(self):
+        self.assertEqual(MW.install_line(), 'python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt')
+        self.assertEqual(MW.model_line('large-v3'), 'bash tasks/music-analyzer/fetch-whisper-model.sh')
+        self.assertEqual(MW.model_line('turbo'), 'bash tasks/music-analyzer/fetch-whisper-model.sh ~/Lostland/whisper-models turbo')
+
+    def test_a_worker_that_fails_gives_an_error_with_its_error_output_and_never_the_words_it_heard(self):
+        self.stand_in(fail=True)
+        with self.assertRaises(MW.WhisperError) as c:
+            MW.listen(self.cfg, '/music/a.mp3', lyrics=True)
+        self.assertIn('the model broke', str(c.exception))
+        self.assertNotIn(self.SECRET, str(c.exception))
+        self.assertNotIn('orilla', str(c.exception))
+
+    def test_a_worker_that_prints_nothing_to_read_is_an_error_and_a_slow_one_times_out(self):
+        with open(self.worker, 'w') as f:
+            f.write('print("not json")\n')
+        with self.assertRaises(MW.WhisperError) as c:
+            MW.listen(self.cfg, '/music/a.mp3')
+        self.assertIn('no answer', str(c.exception))
+        with open(self.worker, 'w') as f:
+            f.write('import time\ntime.sleep(30)\n')
+        with self.assertRaises(MW.WhisperError) as c:
+            MW.listen({**self.cfg, 'timeout': 1}, '/music/a.mp3')
+        self.assertIn('did not finish within 1 seconds', str(c.exception))
+
+    def test_the_language_block_is_the_vote_of_the_stretches_under_the_tool_that_heard_them(self):
+        raw = MW.listen(self.cfg, '/music/a.mp3')
+        b = MW.language_block(raw, TODAY)
+        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'windows', 'voiced', 'languages', 'detected', 'confidence', 'agreement'])
+        self.assertEqual((b['tool'], b['version'], b['model'], b['date']), ('faster-whisper', '1.2.3', 'tiny', TODAY))
+        self.assertEqual((b['windows'], b['voiced'], b['detected'], b['confidence'], b['agreement']), (2, 1, 'es', 0.9, 1.0))
+        self.assertIsNone(MW.language_block({'tool': 'x', 'version': '1', 'model': 'm', 'windows': []}, TODAY))
+
+    def test_the_lyrics_block_holds_scores_and_keys_and_not_one_word_of_what_was_heard(self):
+        corpus = LM.Corpus({**TEXTS, 'es:oraciones/dos': {'lang': 'es', 'paras': ['Bendito sea el lugar y la casa y el sitio y la ciudad donde se ha hecho mencion de Dios']}})
+        raw = MW.listen(self.cfg, '/music/a.mp3', lyrics=True)
+        record = rec(lang='es', texts=[{'lang': 'es', 'work': 'oraciones', 'section': 'uno', 'paras': [0]}])
+        b = MW.lyrics_block(raw, record, corpus, {'lyrics': {'minGrams': 10}}, TODAY)
+        self.assertEqual((b['language'], b['windows'], b['verdict']), ('es', 1, 'resembles'))
+        self.assertEqual(b['closest'][0]['text'], 'es:oraciones/uno')
+        self.assertEqual(list(b['stated']), ['es:oraciones/uno'])
+        text = json.dumps(b, ensure_ascii=False)
+        for word in self.SECRET.split():
+            if len(word) > 3:
+                self.assertNotIn(word, text)
+        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'language', 'windows', 'grams', 'verdict', 'stated', 'closest'])
+
+    def test_no_words_or_no_language_means_no_lyrics_block(self):
+        corpus = LM.Corpus(TEXTS)
+        raw = MW.listen(self.cfg, '/music/a.mp3')                              # without lyrics: no words, no language written in
+        self.assertIsNone(MW.lyrics_block(raw, rec(), corpus, {}, TODAY))
+        raw = MW.listen(self.cfg, '/music/a.mp3', lyrics=True)
+        self.assertIsNone(MW.lyrics_block({**raw, 'lyricsLanguage': None}, rec(), corpus, {}, TODAY))
+        self.assertIsNone(MW.lyrics_block({**raw, 'windows': [{'text': '  '}]}, rec(), corpus, {}, TODAY))
+
+
+class WhisperListener(unittest.TestCase):
+    """analyzer.whisper_listener: one listening makes the blocks that are needed, with the catalog's language as the hint."""
+
+    def setUp(self):
+        self.calls = []
+
+        def listen(cfg, path, lyrics=False, hint=None, work_dir=None):
+            self.calls.append({'lyrics': lyrics, 'hint': hint})
+            windows = [{'start': 10.0, 'length': 30.0, 'voice': 25.0, 'probs': {'en': 0.9}}]
+            if lyrics:
+                windows[0]['text'] = TEXTS['en:prayers/one']['paras'][0]
+            return {'tool': 'faster-whisper', 'version': '1.2.3', 'model': 'tiny', 'windows': windows, 'lyricsLanguage': 'en' if lyrics else None}
+        self.listen = listen
+        self.rules = RULES
+        self.record = rec(lang='en', texts=[ref('en:prayers/one')])
+
+    def make(self, lyrics):
+        return analyzer.whisper_listener({}, self.rules, TODAY, lyrics=lyrics, corpus=lambda: LM.Corpus(TEXTS), listen=self.listen)
+
+    def test_without_lyrics_only_the_language_is_made_and_the_catalogs_language_is_the_hint(self):
+        names, fn = self.make(False)
+        self.assertEqual(names, ('language',))
+        got = fn('/a.mp3', self.record, ['language'])
+        self.assertEqual(list(got), ['language'])
+        self.assertEqual(self.calls, [{'lyrics': False, 'hint': 'en'}])
+
+    def test_with_lyrics_one_listening_makes_both_blocks_and_only_what_is_still_needed(self):
+        names, fn = self.make(True)
+        self.assertEqual(names, ('language', 'lyrics'))
+        got = fn('/a.mp3', self.record, ['language', 'lyrics'])
+        self.assertEqual((got['language']['detected'], got['lyrics']['verdict']), ('en', 'resembles'))
+        self.assertEqual(len(self.calls), 1)
+        got = fn('/a.mp3', self.record, ['language'])                              # the words were compared before: not written down again
+        self.assertEqual(list(got), ['language'])
+        self.assertFalse(self.calls[1]['lyrics'])
+
+    def test_a_language_the_model_cannot_name_is_no_hint(self):
+        names, fn = self.make(True)
+        fn('/a.mp3', rec(lang='zu'), ['language', 'lyrics'])
+        self.assertEqual(self.calls[0]['hint'], None)
+        fn('/a.mp3', rec(lang=None), ['language'])
+        self.assertEqual(self.calls[1]['hint'], None)
+
+    def candidates_run(self, rules=RULES, **kw):
+        seen = []
+
+        def listen(cfg, path, lyrics=False, hint=None, work_dir=None, candidates=None):
+            seen.append(candidates)
+            return {'tool': 'faster-whisper', 'version': '1.2.3', 'model': 'tiny', 'lyricsLanguage': None,
+                    'windows': [{'start': 10.0, 'length': 30.0, 'voice': 25.0, 'probs': {'ps': 0.45, 'fa': 0.4}}]}
+        names, fn = analyzer.whisper_listener({}, rules, TODAY, lyrics=False, corpus=lambda: None, listen=listen, **kw)
+        return seen, fn
+
+    def test_the_languages_the_catalog_uses_restrict_the_vote_to_those_the_model_can_name(self):
+        asked = []
+        seen, fn = self.candidates_run(languages=lambda: asked.append(1) or ['fa', 'en', 'zu', 'fa', 'ar'])
+        b = fn('/a.mp3', rec(lang='fa'), ['language'])['language']
+        self.assertEqual(seen, [['ar', 'en', 'fa']])                           # Zulu is not a language the model can name; every code once, sorted
+        self.assertEqual((b['detected'], b['restrictedTo'], b['voted'], b['open']['detected']), ('fa', ['ar', 'en', 'fa'], 1, 'ps'))
+        fn('/b.mp3', rec(lang='fa'), ['language'])
+        self.assertEqual((len(asked), len(seen)), (1, 2))                       # the catalog is asked once for the whole run
+
+    def test_the_restriction_can_be_switched_off_in_the_rules_and_is_not_made_without_a_list_of_languages(self):
+        off = copy.deepcopy(RULES)
+        off['language']['restrictToCatalog'] = False
+        seen, fn = self.candidates_run(rules=off, languages=lambda: ['fa', 'en'])
+        b = fn('/a.mp3', rec(lang='fa'), ['language'])['language']
+        self.assertEqual((seen, b['detected'], 'restrictedTo' in b), ([None], 'ps', False))
+        seen, fn = self.candidates_run()
+        self.assertEqual(fn('/a.mp3', rec(lang='fa'), ['language'])['language']['detected'], 'ps')
+        self.assertEqual(seen, [None])
+
+    def test_the_corpus_is_built_only_when_words_are_compared_and_only_once(self):
+        built = []
+        names, fn = analyzer.whisper_listener({}, self.rules, TODAY, lyrics=True, corpus=lambda: built.append(1) or LM.Corpus(TEXTS), listen=self.listen)
+        fn('/a.mp3', self.record, ['language'])
+        self.assertEqual(built, [])
+        fn('/a.mp3', self.record, ['language', 'lyrics'])
+        self.assertEqual(built, [1])
+
+    def test_after_a_run_with_lyrics_the_words_heard_are_in_no_file_only_the_key_of_the_closest_text_and_its_score(self):
+        sung = TEXTS['en:prayers/one']['paras'][0]
+        listened = []
+
+        def listen(cfg, path, lyrics=False, hint=None, work_dir=None):
+            listened.append(lyrics)
+            return {'tool': 'faster-whisper', 'version': '1.2.3', 'model': 'tiny', 'lyricsLanguage': 'en' if lyrics else None,
+                    'windows': [{'start': 10.0, 'length': 30.0, 'voice': 25.0, 'probs': {'en': 0.9}, **({'text': sung} if lyrics else {})}]}
+        names, fn = analyzer.whisper_listener({}, RULES, TODAY, lyrics=True, corpus=lambda: LM.Corpus(TEXTS), listen=listen)
+        tmp = tempfile.mkdtemp()
+        try:
+            cat, inbox = os.path.join(tmp, 'catalog'), os.path.join(tmp, 'inbox')
+            os.makedirs(inbox)
+            make_catalog_dir(cat)
+            fake_audio(inbox, 'alpha-band-first-song.mp3')
+            result, report = analyzer.run_inbox(inbox, cat, measure_fn=Measurers().audio, extras={names: fn}, min_age=0, today=TODAY, tags_fn=lambda p: {})
+            self.assertEqual(listened, [True])
+            e = measured.load_store(cat)['records']['alpha-band-first-song']
+            self.assertEqual((e['lyrics']['closest'][0]['text'], e['lyrics']['verdict']), ('en:prayers/one', 'unclear'))     # the record names no text: a lead only
+            self.assertIn('en:prayers/one', report)
+            seen = 0
+            for base in (inbox, cat):
+                for dp, _, fs in os.walk(base):
+                    for name in fs:
+                        with open(os.path.join(dp, name), 'rb') as fh:
+                            data = fh.read().decode('utf-8', 'replace')
+                        seen += 1
+                        for word in ('pilgrims', 'endless sea', 'lamp for', 'wander'):
+                            self.assertNotIn(word, data, f'{name} holds a word that was sung')
+            self.assertGreater(seen, 5)
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_a_failing_listening_is_the_runs_partial_measurement_and_the_other_blocks_are_stored(self):
+        def broken(cfg, path, lyrics=False, hint=None, work_dir=None):
+            raise MW.WhisperError('Whisper failed: the model broke')
+        names, fn = analyzer.whisper_listener({}, self.rules, TODAY, lyrics=False, corpus=lambda: None, listen=broken)
+        tmp = tempfile.mkdtemp()
+        try:
+            cat, inbox = os.path.join(tmp, 'catalog'), os.path.join(tmp, 'inbox')
+            os.makedirs(inbox)
+            make_catalog_dir(cat)
+            fake_audio(inbox, 'alpha-band-first-song.mp3')
+            m = Measurers()
+            result, report = analyzer.run_inbox(inbox, cat, measure_fn=m.audio, extras={names: fn}, min_age=0, today=TODAY, tags_fn=lambda p: {})
+            self.assertEqual(result['files'][0]['partial'], ['language: WhisperError: Whisper failed: the model broke'])
+            self.assertEqual(measured.load_store(cat)['records']['alpha-band-first-song']['tempo']['bpm'], 68.4)
+            self.assertIn('Measured in part', report)
+        finally:
+            shutil.rmtree(tmp)
+
+
+# ---------- the vote restricted to the languages of the catalog ----------
+class RestrictedVote(unittest.TestCase):
+    PERSIAN = [win(25, ps=0.45, fa=0.30, ar=0.05), win(25, ps=0.40, fa=0.35, ur=0.05), win(25, ps=0.30, fa=0.40, ar=0.02)]      # sung in Persian; the model leans to Pashto
+
+    def test_a_vote_restricted_to_the_languages_of_the_catalog_cuts_each_stretch_down_to_them_and_rescales(self):
+        got = LV.vote(self.PERSIAN, candidates=['fa', 'en', 'ur', 'ar'])
+        self.assertEqual((got['detected'], got['voiced'], got['voted'], got['agreement']), ('fa', 3, 3, 1.0))
+        self.assertAlmostEqual(got['confidence'], 0.895, places=3)
+        self.assertEqual(got['restrictedTo'], ['ar', 'en', 'fa', 'ur'])
+        self.assertEqual(got['open'], {'detected': 'ps', 'confidence': 0.383})             # the model, with every language open, says Pashto
+        self.assertEqual(list(got), ['windows', 'voiced', 'voted', 'languages', 'detected', 'confidence', 'agreement', 'restrictedTo', 'open'])
+        self.assertEqual(LV.vote(self.PERSIAN)['detected'], 'ps')                          # and without the restriction the vote would have been wrong
+
+    def test_a_stretch_whose_answer_lies_mostly_outside_the_candidates_does_not_vote(self):
+        w = [win(25, az=0.75, fa=0.05), win(25, az=0.7, tr=0.1, fa=0.1), win(25, fa=0.6, az=0.2)]
+        got = LV.vote(w, candidates=['en', 'fa', 'tr'])
+        self.assertEqual((got['voiced'], got['voted'], got['detected'], got['confidence'], got['agreement']), (3, 1, 'fa', 1.0, 1.0))
+        self.assertEqual(got['open'], {'detected': 'az', 'confidence': 0.55})
+        stricter = LV.vote([win(25, az=0.6, fa=0.4)], candidates=['fa'], min_share=0.5)
+        self.assertEqual((stricter['voted'], stricter['detected']), (0, None))
+        self.assertEqual(LV.vote([win(25, az=0.6, fa=0.4)], candidates=['fa'], min_share=0.3)['detected'], 'fa')       # 0.4 of the answer is among the candidates
+
+    def test_when_no_stretch_can_vote_there_is_no_language_and_the_open_answer_says_what_the_model_hears(self):
+        got = LV.vote([win(25, az=0.75, fa=0.05), win(25, az=0.8)], candidates=['en', 'fa', 'tr'])
+        self.assertEqual((got['voiced'], got['voted'], got['detected'], got['confidence'], got['agreement'], got['languages']), (2, 0, None, 0.0, 0.0, {}))
+        self.assertEqual(got['open'], {'detected': 'az', 'confidence': 0.775})
+        self.assertEqual(LV.vote(self.PERSIAN, candidates=[])['voted'], 0)                 # nothing allowed: nothing votes
+
+    def test_without_a_voice_a_restricted_vote_has_nothing_open_and_nothing_voted(self):
+        got = LV.vote([win(0.0, en=0.9)], candidates=['en'])
+        self.assertEqual(got, {'windows': 1, 'voiced': 0, 'voted': 0, 'languages': {}, 'detected': None, 'confidence': 0.0, 'agreement': 0.0, 'restrictedTo': ['en']})
+
+
+# ---------- the speech worker's engine, with a stand-in for faster-whisper ----------
+def fake_faster_whisper(ranked=(), segments=(), stamps=(), detect=True, download_error=None):
+    """({module name: module} to put in sys.modules, calls): stands in for faster_whisper, its voice detector and its download function."""
+    calls = {'model': [], 'detect': [], 'transcribe': [], 'download': [], 'vad': []}
+    fw = types.ModuleType('faster_whisper')
+    fw.__version__ = '1.2.1'
+
+    class WhisperModel:
+        def __init__(self, name, **kw):
+            calls['model'].append((name, kw))
+
+        def transcribe(self, audio, **kw):
+            calls['transcribe'].append(kw)
+            return iter(segments), None
+    if detect:
+        def detect_language(self, audio, **kw):
+            calls['detect'].append(kw)
+            return 'fa', 0.4, list(ranked)
+        WhisperModel.detect_language = detect_language
+    fw.WhisperModel = WhisperModel
+    vad = types.ModuleType('faster_whisper.vad')
+    vad.VadOptions = lambda **kw: calls['vad'].append(kw) or kw
+    vad.get_speech_timestamps = lambda chunk, options: list(stamps)
+    utils = types.ModuleType('faster_whisper.utils')
+
+    def download_model(name, cache_dir=None, local_files_only=False, **kw):
+        calls['download'].append((name, cache_dir, local_files_only))
+        if download_error:
+            raise RuntimeError(download_error)
+        return os.path.join(cache_dir or '', name)
+    utils.download_model = download_model
+    fw.vad, fw.utils = vad, utils
+    return {'faster_whisper': fw, 'faster_whisper.vad': vad, 'faster_whisper.utils': utils}, calls
+
+
+class WhisperEngine(unittest.TestCase):
+    def test_the_model_is_loaded_from_the_folder_on_the_cpu_in_eight_bits_and_never_fetched(self):
+        mods, calls = fake_faster_whisper()
+        with mock.patch.dict(sys.modules, mods):
+            WW.Engine('/models', 'tiny')
+        self.assertEqual(calls['model'], [('tiny', {'device': 'cpu', 'compute_type': 'int8', 'download_root': '/models', 'local_files_only': True})])
+
+    def test_every_language_above_a_sliver_is_kept_most_likely_first(self):
+        mods, calls = fake_faster_whisper(ranked=[('ps', 0.3512), ('fa', 0.4), ('ur', 0.001), ('ar', 0.0004)])
+        with mock.patch.dict(sys.modules, mods):
+            got = WW.Engine('/models', 'tiny').languages([0.0] * 10)
+        self.assertEqual(got, {'fa': 0.4, 'ps': 0.3512, 'ur': 0.001})
+        self.assertEqual(list(got), ['fa', 'ps', 'ur'])
+        self.assertEqual(calls['detect'], [{'vad_filter': False, 'language_detection_segments': 1}])
+
+    def test_the_seconds_of_voice_come_from_the_voice_detector_of_faster_whisper(self):
+        mods, calls = fake_faster_whisper(stamps=[{'start': 0, 'end': 16000 * 3}, {'start': 16000 * 10, 'end': 16000 * 12}])
+        with mock.patch.dict(sys.modules, mods):
+            self.assertEqual(WW.Engine('/models', 'tiny').voice_seconds([0.0] * 10), 5.0)
+        self.assertEqual(calls['vad'], [{'min_silence_duration_ms': 500, 'speech_pad_ms': 100}])
+
+    def test_the_words_of_a_segment_the_model_itself_thinks_is_not_speech_are_dropped(self):
+        seg = lambda text, p=None: types.SimpleNamespace(text=text, **({} if p is None else {'no_speech_prob': p}))
+        mods, calls = fake_faster_whisper(segments=[seg(' la la la ', 0.95), seg(' hello there ', 0.1), seg(' no estimate ')])
+        with mock.patch.dict(sys.modules, mods):
+            self.assertEqual(WW.Engine('/models', 'tiny').words([0.0] * 10, 'fa'), 'hello there no estimate')
+        self.assertEqual(calls['transcribe'], [{'language': 'fa', 'task': 'transcribe', 'beam_size': 1, 'temperature': 0.0, 'condition_on_previous_text': False,
+                                                'vad_filter': True, 'without_timestamps': True}])
+
+    def test_the_check_names_what_is_missing_and_only_ever_looks_in_the_folder(self):
+        mods, calls = fake_faster_whisper()
+        with mock.patch.dict(sys.modules, mods):
+            self.assertEqual(WW.problems('/m', 'tiny')[0], [])
+        self.assertEqual(calls['download'], [('tiny', '/m', True)])                    # local_files_only: a missing model is an error, never a download
+        mods, _ = fake_faster_whisper(download_error='no such model here')
+        with mock.patch.dict(sys.modules, mods):
+            found, _ = WW.problems('/m', 'large-v3')
+        self.assertEqual(len(found), 1)
+        self.assertIn('the model large-v3 is not in /m (fetch-whisper-model.sh)', found[0])
+        mods, _ = fake_faster_whisper(detect=False)
+        with mock.patch.dict(sys.modules, mods):
+            self.assertIn('has no detect_language', WW.problems('/m', 'tiny')[0][0])
+
+    def test_the_worker_prints_its_check_as_one_line_after_the_sentinel_and_exits_with_the_result(self):
+        for error, code, ok in ((None, 0, True), ('gone', 3, False)):
+            mods, _ = fake_faster_whisper(download_error=error)
+            out = io.StringIO()
+            with mock.patch.dict(sys.modules, mods), mock.patch.object(sys, 'argv', ['whisper_worker.py', '--models', '/m', '--model', 'tiny', '--check']), contextlib.redirect_stdout(out):
+                self.assertEqual(WW.main(), code)
+            line = out.getvalue().strip()
+            self.assertTrue(line.startswith(WW.SENTINEL))
+            got = json.loads(line[len(WW.SENTINEL):])
+            self.assertEqual((got['ok'], got['faster-whisper'], got['model']), (ok, '1.2.1', 'tiny'))
+            self.assertEqual(bool(got['problems']), not ok)
+
+    def test_the_words_are_written_in_the_language_the_vote_among_the_candidates_gives_not_the_one_the_open_vote_gives(self):
+        probs = lambda: [{'ps': 0.45, 'fa': 0.30}, {'ps': 0.40, 'fa': 0.35}, {'ps': 0.30, 'fa': 0.40}]
+        e = FakeEngine([20.0, 20.0, 20.0], probs(), words=['a', 'b', 'c'])
+        got = WW.listen(e, Samples(100), 100, lyrics=True, hint='ar', candidates=['en', 'fa', 'ur'])
+        self.assertEqual((got['lyricsLanguage'], e.asked), ('fa', ['fa', 'fa', 'fa']))
+        e = FakeEngine([20.0, 20.0, 20.0], probs(), words=['a', 'b', 'c'])
+        got = WW.listen(e, Samples(100), 100, lyrics=True, hint='ar')                 # open: Pashto at 0.38 is not sure enough, so the catalog's language
+        self.assertEqual((got['lyricsLanguage'], e.asked), ('ar', ['ar', 'ar', 'ar']))
+
+    def test_the_worker_takes_the_candidates_from_its_command_line(self):
+        if not HAVE['numpy']:
+            self.skipTest('needs numpy')
+        seen = {}
+
+        def listen(engine, samples, seconds, **kw):
+            seen.update(kw)
+            return {'windows': [], 'lyricsLanguage': None}
+        mods, _ = fake_faster_whisper()
+        with tempfile.TemporaryDirectory() as d:
+            wav = os.path.join(d, 'a.wav')
+            write_wav(wav, np.zeros(16000 * 2), 16000)
+            argv = ['whisper_worker.py', '--models', d, '--model', 'tiny', '--lyrics', '--candidates', 'fa,en,,ur', wav]
+            with mock.patch.dict(sys.modules, mods), mock.patch.object(sys, 'argv', argv), mock.patch.object(WW, 'listen', listen), mock.patch.object(WW, 'Engine', lambda *a: None), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(WW.main(), 0)
+        self.assertEqual((seen['candidates'], seen['lyrics']), (['fa', 'en', 'ur'], True))
+
+
+# ---------- Essentia: the scores and the key (host side), and the worker with a stand-in for Essentia ----------
+KEY_AGREE = {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.71}, 'edma': {'tonic': 'D', 'mode': 'minor', 'strength': 0.64}}
+EXTRA_MODELS = {
+    'acoustic': {'model': 'mood_acoustic-discogs-effnet-1', 'labels': {'acoustic': 0.91, 'non_acoustic': 0.09}},
+    'danceability': {'model': 'danceability-discogs-effnet-1', 'labels': {'danceable': 0.2, 'not_danceable': 0.8}},
+    'arousal_valence': {'model': 'deam-msd-musicnn-2', 'labels': {'valence': 5.1234, 'arousal': 3.2}},
+}
+
+
+def raw_essentia(extras=True, key=KEY_AGREE, skipped=None):
+    """What essentia_worker.py prints: the models it ran, the key from two profiles, and what it left out."""
+    models = {'genres': {'model': 'genre_discogs400-discogs-effnet-1', 'labels': {'Folk, World, & Country---Folk': 0.7, 'Non-Music---Religious': 0.55}},
+              'voice': {'model': 'voice_instrumental-discogs-effnet-1', 'labels': {'instrumental': 0.1, 'voice': 0.9}}}
+    if extras:
+        models.update(copy.deepcopy(EXTRA_MODELS))
+    return {'essentia': '2.1b6.dev1177', 'seconds': 12.3, 'models': models, 'key': copy.deepcopy(key), 'skipped': skipped or {}}
+
+
+class EssentiaBlocks(unittest.TestCase):
+    def test_the_numbers_of_the_rules_are_stored_as_scores_with_the_model_that_made_each(self):
+        block, unmapped = ME.to_store(raw_essentia(), RULES, TODAY)
+        self.assertEqual(list(block), ['version', 'date', 'models', 'scores'])
+        self.assertEqual(block['scores'], {'acoustic': {'model': 'mood_acoustic-discogs-effnet-1', 'value': 0.91},
+                                           'danceability': {'model': 'danceability-discogs-effnet-1', 'value': 0.2},
+                                           'arousal': {'model': 'deam-msd-musicnn-2', 'value': 3.2},
+                                           'valence': {'model': 'deam-msd-musicnn-2', 'value': 5.123}})
+        self.assertEqual(sorted(block['models']), ['genres', 'voice'])             # a score is not a label: it is not among the models of words
+        self.assertEqual([u['label'] for u in unmapped], ['Non-Music---Religious'])
+
+    def test_a_score_is_kept_inside_the_scale_of_its_rule_and_is_a_number_with_three_places(self):
+        raw = raw_essentia()
+        raw['models']['arousal_valence']['labels'] = {'valence': 0.2, 'arousal': 11.0}
+        raw['models']['danceability']['labels'] = {'danceable': -0.0004, 'not_danceable': 1.0}
+        s = ME.to_store(raw, RULES, TODAY)[0]['scores']
+        self.assertEqual((s['valence']['value'], s['arousal']['value'], s['danceability']['value']), (1.0, 9.0, 0.0))
+        self.assertTrue(all(isinstance(v['value'], float) for v in s.values()))
+
+    def test_a_run_without_the_extra_models_has_no_scores_and_a_head_that_is_missing_loses_only_its_own(self):
+        self.assertNotIn('scores', ME.to_store(raw_essentia(extras=False), RULES, TODAY)[0])
+        raw = raw_essentia()
+        del raw['models']['arousal_valence']
+        self.assertEqual(sorted(ME.to_store(raw, RULES, TODAY)[0]['scores']), ['acoustic', 'danceability'])
+
+    def test_scores_beside_the_labels_change_nothing_that_is_made_of_the_labels(self):
+        with_scores, without = (ME.to_store(raw_essentia(extras=e), RULES, TODAY)[0] for e in (True, False))
+        a, b = rec(), rec()
+        apply(a, entry(essentia=with_scores))
+        apply(b, entry(essentia=without))
+        self.assertEqual(a, b)
+
+    def test_a_key_both_profiles_name_is_the_key_with_the_weaker_strength_as_its_confidence(self):
+        b = ME.key_block(raw_essentia(), TODAY)
+        self.assertEqual((b['tonic'], b['mode'], b['confidence']), ('D', 'minor', 0.64))
+        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'profiles'])
+        self.assertEqual((b['tool'], b['version'], b['model'], b['date']), ('essentia', '2.1b6.dev1177', 'KeyExtractor temperley+edma', TODAY))
+        self.assertEqual(b['profiles']['edma'], {'tonic': 'D', 'mode': 'minor', 'strength': 0.64})
+
+    def test_profiles_that_agree_on_the_tonic_and_not_on_the_mode_give_the_tonic_alone_with_half_the_confidence(self):
+        key = copy.deepcopy(KEY_AGREE)
+        key['edma']['mode'] = 'major'                                              # music that is neither major nor minor reads one way or the other
+        b = ME.key_block(raw_essentia(key=key), TODAY)
+        self.assertEqual((b['tonic'], b['mode'], b['confidence']), ('D', None, 0.32))
+
+    def test_profiles_that_do_not_agree_on_the_tonic_give_no_key_and_keep_what_each_said(self):
+        key = copy.deepcopy(KEY_AGREE)
+        key['edma']['tonic'] = 'F'
+        b = ME.key_block(raw_essentia(key=key), TODAY)
+        self.assertEqual((b['tonic'], b['mode'], b['confidence']), (None, None, 0.0))
+        self.assertEqual((b['profiles']['temperley']['tonic'], b['profiles']['edma']['tonic']), ('D', 'F'))
+
+    def test_one_profile_is_enough_and_no_profile_is_no_block(self):
+        b = ME.key_block(raw_essentia(key={'edma': KEY_AGREE['edma']}), TODAY)
+        self.assertEqual((b['tonic'], b['mode'], b['model']), ('D', 'minor', 'KeyExtractor edma'))
+        self.assertIsNone(ME.key_block(raw_essentia(key=None), TODAY))
+        self.assertIsNone(ME.key_block(raw_essentia(key={}), TODAY))
+
+    def test_one_listening_gives_both_blocks_the_unmapped_labels_and_a_warning_for_each_thing_left_out(self):
+        got = ME.to_blocks(raw_essentia(skipped={'key': 'ValueError: no pitch', 'danceability': 'RuntimeError: x'}), RULES, TODAY)
+        self.assertEqual(sorted(got), ['essentia', 'key', 'unmapped', 'warnings'])
+        self.assertEqual(got['warnings'], ['Essentia left out danceability: RuntimeError: x', 'Essentia left out key: ValueError: no pitch'])
+        self.assertEqual(got['key']['tonic'], 'D')
+        self.assertEqual(ME.to_blocks(raw_essentia(), RULES, TODAY)['warnings'], [])
+
+
+STAND_IN_ESSENTIA = r'''
+import json, sys
+print('noise before')
+if '--check' in sys.argv:
+    print('ESSENTIA-RESULT ' + json.dumps({'ok': OK, 'essentia': '2.1b6.dev1177', 'problems': PROBLEMS, 'extras': ['acoustic'], 'extrasMissing': {'danceability': ['danceability-discogs-effnet-1.pb']}, 'key': True}))
+'''
+
+
+class MeasureEssentia(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.worker = os.path.join(self.tmp, 'stand_in.py')
+        self.cfg = ME.settings(python=sys.executable, models=os.path.join(self.tmp, 'models'))
+        self.patch = mock.patch.object(ME, 'WORKER', self.worker)
+        self.patch.start()
+
+    def tearDown(self):
+        self.patch.stop()
+        shutil.rmtree(self.tmp)
+
+    def stand_in(self, ok=True, problems=()):
+        with open(self.worker, 'w', encoding='utf-8') as f:
+            f.write(STAND_IN_ESSENTIA.replace('OK', repr(ok)).replace('PROBLEMS', repr(list(problems))))
+
+    def test_the_check_gives_the_workers_whole_answer_and_the_verdict_is_made_from_it(self):
+        self.stand_in()
+        got, why = ME.native_check(self.cfg)
+        self.assertEqual((why, got['extras'], sorted(got['extrasMissing']), got['key']), ('', ['acoustic'], ['danceability'], True))
+        self.assertEqual(ME.native_ready(self.cfg), (True, ''))
+        self.stand_in(ok=False, problems=['missing model file x.pb', 'missing model file y.pb'])
+        self.assertEqual(ME.native_ready(self.cfg), (False, 'missing model file x.pb; missing model file y.pb'))
+
+    def test_a_missing_python_or_a_worker_that_says_nothing_is_no_answer_with_a_reason(self):
+        got, why = ME.native_check({**self.cfg, 'python': os.path.join(self.tmp, 'no-such-python')})
+        self.assertIsNone(got)
+        self.assertIn('no Python for Essentia at', why)
+        self.assertIn('SETUP-MAC.md', why)
+        with open(self.worker, 'w') as f:
+            f.write('print("hello")\n')
+        got, why = ME.native_check(self.cfg)
+        self.assertIsNone(got)
+        self.assertIn('did not answer', why)
+        self.assertEqual(ME.native_ready(self.cfg)[0], False)
+
+
+# ---------- the Essentia worker, with a stand-in for essentia.standard ----------
+CLASSES = {
+    'genre_discogs400-discogs-effnet-1': ['Folk, World, & Country---Folk', 'Pop---Ballad', 'Rock---Folk Rock'],
+    'mtg_jamendo_instrument-discogs-effnet-1': ['guitar', 'piano'], 'mtg_jamendo_moodtheme-discogs-effnet-1': ['happy', 'calm'],
+    'voice_instrumental-discogs-effnet-1': ['instrumental', 'voice'], 'gender-discogs-effnet-1': ['female', 'male'],
+    'mood_acoustic-discogs-effnet-1': ['acoustic', 'non_acoustic'], 'danceability-discogs-effnet-1': ['danceable', 'not_danceable'],
+    'deam-msd-musicnn-2': ['valence', 'arousal'],
+}
+ROWS = {stem: [[0.2] * len(c), [0.4] * len(c)] for stem, c in CLASSES.items()}               # two patches: the mean is 0.3 for every class
+ROWS['deam-msd-musicnn-2'] = [[4.0, 3.0], [6.0, 5.0]]
+
+
+def make_models(d, extras=True, musicnn=True):
+    stems = [EW.EMBEDDINGS['effnet'][0]] + [h[1] for h in EW.HEADS.values()]
+    if extras:
+        stems += [e[1] for e in EW.EXTRAS.values()] + ([EW.EMBEDDINGS['musicnn'][0]] if musicnn else [])
+    for stem in stems:
+        open(os.path.join(d, stem + '.pb'), 'wb').close()
+        with open(os.path.join(d, stem + '.json'), 'w', encoding='utf-8') as f:
+            json.dump({'classes': CLASSES.get(stem, [])}, f)
+
+
+def fake_essentia(fail=(), key_error=None, algorithms=True):
+    """A stand-in for essentia.standard: it records what is asked of it and answers from the tables above."""
+    calls = {'loader': [], 'embedding': [], 'head': [], 'key': []}
+    es = types.SimpleNamespace(calls=calls)
+    es.MonoLoader = lambda **kw: calls['loader'].append(kw) or (lambda: 'SIGNAL')
+
+    def embedding(name):
+        def make(graphFilename, **kw):
+            calls['embedding'].append((name, os.path.basename(graphFilename), kw))
+            return lambda signal: 'EMBEDDING-' + name
+        return make
+
+    def head(graphFilename, **kw):
+        stem = os.path.basename(graphFilename)[:-3]
+        calls['head'].append((stem, kw))
+        if stem in fail:
+            raise RuntimeError(f'{stem} did not run')
+        return lambda emb: ROWS[stem]
+
+    def key_extractor(**kw):
+        calls['key'].append(kw)
+        if key_error:
+            raise ValueError(key_error)
+        return lambda signal: ('D', 'minor', 0.7123456) if kw['profileType'] == 'temperley' else ('D', 'minor', 1.4)
+    es.TensorflowPredictEffnetDiscogs = embedding('effnet')
+    es.TensorflowPredict2D = head
+    if algorithms:
+        es.TensorflowPredictMusiCNN = embedding('musicnn')
+        es.KeyExtractor = key_extractor
+    return es
+
+
+class EssentiaWorker(unittest.TestCase):
+    def setUp(self):
+        if not HAVE['numpy']:
+            self.skipTest('needs numpy')
+        self.tmp = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_every_head_is_asked_with_its_own_arguments_and_its_labels_come_from_the_metadata_of_its_model(self):
+        make_models(self.tmp)
+        es = fake_essentia()
+        models, key, skipped = EW.listen(es, self.tmp, '/x/a.wav')
+        self.assertEqual(skipped, {})
+        self.assertEqual(sorted(models), ['acoustic', 'arousal_valence', 'danceability', 'gender', 'genres', 'instruments', 'mood', 'voice'])
+        self.assertEqual(models['genres'], {'model': 'genre_discogs400-discogs-effnet-1', 'labels': {'Folk, World, & Country---Folk': 0.3, 'Pop---Ballad': 0.3, 'Rock---Folk Rock': 0.3}})
+        self.assertEqual(models['arousal_valence'], {'model': 'deam-msd-musicnn-2', 'labels': {'valence': 5.0, 'arousal': 4.0}})
+        asked = dict(es.calls['head'])
+        self.assertEqual(asked['genre_discogs400-discogs-effnet-1'], {'input': 'serving_default_model_Placeholder', 'output': 'PartitionedCall:0'})
+        self.assertEqual((asked['voice_instrumental-discogs-effnet-1'], asked['mood_acoustic-discogs-effnet-1'], asked['danceability-discogs-effnet-1']), ({'output': 'model/Softmax'},) * 3)
+        self.assertEqual((asked['deam-msd-musicnn-2'], asked['mtg_jamendo_instrument-discogs-effnet-1']), ({'output': 'model/Identity'}, {}))
+        self.assertEqual(es.calls['loader'], [{'filename': '/x/a.wav', 'sampleRate': 16000, 'resampleQuality': 4}])
+
+    def test_each_embedding_is_made_once_however_many_heads_use_it(self):
+        make_models(self.tmp)
+        es = fake_essentia()
+        EW.listen(es, self.tmp, '/x/a.wav')
+        self.assertEqual(es.calls['embedding'], [('effnet', 'discogs-effnet-bs64-1.pb', {'output': 'PartitionedCall:1'}),
+                                                 ('musicnn', 'msd-musicnn-1.pb', {'output': 'model/dense/BiasAdd'})])
+
+    def test_an_optional_head_whose_files_are_not_here_is_not_asked_and_one_that_fails_is_named_and_costs_nothing_else(self):
+        make_models(self.tmp, musicnn=False)
+        es = fake_essentia(fail=('danceability-discogs-effnet-1',))
+        models, key, skipped = EW.listen(es, self.tmp, '/x/a.wav')
+        self.assertEqual(sorted(models), ['acoustic', 'gender', 'genres', 'instruments', 'mood', 'voice'])
+        self.assertEqual(list(skipped), ['danceability'])
+        self.assertEqual(skipped['danceability'], 'RuntimeError: danceability-discogs-effnet-1 did not run')
+        self.assertIsNotNone(key)
+        self.assertNotIn('musicnn', [c[0] for c in es.calls['embedding']])
+
+    def test_a_head_the_analyzer_needs_that_fails_fails_the_whole_listening(self):
+        make_models(self.tmp)
+        with self.assertRaises(RuntimeError):
+            EW.listen(fake_essentia(fail=('voice_instrumental-discogs-effnet-1',)), self.tmp, '/x/a.wav')
+
+    def test_a_head_whose_number_of_outputs_does_not_match_its_metadata_is_an_error_not_a_wrong_label(self):
+        make_models(self.tmp)
+        with open(os.path.join(self.tmp, 'gender-discogs-effnet-1.json'), 'w', encoding='utf-8') as f:
+            json.dump({'classes': ['female', 'male', 'other']}, f)
+        with self.assertRaises(RuntimeError) as c:
+            EW.listen(fake_essentia(), self.tmp, '/x/a.wav')
+        self.assertIn('gives 2 numbers but its metadata names 3 classes', str(c.exception))
+
+    def test_the_key_is_asked_once_per_profile_and_the_strength_is_kept_between_zero_and_one(self):
+        make_models(self.tmp, extras=False)
+        es = fake_essentia()
+        _, key, skipped = EW.listen(es, self.tmp, '/x/a.wav')
+        self.assertEqual(es.calls['key'], [{'profileType': 'temperley', 'sampleRate': 16000}, {'profileType': 'edma', 'sampleRate': 16000}])
+        self.assertEqual(key, {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.712}, 'edma': {'tonic': 'D', 'mode': 'minor', 'strength': 1.0}})
+        self.assertEqual(skipped, {})
+
+    def test_a_key_that_fails_is_named_and_costs_nothing_else(self):
+        make_models(self.tmp)
+        models, key, skipped = EW.listen(fake_essentia(key_error='no pitch found'), self.tmp, '/x/a.wav')
+        self.assertIsNone(key)
+        self.assertEqual(skipped, {'key': 'ValueError: no pitch found'})
+        self.assertIn('genres', models)
+
+    def test_the_extras_that_can_be_asked_and_those_that_cannot_with_what_is_missing(self):
+        make_models(self.tmp, musicnn=False)
+        ready, missing = EW.extras_here(fake_essentia(), self.tmp)
+        self.assertEqual(ready, ['acoustic', 'danceability'])
+        self.assertEqual(missing, {'arousal_valence': ['msd-musicnn-1.pb', 'msd-musicnn-1.json']})
+        make_models(self.tmp)
+        ready, missing = EW.extras_here(fake_essentia(algorithms=False), self.tmp)
+        self.assertEqual(ready, ['acoustic', 'danceability'])
+        self.assertEqual(missing, {'arousal_valence': ['the Essentia algorithm TensorflowPredictMusiCNN']})
+
+    def with_essentia(self, es, argv):
+        mod = types.ModuleType('essentia')
+        mod.__version__ = '2.1b6.dev1177'
+        mod.standard = es
+        out = io.StringIO()
+        with mock.patch.dict(sys.modules, {'essentia': mod, 'essentia.standard': es}), mock.patch.object(sys, 'argv', ['essentia_worker.py'] + argv), contextlib.redirect_stdout(out):
+            code = EW.main()
+        line = out.getvalue().strip()
+        self.assertTrue(line.startswith('ESSENTIA-RESULT '), line)
+        return code, json.loads(line[len('ESSENTIA-RESULT '):])
+
+    def test_the_check_names_the_ready_extras_what_the_others_lack_and_the_key_and_needs_only_the_five_heads_to_be_ok(self):
+        make_models(self.tmp, musicnn=False)
+        code, got = self.with_essentia(fake_essentia(), ['--models', self.tmp, '--check'])
+        self.assertEqual((code, got['ok'], got['problems'], got['key'], got['essentia']), (0, True, [], True, '2.1b6.dev1177'))
+        self.assertEqual((got['extras'], sorted(got['extrasMissing'])), (['acoustic', 'danceability'], ['arousal_valence']))
+        os.remove(os.path.join(self.tmp, 'gender-discogs-effnet-1.pb'))
+        code, got = self.with_essentia(fake_essentia(), ['--models', self.tmp, '--check'])
+        self.assertEqual((code, got['ok'], got['problems']), (3, False, ['missing model file gender-discogs-effnet-1.pb']))
+
+    def test_a_listening_prints_the_models_the_key_and_what_was_left_out_in_one_line(self):
+        make_models(self.tmp, musicnn=False)
+        wav = os.path.join(self.tmp, 'a.wav')
+        open(wav, 'wb').close()
+        code, got = self.with_essentia(fake_essentia(key_error='x'), ['--models', self.tmp, wav])
+        self.assertEqual(code, 0)
+        self.assertEqual(sorted(got), ['essentia', 'key', 'models', 'seconds', 'skipped'])
+        self.assertEqual((got['key'], got['skipped']), (None, {'key': 'ValueError: x'}))
+        self.assertEqual(got['models']['acoustic']['labels'], {'acoustic': 0.3, 'non_acoustic': 0.3})
+        self.assertNotIn('arousal_valence', got['models'])
+
+
+# ---------- what doctor says about the optional listeners ----------
+class DoctorListeners(FetchCase):
+    def doctor(self, essentia_says=None, whisper_says=None, **args):
+        native = essentia_says or (None, 'no Python for Essentia at /x (SETUP-MAC.md, "Optional: Essentia", native route)')
+        whisper = whisper_says or (None, 'no Python for Whisper at /y (SETUP-MAC.md, "Optional: Whisper")')
+        ns = dict(inbox=self.inbox, essentia=None, models=None, whisper=None, whisper_models=None, whisper_model=None)
+        ns.update(args)
+        out = io.StringIO()
+        with mock.patch.dict(os.environ), mock.patch.object(FY, 'find_tool', lambda name, **kw: None), mock.patch.object(FY, 'find_js_runtime', lambda *a, **k: None), \
+                mock.patch.object(ME, 'native_check', lambda cfg: native), mock.patch.object(ME, 'docker_check', lambda cfg: (None, 'docker is not installed')), \
+                mock.patch.object(MW, 'check', lambda cfg: whisper), mock.patch.object(analyzer, 'CATALOG', self.cat), contextlib.redirect_stdout(out):
+            for k in [k for k in os.environ if k.startswith('LOSTLAND_')]:
+                del os.environ[k]
+            analyzer.cmd_doctor(argparse.Namespace(**ns))
+        return out.getvalue()
+
+    READY = ({'ok': True, 'essentia': '2.1b6.dev1177', 'problems': [], 'extras': ['acoustic', 'arousal_valence'],
+              'extrasMissing': {'danceability': ['danceability-discogs-effnet-1.pb', 'danceability-discogs-effnet-1.json']}, 'key': True}, '')
+
+    def test_a_ready_essentia_lists_its_extra_models_what_the_others_lack_and_the_key(self):
+        out = self.doctor(essentia_says=self.READY)
+        self.assertIn('[ok] native', out)
+        self.assertIn('[ok] extra models: acoustic, arousal and valence', out)
+        self.assertIn('[--] danceability is not ready (missing danceability-discogs-effnet-1.pb, danceability-discogs-effnet-1.json)  -> bash tasks/music-analyzer/fetch-models.sh', out)
+        self.assertIn('[ok] key (KeyExtractor): in this Essentia', out)
+
+    def test_without_the_extra_models_or_the_key_doctor_says_so(self):
+        out = self.doctor(essentia_says=({'ok': True, 'essentia': 'x', 'problems': [], 'extras': [], 'extrasMissing': {'acoustic': ['a.pb']}, 'key': False}, ''))
+        self.assertIn('[--] extra models: none', out)
+        self.assertIn('[--] key (KeyExtractor): this Essentia has no KeyExtractor', out)
+
+    def test_an_essentia_that_is_not_set_up_gets_no_lines_about_extras_or_the_key(self):
+        out = self.doctor()
+        self.assertIn('[--] native  -> no Python for Essentia at /x', out)
+        self.assertNotIn('] extra models', out)
+        self.assertNotIn('key (KeyExtractor)', out)
+
+    def test_an_essentia_that_is_not_set_up_gets_the_two_commands_that_set_it_up_and_what_each_downloads(self):
+        out = self.doctor()
+        self.assertIn(ME.install_line() + '   (needs your OK: downloads packages from PyPI, about 108 MB)', out)
+        self.assertIn('bash tasks/music-analyzer/fetch-models.sh   (needs your OK: downloads the models from essentia.upf.edu, about 31 MB)', out)
+        self.assertEqual(ME.install_line(), 'python3.12 -m venv ~/Lostland/essentia-venv && ~/Lostland/essentia-venv/bin/pip install -r tasks/music-analyzer/requirements-essentia.txt')
+
+    def test_an_essentia_that_answers_but_lacks_its_models_is_only_offered_the_models(self):
+        sick = ({'ok': False, 'essentia': '2.1b6.dev1177', 'problems': ['missing discogs-effnet-bs64-1.pb'], 'extras': [], 'extrasMissing': {}, 'key': True}, '')
+        out = self.doctor(essentia_says=sick)
+        self.assertIn('[--] native  -> missing discogs-effnet-bs64-1.pb', out)
+        self.assertNotIn(ME.install_line(), out)                     # the environment is there: nothing to install into it
+        self.assertIn('fetch-models.sh   (needs your OK: downloads the models', out)
+
+    def test_an_essentia_that_is_ready_or_switched_off_is_offered_nothing(self):
+        for out in (self.doctor(essentia_says=self.READY), self.doctor(essentia='off')):
+            self.assertNotIn(ME.install_line(), out)
+            self.assertNotIn('downloads the models from essentia.upf.edu', out)
+
+    def test_whisper_that_is_ready_says_its_version_and_one_that_is_not_says_why_and_the_two_commands_to_set_it_up(self):
+        out = self.doctor(whisper_says=({'ok': True, 'faster-whisper': '1.2.1', 'model': 'large-v3', 'problems': []}, ''))
+        self.assertIn('[ok] faster-whisper 1.2.1', out)
+        self.assertNotIn('requirements-whisper.txt', out)
+        out = self.doctor()
+        self.assertIn('[--] faster-whisper  -> no Python for Whisper at /y', out)
+        self.assertIn(MW.install_line() + '   (needs your OK: downloads packages from PyPI)', out)
+        self.assertIn('bash tasks/music-analyzer/fetch-whisper-model.sh   (needs your OK: downloads the model from Hugging Face, about 3.1 GB)', out)
+        out = self.doctor(whisper_model='turbo')
+        self.assertIn('fetch-whisper-model.sh ~/Lostland/whisper-models turbo   (needs your OK: downloads the model from Hugging Face, about 1.6 GB)', out)
+
+    def test_whisper_that_is_switched_off_is_not_offered_an_install(self):
+        out = self.doctor(whisper_says=(None, 'Whisper is switched off'), whisper='off')
+        self.assertIn('[--] faster-whisper  -> Whisper is switched off', out)
+        self.assertNotIn('requirements-whisper.txt', out)
+
+    def test_none_of_the_optional_listeners_makes_doctor_fail(self):
+        everything = self.doctor(essentia_says=self.READY, whisper_says=({'ok': True, 'faster-whisper': '1.2.1', 'problems': []}, ''))
+        nothing = self.doctor()
+        self.assertEqual(everything.count('[!!]'), nothing.count('[!!]'))
+
+
+# ---------- tasks/measure-songs.sh, with a stand-in for every program it starts ----------
+class MeasureSongsScript(unittest.TestCase):
+    SH = os.path.join(ROOT, 'tasks', 'measure-songs.sh')
+
+    def setUp(self):
+        if not shutil.which('bash'):
+            self.skipTest('needs bash')
+        self.tmp = tempfile.mkdtemp()
+        self.home = os.path.join(self.tmp, 'home')
+        self.log = os.path.join(self.tmp, 'log.txt')
+        self.bin = os.path.join(self.tmp, 'bin')
+        os.makedirs(self.bin)
+        os.makedirs(os.path.join(self.home, 'Lostland', 'music-inbox'))
+        self.program(os.path.join(self.bin, 'ffprobe'), 'echo "ffprobe $*" >> "$LOG"')
+        self.program(os.path.join(self.bin, 'curl'), 'echo "curl $*" >> "$LOG"\nwhile [ $# -gt 0 ]; do [ "$1" = "-o" ] && echo x > "$2"; shift; done')
+        self.program(os.path.join(self.bin, 'python3.12'), '''echo "python3.12 $*" >> "$LOG"
+if [ "$1" = "-m" ] && [ "$2" = "venv" ]; then
+  mkdir -p "$3/bin"
+  printf '#!/bin/sh\\necho "venv-python $*" >> "$LOG"\\n' > "$3/bin/python"; chmod +x "$3/bin/python"
+  printf '#!/bin/sh\\necho "pip $*" >> "$LOG"\\n' > "$3/bin/pip"; chmod +x "$3/bin/pip"
+fi''')
+        mine = os.path.join(self.home, 'Lostland', 'analyzer-venv', 'bin')                     # the analyzer's own environment is there already
+        os.makedirs(mine)
+        self.program(os.path.join(mine, 'python'), 'echo "analyzer-python $*" >> "$LOG"')
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    @staticmethod
+    def program(path, body):
+        with open(path, 'w') as f:
+            f.write('#!/bin/sh\n' + body + '\n')
+        os.chmod(path, 0o755)
+
+    def run_(self, *args):
+        env = {'HOME': self.home, 'PATH': self.bin + ':/usr/bin:/bin', 'LOG': self.log}
+        r = subprocess.run(['bash', self.SH, *args], capture_output=True, text=True, env=env)
+        return r, self.read_log().splitlines()
+
+    def read_log(self):
+        if not os.path.exists(self.log):
+            return ''
+        with open(self.log) as f:
+            return f.read()
+
+    def test_without_a_setup_flag_nothing_is_installed_or_fetched_and_the_arguments_reach_the_analyzer(self):
+        r, log = self.run_('--dry-run')
+        self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
+        self.assertEqual([l.split()[0] for l in log], ['analyzer-python', 'analyzer-python'])      # the check that librosa imports, then the run
+        self.assertTrue(log[1].endswith('run --inbox ' + os.path.join(self.home, 'Lostland', 'music-inbox') + ' --min-age 0 --dry-run'), log[1])
+
+    def test_the_setup_flags_make_the_two_environments_fetch_the_models_and_are_not_passed_on(self):
+        r, log = self.run_('--setup-whisper', '--setup-essentia', '--dry-run')
+        self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
+        text = '\n'.join(log)
+        for want in ('python3.12 -m venv ' + os.path.join(self.home, 'Lostland', 'essentia-venv'), 'requirements-essentia.txt',
+                     'curl --fail --location --silent --show-error --retry 3 --connect-timeout 20 --max-time 900 -o ' + os.path.join(self.home, 'Lostland', 'essentia-models'),
+                     'https://essentia.upf.edu/models/feature-extractors/musicnn/msd-musicnn-1.pb', 'https://essentia.upf.edu/models/classification-heads/deam/deam-msd-musicnn-2.pb',
+                     'python3.12 -m venv ' + os.path.join(self.home, 'Lostland', 'whisper-venv'), 'requirements-whisper.txt',
+                     'faster_whisper.utils import download_model', 'whisper_worker.py --models ' + os.path.join(self.home, 'Lostland', 'whisper-models') + ' --model large-v3 --check'):
+            self.assertIn(want, text)
+        self.assertEqual(text.count('--setup'), 0)
+        self.assertTrue(log[-1].endswith(' --min-age 0 --dry-run'), log[-1])
+        self.assertTrue(os.path.exists(os.path.join(self.home, 'Lostland', 'essentia-models', 'deam-msd-musicnn-2.json')))
+
+    def test_a_setup_that_is_already_done_makes_no_new_environment_and_fetches_nothing_again(self):
+        self.run_('--setup-essentia')
+        before = self.read_log()
+        r, log = self.run_('--setup-essentia')
+        self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
+        again = self.read_log()[len(before):]
+        self.assertNotIn('python3.12 -m venv', again)                          # the environment is there
+        self.assertNotIn('curl', again)                                        # and so are the models
+
+    def test_whisper_asks_for_its_own_environment_before_fetching_the_model(self):
+        script = os.path.join(ROOT, 'tasks', 'music-analyzer', 'fetch-whisper-model.sh')
+        r = subprocess.run(['bash', script], capture_output=True, text=True, env={'HOME': self.home, 'PATH': self.bin + ':/usr/bin:/bin', 'LOG': self.log})
+        self.assertEqual(r.returncode, 1)
+        self.assertIn('python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt', r.stdout)
 
 
 # ---------- the checker ----------
@@ -1803,6 +3401,117 @@ class Checker(unittest.TestCase):
         self.fails('which is not in vocabulary.json', mutate=lambda r: None, rules=lambda ru: ru['labelMap']['genres'].__setitem__('Jazz---Bop', 'bebop'))
         self.fails('suggestFrom', mutate=lambda r: None, rules=lambda ru: ru.__setitem__('suggestFrom', 0.99))
 
+    # ---- the blocks of the listeners that came later: loudness, language, lyrics ----
+    GOOD_LOUDNESS = {'tool': 'ffmpeg', 'version': '8.0.1', 'model': 'ebur128', 'date': TODAY, 'lufs': -14.2, 'lra': 5.4, 'truePeak': -0.3}
+
+    def put(self, name, block):
+        return lambda e, all_: e.__setitem__(name, block)
+
+    def two_texts(self):
+        return list(read_json(os.path.join(CATALOG, 'texts.json')))[:2]
+
+    def test_well_formed_loudness_language_and_lyrics_blocks_pass(self):
+        a, b = self.two_texts()
+        lyr = lyrics_block('differs', {a: 0.1}, [{'text': b, 'score': 0.9}], windows=5)
+        for name, block in (('loudness', self.GOOD_LOUDNESS), ('language', lang_block()), ('lyrics', lyr),
+                            ('loudness', {**self.GOOD_LOUDNESS, 'lra': None, 'truePeak': None}), ('language', lang_block(detected=None, voiced=0, languages={}, confidence=0.0, agreement=0.0))):
+            code, out = self.broken(mutate=lambda r: None, store=self.put(name, block))
+            self.assertEqual(code, 0, f'{name}: {out[-500:]}')
+
+    def test_a_loudness_block_says_who_measured_it_and_holds_only_numbers_in_range(self):
+        for bad, expected in (({**self.GOOD_LOUDNESS, 'lufs': -80.0}, 'loudness.lufs must be a number above -70'), ({**self.GOOD_LOUDNESS, 'lufs': '-14'}, 'loudness.lufs must be a number'),
+                              ({**self.GOOD_LOUDNESS, 'lra': -1}, 'loudness.lra must be a number from 0 to 70'), ({**self.GOOD_LOUDNESS, 'truePeak': 'loud'}, 'loudness.truePeak must be a number'),
+                              ({k: v for k, v in self.GOOD_LOUDNESS.items() if k != 'tool'}, 'loudness.tool must say which tool'),
+                              ({**self.GOOD_LOUDNESS, 'date': 'today'}, 'loudness.date must be a date'), ({**self.GOOD_LOUDNESS, 'genre': 'x'}, 'loudness has unknown key(s): genre'),
+                              ('loud', 'loudness must be an object')):
+            self.fails(expected, mutate=lambda r: None, store=self.put('loudness', bad))
+
+    def test_a_language_block_counts_its_windows_names_codes_and_keeps_probabilities_in_range(self):
+        for bad, expected in ((lang_block(windows=0), 'language.windows must be a whole number from 1'), (lang_block(voiced=9), 'language.voiced must be a whole number from 0 to windows'),
+                              (lang_block(languages={'english': 0.9}), '"english" is not a language code'), (lang_block(languages={'en': 1.4}), 'probability must be from 0 to 1'),
+                              (lang_block(detected='English'), 'language.detected must be a language code'),
+                              (lang_block(detected=None), 'language.detected is null but a voice was heard'), (lang_block(confidence=2), 'language.confidence must be a number from 0 to 1'),
+                              (lang_block(agreement=None), 'language.agreement must be a number'), ({**lang_block(), 'text': 'la la'}, 'language has unknown key(s): text'),
+                              (lang_block(languages=['en']), 'language.languages must be an object')):
+            self.fails(expected, mutate=lambda r: None, store=self.put('language', bad))
+
+    def test_a_lyrics_block_holds_scores_and_keys_of_held_texts_and_never_a_word_that_was_heard(self):
+        a, b = self.two_texts()
+        good = lyrics_block('resembles', {a: 0.8}, [{'text': a, 'score': 0.8}], windows=5)
+        for bad, expected in ((lyrics_block('maybe', windows=5), 'lyrics.verdict must be resembles, differs, none or unclear'),
+                              ({**good, 'stated': {'en:no/such': 0.5}}, 'is not a text of texts.json'), ({**good, 'stated': {a: 1.5}}, 'the score must be from 0 to 1'),
+                              ({**good, 'closest': [{'text': a, 'score': 0.5}] * 6}, 'lyrics.closest must be a list of at most 5'),
+                              ({**good, 'closest': [{'text': a, 'score': 0.5, 'words': 'la la'}]}, 'lyrics.closest has unknown key(s): words'),
+                              ({**good, 'transcript': 'the words that were sung'}, 'lyrics has unknown key(s): transcript'), ({**good, 'language': 'english'}, 'lyrics.language must be'),
+                              ({**good, 'windows': -1}, 'lyrics.windows must be a whole number'), ({**good, 'grams': 1.5}, 'lyrics.grams must be a whole number')):
+            self.fails(expected, mutate=lambda r: None, store=self.put('lyrics', bad))
+        code, out = self.broken(mutate=lambda r: None, store=self.put('lyrics', good))
+        self.assertEqual(code, 0, out[-500:])
+
+    # ---- the key, the scores of Essentia and the vote restricted to the languages of the catalog ----
+    NO_KEY = {**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None,
+              'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.7}, 'edma': {'tonic': 'F', 'mode': 'major', 'strength': 0.6}}}
+
+    TONIC_ONLY = {**key_block('D', None, 0.32), 'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.71}, 'edma': {'tonic': 'D', 'mode': 'major', 'strength': 0.64}}}
+
+    def with_scores(self, scores):
+        return lambda e, all_: e['essentia'].__setitem__('scores', scores)
+
+    def test_well_formed_key_score_and_restricted_vote_blocks_pass(self):
+        restricted = lang_block(voted=4, restrictedTo=['en', 'fa'], open={'detected': 'ps', 'confidence': 0.4})
+        silent = lang_block(detected=None, voted=0, restrictedTo=['en'], open={'detected': 'az', 'confidence': 0.75}, confidence=0.0, agreement=0.0)
+        scores = {'acoustic': {'model': 'mood_acoustic-discogs-effnet-1', 'value': 0.91}, 'arousal': {'model': 'deam-msd-musicnn-2', 'value': 3.2}}
+        for put in (self.put('key', key_block('D', 'minor', 0.64)), self.put('key', self.TONIC_ONLY), self.put('key', self.NO_KEY),
+                    self.with_scores(scores), self.put('language', restricted), self.put('language', silent)):
+            code, out = self.broken(mutate=lambda r: None, store=put)
+            self.assertEqual(code, 0, out[-500:])
+
+    def test_a_key_block_names_a_tonic_a_mode_a_confidence_and_the_profiles_it_came_from(self):
+        good = key_block('D', 'minor', 0.64)
+        edma = lambda **kw: {'edma': {'tonic': 'D', 'mode': 'minor', 'strength': 0.5, **kw}}
+        for bad, expected in (({**good, 'tonic': 'H'}, 'key.tonic must be a note name'), ({**good, 'tonic': 'd'}, 'key.tonic must be a note name'),
+                              ({**good, 'mode': 'dorian'}, 'key.mode must be major, minor, or null'), ({**good, 'tonic': None}, 'key.mode is given but key.tonic is null'),
+                              ({**good, 'confidence': 1.5}, 'key.confidence must be a number from 0 to 1'), ({**good, 'profiles': {}}, 'key.profiles must be an object'),
+                              ({**good, 'profiles': edma(strength=2)}, 'key.profiles.edma.strength must be a number from 0 to 1'),
+                              ({**good, 'profiles': edma(tonic='X')}, 'key.profiles.edma.tonic must be a note name'),
+                              ({**good, 'profiles': edma(note='x')}, 'key.profiles.edma has unknown key(s): note'),
+                              ({**good, 'genre': 'folk'}, 'key has unknown key(s): genre'), ({k: v for k, v in good.items() if k != 'tool'}, 'key.tool must say which tool'),
+                              ('D minor', 'key must be an object')):
+            self.fails(expected, mutate=lambda r: None, store=self.put('key', bad))
+
+    def test_the_scores_of_essentia_are_names_of_the_rules_with_a_model_and_a_value_inside_the_scale(self):
+        for bad, expected in (({'loud': {'model': 'm', 'value': 0.5}}, 'essentia.scores.loud is not a score of measurement-rules.json'),
+                              ({'about': {'model': 'm', 'value': 0.5}}, 'essentia.scores.about is not a score'),
+                              ({'acoustic': {'model': 'm', 'value': 1.5}}, 'essentia.scores.acoustic.value must be a number from 0 to 1'),
+                              ({'arousal': {'model': 'm', 'value': 0.5}}, 'essentia.scores.arousal.value must be a number from 1 to 9'),
+                              ({'acoustic': {'model': '', 'value': 0.5}}, 'must name the model that made it'),
+                              ({'acoustic': {'model': 'm', 'value': 0.5, 'basis': 'x'}}, 'essentia.scores.acoustic has unknown key(s): basis'),
+                              ([], 'essentia.scores must be an object')):
+            self.fails(expected, mutate=lambda r: None, store=self.with_scores(bad))
+        self.fails('essentia has unknown key(s): mood', mutate=lambda r: None, store=lambda e, all_: e['essentia'].__setitem__('mood', {}))
+
+    def test_a_restricted_language_vote_keeps_what_it_was_restricted_to_and_the_answer_without_the_restriction(self):
+        r = dict(voted=4, restrictedTo=['en', 'fa'], open={'detected': 'ps', 'confidence': 0.4})
+        without = lambda k: {a: b for a, b in r.items() if a != k}
+        for bad, expected in ((lang_block(**{**r, 'restrictedTo': ['en', 'farsi']}), 'language.restrictedTo must be a list of language codes'),
+                              (lang_block(**{**r, 'restrictedTo': []}), 'language.restrictedTo must be a list of language codes'),
+                              (lang_block(**{**r, 'restrictedTo': ['fa', 'ur']}), 'language.detected is not one of the languages the vote was restricted to'),
+                              (lang_block(**{**r, 'voted': 9}), 'language.voted must be a whole number from 0 to voiced'),
+                              (lang_block(**without('voted')), 'language.voted must be a whole number from 0 to voiced'),
+                              (lang_block(**{**r, 'open': {'detected': 'ps', 'confidence': 2}}), 'language.open must be {detected'),
+                              (lang_block(**without('open')), 'language.open is missing'),
+                              (lang_block(**{**r, 'open': {'detected': 'ps', 'confidence': 0.4, 'why': 'x'}}), 'language.open has unknown key(s): why'),
+                              (lang_block(voted=3), 'language.voted belongs to a restricted vote'),
+                              (lang_block(open={'detected': 'ps', 'confidence': 0.4}), 'language.open belongs to a restricted vote')):
+            self.fails(expected, mutate=lambda r: None, store=self.put('language', bad))
+
+    def test_the_new_rules_are_checked_too(self):
+        self.fails('language.restrictToCatalog must be true or false', mutate=lambda r: None, rules=lambda ru: ru['language'].__setitem__('restrictToCatalog', 'yes'))
+        self.fails('language.minCandidateShare', mutate=lambda r: None, rules=lambda ru: ru['language'].__setitem__('minCandidateShare', 1.5))
+        self.fails('scores.acoustic.scale must be [lowest, highest]', mutate=lambda r: None, rules=lambda ru: ru['scores']['acoustic'].__setitem__('scale', [1, 0]))
+        self.fails('scores.acoustic.head must be a text', mutate=lambda r: None, rules=lambda ru: ru['scores']['acoustic'].pop('head'))
+        self.fails('scores.about must say what the scores are', mutate=lambda r: None, rules=lambda ru: ru['scores'].__setitem__('about', ''))
+
 
 class Hygiene(unittest.TestCase):
     def test_no_audio_file_is_in_the_catalog_or_anywhere_in_tasks(self):
@@ -1834,9 +3543,47 @@ class Hygiene(unittest.TestCase):
                 self.assertNotIn(b, text, f'{fn} mentions {b}')
 
     def test_the_setup_files_exist(self):
-        for fn in ('SETUP-MAC.md', 'README.md', 'requirements.txt', 'requirements-essentia.txt', 'Dockerfile.essentia', 'fetch-models.sh',
-                   'com.lostland.music-analyzer.plist', 'essentia_worker.py', 'fetch_youtube.py'):
+        for fn in ('SETUP-MAC.md', 'README.md', 'requirements.txt', 'requirements-essentia.txt', 'requirements-whisper.txt', 'Dockerfile.essentia', 'fetch-models.sh',
+                   'fetch-whisper-model.sh', 'com.lostland.music-analyzer.plist', 'essentia_worker.py', 'whisper_worker.py', 'fetch_youtube.py', 'measure_essentia.py',
+                   'measure_whisper.py', 'measure_loudness.py', 'language_vote.py', 'lyrics_match.py'):
             self.assertTrue(os.path.exists(os.path.join(HERE, fn)), fn)
+
+    def test_no_module_fetches_a_model_and_the_worker_only_ever_looks_in_its_folder(self):
+        """The analyzer never downloads a model: the owner does, with the two fetch scripts. The only code that names faster-whisper's download
+        function is the worker, and it passes local_files_only=True to it and to the model, so that a missing model is an error and not a download."""
+        for fn in sorted(os.listdir(HERE)):
+            if fn.endswith('.py') and fn != os.path.basename(__file__):
+                with open(os.path.join(HERE, fn), encoding='utf-8') as f:
+                    text = f.read()
+                for b in ('snapshot_download', 'hf_hub_download', 'huggingface_hub', 'from_pretrained', 'urlretrieve'):
+                    self.assertNotIn(b, text, f'{fn} mentions {b}')
+                calls = re.findall(r'(?:WhisperModel|download_model)\(([^)]*)\)', text)
+                if fn != 'whisper_worker.py':
+                    self.assertEqual(calls, [], fn)
+                for args in calls:
+                    self.assertIn('local_files_only=True', args, fn)
+        with open(os.path.join(HERE, 'whisper_worker.py'), encoding='utf-8') as f:
+            self.assertEqual(len(re.findall(r'(?:WhisperModel|download_model)\(', f.read())), 2)       # the two places, both checked above
+
+    def test_the_shell_scripts_have_no_syntax_errors_and_are_executable(self):
+        if not shutil.which('bash'):
+            self.skipTest('needs bash')
+        for path in (os.path.join(HERE, 'fetch-models.sh'), os.path.join(HERE, 'fetch-whisper-model.sh'), os.path.join(ROOT, 'tasks', 'measure-songs.sh'),
+                     os.path.join(ROOT, 'tasks', 'fetch-songs.sh')):
+            r = subprocess.run(['bash', '-n', path], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, f'{path}: {r.stderr}')
+            self.assertTrue(os.access(path, os.X_OK), f'{path} is not executable')
+
+    def test_the_guides_name_the_install_lines_the_doctor_prints_and_what_each_needs_the_owner_to_say_yes_to(self):
+        with open(os.path.join(HERE, 'SETUP-MAC.md'), encoding='utf-8') as f:
+            setup = ' '.join(f.read().split())
+        for want in (MW.install_line(), MW.model_line('large-v3'), ME.install_line(), ME.models_line(), 'requirements-whisper.txt', 'requirements-essentia.txt',
+                     '--setup-whisper', '--setup-essentia'):
+            self.assertIn(want, setup)
+        for path in (os.path.join(HERE, 'README.md'), os.path.join(ROOT, 'tasks', 'README.md')):
+            with open(path, encoding='utf-8') as f:
+                text = ' '.join(f.read().split())
+            self.assertIn('Whisper', text, path)
 
     def test_every_guide_to_fetch_says_what_youtube_allows_and_leaves_the_choice_to_the_owner(self):
         for path in (os.path.join(ROOT, 'tasks', 'README.md'), os.path.join(HERE, 'README.md'), os.path.join(HERE, 'SETUP-MAC.md')):
@@ -1849,7 +3596,7 @@ class Hygiene(unittest.TestCase):
             self.assertIn('pip install "yt-dlp[default]"', f.read())             # the install line the owner is told to run, with their own OK
 
     def test_the_requirements_are_all_pinned(self):
-        for fn in ('requirements.txt', 'requirements-essentia.txt'):
+        for fn in ('requirements.txt', 'requirements-essentia.txt', 'requirements-whisper.txt'):
             with open(os.path.join(HERE, fn), encoding='utf-8') as f:
                 lines = [l.strip() for l in f if l.strip() and not l.startswith('#')]
             self.assertTrue(lines)

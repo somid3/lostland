@@ -2,11 +2,11 @@
 
 The analyzer is one of the background jobs in `tasks/` (see `tasks/README.md`); it used to be in `scripts/music-analyzer/`, and every command below uses the new place.
 
-The analyzer measures songs from **audio files in a folder**: tempo and loudness always, and, if you set up Essentia as well, genre, instruments, mood and voice. It writes what it heard into the song catalog (`src/data/song-catalog`). **Measuring never downloads anything**: you put the files in the folder (or, if you choose, let the `fetch` command save the audio of YouTube videos you name: see *Getting the audio from YouTube* below), and it does the rest. The audio is never committed; the catalog keeps only a fingerprint of each file (its SHA-256) and the recording's own page (and, for audio that `fetch` saved, the address it came from).
+The analyzer measures songs from **audio files in a folder**: tempo, loudness and length always, and, if you set up the optional listeners as well, genre, instruments, mood and voice, how acoustic, danceable, calm or lively it sounds, and its key (Essentia), and which language is sung (Whisper). It writes what it heard into the song catalog (`src/data/song-catalog`). **Measuring never downloads anything**: you put the files in the folder (or, if you choose, let the `fetch` command save the audio of YouTube videos you name: see *Getting the audio from YouTube* below), and it does the rest. The audio is never committed; the catalog keeps only a fingerprint of each file (its SHA-256) and the recording's own page (and, for audio that `fetch` saved, the address it came from).
 
 What it does with a file, in order: finds which catalog recording the file is (by the file name, see below) → measures it → writes the result into the catalog → moves the file to `done/` (or deletes it, `--after delete`) → writes `REPORT.md`. It never commits or pushes: you look at `git diff` and commit yourself.
 
-**What is needed:** some hundreds of megabytes of disk for ffmpeg and the Python packages (more with Essentia). How long a song takes has not been timed yet; librosa itself is quick, and the first run is slower because it compiles its code once.
+**What is needed:** some hundreds of megabytes of disk for ffmpeg and the Python packages; about 108 MB (the Essentia package) and 31 MB (its models) more for Essentia and 3.1 GB for the Whisper model if you set those up. How long a song takes has not been timed yet; librosa itself is quick, and the first run is slower because it compiles its code once. Whisper is the slow one (see its section).
 
 ---
 
@@ -115,6 +115,9 @@ Everything that is not a clear match **stays in the inbox**, is listed under *Ne
 | `--min-age S` | leave files changed in the last S seconds (still being downloaded); default 60 |
 | `--inbox DIR` | another inbox folder (or set `LOSTLAND_MUSIC_INBOX`) |
 | `--essentia auto/native/docker/off` | see below |
+| `--whisper auto/off` | listen for the language that is sung, if Whisper is set up (default `auto`); see below |
+| `--whisper-models DIR`, `--whisper-model NAME` | where the Whisper model is (default `~/Lostland/whisper-models`) and which one (default `large-v3`; `turbo` is the faster one) |
+| `--lyrics` | with Whisper also write the sung words down and compare them with the texts of the catalog; the words are never kept (see below) |
 
 A different recording of an already measured song replaces the earlier measurement (the report says so). Changed a threshold in `src/data/song-catalog/measurement-rules.json`? `python tasks/music-analyzer/analyzer.py apply` re-applies everything measured so far, without any audio.
 
@@ -158,24 +161,25 @@ Run that line yourself, or ask a Claude session on this Mac to run it and read `
 
 ---
 
-## Optional: Essentia (genre, instruments, mood, voice, who sings)
+## Optional: Essentia (genre, instruments, mood, voice, who sings, how it feels, the key)
 
-Without it you get tempo and loudness only. With it the analyzer also asks five pretrained models (Essentia + TensorFlow; the Discogs-EffNet family) and stores only the labels that stand for a word of `vocabulary.json`.
+Without it you get tempo and loudness only. With it the analyzer also asks pretrained models (Essentia + TensorFlow; the Discogs-EffNet family) and stores only the labels that stand for a word of `vocabulary.json`: five models give genre, instruments, mood, voice and who sings. Three small extra models (optional, 4 MB together) give numbers that are no word of the vocabulary and are stored as numbers: **acoustic** (0 to 1), **danceability** (0 to 1), and **arousal** and **valence** (1 to 9: how calm or lively, how sad or happy). Valence is the least reliable of them across cultures: take it as a hint. And Essentia's key finder gives the **key** of the music: two key profiles (one made for classical, one for dance music) each name a tonic and a mode, and the key is written only where they agree (where they agree on the tonic alone, the tonic is written without a mode; where they disagree, no key). Neither profile was made for sung devotional music or for modes that are neither major nor minor, which is most of the music of Persia, Arabia and India: treat the key as a hint until you have compared it with songs you know.
 
-**Licence first.** The models are from the Music Technology Group (UPF). Their models page says CC BY-NC-SA 4.0 (non-commercial, share-alike); another page of theirs says CC BY-NC-ND 4.0. Read the licence that comes with the models and decide whether using the results fits your use of the site before you download them. Tempo and loudness (librosa) have no such restriction.
+**Licence and credit first.** The models are from the Music Technology Group (UPF). Their models page says CC BY-NC-SA 4.0 (non-commercial, share-alike); the LICENSE file in their models folder says CC BY-NC-ND 4.0. A non-commercial site fits both; read the one that comes with the models, and ask the group which applies if you ever republish the measurement files themselves. Credit is owed in both: if numbers measured with these models are shown on the site, add a line like "Music analysis with Essentia models (Alonso-Jiménez, Bogdanov, Pons, Serra: TensorFlow Audio Models in Essentia, ICASSP 2020), Music Technology Group, Universitat Pompeu Fabra". The Essentia library itself is AGPL-3.0; the analyzer only runs it, unchanged, as a program of its own. Tempo and loudness (librosa, ffmpeg) have no such restriction.
 
-**Native route (recommended).** A second environment, because Essentia brings its own TensorFlow:
+**Native route (recommended).** A second environment, because Essentia brings its own TensorFlow. Both steps are downloads and need your OK: `essentia-tensorflow` from PyPI (about 108 MB) and the model files from essentia.upf.edu (about 31 MB in 20 files):
 
 ```bash
 cd ~/Code/lostland
-/opt/homebrew/bin/python3.12 -m venv ~/Lostland/essentia-venv
-~/Lostland/essentia-venv/bin/pip install -r tasks/music-analyzer/requirements-essentia.txt
-bash tasks/music-analyzer/fetch-models.sh            # the model files (12 small files) into ~/Lostland/essentia-models; the only download of the whole tool
+python3.12 -m venv ~/Lostland/essentia-venv && ~/Lostland/essentia-venv/bin/pip install -r tasks/music-analyzer/requirements-essentia.txt
+bash tasks/music-analyzer/fetch-models.sh            # the model files into ~/Lostland/essentia-models; run it again after an update to get new ones, it skips what is there
 source ~/Lostland/analyzer-venv/bin/activate
-python tasks/music-analyzer/analyzer.py doctor       # "native" should now say [ok]
+python tasks/music-analyzer/analyzer.py doctor       # "native" should now say [ok], with the extra models and the key listed below it
 ```
 
-After that `run` uses Essentia on its own (`--essentia auto`); `--essentia off` skips it. The listening runs in the second environment (`essentia_worker.py`), so the two sets of packages never meet. If `fetch-models.sh` reports a 404, the file names on https://essentia.upf.edu/models.html have changed: edit the list in the script.
+Or let `tasks/measure-songs.sh --setup-essentia` do both (it says what it downloads, and only does it when you give that flag).
+
+After that `run` uses Essentia on its own (`--essentia auto`); `--essentia off` skips it. The listening runs in the second environment (`essentia_worker.py`), so the two sets of packages never meet. The three extra models and the key are each optional: one that is missing or fails is left out and named under *Warnings* in `REPORT.md`, and the other measurements are kept. If `fetch-models.sh` reports a 404, the file names on https://essentia.upf.edu/models.html have changed: edit the list in the script.
 
 **Docker route (only if the native route fails).** The official Essentia images are retired, and Essentia's PyPI package has no Linux ARM build, so on Apple Silicon this runs an x86 image under emulation, where TensorFlow sometimes stops with "Illegal instruction". Docker Desktop or OrbStack must be running.
 
@@ -184,7 +188,43 @@ docker build --platform linux/amd64 -t lostland-essentia -f tasks/music-analyzer
 python tasks/music-analyzer/analyzer.py run --essentia docker
 ```
 
-**What Essentia changes in the catalog:** a genre, instrument, mood or voice word is stored (`basis: measured`) only above the minimum confidence in `measurement-rules.json` and only if the rules map the model's label to a word of the vocabulary; a weaker reading becomes a *suggestion*; a model label with no word is listed in `REPORT.md` and **never stored**; a value written by a page (`stated`) is never replaced, a difference is listed in the report. Models for Persian classical music, chant and a cappella do not exist in this set, so those words are never produced; a recording of one may be labelled something close (`world`, `folk`), which is why thresholds are to be tuned against songs you know.
+**What Essentia changes in the catalog:** a genre, instrument, mood or voice word is stored (`basis: measured`) only above the minimum confidence in `measurement-rules.json` and only if the rules map the model's label to a word of the vocabulary; a weaker reading becomes a *suggestion*; a model label with no word is listed in `REPORT.md` and **never stored**; a value written by a page (`stated`) is never replaced, a difference is listed in the report. The acoustic, danceability, arousal and valence numbers and the key are stored in `measurements.json` only (with their model and tool) and are shown in the report; no record or page changes because of them (a possible filter for the Music page is proposed in `src/data/song-catalog/README.md`, not built). Models for Persian classical music, chant and a cappella do not exist in this set, so those words are never produced; a recording of one may be labelled something close (`world`, `folk`), which is why thresholds are to be tuned against songs you know.
+
+---
+
+## Optional: Whisper (the language that is sung, and the sung words against the texts)
+
+Without it the `lang` of a recording is only what a page says. With it the analyzer listens to up to five stretches of 30 seconds of each song (only where there is a voice), asks Whisper, a speech model, which language it hears, lets the stretches vote, and compares the winner with the recording's stated `lang`. **It only tells you**: a clear disagreement is listed in `REPORT.md` under *Disagrees with a stated value* (both languages, the confidence, how many stretches agreed), a doubtful one under *Kept as suggestions*, and the record is never changed.
+
+What to expect. The vote is limited to the languages the catalog uses (a Whisper model chooses among about 100; among a few dozen it is much surer), and the unrestricted answer is kept beside it, so "the model hears a language the catalog does not have" stays visible. Whisper was trained on speech, not singing: it is least sure of sung Persian, Arabic and Hindi-Urdu, which sound alike to it (those pairs are only ever *suggestions*), and it has no word for Zulu, Xhosa, Swati or Bislama (songs in those are not checked: the report says nothing about them). Instrumental recordings are left alone. Every threshold (0.6 confidence, half of the stretches agreeing) is a guess until the first real run: listen to 20 or 30 songs you know and compare with the report before you trust a disagreement.
+
+`--lyrics` goes further and slower: Whisper writes the words of the stretches down, and the analyzer compares them with the texts of the catalog (`texts.json`) to see whether the song sings the text the record says (or another one). **Copyright:** the sung words are a copy of what somebody else sings and may be protected. They are held in memory for the comparison only: not written to any file, not logged (an error message quotes the program's error output, never its answer), and **thrown away**. What is stored is the key of the closest text, a score and a verdict. Keep it that way: storing or publishing transcripts needs a decision about copyright first.
+
+**Licence.** Whisper (code and weights) is MIT-licensed (OpenAI); faster-whisper and CTranslate2, which run it, are MIT too. There is no duty on what they output.
+
+**One time.** Two downloads, each needs your OK: the Python packages (faster-whisper and ctranslate2 from PyPI; no PyTorch) and the model `large-v3` from Hugging Face (about 3.1 GB, into `~/Lostland/whisper-models`):
+
+```bash
+cd ~/Code/lostland
+python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt
+bash tasks/music-analyzer/fetch-whisper-model.sh     # large-v3; add a folder and a model name for another: ... ~/Lostland/whisper-models turbo
+source ~/Lostland/analyzer-venv/bin/activate
+python tasks/music-analyzer/analyzer.py doctor       # "faster-whisper" should now say [ok]
+```
+
+Or `tasks/measure-songs.sh --setup-whisper` does both. After that `run` listens on its own (`--whisper auto`); `--whisper off` skips it; add `--lyrics` for the words. The analyzer never downloads the model (the worker only loads it from the folder, and starts with `HF_HUB_OFFLINE=1`): a missing model is an error that names the script above. `large-v3` is the surest about the language; `turbo` (about 1.6 GB: `bash tasks/music-analyzer/fetch-whisper-model.sh ~/Lostland/whisper-models turbo`, then `--whisper-model turbo`) is faster and fine for `--lyrics`; `small` (0.5 GB) is much less sure about singing. Time per song has not been measured here: on the CPU of an M1 expect something like 15 to 20 seconds for the language vote with `large-v3`, and minutes with `--lyrics`, so the first full run of the catalog is an evening job; the report names the model that listened.
+
+---
+
+### Songs that were measured before a listener existed
+
+A file that was moved to `done/` can be listened to again for just the blocks its entry lacks (loudness, key, language, ...), without measuring the tempo again or replacing anything measured before:
+
+```bash
+tasks/measure-songs.sh ~/Lostland/music-inbox/done --after keep
+```
+
+It finds each record by the file name, leaves the files where they are, and only adds what is missing (`--force` would measure everything again). It also says "no fetched.json" for that folder: ignore that, the entries already say where each file came from.
 
 ---
 
@@ -228,6 +268,9 @@ To stop it: `launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"` and d
 | A file stays in the inbox | read `REPORT.md`: *Needs a name* (rename it to the id), *Still being written* (wait, or `--min-age 0`), or *Failed* (its reason is written there; often a file that is not really audio) |
 | Terminal asks to access Downloads or Desktop | allow it (System Settings → Privacy & Security → Files and Folders) |
 | Essentia says `[--]` in `doctor` | the reason is printed beside it: no models yet (`fetch-models.sh`), or the environment is missing |
+| `doctor` lists extra models as not ready, or says the key is missing | those are optional: run `bash tasks/music-analyzer/fetch-models.sh` again for the extra models; the key needs the `essentia-tensorflow` build pinned in `requirements-essentia.txt` |
+| `faster-whisper` says `[--]` in `doctor`, or the report says `language: off (...)` | the reason is printed beside it, with the two commands that set it up (your OK: downloads); `--whisper off` silences it |
+| The report says the language heard differs from `lang` | it only tells you: listen to the song, then change `lang` in the recordings yourself if the catalog is wrong. Persian, Arabic and Urdu and Hindi are easily confused; a doubtful reading is a suggestion only |
 | `cannot fetch: yt-dlp is not installed`, or `[--] yt-dlp` in `doctor` | install it (your OK, a download from PyPI): `~/Lostland/analyzer-venv/bin/pip install "yt-dlp[default]"` |
 | `[--] JavaScript runtime` or `[--] yt-dlp-ejs` in `doctor` | yt-dlp cannot read YouTube without them: `brew install deno` (or Node 22 or newer), and `~/Lostland/analyzer-venv/bin/pip install -U "yt-dlp[default]"` for the add-on (your OK) |
 | `fetch` stops at "confirm you're not a bot" or a "limiting the requests" message | by design: YouTube wants a sign-in or is limiting this computer, and nothing is done to get around it. Wait some hours, give fewer videos at a time, and run the same command again (what was fetched is skipped) |
@@ -243,6 +286,7 @@ To stop it: `launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"` and d
 | `~/Lostland/music-inbox/` | the inbox (`LOSTLAND_MUSIC_INBOX` or `--inbox` changes it); `fetched.json` in it is what `fetch` saved and from where |
 | `~/Lostland/analyzer-venv/` | the Python environment for librosa |
 | `~/Lostland/essentia-venv/`, `~/Lostland/essentia-models/` | the optional Essentia environment and models |
+| `~/Lostland/whisper-venv/`, `~/Lostland/whisper-models/` | the optional Whisper environment (faster-whisper) and model |
 | `src/data/song-catalog/measurements.json` | what was measured, per recording, with the SHA-256 of the audio |
 | `src/data/song-catalog/measurement-rules.json` | thresholds and label-to-word maps |
 | `tasks/music-analyzer/README.md` | how it works, for whoever maintains it |

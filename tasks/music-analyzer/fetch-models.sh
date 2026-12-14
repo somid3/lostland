@@ -1,12 +1,17 @@
 #!/bin/bash
-# Fetches the Essentia models the analyzer uses (optional; only for genre, instruments, mood, voice and who sings).
-# Run by the owner, once. The analyzer itself never downloads anything.
+# Fetches the Essentia models the analyzer uses (optional; for genre, instruments, mood, voice and who sings, and with the extra models
+# for how acoustic, danceable, calm or lively and sad or happy it sounds). Run by the owner, once; run it again after an update of the
+# analyzer to get the extras. The analyzer itself never downloads anything.
 #
 #   bash tasks/music-analyzer/fetch-models.sh [FOLDER]        default FOLDER: ~/Lostland/essentia-models
 #
+# The five heads and their embedding are needed (about 27 MB); the extras are optional (about 4 MB more): without them the run simply
+# leaves those numbers out and says so in the report.
+#
 # Source: https://essentia.upf.edu/models.html (Music Technology Group, Universitat Pompeu Fabra). Their licence for the models is
-# CC BY-NC-SA 4.0: free for non-commercial use, share-alike, with a separate commercial licence on request. Read it, and the
-# LICENSE next to the models, before using the results for anything commercial.
+# CC BY-NC-SA 4.0 (the LICENSE file next to the models says CC BY-NC-ND 4.0: read it): free for non-commercial use, with a separate
+# commercial licence on request, and credit owed (SETUP-MAC.md has the line to credit). Read both before using the results for anything
+# commercial.
 set -euo pipefail
 DEST="${1:-$HOME/Lostland/essentia-models}"
 BASE="https://essentia.upf.edu/models"
@@ -28,6 +33,16 @@ for m in genre_discogs400/genre_discogs400-discogs-effnet-1 \
          mtg_jamendo_moodtheme/mtg_jamendo_moodtheme-discogs-effnet-1 \
          voice_instrumental/voice_instrumental-discogs-effnet-1 \
          gender/gender-discogs-effnet-1; do
+  fetch "classification-heads/$m.pb"
+  fetch "classification-heads/$m.json"
+done
+
+# the extras: the embedding of MusiCNN (for the DEAM head) and three small heads
+fetch feature-extractors/musicnn/msd-musicnn-1.pb
+fetch feature-extractors/musicnn/msd-musicnn-1.json
+for m in danceability/danceability-discogs-effnet-1 \
+         mood_acoustic/mood_acoustic-discogs-effnet-1 \
+         deam/deam-msd-musicnn-2; do
   fetch "classification-heads/$m.pb"
   fetch "classification-heads/$m.json"
 done
