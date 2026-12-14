@@ -10,7 +10,8 @@ loudness from librosa are still measured. The models are never downloaded by the
 The worker's answer holds every label of every model. Here each label is mapped to a word of vocabulary.json by the label map of
 measurement-rules.json; only mapped labels go on (to measurements.json); a label with no word is returned to the report and is not stored.
 Numbers that are no word (acoustic, danceability, arousal, valence: the `scores` of the rules) are stored as numbers, with their model.
-The key comes from two key profiles that are asked separately; the tonic and mode are written only where they agree (key_block)."""
+The key comes from two key profiles that are asked separately; the tonic and mode are written only where they agree, and `agreement` says how
+they agreed (key_block)."""
 import json, os, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -193,23 +194,45 @@ def to_store(raw, rules, today):
     return block, unmapped
 
 
+NOTE_NUMBER = {'C': 0, 'C#': 1, 'Db': 1, 'D': 2, 'D#': 3, 'Eb': 3, 'E': 4, 'F': 5, 'F#': 6, 'Gb': 6, 'G': 7, 'G#': 8, 'Ab': 8, 'A': 9, 'A#': 10,
+               'Bb': 10, 'B': 11}
+
+
+def signature(tonic, mode):
+    """The number (0 to 11) of the major key that has the same seven notes as the key: itself for a major key, the one three semitones above for a
+    minor key (E minor and G major share one). None for a note this does not know."""
+    n = NOTE_NUMBER.get(tonic)
+    return None if n is None else (n if mode == 'major' else (n + 3) % 12)
+
+
 def key_block(raw, today):
     """The block for entry['key'] from the answers of the key profiles ({profile: {tonic, mode, strength}}), or None when there are none.
-    The profiles are two different guesses at the same thing, so their agreement is the evidence: where all name the same tonic and mode
-    the key is that, with the smallest of their strengths as the confidence; where they name the same tonic and not the same mode (as for
-    music that is neither major nor minor, which is most of the music of Persia, Arabia and India, and chant) the tonic is kept, the mode
-    is None and the confidence is halved; where they do not even agree on the tonic there is no key. Heuristic, not calibrated on songs yet."""
+    The profiles are two different guesses at the same thing, so their agreement is the evidence, and `agreement` says which kind it was:
+      exact     all name the same tonic and mode: that is the key, with the smallest of their strengths as the confidence;
+      tonic     the same tonic and not the same mode (as for music that is neither major nor minor, which is most of the music of Persia, Arabia and
+                India, and chant): the tonic is kept, the mode is None and the confidence is halved;
+      relative  a major key and its relative minor (G major and E minor): the same seven notes, only the tonic is in doubt, the commonest way key
+                finders differ (MIREX gives a relative answer 0.3 of a right one): no tonic, no mode, half the confidence; the profiles say which two;
+      none      anything else: no key.
+    Heuristic, not calibrated on songs yet (on the first five real songs: 3 exact, 1 relative, 1 none)."""
     profiles = {name: {'tonic': p['tonic'], 'mode': p['mode'], 'strength': float(p['strength'])} for name, p in (raw.get('key') or {}).items()}
     if not profiles:
         return None
     first = profiles.get(KEY_PRIMARY) or next(iter(profiles.values()))
     same_tonic = all(p['tonic'] == first['tonic'] for p in profiles.values())
     same_mode = same_tonic and all(p['mode'] == first['mode'] for p in profiles.values())
+    sigs = {signature(p['tonic'], p['mode']) for p in profiles.values()}
     strength = min(p['strength'] for p in profiles.values())
-    tonic, mode, confidence = ((first['tonic'], first['mode'], strength) if same_mode else (first['tonic'], None, strength * 0.5) if same_tonic
-                               else (None, None, 0.0))
+    if same_mode:
+        agreement, tonic, mode, confidence = 'exact', first['tonic'], first['mode'], strength
+    elif same_tonic:
+        agreement, tonic, mode, confidence = 'tonic', first['tonic'], None, strength * 0.5
+    elif len(sigs) == 1 and None not in sigs:
+        agreement, tonic, mode, confidence = 'relative', None, None, strength * 0.5
+    else:
+        agreement, tonic, mode, confidence = 'none', None, None, 0.0
     return {'tool': 'essentia', 'version': raw['essentia'], 'model': 'KeyExtractor ' + '+'.join(profiles), 'date': today, 'tonic': tonic, 'mode': mode,
-            'confidence': round(confidence, 3), 'profiles': profiles}
+            'confidence': round(confidence, 3), 'agreement': agreement, 'profiles': profiles}
 
 
 def to_blocks(raw, rules, today):

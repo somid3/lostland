@@ -253,17 +253,40 @@ def source_text(src):
     return (who + ', ' if who else '').replace('|', '/') + f"{src['url']}, fetched {src['fetched']}"
 
 
+def ready_line(ok, essentia, whisper):
+    """The last line of `doctor`: what the analyzer can measure on this machine."""
+    if not ok:
+        return 'something required is missing (see !! above)'
+    more = (['genre, instruments, mood, voice and key (Essentia)'] if essentia else []) + (['the language sung (Whisper)'] if whisper else [])
+    return 'ready to measure tempo and loudness' + ''.join('; also ' + m for m in more)
+
+
+def relative_key_text(k):
+    """'G major or E minor (0.36)': a key whose profiles named a major key and its relative minor (key.agreement relative)."""
+    names = sorted({(p['mode'] != 'major', f"{p['tonic']} {p['mode']}") for p in (k.get('profiles') or {}).values()})
+    return ' or '.join(n for _, n in names) + f" ({k['confidence']:.2f})"
+
+
+def language_missing_text(g):
+    """What the report says of a language block with no winner: no stretch held a voice the speech model could use (singing without words, or an
+    instrumental, or a voice it takes for something else), or the voices it heard are of languages the catalog does not use."""
+    if not g.get('voiced'):
+        return 'no sung words found'
+    o = g.get('open') or {}
+    return f"outside the catalog's languages ({o['detected']} {o['confidence']:.2f})" if o.get('detected') else 'no language voted'
+
+
 def heard(entry, rec):
     """The cells of the 'What was heard' table for one measured record: loudness, key, the scores of Essentia (acoustic, danceability, arousal,
     valence), the language sung, and the words sung against the texts."""
     l, k, g, y = (entry.get(b) or {} for b in ('loudness', 'key', 'language', 'lyrics'))
     loud = f"{l['lufs']:.1f} LUFS" + (f", range {l['lra']:.1f} LU" if l.get('lra') is not None else '') if l else '-'
-    key = '-' if not k else ('no clear key' if not k.get('tonic') else
+    key = '-' if not k else (relative_key_text(k) if k.get('agreement') == 'relative' else 'no clear key' if not k.get('tonic') else
                              f"{k['tonic']} {k['mode']} ({k['confidence']:.2f})" if k.get('mode') else f"{k['tonic']}, mode unclear ({k['confidence']:.2f})")
     sc = (entry.get('essentia') or {}).get('scores') or {}
     scores = ', '.join(f"{name} {round(v['value'], 2):g}" for name, v in sc.items()) or '-'
     if g:
-        lang = (f"{g['detected']} {g['confidence']:.2f}" if g.get('detected') else 'no singing heard') + (f" (stated {rec['lang']})" if rec and rec.get('lang') else '')
+        lang = (f"{g['detected']} {g['confidence']:.2f}" if g.get('detected') else language_missing_text(g)) + (f" (stated {rec['lang']})" if rec and rec.get('lang') else '')
     else:
         lang = '-'
     words = f"{y['verdict']}" + (f" (best {y['closest'][0]['text']} {y['closest'][0]['score']:.2f})" if y.get('closest') else '') if y else '-'
@@ -668,7 +691,7 @@ def cmd_doctor(a):
     wcfg = MW.settings(mode=a.whisper, models=os.path.expanduser(a.whisper_models) if a.whisper_models else None, model=a.whisper_model)
     print(f"  models folder {wcfg['models']}, model {wcfg['model']}")
     got, why = MW.check(wcfg)
-    good = bool(got and got.get('ok'))
+    good = whisper_ready = bool(got and got.get('ok'))
     print(f"  [{'ok' if good else '--'}] faster-whisper" + (f" {got['faster-whisper']}" if got and got.get('faster-whisper') else '')
           + ('' if good else f"  -> {why or '; '.join(got.get('problems') or ['not ready'])}"))
     if not good and wcfg['mode'] != 'off':
@@ -690,7 +713,7 @@ def cmd_doctor(a):
         why = (f"{js['name']} {js['version'] or '(version unknown)'} at {js['path']} is older than the {'.'.join(map(str, FY.JS_MINIMUM[js['name']]))} yt-dlp wants" if js
                else 'none found')
         print(f'  [--] JavaScript runtime: {why}  -> brew install deno (needs your OK), or Node 22 or newer')
-    print('\nready to measure tempo and loudness' if ok else '\nsomething required is missing (see !! above)')
+    print('\n' + ready_line(ok, bool(answers), whisper_ready))
     return 0 if ok else 2
 
 

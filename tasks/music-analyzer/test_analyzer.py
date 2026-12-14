@@ -56,7 +56,7 @@ def entry(**blocks):
 def key_block(tonic, mode, confidence, **over):
     profile = lambda strength: {'tonic': tonic, 'mode': mode, 'strength': strength}
     return {'tool': 'essentia', 'version': '2.1b6.dev1389', 'model': 'KeyExtractor temperley+edma', 'date': TODAY, 'tonic': tonic, 'mode': mode,
-            'confidence': confidence, 'profiles': {'temperley': profile(0.71), 'edma': profile(0.64)}, **over}
+            'confidence': confidence, 'agreement': 'exact' if mode else 'tonic', 'profiles': {'temperley': profile(0.71), 'edma': profile(0.64)}, **over}
 
 
 def tempo_block(bpm, conf):
@@ -1782,6 +1782,21 @@ class Loudness(unittest.TestCase):
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mono, '-af', 'pan=stereo|c0=c0|c1=c0', both], check=True)      # full level in both channels
             self.assertAlmostEqual(ML2.measure(mono)['lufs'], ML2.measure(both)['lufs'], delta=0.2)      # without dualmono the mono file reads 3 LU lower
 
+    @unittest.skipUnless(HAVE['ffmpeg'], 'needs ffmpeg')
+    def test_real_ffmpeg_reads_the_reference_signals_of_bs1770_to_a_tenth_of_a_lu(self):
+        """ITU-R BS.1770: a 997 Hz sine that peaks at x dBFS in both channels is x LUFS, in one channel only x - 3.01 LUFS, and a mono file
+        counts as the same sound in both channels. (ffmpeg's own `sine` source starts at -18 dBFS and upmixes with -3 dB: use aevalsrc for exact levels.)"""
+        with tempfile.TemporaryDirectory() as d:
+            def make(name, expression):
+                path = os.path.join(d, name + '.wav')
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'aevalsrc={expression}:s=48000:d=25', '-c:a', 'pcm_s16le', path], check=True)
+                return path
+            tone = '0.1*sin(2*PI*997*t)'                                     # 0.1 of full scale is -20 dBFS
+            for name, expression, lufs in (('stereo', f'{tone}|{tone}', -20.0), ('mono', tone, -20.0), ('left only', f'{tone}|0', -23.0)):
+                got = ML2.measure(make(name.replace(' ', '-'), expression))
+                self.assertAlmostEqual(got['lufs'], lufs, delta=0.1, msg=name)
+                self.assertAlmostEqual(got['truePeak'], -20.0, delta=0.1, msg=name)
+
 
 # ---------- the words heard, compared with the texts ----------
 TEXTS = {
@@ -2076,11 +2091,22 @@ class RunMore(unittest.TestCase):
         e = self.store()['alpha-band-first-song']
         self.assertEqual((result['files'][0]['status'], e['fetched'], e['language']['detected'], e['tempo']['bpm']), ('measured', fetched, 'en', 130.0))
 
+    def test_the_language_cell_says_a_winner_no_sung_words_or_a_language_the_catalog_does_not_use(self):
+        cell = lambda **kw: analyzer.heard(entry(language=lang_block(**kw)), rec())[3]
+        self.assertEqual(cell(), 'en 0.93 (stated en)')
+        self.assertEqual(cell(detected=None, voiced=0, confidence=0.0), 'no sung words found (stated en)')
+        self.assertEqual(cell(detected=None, voiced=3, voted=0, confidence=0.0, open={'detected': 'az', 'confidence': 0.75}), "outside the catalog's languages (az 0.75) (stated en)")
+        self.assertEqual(cell(detected=None, voiced=3, confidence=0.0), 'no language voted (stated en)')
+        self.assertEqual(analyzer.heard(entry(), rec())[3], '-')
+
     def test_the_key_cell_of_the_report_says_a_key_a_tonic_alone_no_clear_key_and_none(self):
         cell = lambda **kw: analyzer.heard(entry(**kw), rec())[1]
         self.assertEqual(cell(key=key_block('D', 'minor', 0.64)), 'D minor (0.64)')
         self.assertEqual(cell(key=key_block('D', None, 0.32)), 'D, mode unclear (0.32)')
-        self.assertEqual(cell(key={**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None}), 'no clear key')
+        self.assertEqual(cell(key={**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None, 'agreement': 'none'}), 'no clear key')
+        self.assertEqual(cell(key={**key_block('D', 'minor', 0.3), 'tonic': None, 'mode': None, 'agreement': 'relative',
+                                   'profiles': {'temperley': {'tonic': 'E', 'mode': 'minor', 'strength': 0.9}, 'edma': {'tonic': 'G', 'mode': 'major', 'strength': 0.6}}}),
+                         'G major or E minor (0.30)')
         self.assertEqual(cell(), '-')
         self.assertEqual(analyzer.heard(entry(essentia={**ess(), 'scores': {'acoustic': {'model': 'm', 'value': 0.912}, 'arousal': {'model': 'm', 'value': 3.0}}}), rec())[2], 'acoustic 0.91, arousal 3')
 
@@ -2758,6 +2784,19 @@ class WhisperEngine(unittest.TestCase):
         self.assertEqual(calls['transcribe'], [{'language': 'fa', 'task': 'transcribe', 'beam_size': 1, 'temperature': 0.0, 'condition_on_previous_text': False,
                                                 'vad_filter': True, 'without_timestamps': True}])
 
+    def test_a_segment_that_is_a_loop_is_dropped_however_sure_the_model_is_and_one_at_the_limit_is_kept(self):
+        seg = lambda text, nsp, cr: types.SimpleNamespace(text=text, no_speech_prob=nsp, compression_ratio=cr)
+        loops = [seg(' real words ', 0.6, 1.9), seg(' la la la la la la ', 0.57, 12.42), seg(' at the limit ', 0.2, 2.4), seg(' also a loop ', 0.81, 16.53),
+                 seg(' not speech ', 0.95, 1.0)]
+        self.assertEqual(WW.readable(loops), 'real words at the limit')                  # the ratios of 12.42 and 16.53 were measured on a sung Hindi recording
+        self.assertEqual(WW.readable([seg(' only a loop ', 0.1, 3.0)]), '')
+        self.assertEqual(WW.readable([]), '')
+        self.assertEqual(WW.readable(iter([seg(' once ', 0.1, 1.0)])), 'once')          # faster-whisper hands over a generator
+        self.assertEqual(WW.readable([types.SimpleNamespace(text=' bare '), types.SimpleNamespace(text=' none ', no_speech_prob=None, compression_ratio=None)]), 'bare none')
+        mods, _ = fake_faster_whisper(segments=loops)
+        with mock.patch.dict(sys.modules, mods):
+            self.assertEqual(WW.Engine('/models', 'tiny').words([0.0] * 10, 'hi'), 'real words at the limit')
+
     def test_the_check_names_what_is_missing_and_only_ever_looks_in_the_folder(self):
         mods, calls = fake_faster_whisper()
         with mock.patch.dict(sys.modules, mods):
@@ -2865,7 +2904,8 @@ class EssentiaBlocks(unittest.TestCase):
     def test_a_key_both_profiles_name_is_the_key_with_the_weaker_strength_as_its_confidence(self):
         b = ME.key_block(raw_essentia(), TODAY)
         self.assertEqual((b['tonic'], b['mode'], b['confidence']), ('D', 'minor', 0.64))
-        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'profiles'])
+        self.assertEqual(list(b), ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'agreement', 'profiles'])
+        self.assertEqual(b['agreement'], 'exact')
         self.assertEqual((b['tool'], b['version'], b['model'], b['date']), ('essentia', '2.1b6.dev1177', 'KeyExtractor temperley+edma', TODAY))
         self.assertEqual(b['profiles']['edma'], {'tonic': 'D', 'mode': 'minor', 'strength': 0.64})
 
@@ -2873,18 +2913,36 @@ class EssentiaBlocks(unittest.TestCase):
         key = copy.deepcopy(KEY_AGREE)
         key['edma']['mode'] = 'major'                                              # music that is neither major nor minor reads one way or the other
         b = ME.key_block(raw_essentia(key=key), TODAY)
-        self.assertEqual((b['tonic'], b['mode'], b['confidence']), ('D', None, 0.32))
+        self.assertEqual((b['tonic'], b['mode'], b['confidence'], b['agreement']), ('D', None, 0.32, 'tonic'))
 
     def test_profiles_that_do_not_agree_on_the_tonic_give_no_key_and_keep_what_each_said(self):
         key = copy.deepcopy(KEY_AGREE)
-        key['edma']['tonic'] = 'F'
+        key['edma']['tonic'] = 'F'                                                 # F minor: three semitones from the notes of D minor, which F major would share
         b = ME.key_block(raw_essentia(key=key), TODAY)
-        self.assertEqual((b['tonic'], b['mode'], b['confidence']), (None, None, 0.0))
+        self.assertEqual((b['tonic'], b['mode'], b['confidence'], b['agreement']), (None, None, 0.0, 'none'))
         self.assertEqual((b['profiles']['temperley']['tonic'], b['profiles']['edma']['tonic']), ('D', 'F'))
+
+    def test_a_major_key_and_its_relative_minor_are_one_set_of_notes_so_the_tonic_is_in_doubt_and_both_answers_are_kept(self):
+        for (t_tonic, t_mode), (e_tonic, e_mode) in ((('G', 'major'), ('E', 'minor')), (('D', 'minor'), ('F', 'major')), (('Eb', 'major'), ('C', 'minor')),
+                                                     (('F#', 'minor'), ('A', 'major')), (('Bb', 'minor'), ('Db', 'major')), (('C#', 'minor'), ('E', 'major'))):
+            key = {'temperley': {'tonic': t_tonic, 'mode': t_mode, 'strength': 0.7}, 'edma': {'tonic': e_tonic, 'mode': e_mode, 'strength': 0.9}}
+            b = ME.key_block(raw_essentia(key=key), TODAY)
+            self.assertEqual((b['tonic'], b['mode'], b['agreement'], b['confidence']), (None, None, 'relative', 0.35), (t_tonic, t_mode, e_tonic, e_mode))
+            self.assertEqual(b['profiles'], {'temperley': {'tonic': t_tonic, 'mode': t_mode, 'strength': 0.7}, 'edma': {'tonic': e_tonic, 'mode': e_mode, 'strength': 0.9}})
+
+    def test_keys_that_are_not_relatives_stay_no_key_and_a_note_the_table_does_not_know_is_never_a_relative(self):
+        for a, b_ in ((('G', 'major'), ('E', 'major')), (('G', 'major'), ('D', 'minor')), (('A', 'minor'), ('A', 'minor')), (('Ab', 'major'), ('C', 'minor'))):
+            key = {'temperley': {'tonic': a[0], 'mode': a[1], 'strength': 0.7}, 'edma': {'tonic': b_[0], 'mode': b_[1], 'strength': 0.8}}
+            got = ME.key_block(raw_essentia(key=key), TODAY)['agreement']
+            self.assertEqual(got, 'exact' if a == b_ else 'none', (a, b_))
+        odd = {'temperley': {'tonic': 'H', 'mode': 'major', 'strength': 0.7}, 'edma': {'tonic': 'H', 'mode': 'minor', 'strength': 0.8}}
+        self.assertEqual(ME.key_block(raw_essentia(key=odd), TODAY)['agreement'], 'tonic')
+        odd['edma']['tonic'] = 'X'
+        self.assertEqual(ME.key_block(raw_essentia(key=odd), TODAY)['agreement'], 'none')
 
     def test_one_profile_is_enough_and_no_profile_is_no_block(self):
         b = ME.key_block(raw_essentia(key={'edma': KEY_AGREE['edma']}), TODAY)
-        self.assertEqual((b['tonic'], b['mode'], b['model']), ('D', 'minor', 'KeyExtractor edma'))
+        self.assertEqual((b['tonic'], b['mode'], b['model'], b['agreement']), ('D', 'minor', 'KeyExtractor edma', 'exact'))
         self.assertIsNone(ME.key_block(raw_essentia(key=None), TODAY))
         self.assertIsNone(ME.key_block(raw_essentia(key={}), TODAY))
 
@@ -3110,7 +3168,9 @@ class DoctorListeners(FetchCase):
     def doctor(self, essentia_says=None, whisper_says=None, **args):
         native = essentia_says or (None, 'no Python for Essentia at /x (SETUP-MAC.md, "Optional: Essentia", native route)')
         whisper = whisper_says or (None, 'no Python for Whisper at /y (SETUP-MAC.md, "Optional: Whisper")')
-        ns = dict(inbox=self.inbox, essentia=None, models=None, whisper=None, whisper_models=None, whisper_model=None)
+        # the model folders are inside the test's own temporary folder: the tests must not depend on what this machine has downloaded
+        ns = dict(inbox=self.inbox, essentia=None, models=os.path.join(self.inbox, 'no-essentia-models'), whisper=None,
+                  whisper_models=os.path.join(self.inbox, 'no-whisper-models'), whisper_model=None)
         ns.update(args)
         out = io.StringIO()
         with mock.patch.dict(os.environ), mock.patch.object(FY, 'find_tool', lambda name, **kw: None), mock.patch.object(FY, 'find_js_runtime', lambda *a, **k: None), \
@@ -3130,6 +3190,15 @@ class DoctorListeners(FetchCase):
         self.assertIn('[ok] extra models: acoustic, arousal and valence', out)
         self.assertIn('[--] danceability is not ready (missing danceability-discogs-effnet-1.pb, danceability-discogs-effnet-1.json)  -> bash tasks/music-analyzer/fetch-models.sh', out)
         self.assertIn('[ok] key (KeyExtractor): in this Essentia', out)
+
+    def test_the_last_line_of_doctor_names_every_listener_that_is_ready(self):
+        self.assertEqual(analyzer.ready_line(True, False, False), 'ready to measure tempo and loudness')
+        self.assertEqual(analyzer.ready_line(True, True, False), 'ready to measure tempo and loudness; also genre, instruments, mood, voice and key (Essentia)')
+        self.assertEqual(analyzer.ready_line(True, False, True), 'ready to measure tempo and loudness; also the language sung (Whisper)')
+        self.assertEqual(analyzer.ready_line(True, True, True),
+                         'ready to measure tempo and loudness; also genre, instruments, mood, voice and key (Essentia); also the language sung (Whisper)')
+        self.assertEqual(analyzer.ready_line(False, True, True), 'something required is missing (see !! above)')
+        self.assertEqual(self.doctor().strip().splitlines()[-1], 'something required is missing (see !! above)')      # the test's folder has no inbox
 
     def test_without_the_extra_models_or_the_key_doctor_says_so(self):
         out = self.doctor(essentia_says=({'ok': True, 'essentia': 'x', 'problems': [], 'extras': [], 'extrasMissing': {'acoustic': ['a.pb']}, 'key': False}, ''))
@@ -3238,7 +3307,7 @@ fi''')
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
         text = '\n'.join(log)
         for want in ('python3.12 -m venv ' + os.path.join(self.home, 'Lostland', 'essentia-venv'), 'requirements-essentia.txt',
-                     'curl --fail --location --silent --show-error --retry 3 --connect-timeout 20 --max-time 900 -o ' + os.path.join(self.home, 'Lostland', 'essentia-models'),
+                     'curl --fail --location --silent --show-error --retry 10 --retry-all-errors --retry-delay 2 --connect-timeout 10 --speed-limit 20000 --speed-time 20 --max-time 900 -o ' + os.path.join(self.home, 'Lostland', 'essentia-models'),
                      'https://essentia.upf.edu/models/feature-extractors/musicnn/msd-musicnn-1.pb', 'https://essentia.upf.edu/models/classification-heads/deam/deam-msd-musicnn-2.pb',
                      'python3.12 -m venv ' + os.path.join(self.home, 'Lostland', 'whisper-venv'), 'requirements-whisper.txt',
                      'faster_whisper.utils import download_model', 'whisper_worker.py --models ' + os.path.join(self.home, 'Lostland', 'whisper-models') + ' --model large-v3 --check'):
@@ -3449,8 +3518,11 @@ class Checker(unittest.TestCase):
         self.assertEqual(code, 0, out[-500:])
 
     # ---- the key, the scores of Essentia and the vote restricted to the languages of the catalog ----
-    NO_KEY = {**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None,
-              'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.7}, 'edma': {'tonic': 'F', 'mode': 'major', 'strength': 0.6}}}
+    NO_KEY = {**key_block('D', 'minor', 0.0), 'tonic': None, 'mode': None, 'agreement': 'none',
+              'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.7}, 'edma': {'tonic': 'F', 'mode': 'minor', 'strength': 0.6}}}
+
+    RELATIVE_KEY = {**key_block('D', 'minor', 0.3), 'tonic': None, 'mode': None, 'agreement': 'relative',
+                    'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.7}, 'edma': {'tonic': 'F', 'mode': 'major', 'strength': 0.6}}}
 
     TONIC_ONLY = {**key_block('D', None, 0.32), 'profiles': {'temperley': {'tonic': 'D', 'mode': 'minor', 'strength': 0.71}, 'edma': {'tonic': 'D', 'mode': 'major', 'strength': 0.64}}}
 
@@ -3461,7 +3533,7 @@ class Checker(unittest.TestCase):
         restricted = lang_block(voted=4, restrictedTo=['en', 'fa'], open={'detected': 'ps', 'confidence': 0.4})
         silent = lang_block(detected=None, voted=0, restrictedTo=['en'], open={'detected': 'az', 'confidence': 0.75}, confidence=0.0, agreement=0.0)
         scores = {'acoustic': {'model': 'mood_acoustic-discogs-effnet-1', 'value': 0.91}, 'arousal': {'model': 'deam-msd-musicnn-2', 'value': 3.2}}
-        for put in (self.put('key', key_block('D', 'minor', 0.64)), self.put('key', self.TONIC_ONLY), self.put('key', self.NO_KEY),
+        for put in (self.put('key', key_block('D', 'minor', 0.64)), self.put('key', self.TONIC_ONLY), self.put('key', self.NO_KEY), self.put('key', self.RELATIVE_KEY),
                     self.with_scores(scores), self.put('language', restricted), self.put('language', silent)):
             code, out = self.broken(mutate=lambda r: None, store=put)
             self.assertEqual(code, 0, out[-500:])
@@ -3476,6 +3548,11 @@ class Checker(unittest.TestCase):
                               ({**good, 'profiles': edma(tonic='X')}, 'key.profiles.edma.tonic must be a note name'),
                               ({**good, 'profiles': edma(note='x')}, 'key.profiles.edma has unknown key(s): note'),
                               ({**good, 'genre': 'folk'}, 'key has unknown key(s): genre'), ({k: v for k, v in good.items() if k != 'tool'}, 'key.tool must say which tool'),
+                              ({**good, 'agreement': 'maybe'}, 'key.agreement must be exact, tonic, relative or none'),
+                              ({k: v for k, v in good.items() if k != 'agreement'}, 'key.agreement must be exact, tonic, relative or none'),
+                              ({**good, 'agreement': 'relative'}, 'key.agreement relative does not fit key.tonic and key.mode'),
+                              ({**good, 'agreement': 'tonic'}, 'key.agreement tonic does not fit key.tonic and key.mode'),
+                              ({**self.RELATIVE_KEY, 'agreement': 'exact'}, 'key.agreement exact does not fit key.tonic and key.mode'),
                               ('D minor', 'key must be an object')):
             self.fails(expected, mutate=lambda r: None, store=self.put('key', bad))
 

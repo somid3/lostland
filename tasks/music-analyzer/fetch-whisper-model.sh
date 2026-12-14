@@ -21,10 +21,21 @@ if [ ! -x "$PY" ] || ! "$PY" -c 'import faster_whisper' 2>/dev/null; then
   echo "  python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt"
   exit 1
 fi
+# The Hugging Face revision (commit) of each model that this was tested with. Another revision is only a warning: the weights may have changed,
+# and the measurements say which model made them by its name only, so keep a note of the revision beside them.
+tested_revision() { case "$1" in large-v3) echo edaa852ec7e145841d8ffdb056a99866b5f0a478 ;; esac; }
 mkdir -p "$DEST"
 for model in "$@"; do
   echo "fetch  $model  (into $DEST)"
-  HF_HUB_DISABLE_TELEMETRY=1 "$PY" -c 'import sys; from faster_whisper.utils import download_model; print(download_model(sys.argv[1], cache_dir=sys.argv[2]))' "$model" "$DEST"
+  snapshot="$(HF_HUB_DISABLE_TELEMETRY=1 "$PY" -c 'import sys; from faster_whisper.utils import download_model; print(download_model(sys.argv[1], cache_dir=sys.argv[2]))' "$model" "$DEST" | tail -n 1)"
+  echo "$snapshot"
+  revision="$(basename "$snapshot")"
+  wanted="$(tested_revision "$model")"
+  if [ -n "$snapshot" ] && [ -n "$wanted" ] && [ "$revision" != "$wanted" ]; then
+    echo "NOTE: $model is at revision $revision; it was tested at $wanted (the repository has changed since). Results may differ a little."
+  elif [ -n "$snapshot" ]; then
+    echo "revision $revision"
+  fi
   "$PY" "$HERE/whisper_worker.py" --models "$DEST" --model "$model" --check
 done
 echo "the model(s) are in $DEST"

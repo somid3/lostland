@@ -652,6 +652,9 @@ const storeStats = { n: 0 };
         if (k.tonic !== null && !note.test(k.tonic ?? '')) err(w, 'key.tonic must be a note name (C, C#, Db, ...), or null when the profiles do not agree on one');
         if (k.mode !== null && !['major', 'minor'].includes(k.mode)) err(w, 'key.mode must be major, minor, or null when the profiles do not agree on the mode');
         if (k.tonic === null && k.mode !== null) err(w, 'key.mode is given but key.tonic is null');
+        // how the profiles agreed: exact (tonic and mode), tonic (the mode differs), relative (a major key and its relative minor), none
+        if (!['exact', 'tonic', 'relative', 'none'].includes(k.agreement)) err(w, 'key.agreement must be exact, tonic, relative or none');
+        else if ((k.agreement === 'exact') !== (k.tonic !== null && k.mode !== null) || (k.agreement === 'tonic') !== (k.tonic !== null && k.mode === null)) err(w, `key.agreement ${k.agreement} does not fit key.tonic and key.mode (exact: both given; tonic: the tonic only; relative and none: neither)`);
         if (!inUnit(k.confidence)) err(w, 'key.confidence must be a number from 0 to 1');
         if (k.profiles === null || typeof k.profiles !== 'object' || Array.isArray(k.profiles) || !Object.keys(k.profiles ?? {}).length) err(w, 'key.profiles must be an object: key profile -> {tonic, mode, strength}');
         else for (const [name, p] of Object.entries(k.profiles)) {
@@ -660,7 +663,7 @@ const storeStats = { n: 0 };
           if (!inUnit(p?.strength)) err(w, `key.profiles.${name}.strength must be a number from 0 to 1`);
           if (p !== null && typeof p === 'object') only(`key.profiles.${name}`, p, ['tonic', 'mode', 'strength']);
         }
-        only('key', k, ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'profiles']);
+        only('key', k, ['tool', 'version', 'model', 'date', 'tonic', 'mode', 'confidence', 'agreement', 'profiles']);
       }
       if (e.language !== undefined && header('language', e.language)) { // the language heard in the singing; compared with `lang`, never written over it
         const g = e.language;

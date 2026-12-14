@@ -228,6 +228,26 @@ It finds each record by the file name, leaves the files where they are, and only
 
 ---
 
+## Install record: the first real install (2026-12-13)
+
+What was installed on the first Mac (Apple M1 Pro, 16 GB, macOS 27.2.1; Homebrew Python 3.12.3, ffmpeg 8.0.1, Node 22.22.0), with the command, the size on disk and the time it took. Every download came from an official place (PyPI, essentia.upf.edu, Hugging Face's `Systran` repository), every version is pinned, and none of it needed `sudo`. The Mac mini takes the same commands.
+
+| What | Command (from the repository) | On disk | Took |
+|---|---|---|---|
+| Whisper environment: faster-whisper 1.2.1, ctranslate2 4.9.3 and 21 small packages, all pinned in `requirements-whisper.txt` | `python3.12 -m venv ~/Lostland/whisper-venv && ~/Lostland/whisper-venv/bin/pip install -r tasks/music-analyzer/requirements-whisper.txt` | 229 MB | 15 s |
+| Essentia environment: essentia-tensorflow 2.1b6.dev1177 (the wheel is 108 MB), numpy 1.26.4, PyYAML 6.0.2, six 1.16.0 | `python3.12 -m venv ~/Lostland/essentia-venv && ~/Lostland/essentia-venv/bin/pip install -r tasks/music-analyzer/requirements-essentia.txt` | 529 MB | 25 s |
+| Essentia models: 20 files, 31 MB | `bash tasks/music-analyzer/fetch-models.sh` | 33 MB | 3 min 42 s, after 7 min lost to time-outs (below) |
+| Whisper model `large-v3`: Hugging Face `Systran/faster-whisper-large-v3`, revision `edaa852ec7e145841d8ffdb056a99866b5f0a478` (`model.bin` 3.09 GB) | `bash tasks/music-analyzer/fetch-whisper-model.sh` | 2.9 GiB | 3 min 50 s |
+| Loudness | nothing to install: ffmpeg's `ebur128` filter (and `pyloudnorm`, which would do the same, is not needed) | | |
+
+After it, `analyzer.py doctor` ends with: *ready to measure tempo and loudness; also genre, instruments, mood, voice and key (Essentia); also the language sung (Whisper)*, `pip check` finds no broken requirement in any of the three environments, and both workers answer `--check` with `ok`.
+
+- **essentia.upf.edu is slow and drops about four connections in ten** (the TLS handshake or the first byte never comes; measured with repeated requests, over IPv4 and IPv6 alike). The first version of `fetch-models.sh` (three retries, no stall limit) got 2 of the 20 files in seven minutes and then stopped on a time-out. It now gives up on an attempt that moves under 20 KB/s for 20 seconds and tries again, up to ten times; the second run fetched the other 18 files in 3 min 42 s. It skips files it already has, so it can simply be run again.
+- Hugging Face prints "unauthenticated requests" (no token was needed and nothing was refused; the warning says a token would give higher rate limits and faster downloads). `fetch-whisper-model.sh` prints the revision it got and says so if it is not the tested one above: the weights of a model can change in its repository, and the measurements record the model by its name only.
+- **Time per song on this Mac** (CPU only; Whisper has no Apple GPU route): loudness about 2 s, Essentia about 6 s, Whisper's language check about 19 s (large-v3, five stretches of 30 s), `--lyrics` about 15 s more; five songs took 2.5 minutes in all, so the 159 songs of the catalog take about 80 minutes without `--lyrics`. Run it at night.
+
+---
+
 ## Every night (launchd)
 
 A LaunchAgent runs the analyzer at 03:30 on what is in the inbox. It needs you to be logged in (a Mac mini that stays on is fine), the repository **not** under Desktop, Documents or Downloads (macOS keeps background jobs out of those), and the inbox folder to exist.

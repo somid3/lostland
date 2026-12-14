@@ -17,12 +17,14 @@ DEST="${1:-$HOME/Lostland/essentia-models}"
 BASE="https://essentia.upf.edu/models"
 mkdir -p "$DEST"
 
+# essentia.upf.edu drops about four connections in ten (the TLS handshake or the answer never comes): a stalled attempt is given up after
+# 20 seconds under 20 KB/s and tried again, up to 10 times (measured on 2026-12-13, IPv4 or IPv6, HTTP/1.1 or 2 alike).
 fetch() {
   local file
   file="$(basename "$1")"
   if [ -s "$DEST/$file" ]; then echo "have   $file"; return; fi
   echo "fetch  $file"
-  curl --fail --location --silent --show-error --retry 3 --connect-timeout 20 --max-time 900 -o "$DEST/$file.part" "$BASE/$1"
+  curl --fail --location --silent --show-error --retry 10 --retry-all-errors --retry-delay 2 --connect-timeout 10 --speed-limit 20000 --speed-time 20 --max-time 900 -o "$DEST/$file.part" "$BASE/$1"
   mv "$DEST/$file.part" "$DEST/$file"
 }
 

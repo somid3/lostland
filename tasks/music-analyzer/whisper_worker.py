@@ -28,6 +28,8 @@ RATE = 16000
 LYRICS_CONFIDENT = 0.5      # the language of the words written down is the voted one only from this probability; else the catalog's hint
 SLIVER = 0.001              # a language with less probability than this is left out of the answer about a stretch
 NO_SPEECH = 0.9             # a stretch of words the model itself thinks is not speech (its no-speech probability above this) is dropped (LyricWhiz)
+COMPRESSION = 2.4           # a stretch of words that gzips better than this is the model repeating itself, not a song: dropped. Whisper's own cut (its
+                            # paper); seen on real singing: loops with ratios of 12 and 16 that carried a no-speech probability of only 0.6 to 0.8
 
 
 def say(obj):
@@ -42,6 +44,14 @@ def read_wav(path):
             raise ValueError(f'{os.path.basename(path)} is not a {RATE} Hz mono 16-bit WAV')
         data = np.frombuffer(w.readframes(w.getnframes()), dtype='<i2').astype(np.float32) / 32768.0
     return data, len(data) / RATE
+
+
+def readable(segments):
+    """The words of the segments that are worth comparing, joined: not those the model itself thinks are not speech (no-speech probability above
+    NO_SPEECH) and not those that are a loop (compression ratio above COMPRESSION). With a single temperature the model never decodes a loop again,
+    so the worker leaves it out; a segment without these numbers is kept."""
+    kept = (s.text.strip() for s in segments if (getattr(s, 'no_speech_prob', 0.0) or 0.0) <= NO_SPEECH and (getattr(s, 'compression_ratio', 0.0) or 0.0) <= COMPRESSION)
+    return ' '.join(t for t in kept if t).strip()
 
 
 class Engine:
@@ -65,7 +75,7 @@ class Engine:
     def words(self, chunk, language):
         segments, _ = self.model.transcribe(chunk, language=language, task='transcribe', beam_size=1, temperature=0.0, condition_on_previous_text=False,
                                             vad_filter=True, without_timestamps=True)
-        return ' '.join(s.text.strip() for s in segments if (getattr(s, 'no_speech_prob', 0.0) or 0.0) <= NO_SPEECH).strip()
+        return readable(segments)
 
 
 def listen(engine, samples, seconds, count=LV.COUNT, length=LV.LENGTH, lyrics=False, hint=None, candidates=None):
