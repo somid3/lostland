@@ -66,7 +66,7 @@ function glints(c: Ctx, w: number, h: number, p: number, u: number, n: number, c
   }
 }
 
-/** One night effect per month, in calendar order (index 0 = Bahá). */
+/** One night effect per month, in calendar order (index 0 = Bahá), then Ayyám-i-Há. */
 export const NIGHT_EFFECTS: Effect[] = [
   /* 1 Bahá — the full moon rising: its faint rays turn; silver motes lift. */
   (c, w, h, p, u) => {
@@ -330,6 +330,11 @@ export const NIGHT_EFFECTS: Effect[] = [
   (c, w, h, p, u) => {
     falling(c, w, h, p, u, 40, (x, y, i, a) => dot(c, x, y, (2.5 + 4 * rnd(i, 3)) * u, '226,232,255', (0.4 + 0.4 * rnd(i, 4)) * a));
     meteor(c, w, h, p, u, 0.3, 0.2, 0.04);
+  },
+  /* Ayyám-i-Há — the garland lanterns glow on; fireflies join them over the garden. */
+  (c, w, h, p, u) => {
+    stars(c, w, h, p, u, 9, 0.35);
+    wander(c, w, h, p, u, 12, 0.45, 0.95, 11);
   },
 ];
 

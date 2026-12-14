@@ -153,10 +153,13 @@ export const langOf = (text: DailyText, yearLang: string) => {
   return { lang, dir: dirOf(lang) };
 };
 
-/** The month's cover scene; Ayyám-i-Há borrows Mulk's, the month it follows. */
+/** Ayyám-i-Há's own scene: a garden of welcome and gifts (scripts/build-svg-covers.mjs). */
+const AYYAMIHA_ART = '/images/decks/feast-ayyamiha.svg';
+
+/** The month's cover scene; Ayyám-i-Há has its own. */
 function artFor(date: BahaiDay): string | null {
-  const month = date.month ?? 18;
-  return FEAST_DECKS.find((deck) => deck.feastMonth === month)?.coverImage ?? null;
+  if (date.month === null) return AYYAMIHA_ART;
+  return FEAST_DECKS.find((deck) => deck.feastMonth === date.month)?.coverImage ?? null;
 }
 
 function labelFor(date: BahaiDay): string {
