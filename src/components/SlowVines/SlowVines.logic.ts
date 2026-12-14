@@ -1,7 +1,7 @@
 /**
- * SlowVines logic — measuring the frame, and playing five minutes of
+ * SlowVines logic — measuring the frame, and playing two and a half minutes of
  * growth cheaply. Every part is a Web Animation laid out over the whole
- * five minutes, but held paused: a timer moves them on twice a second, so
+ * two and a half minutes, but held paused: a timer moves them on twice a second, so
  * the browser updates the page twice a second rather than every frame
  * (a running animation is serviced every frame even while it waits out
  * its delay or holds still). Only while a leaf, bud or blossom is opening

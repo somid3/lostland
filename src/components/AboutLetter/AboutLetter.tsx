@@ -9,7 +9,7 @@
  * (aria-hidden), placed absolutely so they never move the text. A server
  * component: CSS grows the branches, once; reduced motion shows them grown.
  * Then thin vines (SlowVines) creep from the corners along the edges for
- * five minutes until they join, and a hummingbird (HummingBird) comes to a
+ * two and a half minutes until they join, and a hummingbird (HummingBird) comes to a
  * branch on the left and flies round the letter.
  */
 import { Fragment } from 'react';

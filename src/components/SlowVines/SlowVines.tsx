@@ -4,7 +4,7 @@
  * SlowVines — rendering only (measuring and timing in SlowVines.logic.ts,
  * the drawing in src/lib/slow-vines.ts). Once the About page's corner
  * branches have grown, thin olive stems creep from each corner along the
- * four edges of the frame. Over five minutes they meet in the middle of
+ * four edges of the frame. Over two and a half minutes they meet in the middle of
  * each side, curl in and a blossom opens there, joining the corners into
  * one frame round the letter; on the way tiny leaves unfurl, buds show,
  * tendrils curl off and gold dots appear. Then everything rests. A picture

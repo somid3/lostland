@@ -18,8 +18,8 @@
  */
 import { seeded } from './initial-vines';
 
-/** The whole slow phase lasts five minutes, then everything rests. */
-export const SLOW_TOTAL = 300;
+/** The whole slow phase lasts two and a half minutes, then everything rests. */
+export const SLOW_TOTAL = 150;
 
 /** The frame as measured: its size and one corner drawing's width. */
 export interface SlowFrame {
