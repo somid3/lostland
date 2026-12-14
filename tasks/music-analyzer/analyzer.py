@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """The music analyzer: measures songs from audio files the owner supplies, and writes what it measured into the song catalog.
 
-It never downloads audio and never contacts YouTube or any other music site; the only network use of the whole tool is the one-off
-fetch-models.sh the owner runs for Essentia. Put .wav / .mp3 / .m4a / .flac files in the inbox (default ~/Lostland/music-inbox) and run
+Only `fetch` goes near the network (it starts yt-dlp, a separate program, for the YouTube links the owner gives it); `ids`, `run`, `apply`
+and `doctor` read local files and nothing else, apart from the one-off fetch-models.sh the owner runs for Essentia. Put .wav / .mp3 / .m4a /
+.flac files in the inbox (default ~/Lostland/music-inbox), or have `fetch` save them there, and run
 
   python3 tasks/music-analyzer/analyzer.py ids        write ids.csv: every record id, title, artist and page, and which still lack audio
+  python3 tasks/music-analyzer/analyzer.py fetch ...  save the audio of YouTube videos (links, or song ids) as MP3 files in the inbox
   python3 tasks/music-analyzer/analyzer.py run        match each file to a record, measure it, update the catalog, move it to done/
   python3 tasks/music-analyzer/analyzer.py apply      apply the stored measurements again (after changing measurement-rules.json)
   python3 tasks/music-analyzer/analyzer.py doctor     what is installed, what is missing
@@ -13,12 +15,14 @@ A file is matched by its name (the record id), else by a YouTube id or address i
 same care: only a clear match is taken, the rest is listed in REPORT.md for the owner to rename (matching.py). Measured: tempo with a
 confidence, tempo class, duration, loudness (librosa); optionally genre, instruments, mood, voice and who sings (Essentia, via a
 separate environment or Docker). What is stored is described in src/data/song-catalog/README.md ("Measured from audio"). The audio is
-never kept or committed: the catalog gets the SHA-256 of the file and the record's own page. A song already measured from the same file
-is skipped. Nothing is committed or pushed: the owner reviews `git diff` and commits.
+never kept or committed: the catalog gets the SHA-256 of the file and the record's own page (and, for a file `fetch` saved, the address it
+was fetched from and the day). A song already measured from the same file is skipped. Nothing is committed or pushed: the owner reviews
+`git diff` and commits.
 
-  run options: --inbox DIR  --after move|delete|keep  --essentia auto|native|docker|off  --models DIR  --dry-run  --force  --min-age S
+  run options:   --inbox DIR  --after move|delete|keep  --essentia auto|native|docker|off  --models DIR  --dry-run  --force  --min-age S
+  fetch options: --inbox DIR  --file FILE  --delay S  --limit N  --max-minutes M  --dry-run  --force  --verbose
 """
-import argparse, contextlib, csv, datetime, fcntl, hashlib, io, json, os, shutil, sys, time
+import argparse, contextlib, csv, datetime, fcntl, hashlib, io, json, os, shlex, shutil, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -26,6 +30,7 @@ CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
 import matching, measured  # noqa: E402
+import fetch_youtube as FY  # noqa: E402
 
 DEFAULT_INBOX = os.path.expanduser('~/Lostland/music-inbox')
 LOCK = '.analyzer.lock'
@@ -75,10 +80,11 @@ def settle(path, inbox, after, sha):
 
 
 class Lock:
-    """One run at a time: a second run (a nightly job started while a long one is still going) does nothing."""
+    """One run at a time: a second run (a nightly job started while a long one is still going) does nothing. `fetch` has a lock of its own
+    (FY.LOCK), so a fetch and a run can go on side by side."""
 
-    def __init__(self, inbox):
-        self.path = os.path.join(inbox, LOCK)
+    def __init__(self, inbox, name=LOCK):
+        self.path = os.path.join(inbox, name)
         self.fd = None
 
     def __enter__(self):
@@ -99,11 +105,12 @@ class Lock:
 
 # ---------- one run ----------
 def process(inbox, catalog, rules, store, *, measure_fn, essentia_fn=None, today=None, force=False, min_age=60, now=None,
-            tags_fn=matching.read_tags, dry_run=False, limit=None):
+            tags_fn=matching.read_tags, dry_run=False, limit=None, fetched=None):
     """Match and measure every file of the inbox. Returns {'files': [...], 'unmapped': [...], 'touched': [ids]}; the store is changed
-    in memory (and only there): the caller writes it. A file entry: {name, path, status, id, how, score, candidates, sha256, error}.
+    in memory (and only there): the caller writes it. A file entry: {name, path, status, id, how, score, candidates, sha256, error, source}.
     status: measured | skipped (the same file was measured before) | uncertain | unmatched | duplicate | failed | too-new | planned.
-    measure_fn(path) -> {'audio': {...}, 'tempo': {...} or None};  essentia_fn(path) -> (block, unmapped) or None when it is off."""
+    measure_fn(path) -> {'audio': {...}, 'tempo': {...} or None};  essentia_fn(path) -> (block, unmapped) or None when it is off.
+    `fetched` is the manifest of `fetch` (fetch_youtube.load_manifest): a file that fetch saved gets its `source` (where it came from)."""
     today = today or datetime.date.today().isoformat()
     ready, too_new = scan(inbox, min_age, now)
     out = {'files': [], 'unmapped': [], 'touched': []}
@@ -113,6 +120,9 @@ def process(inbox, catalog, rules, store, *, measure_fn, essentia_fn=None, today
     for p in ready[:limit] if limit else ready:
         f = {'name': os.path.basename(p), 'path': p}
         out['files'].append(f)
+        src = FY.find_entry(fetched, f['name'])              # by name, to say where a file that needs a name came from
+        if src:
+            f['source'] = src
         m = matching.match(p, catalog, tags_fn(p))
         f.update({k: m[k] for k in ('id', 'how', 'score', 'candidates')})
         if m['status'] != 'matched':
@@ -125,6 +135,11 @@ def process(inbox, catalog, rules, store, *, measure_fn, essentia_fn=None, today
         seen[m['id']] = f['name']
         try:
             f['sha256'] = sha = sha256_of(p)
+            src = FY.find_entry(fetched, f['name'], sha)       # exactly this file (a renamed one is found by its hash)
+            if src:
+                f['source'] = src
+            else:
+                f.pop('source', None)
             entry = store['records'].get(m['id'])
             same = bool(entry) and entry.get('sha256') == sha
             need_audio = force or not same or 'audio' not in entry
@@ -136,7 +151,13 @@ def process(inbox, catalog, rules, store, *, measure_fn, essentia_fn=None, today
                 f['status'] = 'planned'
                 f['plan'] = ('measure' if need_audio else 'add Essentia') + (', replacing a different file measured before' if entry and not same else '')
                 continue
-            new = dict(entry) if same else {'sha256': sha, 'measuredOn': today, 'url': catalog.own_url(m['id'], measured_hint(m))}
+            if same:
+                new = dict(entry)
+            else:
+                # the page of the recording this audio belongs to: for a file `fetch` saved, the link of the record that carries the video fetched
+                new = {'sha256': sha, 'measuredOn': today, 'url': catalog.own_url(m['id'], measured_hint(m) + (' ' + src['url'] if src else ''))}
+                if src:
+                    new['fetched'] = {'url': src['url'], 'on': src['fetched'], 'by': src['by']}
             f['replaced'] = bool(entry) and not same
             if need_audio:
                 got = measure_fn(p)
@@ -149,7 +170,7 @@ def process(inbox, catalog, rules, store, *, measure_fn, essentia_fn=None, today
                 block, unmapped = essentia_fn(p)
                 new['essentia'] = block
                 out['unmapped'] += [{'id': m['id'], **u} for u in unmapped]
-            store['records'][m['id']] = {k: new[k] for k in ('sha256', 'measuredOn', 'url', 'audio', 'tempo', 'essentia') if k in new}
+            store['records'][m['id']] = {k: new[k] for k in ('sha256', 'measuredOn', 'url', 'fetched', 'audio', 'tempo', 'essentia') if k in new}
             out['touched'].append(m['id'])
             f['status'] = 'measured'
         except Exception as e:                      # one bad file must not stop the others; it stays in the inbox and is reported
@@ -186,6 +207,12 @@ def ids_csv(rows, bom=False):
     return buf.getvalue()
 
 
+def source_text(src):
+    """Where a file that `fetch` saved came from, for a cell of the report: the video's title and channel, its address and the day."""
+    who = ' '.join(x for x in ((f'"{src["title"]}"' if src.get('title') else ''), (f'by {src["uploader"]}' if src.get('uploader') else '')) if x)
+    return (who + ', ' if who else '').replace('|', '/') + f"{src['url']}, fetched {src['fetched']}"
+
+
 def render_report(result, notes, catalog, store, *, when, essentia_note, librosa_version, after, dry_run):
     files = result['files']
     by = lambda s: [f for f in files if f['status'] == s]
@@ -201,6 +228,8 @@ def render_report(result, notes, catalog, store, *, when, essentia_note, librosa
           + (f", {count['planned']} planned" if dry_run else ''), '']
     done = sum(1 for r in catalog.records if r in store['records'])
     L += [f"- {done} of {len(catalog.records)} songs have been measured; the others are in ids.csv without a date.", '']
+    if result.get('warnings'):
+        L += ['## Warnings', ''] + [f'- {w}' for w in result['warnings']] + ['']
 
     def table(head, rows):
         return [head[0], head[1]] + rows + ['']
@@ -213,13 +242,20 @@ def render_report(result, notes, catalog, store, *, when, essentia_note, librosa
             tempo = '-' if f['status'] == 'planned' else (f"{t['bpm']:g} BPM ({t['confidence']:.2f})" if t else 'no steady tempo')
             what = {'measured': 'measured' + (' (replaces a different file measured before)' if f.get('replaced') else ''),
                     'skipped': 'skipped: this file was measured before', 'planned': 'would ' + f.get('plan', 'measure')}[f['status']]
+            if f.get('source'):
+                what += f" (audio fetched from {f['source']['url']} on {f['source']['fetched']})"
             rows.append(f"| {f['name']} | {f['id']} | {f['how']} {f['score']} | {tempo} | {what} |")
         L += ['## Matched', ''] + table(('| file | record | matched by | tempo (confidence) | |', '|---|---|---|---|---|'), rows)
     need = by('uncertain') + by('unmatched')
     if need:
-        L += ['## Needs a name', '', 'Rename each file to the record id (or "Artist - Title" as written in ids.csv); it was not guessed and is still in the inbox.', '']
-        rows = [f"| {f['name']} | {', '.join(f'{c} ({s})' for c, s in f.get('candidates', [])) or 'no close record'} |" for f in need]
-        L += table(('| file | closest records (score) |', '|---|---|'), rows)
+        fetched_here = any(f.get('source') for f in need)
+        L += ['## Needs a name', '', 'Rename each file to the record id (or "Artist - Title" as written in ids.csv); it was not guessed and is still in the inbox.']
+        if fetched_here:
+            L += ['A file that `fetch` saved says in the last column where it came from. Renaming it does not lose that: once it is matched, `run` finds it again by its contents (fetched.json).']
+        L += ['']
+        rows = [f"| {f['name']} | {', '.join(f'{c} ({s})' for c, s in f.get('candidates', [])) or 'no close record'} |"
+                + (f" {source_text(f['source']) if f.get('source') else ''} |" if fetched_here else '') for f in need]
+        L += table(('| file | closest records (score) |' + (' fetched from |' if fetched_here else ''), '|---|---|' + ('---|' if fetched_here else '')), rows)
     if by('duplicate'):
         L += ['## Duplicates', ''] + [f"- {f['name']} is another file for {f['id']} (also {f['of']}); left in the inbox" for f in by('duplicate')] + ['']
     if by('failed'):
@@ -266,6 +302,91 @@ def cmd_ids(a):
     return 0
 
 
+def shell_path(path, rel=True):
+    """A path as the owner can paste it into a terminal: relative to the folder they are in when it lies inside it, else ~/... or absolute."""
+    path = os.path.abspath(path)
+    cwd, home = os.getcwd(), os.path.expanduser('~')
+    if rel and path.startswith(cwd + os.sep):
+        return shlex.quote(os.path.relpath(path, cwd))
+    if path.startswith(home + os.sep):
+        return '~/' + shlex.quote(path[len(home) + 1:])
+    return shlex.quote(path)
+
+
+def run_command(inbox):
+    """The command that measures what `fetch` saved: the same Python and script as this one, and --inbox when it is not the default.
+    --min-age 0 because fetch moves a file into the inbox only when it is complete (run would otherwise wait a minute for it)."""
+    cmd = f'{shell_path(sys.executable, rel=False)} {shell_path(os.path.abspath(__file__))} run --min-age 0'
+    return cmd + ('' if os.path.abspath(inbox) == os.path.abspath(DEFAULT_INBOX) else f' --inbox {shell_path(inbox, rel=False)}')
+
+
+FETCH_HELP = """Save the audio of YouTube videos as MP3 files in the inbox, to be measured by `run`.
+
+Give video links, or song ids of the catalog (the first YouTube link of the song is used), on the command line and/or one per line in a
+file (blank lines are ignored, # starts a comment):
+  analyzer.py fetch 'https://www.youtube.com/watch?v=ID' some-song-id        (in Terminal, quote a link: it has a ?)
+  analyzer.py fetch --file urls.txt
+Each video is fetched by yt-dlp, one at a time with a pause between, with no cookies and no sign-in. It needs yt-dlp (with its default extra),
+ffmpeg and a JavaScript runtime (Deno, or Node 22 or newer); analyzer.py doctor says what is missing and how to install it. If YouTube asks for a sign-in or limits the requests the command stops: nothing is done to get around it.
+What was fetched before, what is in the inbox or done/, and what is measured already are skipped (--force fetches again).
+
+YouTube's terms of service do not allow downloading except through its own features, and most recordings are protected by copyright. Fetch
+only recordings whose artists allow it, or that you have the right to use; the choice is yours (tasks/music-analyzer/README.md)."""
+
+
+def cmd_fetch(a):
+    inbox = inbox_dir(a.inbox)
+    catalog = matching.Catalog.load(CATALOG)
+    store = measured.load_store(CATALOG)
+    tokens, problems = [(f'argument {i}', t) for i, t in enumerate(a.items, 1)], []
+    for path in a.file:
+        try:
+            if path == '-':
+                text = sys.stdin.read()
+            else:
+                with open(os.path.expanduser(path), encoding='utf-8-sig') as fh:
+                    text = fh.read()
+        except (OSError, UnicodeDecodeError) as e:
+            print(f'cannot read {path}: {e}', file=sys.stderr)
+            return 2
+        got, bad = FY.parse_list(text, source='the standard input' if path == '-' else os.path.basename(path))
+        tokens += got
+        problems += bad
+    if not tokens and not problems:
+        print('nothing to fetch: give video links or song ids, or --file FILE (analyzer.py fetch --help)', file=sys.stderr)
+        return 2
+    items, bad, dupes = FY.resolve(tokens, catalog)
+    problems += bad
+    for p in problems:
+        print(f"  not taken  {p['where']}: {p['token']}: {p['why']}")
+    for d in dupes:
+        print(f"  twice      {FY.label(d)} ({d['where']}): once is enough")
+    if a.limit < 0 or a.max_minutes < 1:
+        print('--limit must be 0 or more and --max-minutes 1 or more', file=sys.stderr)
+        return 2
+    delay = a.delay if a.delay >= FY.MIN_DELAY else FY.MIN_DELAY         # (a number that is not a number fails the comparison too)
+    if delay != a.delay:
+        print(f'  --delay is at least {FY.MIN_DELAY:g} seconds')
+    if not items:
+        return 1
+    tools = {n: FY.find_tool(n) for n in ('yt-dlp', 'ffmpeg', 'ffprobe')}
+    js = None if a.dry_run else FY.find_js_runtime()
+    try:
+        if not a.dry_run:
+            os.makedirs(inbox, exist_ok=True)
+        with (contextlib.nullcontext(True) if a.dry_run else Lock(inbox, FY.LOCK)) as got:
+            if not got:
+                print('another fetch is in progress; nothing done')
+                return 0
+            res = FY.run_fetch(items, inbox=inbox, store=store, ytdlp=tools['yt-dlp'], ffmpeg=tools['ffmpeg'], ffprobe=tools['ffprobe'], delay=delay,
+                               limit=a.limit, max_minutes=a.max_minutes, force=a.force, dry_run=a.dry_run, verbose=a.verbose, js_runtime=js)
+    except (FY.ToolMissing, FY.ManifestError) as e:
+        print(f'cannot fetch: {e}', file=sys.stderr)
+        return 2
+    print(FY.summary_text(res, run_command(inbox), a.limit))
+    return 1 if (res['failed'] or res['stopped'] or problems) else 0
+
+
 def cmd_apply(a):
     files, notes, orphans = measured.apply_all(CATALOG, dry_run=a.dry_run)
     for n in notes:
@@ -284,11 +405,18 @@ def run_inbox(inbox, catalog_dir, *, measure_fn, essentia_fn=None, essentia_note
     holds the inbox. In this order: match and measure every file; write measurements.json; apply it to recordings/*.json; and only then
     move or delete the audio files that were handled (so a crash leaves the audio where it was, and the next run finishes the job)."""
     rules, catalog, store = measured.load_rules(catalog_dir), matching.Catalog.load(catalog_dir), measured.load_store(catalog_dir)
+    warnings = []
+    try:
+        fetched = FY.load_manifest(inbox)                  # where the files that `fetch` saved came from
+    except FY.ManifestError as e:
+        fetched = None
+        warnings.append(f'{e}. Where fetched files came from is not recorded this time.')
     with (contextlib.nullcontext(True) if dry_run else Lock(inbox)) as got:      # a dry run leaves no trace, not even the lock file
         if not got:
             return None, None
         result = process(inbox, catalog, rules, store, measure_fn=measure_fn, essentia_fn=essentia_fn, today=today, force=force, min_age=min_age,
-                         now=now, tags_fn=tags_fn, dry_run=dry_run, limit=limit)
+                         now=now, tags_fn=tags_fn, dry_run=dry_run, limit=limit, fetched=fetched)
+        result['warnings'] = warnings
         notes = []
         if not dry_run:
             if result['touched']:
@@ -384,6 +512,22 @@ def cmd_doctor(a):
     for name, fn in (('native', ME.native_ready), ('docker', ME.docker_ready)):
         good, why = fn(cfg)
         print(f"  [{'ok' if good else '--'}] {name}" + ('' if good else f'  -> {why}'))
+    print('optional: fetch (saves the audio of YouTube videos into the inbox; needs yt-dlp, ffmpeg and a JavaScript runtime)')
+    yt = FY.find_tool('yt-dlp')
+    ver = FY.tool_version(yt) if yt else None
+    print(f"  [{'ok' if ver else '--'}] yt-dlp: " + (f'{ver} ({yt})' if ver else f'{"found but does not run" if yt else "not found"}  -> {FY.pip_line()}   (needs your OK: a download from PyPI)'))
+    ejs = FY.ejs_state(yt) if yt else None
+    if ejs is not None:
+        print(f"  [{'ok' if ejs else '--'}] yt-dlp-ejs (the add-on YouTube needs): " + (ejs if ejs else f'not found  -> {FY.pip_line(upgrade=True)}   (needs your OK)'))
+    ffm, ffp = FY.find_tool('ffmpeg'), FY.find_tool('ffprobe')
+    print(f"  [{'ok' if ffm and ffp else '--'}] ffmpeg and ffprobe: " + (ffm if ffm and ffp else 'not found  -> brew install ffmpeg'))
+    js = FY.find_js_runtime()
+    if js and js['ok']:
+        print(f"  [ok] JavaScript runtime: {js['name']} {js['version']} ({js['path']})")
+    else:
+        why = (f"{js['name']} {js['version'] or '(version unknown)'} at {js['path']} is older than the {'.'.join(map(str, FY.JS_MINIMUM[js['name']]))} yt-dlp wants" if js
+               else 'none found')
+        print(f'  [--] JavaScript runtime: {why}  -> brew install deno (needs your OK), or Node 22 or newer')
     print('\nready to measure tempo and loudness' if ok else '\nsomething required is missing (see !! above)')
     return 0 if ok else 2
 
@@ -408,6 +552,18 @@ def main(argv=None):
     p.add_argument('--min-age', type=int, default=60, help='skip files changed in the last N seconds (default 60)')
     p.add_argument('--limit', type=int, help='handle at most N files')
     p.set_defaults(fn=cmd_run)
+    p = sub.add_parser('fetch', help='save the audio of YouTube videos as MP3 files in the inbox (needs yt-dlp)', description=FETCH_HELP,
+                       formatter_class=argparse.RawDescriptionHelpFormatter)
+    common(p)
+    p.add_argument('items', nargs='*', metavar='LINK_OR_SONG_ID', help='the link of one YouTube video, or the id of a song of the catalog')
+    p.add_argument('--file', '-f', action='append', default=[], metavar='FILE', help='a text file with one link or song id per line (- reads the standard input)')
+    p.add_argument('--delay', type=float, default=FY.DEFAULT_DELAY, help=f'seconds to wait between videos (default {FY.DEFAULT_DELAY:g}, at least {FY.MIN_DELAY:g})')
+    p.add_argument('--limit', type=int, default=FY.DEFAULT_LIMIT, help=f'fetch at most N videos in one run (default {FY.DEFAULT_LIMIT}; 0 = no limit)')
+    p.add_argument('--max-minutes', type=int, default=FY.DEFAULT_MAX_MINUTES, help=f'do not fetch a longer video, or a live stream (default {FY.DEFAULT_MAX_MINUTES})')
+    p.add_argument('--force', action='store_true', help='fetch again even if it was fetched, is in the inbox or is measured')
+    p.add_argument('--dry-run', action='store_true', help='say what would be fetched and what skipped; contact nothing and write nothing')
+    p.add_argument('--verbose', '-v', action='store_true', help='show the yt-dlp command and what it says')
+    p.set_defaults(fn=cmd_fetch)
     p = sub.add_parser('apply', help='apply the stored measurements to the recordings again (no audio needed)')
     p.add_argument('--dry-run', action='store_true')
     p.set_defaults(fn=cmd_apply)

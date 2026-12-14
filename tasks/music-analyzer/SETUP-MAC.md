@@ -2,7 +2,7 @@
 
 The analyzer is one of the background jobs in `tasks/` (see `tasks/README.md`); it used to be in `scripts/music-analyzer/`, and every command below uses the new place.
 
-The analyzer measures songs from **audio files you give it**: tempo and loudness always, and, if you set up Essentia as well, genre, instruments, mood and voice. It writes what it heard into the song catalog (`src/data/song-catalog`). It **never downloads audio and never contacts YouTube or any other music site**: you put the files in a folder, it does the rest. The audio is never committed; the catalog keeps only a fingerprint of each file (its SHA-256) and the recording's own page.
+The analyzer measures songs from **audio files in a folder**: tempo and loudness always, and, if you set up Essentia as well, genre, instruments, mood and voice. It writes what it heard into the song catalog (`src/data/song-catalog`). **Measuring never downloads anything**: you put the files in the folder (or, if you choose, let the `fetch` command save the audio of YouTube videos you name: see *Getting the audio from YouTube* below), and it does the rest. The audio is never committed; the catalog keeps only a fingerprint of each file (its SHA-256) and the recording's own page (and, for audio that `fetch` saved, the address it came from).
 
 What it does with a file, in order: finds which catalog recording the file is (by the file name, see below) → measures it → writes the result into the catalog → moves the file to `done/` (or deletes it, `--after delete`) → writes `REPORT.md`. It never commits or pushes: you look at `git diff` and commit yourself.
 
@@ -68,7 +68,7 @@ This makes the inbox folder `~/Lostland/music-inbox/` and writes **`ids.csv`** i
 
 ### 6. The first song
 
-Get the audio of one recording yourself (a download, a file you have) and **name the file after the recording's id**, keeping the extension (`.mp3`, `.wav`, `.m4a` or `.flac`). The id of the most-heard song is `ali-youssefi-unite`:
+Get the audio of one recording yourself (a file you have; or let `fetch` save it, see below) and **name the file after the recording's id**, keeping the extension (`.mp3`, `.wav`, `.m4a` or `.flac`). The id of the most-heard song is `ali-youssefi-unite`:
 
 ```bash
 cp ~/Downloads/the-file.mp3 ~/Lostland/music-inbox/ali-youssefi-unite.mp3
@@ -119,6 +119,42 @@ Everything that is not a clear match **stays in the inbox**, is listed under *Ne
 A different recording of an already measured song replaces the earlier measurement (the report says so). Changed a threshold in `src/data/song-catalog/measurement-rules.json`? `python tasks/music-analyzer/analyzer.py apply` re-applies everything measured so far, without any audio.
 
 What is in the inbox folder: `ids.csv`, `REPORT.md` (the last run), `reports/` (every run's report), `done/` (handled audio; delete it whenever you like, the catalog does not need it), `launchd.log` (the nightly run's output).
+
+---
+
+## Getting the audio from YouTube (optional)
+
+`fetch` saves the audio of YouTube videos into the inbox, so that you do not have to download and rename files yourself. It is the only part of the analyzer that goes on the internet, and you start it by hand: nothing runs it by itself, not even the nightly job.
+
+**Read this first.** YouTube's terms of service do not allow downloading its videos except through its own features (its offline feature, for example), and most recordings are protected by copyright. Fetch only recordings whose artists allow it, or that you have the right to use. The choice is yours; the command cannot check it for you.
+
+**One time: install the tool.** `fetch` starts a separate program, **yt-dlp**. Installing it downloads it from PyPI, so nothing does it for you. It needs three things, and `doctor` checks them:
+
+```bash
+node --version                                        # YouTube is read with a JavaScript runtime: Node 22 or newer is enough (it is probably there already) ...
+brew install deno                                     # ... if node is missing or older: Deno is the one yt-dlp prefers
+~/Lostland/analyzer-venv/bin/pip install "yt-dlp[default]"   # yt-dlp with its "default" extra (the quotes matter); ffmpeg is already there from step 1
+python tasks/music-analyzer/analyzer.py doctor        # under "optional: fetch", yt-dlp, ffmpeg and the JavaScript runtime should say [ok]
+```
+
+**Each time.** Give it links of videos and/or song ids from `ids.csv` (in Terminal, put a link in quotes, because of the `?`):
+
+```bash
+# look first: says what would be fetched and what skipped; contacts nothing, writes nothing
+python tasks/music-analyzer/analyzer.py fetch --dry-run 'https://www.youtube.com/watch?v=VIDEO_ID' ali-youssefi-unite
+# then for real
+python tasks/music-analyzer/analyzer.py fetch 'https://www.youtube.com/watch?v=VIDEO_ID' ali-youssefi-unite
+# or many, from a text file with one link or song id per line (# starts a comment)
+python tasks/music-analyzer/analyzer.py fetch --file ~/Lostland/urls.txt
+```
+
+A song id is looked up in the catalog and its first YouTube link is used; a file is saved as `<song id>.mp3` when the catalog has that video, else as `Title [video id].mp3` (which `run` lists under *Needs a name*, with where it came from, until you rename it to the song's id). It saves one video at a time, waits ten seconds between videos, uses no cookies and no sign-in, skips what it fetched before or what is measured already, and tells you about each video it could not take (private, removed, age-restricted, too long, a live stream) and carries on. If YouTube asks for a sign-in ("confirm you're not a bot") or limits the requests, it **stops**, and nothing is done to get around that: wait some hours and run the same command again. At the end it prints a summary and the exact line that measures what it saved, which looks like this:
+
+```bash
+~/Lostland/analyzer-venv/bin/python tasks/music-analyzer/analyzer.py run --min-age 0
+```
+
+Run that line yourself, or ask a Claude session on this Mac to run it and read `~/Lostland/music-inbox/REPORT.md`. The measurement then says where its audio came from (`fetched.json` in the inbox keeps the address, the day and the tool for every file). The full list of options and rules: `tasks/music-analyzer/README.md`.
 
 ---
 
@@ -192,6 +228,11 @@ To stop it: `launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"` and d
 | A file stays in the inbox | read `REPORT.md`: *Needs a name* (rename it to the id), *Still being written* (wait, or `--min-age 0`), or *Failed* (its reason is written there; often a file that is not really audio) |
 | Terminal asks to access Downloads or Desktop | allow it (System Settings → Privacy & Security → Files and Folders) |
 | Essentia says `[--]` in `doctor` | the reason is printed beside it: no models yet (`fetch-models.sh`), or the environment is missing |
+| `cannot fetch: yt-dlp is not installed`, or `[--] yt-dlp` in `doctor` | install it (your OK, a download from PyPI): `~/Lostland/analyzer-venv/bin/pip install "yt-dlp[default]"` |
+| `[--] JavaScript runtime` or `[--] yt-dlp-ejs` in `doctor` | yt-dlp cannot read YouTube without them: `brew install deno` (or Node 22 or newer), and `~/Lostland/analyzer-venv/bin/pip install -U "yt-dlp[default]"` for the add-on (your OK) |
+| `fetch` stops at "confirm you're not a bot" or a "limiting the requests" message | by design: YouTube wants a sign-in or is limiting this computer, and nothing is done to get around it. Wait some hours, give fewer videos at a time, and run the same command again (what was fetched is skipped) |
+| `fetch` says "update yt-dlp" or `unable to extract` | YouTube changed something, or the JavaScript runtime or the yt-dlp-ejs add-on is missing (`doctor` shows both): `~/Lostland/analyzer-venv/bin/pip install -U "yt-dlp[default]"` (your OK), then run the same command again |
+| `fetch` says a video is private, removed, age-restricted, too long or a live stream | it cannot take that one and went on with the others; `--max-minutes 40` lets a longer video through |
 | A measurement looks wrong | `REPORT.md` shows the confidence; below the threshold it is only a suggestion. Thresholds are guesses until compared with songs you know: change `measurement-rules.json`, then `analyzer.py apply` |
 | You want to undo a measurement | before committing: `git restore src/data/song-catalog`, and delete `measurements.json` if `git status` shows it as new. After committing: delete the recording's entry in `measurements.json` and run `analyzer.py apply`; the field goes back to what it was |
 
@@ -199,7 +240,7 @@ To stop it: `launchctl bootout "gui/$(id -u)/com.lostland.music-analyzer"` and d
 
 | Path | What |
 |---|---|
-| `~/Lostland/music-inbox/` | the inbox (`LOSTLAND_MUSIC_INBOX` or `--inbox` changes it) |
+| `~/Lostland/music-inbox/` | the inbox (`LOSTLAND_MUSIC_INBOX` or `--inbox` changes it); `fetched.json` in it is what `fetch` saved and from where |
 | `~/Lostland/analyzer-venv/` | the Python environment for librosa |
 | `~/Lostland/essentia-venv/`, `~/Lostland/essentia-models/` | the optional Essentia environment and models |
 | `src/data/song-catalog/measurements.json` | what was measured, per recording, with the SHA-256 of the audio |

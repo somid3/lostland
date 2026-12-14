@@ -26,8 +26,9 @@ CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 FIELDS = ('genres', 'voices', 'instruments', 'tempo', 'mood')
 WORD_FIELDS = ('genres', 'instruments', 'mood')
 STORE_ABOUT = ('What was measured from the audio of each recording (tasks/music-analyzer): the SHA-256 of the file that was '
-               'listened to (the audio itself is never kept), the record\'s own page, and the measurements. Only labels that map to '
-               'a word of vocabulary.json are kept. The sound fields of recordings/*.json are made from this by '
+               'listened to (the audio itself is never kept), the record\'s own page, and the measurements. When `analyzer.py fetch` '
+               'saved the audio, `fetched` says where from (a YouTube address), on which day and with which tool. Only labels that map '
+               'to a word of vocabulary.json are kept. The sound fields of recordings/*.json are made from this by '
                'tasks/song-catalog/measured.py with measurement-rules.json; run it again after changing the rules.')
 KEEP_LABELS_FROM = 0.05      # a mapped label below this activation is noise and is not kept
 

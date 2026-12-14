@@ -1,8 +1,10 @@
 """Tests of the music analyzer and of the measured basis of the catalog.   python3 -I tasks/music-analyzer/test_analyzer.py
 
 Everything runs without audio models. Tests that need a tool skip when it is missing, and say so: numpy (the audio arithmetic),
-ffmpeg and ffprobe (decoding, embedded tags), node (the checker), and librosa (the tempo tests on generated click tracks)."""
-import contextlib, copy, csv, importlib.util, io, json, os, shutil, subprocess, sys, tempfile, time, unittest, wave
+ffmpeg and ffprobe (decoding, embedded tags), node (the checker), and librosa (the tempo tests on generated click tracks).
+The tests of `fetch` start a stand-in program in place of yt-dlp: they never touch the network and need neither yt-dlp nor ffmpeg."""
+import argparse, contextlib, copy, csv, importlib.util, io, json, os, shlex, shutil, subprocess, sys, tempfile, time, types, unittest, wave
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -10,6 +12,8 @@ CATALOG = os.path.join(ROOT, 'src/data/song-catalog')
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, 'tasks', 'song-catalog'))
 import analyzer, matching, measured  # noqa: E402
+import fetch_youtube as FY  # noqa: E402
+import measure_essentia as ME  # noqa: E402
 from catalog_lib import dump_records  # noqa: E402
 
 HAVE = {m: importlib.util.find_spec(m) is not None for m in ('numpy', 'librosa')}
@@ -825,6 +829,842 @@ class TempoWithLibrosa(unittest.TestCase):
         self.assertLess(a['rmsDb'], a['peakDb'])
 
 
+# ---------- fetch: the audio of YouTube videos into the inbox. yt-dlp is a stand-in program here: no test touches the network ----------
+REAL_RUN = subprocess.run                                          # some tests replace subprocess.run; the stand-in program is started through this
+A, B, C, D = 'AAAAAAAAAAA', 'BBBBBBBBBBB', 'CCCCCCCCCCC', 'DDDDDDDDDDD'      # the videos of the three songs of make_catalog_dir, and one more
+NEW = 'abcdefghijk'                                                # a video that no song of the test catalog has
+ALPHA, BETA, GAMMA = 'alpha-band-first-song', 'beta-choir-second-song', 'gamma-trio-third-song'
+watch = lambda v: f'https://www.youtube.com/watch?v={v}'
+link = lambda url, platform='youtube': {'platform': platform, 'url': url}
+FAKE_YTDLP = r'''import json, os, sys, time
+args = sys.argv[1:]
+if args == ['--version']:
+    print('2026.12.01')
+    sys.exit(0)
+if os.environ.get('FAKE_YTDLP_LOG'):
+    with open(os.environ['FAKE_YTDLP_LOG'], 'a') as f:
+        f.write(json.dumps({'argv': args, 'cwd': os.getcwd()}) + '\n')
+vid = args[-1].split('v=')[-1]
+b = json.loads(os.environ.get('FAKE_YTDLP_SCRIPT', '{}')).get(vid, {})
+do = b.get('do', 'ok')
+if do == 'hang':
+    time.sleep(60)
+if do == 'fail':
+    sys.stderr.write(b.get('stderr', 'ERROR: something went wrong') + '\n')
+    sys.exit(b.get('code', 1))
+if do == 'filtered':
+    print('[download] ' + b.get('title', 'X') + ' does not pass filter (!is_live & duration<=?1200), skipping ..')
+    sys.exit(0)
+if do == 'nofile':
+    sys.exit(0)
+size = 10 if do == 'tiny' else b.get('bytes', 30000)
+with open(vid + '.mp3', 'wb') as f:
+    f.write(((vid + str(b.get('seed', 0))).encode() * (size // 10 + 1))[:size])
+with open(vid + '.info.json', 'w') as f:
+    json.dump({'id': vid, 'title': b.get('title', 'Song ' + vid), 'uploader': b.get('uploader', 'Some Channel'), 'duration': b.get('duration', 252)}, f)
+'''
+
+
+class FetchLinks(unittest.TestCase):
+    def test_every_way_of_writing_a_video_link_gives_the_same_video_and_a_clean_address(self):
+        for text in (f'https://www.youtube.com/watch?v={NEW}', f'http://youtube.com/watch?v={NEW}', f'https://m.youtube.com/watch?v={NEW}&t=42s',
+                     f'https://music.youtube.com/watch?v={NEW}&list=RDAMVM{NEW}', f'https://www.youtube.com/watch?list=PLxyz&v={NEW}&index=3',
+                     f'https://youtu.be/{NEW}', f'https://youtu.be/{NEW}?si=tracking&t=9', f'youtu.be/{NEW}', f'www.youtube.com/watch?v={NEW}',
+                     f'https://www.youtube.com/shorts/{NEW}', f'https://www.youtube.com/embed/{NEW}?start=3', f'https://www.youtube-nocookie.com/embed/{NEW}',
+                     f'https://www.youtube.com/live/{NEW}', f'  https://www.youtube.com/watch?v={NEW}\n', f'HTTPS://WWW.YOUTUBE.COM/watch?v={NEW}',
+                     f'https://www.youtube.com/watch/?v={NEW}#t=1'):
+            self.assertEqual(FY.parse_youtube_url(text), (NEW, watch(NEW)), text)
+
+    def test_a_playlist_a_channel_another_site_or_a_strange_address_is_refused_with_a_reason(self):
+        for text, why in (('https://www.youtube.com/playlist?list=PLabc', 'playlist'), ('https://www.youtube.com/watch?list=PLabc', 'playlist'),
+                          ('https://www.youtube.com/@somechannel', 'not the address of one video'),
+                          ('https://www.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx', 'not the address of one video'),
+                          ('https://www.youtube.com/results?search_query=x', 'not the address of one video'),
+                          ('https://www.youtube.com/', 'not the address of one video'), ('https://youtu.be/', 'not the address of one video'),
+                          ('https://example.com/watch?v=' + NEW, 'not a YouTube address'),
+                          ('https://youtube.com.evil.example/watch?v=' + NEW, 'not a YouTube address'),
+                          ('https://notyoutube.com/watch?v=' + NEW, 'not a YouTube address'),
+                          ('https://user:pw@www.youtube.com/watch?v=' + NEW, 'user name'),
+                          ('https://www.youtube.com:8443/watch?v=' + NEW, 'not a YouTube address'),
+                          ('ftp://www.youtube.com/watch?v=' + NEW, 'only http'), ('file:///etc/passwd', 'only http'),
+                          ('javascript:alert(1)', 'not a valid address'), ('', 'empty'),
+                          ('https://www.youtube.com/watch?v=short', 'not a YouTube video id'),
+                          ('https://www.youtube.com/watch?v=' + NEW + 'x', 'not a YouTube video id'),
+                          ('https://www.youtube.com/watch?v=abc defghij', 'not a YouTube video id'),
+                          ('https://www.youtube.com/watch?v=' + NEW + ';touch /tmp/x', 'not a YouTube video id'),
+                          ('https://www.youtube.com/watch?v=--output=/tmp/x', 'not a YouTube video id')):
+            with self.assertRaises(ValueError, msg=text) as c:
+                FY.parse_youtube_url(text)
+            self.assertIn(why, str(c.exception), text)
+
+    def test_a_list_file_ignores_blank_lines_comments_and_a_byte_order_mark(self):
+        text = f'﻿# my list\r\n\r\nhttps://youtu.be/{NEW}   # the first\r\n  some-song-id\r\n#https://youtu.be/zzzzzzzzzzz\r\n{watch(NEW)}#t=5\r\n'
+        tokens, problems = FY.parse_list(text, 'urls.txt')
+        self.assertEqual([t for _, t in tokens], [f'https://youtu.be/{NEW}', 'some-song-id', f'{watch(NEW)}#t=5'])   # a # inside a link is part of it
+        self.assertEqual([w for w, _ in tokens], ['urls.txt, line 3', 'urls.txt, line 4', 'urls.txt, line 6'])
+        self.assertEqual(problems, [])
+        self.assertEqual(FY.parse_list('', 'x'), ([], []))
+        self.assertEqual(FY.parse_list('# only a comment\n\n', 'x'), ([], []))
+
+    def test_a_line_with_two_things_is_a_problem_that_names_its_line(self):
+        tokens, problems = FY.parse_list(f'a-song\nhttps://youtu.be/{NEW} great version\n', 'urls.txt')
+        self.assertEqual([t for _, t in tokens], ['a-song'])
+        self.assertEqual(problems[0]['where'], 'urls.txt, line 2')
+        self.assertIn('one link or song id per line', problems[0]['why'])
+
+
+class FetchResolve(unittest.TestCase):
+    def catalog(self):
+        return matching.Catalog([rec(id='one-song', links=[link('https://soundcloud.com/a/b', 'soundcloud'), link(watch(A) + '&t=5')]),
+                                 rec(id='two-song', links=[link(f'https://youtu.be/{B}')]),
+                                 rec(id='sc-only', links=[link('https://soundcloud.com/c/d', 'soundcloud')]),
+                                 rec(id='twin-one', links=[link(watch(C))]), rec(id='twin-two', links=[link(watch(C))])])
+
+    def test_a_song_id_stands_for_its_first_youtube_link_and_a_link_is_tied_to_the_song_that_has_it(self):
+        items, problems, dupes = FY.resolve([('x', 'ONE-song'), ('y', f'https://youtu.be/{B}?si=1'), ('z', watch(A))], self.catalog())
+        self.assertEqual(problems, [])
+        self.assertEqual([(i['id'], i['videoId'], i['url']) for i in items], [('one-song', A, watch(A)), ('two-song', B, watch(B))])
+        self.assertEqual([d['where'] for d in dupes], ['z'])                      # the same video again: once is enough
+
+    def test_a_video_two_songs_share_is_not_tied_to_either_and_run_lists_it_as_uncertain(self):
+        cat = self.catalog()
+        items, problems, _ = FY.resolve([('a', watch(C))], cat)
+        self.assertIsNone(items[0]['id'])
+        self.assertIn('twin-one', items[0]['note'])
+        self.assertIn('twin-two', items[0]['note'])
+        name = FY.target_name(items[0], {'title': 'Some Song'})
+        self.assertEqual(name, f'Some Song [{C}].mp3')
+        self.assertEqual(matching.match(name, cat)['status'], 'uncertain')
+
+    def test_a_video_the_catalog_does_not_have_is_taken_and_says_so(self):
+        items, problems, _ = FY.resolve([('a', watch(NEW))], self.catalog())
+        self.assertEqual((items[0]['id'], items[0]['note']), (None, 'not in the catalog'))
+
+    def test_a_song_with_no_youtube_link_or_an_unknown_id_is_a_problem_with_a_hint(self):
+        cat = matching.Catalog([rec(id='sc-only', links=[link('https://soundcloud.com/c/d', 'soundcloud')]), rec(id='first-song'), rec(id='second-song')])
+        items, problems, _ = FY.resolve([('a', 'sc-only'), ('b', 'frist-song'), ('c', 'the song I mean')], cat)
+        self.assertEqual(items, [])
+        self.assertIn('has no YouTube link', problems[0]['why'])
+        self.assertIn('soundcloud', problems[0]['why'])
+        self.assertIn('did you mean first-song', problems[1]['why'])
+        self.assertIn('not a YouTube link and not a song id', problems[2]['why'])
+
+    def test_whatever_a_person_types_only_a_plain_video_address_can_come_out(self):
+        cat = self.catalog()
+        for text in ('$(touch /tmp/x)', '`id`', '-f', '--exec=touch /tmp/x', f'{watch(NEW)};ls', '../../etc/passwd', 'a b', '--'):
+            items, problems, _ = FY.resolve([('a', text)], cat)
+            self.assertEqual((items, len(problems)), ([], 1), repr(text))
+        for text in (f'https://youtu.be/{NEW}/../../x', f'{watch(NEW)}&list=PLx&index=2&t=5s', f'https://www.youtube.com/embed/{NEW}?autoplay=1&x=;rm'):
+            items, problems, _ = FY.resolve([('a', text)], cat)                    # taken, but only as the id: the rest never reaches yt-dlp
+            self.assertEqual([i['url'] for i in items], [watch(NEW)], text)
+        self.assertRegex(watch(NEW), r'^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$')
+
+
+class FetchNames(unittest.TestCase):
+    def test_a_known_song_is_named_by_its_id_which_run_matches_first(self):
+        item = {'videoId': A, 'url': watch(A), 'id': ALPHA}
+        self.assertEqual(FY.target_name(item, {'title': 'ignored'}), f'{ALPHA}.mp3')
+        cat = matching.Catalog([rec(id=ALPHA, links=[link(watch(A))])])
+        self.assertEqual(matching.match(f'{ALPHA}.mp3', cat)['how'], 'filename')
+
+    def test_an_unknown_video_is_named_after_its_title_with_the_id_in_brackets(self):
+        item = {'videoId': NEW, 'url': watch(NEW), 'id': None}
+        self.assertEqual(FY.target_name(item, {'title': 'Some / Prayer: (Official Audio)'}), f'Some Prayer (Official Audio) [{NEW}].mp3')
+        self.assertEqual(FY.target_name(item, {}), f'video [{NEW}].mp3')
+        cat = matching.Catalog([rec(id='a-song', links=[link(watch(NEW))])])
+        m = matching.match(f'Some Prayer [{NEW}].mp3', cat)                     # if the catalog gains the link later, the id in brackets ties it
+        self.assertEqual((m['status'], m['id'], m['how']), ('matched', 'a-song', 'youtube-id'))
+
+    def test_whatever_a_title_says_the_name_stays_inside_the_inbox(self):
+        item = {'videoId': NEW, 'id': None}
+        for title in ('../../etc/passwd', '/absolute/path', 'a/b\\c:d*e?f"g<h>i|j', '.hidden', '...', '   ', '', None, 'x' * 500, 'ملکوت: دعا / بخش',
+                      'tab\there\nnewline\x00nul', 'Song [Official] [abcdefghijk]', 'مناجات ' * 40, '-rf', 'é' * 300):
+            name = FY.target_name(item, {'title': title})
+            self.assertEqual(os.path.basename(name), name, repr(title))
+            self.assertFalse(set(name) & set('/\\\x00\n\t'), repr(title))
+            self.assertFalse(name.startswith('.'), repr(title))
+            self.assertTrue(name.endswith(f' [{NEW}].mp3'), repr(title))
+            self.assertEqual(name.count('['), 1, repr(title))
+            self.assertLessEqual(len(name.encode('utf-8')), 200, repr(title))
+
+    def test_an_id_that_is_not_a_safe_name_is_never_used_as_one(self):
+        for bad in ('../x', 'a/b', '.hidden', '', 'UPPER', 'a b'):
+            self.assertEqual(FY.target_name({'videoId': NEW, 'id': bad}, {'title': 'T'}), f'T [{NEW}].mp3', bad)
+
+
+class FetchManifest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.inbox = os.path.join(self.tmp, 'inbox')
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_the_manifest_is_written_whole_sorted_and_read_back(self):
+        m = FY.load_manifest(self.inbox)                                       # no inbox yet: nothing fetched
+        self.assertEqual(m['videos'], {})
+        m['videos'][B] = {'file': 'b.mp3', 'sha256': SHA2, 'fetched': TODAY}
+        m['videos'][A] = {'file': 'a.mp3', 'sha256': SHA, 'fetched': TODAY}
+        os.makedirs(self.inbox)
+        FY.save_manifest(self.inbox, m)
+        self.assertEqual(os.listdir(self.inbox), ['fetched.json'])             # written through a temporary file that is gone
+        with open(os.path.join(self.inbox, 'fetched.json'), encoding='utf-8') as f:
+            text = f.read()
+        self.assertLess(text.index(A), text.index(B))
+        self.assertEqual(FY.load_manifest(self.inbox)['videos'], m['videos'])
+
+    def test_a_manifest_that_cannot_be_read_stops_a_fetch_and_is_left_untouched(self):
+        os.makedirs(self.inbox)
+        p = os.path.join(self.inbox, 'fetched.json')
+        for bad in ('not json {', '[]', '{"videos": []}'):
+            with open(p, 'w') as f:
+                f.write(bad)
+            with self.assertRaises(FY.ManifestError) as c:
+                FY.load_manifest(self.inbox)
+            self.assertIn(p, str(c.exception))
+            with self.assertRaises(FY.ManifestError):
+                FY.run_fetch([{'videoId': A, 'url': watch(A), 'id': None, 'where': 'x', 'token': 'x', 'note': ''}], inbox=self.inbox, store={'records': {}},
+                             dry_run=True)
+            with open(p) as f:
+                self.assertEqual(f.read(), bad)
+
+    def test_a_fetched_file_is_found_by_its_name_or_by_its_contents_even_when_renamed(self):
+        m = {'videos': {A: {'file': 'a.mp3', 'sha256': SHA, 'fetched': '2026-12-01'}, B: {'file': 'a.mp3', 'sha256': SHA2, 'fetched': '2026-12-10'}}}
+        self.assertEqual(FY.find_entry(m, 'a.mp3')['sha256'], SHA2)             # a name used twice: the latest
+        self.assertEqual(FY.find_entry(m, 'renamed.mp3', SHA)['file'], 'a.mp3')
+        self.assertIsNone(FY.find_entry(m, 'a.mp3', 'c' * 64))                  # same name, other bytes: not the file that was fetched
+        self.assertIsNone(FY.find_entry(m, 'other.mp3'))
+        self.assertIsNone(FY.find_entry(None, 'a.mp3'))
+
+
+class FetchCommand(unittest.TestCase):
+    def test_the_command_asks_for_audio_only_one_video_no_cookies_no_user_agent_and_no_config(self):
+        cmd = FY.build_command('/bin/yt-dlp', watch(A), max_minutes=15, ffmpeg_dir='/opt/homebrew/bin')
+        self.assertEqual((cmd[0], cmd[-2:]), ('/bin/yt-dlp', ['--', watch(A)]))
+        for want in ('--ignore-config', '--no-playlist', '-x', '--write-info-json'):
+            self.assertIn(want, cmd)
+        self.assertEqual(cmd[cmd.index('--audio-format') + 1], 'mp3')
+        self.assertEqual(cmd[cmd.index('--match-filters') + 1], '!is_live & duration<=?900')
+        self.assertEqual(cmd[cmd.index('--ffmpeg-location') + 1], '/opt/homebrew/bin')
+        self.assertNotIn('--ffmpeg-location', FY.build_command('/bin/yt-dlp', watch(A)))
+        for banned in ('--cookies', '--cookies-from-browser', '--user-agent', '--add-header', '--referer', '--proxy', '--impersonate', '--username',
+                       '--password', '--netrc', '--video-password', '--no-check-certificates', '--geo-bypass', '--force-ipv4', '--sleep-requests'):
+            self.assertNotIn(banned, cmd)
+
+    def test_what_yt_dlp_says_is_turned_into_a_reason(self):
+        for text, kind in (("ERROR: [youtube] AAAAAAAAAAA: Private video. Sign in if you've been granted access to this video", 'private'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: Video unavailable', 'unavailable'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: Video unavailable. This video contains content from X, who has blocked it on copyright grounds', 'region'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: Sign in to confirm your age. This video may be inappropriate for some users.', 'age'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication.', 'bot'),
+                           ("ERROR: [youtube] AAAAAAAAAAA: Sign in to confirm you're not a bot", 'bot'),
+                           ('ERROR: Unable to download webpage: HTTP Error 429: Too Many Requests', 'rate'),
+                           ("ERROR: [youtube] AAAAAAAAAAA: This content isn't available, try again later. The current session has been rate-limited by YouTube", 'rate'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime', 'broken'),
+                           ('ERROR: unable to download video data: HTTP Error 403: Forbidden', 'broken'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: Unable to extract initial player response; please report this issue on the tracker', 'broken'),
+                           ('ERROR: Unable to download webpage: <urlopen error [Errno 8] nodename nor servname provided, or not known>', 'network'),
+                           ('[download] Some Song does not pass filter (!is_live & duration<=?1200), skipping ..', 'filtered'),
+                           ('ERROR: [youtube] AAAAAAAAAAA: This live event will begin in 2 hours.', 'live'),
+                           ('yt-dlp: error: no such option: --match-filters', 'tool'),
+                           ('ERROR: Postprocessing: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location', 'ffmpeg'),
+                           ('ERROR: something nobody planned for\nthe end', 'unknown')):
+            self.assertEqual(FY.classify_error(text)[0], kind, text)
+        self.assertEqual(FY.classify_error('ERROR: something nobody planned for\nthe end')[1], 'ERROR: something nobody planned for')
+        broken = FY.classify_error('ERROR: [youtube] x: Unable to extract initial player response')[1]
+        self.assertIn('JavaScript runtime', broken)                               # a yt-dlp that cannot run YouTube's scripts fails like one that is out of date
+        self.assertIn('install -U "yt-dlp[default]"', broken)
+
+    def test_yt_dlp_is_told_where_its_javascript_runtime_is(self):
+        node = {'name': 'node', 'path': '/opt/homebrew/bin/node', 'version': '22.22.0', 'ok': True}
+        cmd = FY.build_command('/bin/yt-dlp', watch(A), js_runtime=node)
+        self.assertEqual(cmd[cmd.index('--js-runtimes') + 1], 'node:/opt/homebrew/bin/node')
+        self.assertEqual(cmd[-2:], ['--', watch(A)])
+        for none in (None, {**node, 'ok': False}):                               # none, or one yt-dlp would refuse: nothing is passed
+            self.assertNotIn('--js-runtimes', FY.build_command('/bin/yt-dlp', watch(A), js_runtime=none))
+
+    def test_the_runtime_is_deno_when_there_is_one_else_a_node_that_is_new_enough(self):
+        versions = {'/b/deno': 'deno 2.4.0 (stable, release, aarch64-apple-darwin)\nv8 13.0\n', '/b/node': 'v22.22.0\n', '/old/deno': 'deno 2.2.1 (stable)\n',
+                    '/old/node': 'v20.11.0\n', '/odd/node': 'banana\n'}
+        run = lambda cmd, **kw: types.SimpleNamespace(returncode=0, stdout=versions[cmd[0]], stderr='')
+        find = lambda paths: (lambda name, **kw: paths.get(name))
+        got = FY.find_js_runtime(find({'deno': '/b/deno', 'node': '/b/node'}), run)
+        self.assertEqual((got['name'], got['version'], got['ok']), ('deno', '2.4.0', True))
+        got = FY.find_js_runtime(find({'node': '/b/node'}), run)
+        self.assertEqual((got['name'], got['version'], got['ok']), ('node', '22.22.0', True))
+        got = FY.find_js_runtime(find({'deno': '/old/deno', 'node': '/b/node'}), run)       # an old Deno does not hide a good Node
+        self.assertEqual((got['name'], got['ok']), ('node', True))
+        got = FY.find_js_runtime(find({'node': '/old/node'}), run)
+        self.assertEqual((got['name'], got['version'], got['ok']), ('node', '20.11.0', False))
+        got = FY.find_js_runtime(find({'node': '/odd/node'}), run)
+        self.assertEqual((got['version'], got['ok']), (None, False))
+        self.assertIsNone(FY.find_js_runtime(find({}), run))
+
+    def test_the_yt_dlp_ejs_add_on_is_looked_for_only_where_yt_dlp_is_in_this_environment(self):
+        import importlib.metadata as md
+        here = '/venv/bin/yt-dlp'
+        with mock.patch.object(sys, 'prefix', '/venv'), mock.patch.object(sys, 'base_prefix', '/usr'):
+            self.assertIsNone(FY.ejs_state(None))
+            self.assertIsNone(FY.ejs_state('/somewhere/else/yt-dlp'))             # cannot be told: a standalone yt-dlp carries the add-on inside
+            with mock.patch('importlib.metadata.version', return_value='0.3.1'):
+                self.assertEqual(FY.ejs_state(here), '0.3.1')
+            with mock.patch('importlib.metadata.version', side_effect=md.PackageNotFoundError('yt-dlp-ejs')):
+                self.assertIs(FY.ejs_state(here), False)
+        with mock.patch.object(sys, 'prefix', '/usr'), mock.patch.object(sys, 'base_prefix', '/usr'), \
+                mock.patch('importlib.metadata.version', side_effect=md.PackageNotFoundError('yt-dlp-ejs')):
+            self.assertIsNone(FY.ejs_state('/usr/bin/yt-dlp'))                    # not in a virtual environment: a Homebrew yt-dlp is not judged by this one
+
+    def test_a_sign_in_request_is_never_answered_with_a_way_around_it(self):
+        kind, message = FY.classify_error("ERROR: Sign in to confirm you're not a bot. Use --cookies-from-browser or --cookies for the authentication.")
+        self.assertEqual(kind, 'bot')
+        self.assertIn('nothing is done to get around it', message)
+        self.assertNotIn('cookie', message.lower())
+        self.assertIn(kind, FY.STOP_NOW)
+        self.assertIn('rate', FY.STOP_NOW)
+
+    def test_the_tools_are_looked_for_beside_this_python_then_on_the_path_then_where_homebrew_puts_them(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            venv, brew = os.path.join(tmp, 'venv'), os.path.join(tmp, 'brew')
+            for d in (venv, brew):
+                os.makedirs(d)
+                p = os.path.join(d, 'yt-dlp')
+                with open(p, 'w') as f:
+                    f.write('#!/bin/sh\n')
+                os.chmod(p, 0o755)
+            none = lambda n: None
+            self.assertEqual(FY.find_tool('yt-dlp', before=[venv], after=[brew], which=lambda n: '/on/path/yt-dlp'), os.path.join(venv, 'yt-dlp'))
+            self.assertEqual(FY.find_tool('yt-dlp', before=[os.path.join(tmp, 'x')], after=[brew], which=lambda n: '/on/path/yt-dlp'), '/on/path/yt-dlp')
+            self.assertEqual(FY.find_tool('yt-dlp', before=[], after=[brew], which=none), os.path.join(brew, 'yt-dlp'))
+            self.assertIsNone(FY.find_tool('yt-dlp', before=[], after=[os.path.join(tmp, 'nothing')], which=none))
+            os.chmod(os.path.join(venv, 'yt-dlp'), 0o644)                         # not executable: not found
+            self.assertIsNone(FY.find_tool('yt-dlp', before=[venv], after=[], which=none))
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_the_install_line_names_the_environment_that_runs_it(self):
+        with mock.patch.dict(os.environ, {'HOME': '/Users/test'}), mock.patch.object(sys, 'prefix', '/Users/test/Lostland/analyzer-venv'), \
+                mock.patch.object(sys, 'base_prefix', '/opt/homebrew/Cellar/python'):
+            self.assertEqual(FY.pip_line(), '~/Lostland/analyzer-venv/bin/pip install "yt-dlp[default]"')        # the default extra brings the add-on YouTube needs
+            self.assertEqual(FY.pip_line(upgrade=True), '~/Lostland/analyzer-venv/bin/pip install -U "yt-dlp[default]"')
+        with mock.patch.object(sys, 'prefix', '/usr'), mock.patch.object(sys, 'base_prefix', '/usr'):
+            self.assertEqual(FY.pip_line(), FY.PIP_LINE)
+
+
+class FetchCase(unittest.TestCase):
+    """A temporary inbox and catalog (three songs, make_catalog_dir) and a stand-in yt-dlp that the test tells what to do for each video id."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.inbox = os.path.join(self.tmp, 'inbox')
+        self.cat = os.path.join(self.tmp, 'catalog')
+        make_catalog_dir(self.cat)
+        self.catalog = matching.Catalog.load(self.cat)
+        bindir = os.path.join(self.tmp, 'bin')
+        os.makedirs(bindir)
+        script = os.path.join(bindir, 'fake_ytdlp.py')
+        with open(script, 'w') as f:
+            f.write(FAKE_YTDLP)
+        self.fake = os.path.join(bindir, 'yt-dlp')
+        with open(self.fake, 'w') as f:
+            f.write(f'#!/bin/sh\nexec {shlex.quote(sys.executable)} {shlex.quote(script)} "$@"\n')
+        os.chmod(self.fake, 0o755)
+        self.fake_node = os.path.join(bindir, 'node')                              # a JavaScript runtime that only says its version
+        with open(self.fake_node, 'w') as f:
+            f.write('#!/bin/sh\necho v22.1.0\n')
+        os.chmod(self.fake_node, 0o755)
+        self.log = os.path.join(self.tmp, 'calls.jsonl')
+        self.script, self.sleeps, self.lines = {}, [], []
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def run_fn(self, cmd, **kw):
+        return REAL_RUN(cmd, env=dict(os.environ, FAKE_YTDLP_LOG=self.log, FAKE_YTDLP_SCRIPT=json.dumps(self.script)), **kw)
+
+    def calls(self):
+        if not os.path.exists(self.log):
+            return []
+        with open(self.log) as f:
+            return [json.loads(l) for l in f]
+
+    def put(self, name, content=b'put here by a person', where=''):
+        d = os.path.join(self.inbox, where)
+        os.makedirs(d, exist_ok=True)
+        return fake_audio(d, name, content)
+
+    def resolve(self, *tokens):
+        items, problems, _ = FY.resolve([(f'argument {i}', t) for i, t in enumerate(tokens, 1)], self.catalog)
+        self.assertEqual(problems, [])
+        return items
+
+    def fetch(self, *tokens, **kw):
+        kw.setdefault('store', {'records': {}})
+        kw.setdefault('delay', 10.0)
+        return FY.run_fetch(self.resolve(*tokens), inbox=self.inbox, ytdlp=self.fake, ffmpeg='/x/ffmpeg', ffprobe='/x/ffprobe', sleep=self.sleeps.append,
+                            run=self.run_fn, today=TODAY, out=self.lines.append, **kw)
+
+    def manifest(self):
+        return FY.load_manifest(self.inbox)['videos']
+
+
+class FetchRun(FetchCase):
+    def test_a_song_of_the_catalog_is_saved_under_its_id_with_its_source_written_down(self):
+        res = self.fetch(ALPHA)
+        self.assertEqual([e['file'] for e in res['fetched']], [f'{ALPHA}.mp3'])
+        p = os.path.join(self.inbox, f'{ALPHA}.mp3')
+        self.assertTrue(os.path.isfile(p))
+        e = self.manifest()[A]
+        self.assertEqual({k: e[k] for k in ('url', 'id', 'file', 'fetched', 'by', 'title', 'uploader', 'duration')},
+                         {'url': watch(A), 'id': ALPHA, 'file': f'{ALPHA}.mp3', 'fetched': TODAY, 'by': 'yt-dlp 2026.12.01', 'title': f'Song {A}',
+                          'uploader': 'Some Channel', 'duration': 252})
+        self.assertEqual((e['sha256'], e['bytes']), (analyzer.sha256_of(p), os.path.getsize(p)))
+        self.assertEqual(sorted(os.listdir(self.inbox)), [f'{ALPHA}.mp3', 'fetched.json'])    # the staging folder is gone, nothing else is left
+
+    def test_the_command_that_runs_is_the_careful_one_whatever_the_link_carried(self):
+        self.fetch(watch(A) + '&list=PLxyz&t=9s')
+        call = self.calls()[0]
+        argv = call['argv']
+        self.assertEqual(argv[-2:], ['--', watch(A)])                          # rebuilt from the id: the playlist never reaches yt-dlp
+        self.assertEqual(os.path.realpath(call['cwd']), os.path.realpath(os.path.join(self.inbox, '.fetching', A)))
+        for want in ('--ignore-config', '--no-playlist', '-x'):
+            self.assertIn(want, argv)
+        for banned in ('--cookies', '--cookies-from-browser', '--user-agent', '--proxy', '--impersonate'):
+            self.assertNotIn(banned, argv)
+        self.assertIn('--ffmpeg-location', argv)
+
+    def test_an_unknown_video_is_named_after_its_title_and_is_in_the_manifest_without_a_song(self):
+        self.script[NEW] = {'title': 'Some / Prayer: (Official Audio)', 'uploader': 'A Choir'}
+        res = self.fetch(watch(NEW))
+        self.assertEqual(res['fetched'][0]['file'], f'Some Prayer (Official Audio) [{NEW}].mp3')
+        self.assertIsNone(self.manifest()[NEW]['id'])
+        self.assertEqual(self.manifest()[NEW]['uploader'], 'A Choir')
+
+    def test_it_waits_between_videos_but_not_after_the_last_nor_for_one_that_is_skipped(self):
+        self.fetch(ALPHA, BETA, GAMMA, delay=7)
+        self.assertEqual(self.sleeps, [7, 7])
+        self.sleeps.clear()
+        self.fetch(ALPHA, BETA, GAMMA, delay=7)                                  # everything is skipped now
+        self.assertEqual(self.sleeps, [])
+
+    def test_what_was_fetched_before_is_skipped_and_force_fetches_it_again(self):
+        self.fetch(ALPHA)
+        n = len(self.calls())
+        res = self.fetch(ALPHA)
+        self.assertEqual((res['fetched'], len(res['skipped']), len(self.calls())), ([], 1, n))
+        self.assertIn(f'already fetched on {TODAY} as {ALPHA}.mp3 (in the inbox)', res['skipped'][0][1])
+        self.script[A] = {'seed': 2}
+        res = self.fetch(ALPHA, force=True)
+        self.assertEqual((len(res['fetched']), len(self.calls())), (1, n + 1))
+        self.assertEqual(self.manifest()[A]['sha256'], analyzer.sha256_of(os.path.join(self.inbox, f'{ALPHA}.mp3')))   # a file fetched before is replaced
+
+    def test_a_file_already_in_the_inbox_or_in_done_or_a_measured_song_is_not_fetched(self):
+        self.put(f'{ALPHA}.wav')                                                 # supplied by hand
+        self.put(f'Some Song [{B}].mp3', where='done')
+        res = self.fetch(ALPHA, watch(B), GAMMA, store={'records': {GAMMA: {'measuredOn': '2026-12-01'}}})
+        why = [w for _, w in res['skipped']]
+        self.assertEqual(len(why), 3)
+        self.assertIn(f'{ALPHA}.wav is already in the inbox', why[0])
+        self.assertIn(f'Some Song [{B}].mp3 is already in done/', why[1])
+        self.assertIn(f'{GAMMA} was measured on 2026-12-01', why[2])
+        self.assertEqual(self.calls(), [])
+
+    def test_a_private_or_removed_video_is_reported_and_the_others_are_still_fetched(self):
+        self.script[A] = {'do': 'fail', 'stderr': "ERROR: [youtube] AAAAAAAAAAA: Private video. Sign in if you've been granted access to this video"}
+        self.script[B] = {'do': 'fail', 'stderr': 'ERROR: [youtube] BBBBBBBBBBB: Video unavailable'}
+        res = self.fetch(ALPHA, BETA, GAMMA)
+        self.assertEqual([k for _, k, _ in res['failed']], ['private', 'unavailable'])
+        self.assertEqual([e['file'] for e in res['fetched']], [f'{GAMMA}.mp3'])
+        self.assertEqual(list(self.manifest()), [C])                             # a failed video leaves no entry: it is tried again next time
+        self.assertIsNone(res['stopped'])
+        self.assertFalse(os.path.exists(os.path.join(self.inbox, '.fetching')))
+
+    def test_a_sign_in_request_stops_the_run_and_the_rest_is_not_even_asked_for(self):
+        self.script[A] = {'do': 'fail', 'stderr': 'ERROR: [youtube] AAAAAAAAAAA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication.'}
+        res = self.fetch(ALPHA, BETA, GAMMA)
+        self.assertEqual(len(self.calls()), 1)
+        self.assertEqual([i['id'] for i in res['left']], [BETA, GAMMA])
+        self.assertIn('get around', res['stopped'])
+        text = FY.summary_text(res, 'RUN')
+        self.assertIn('stopped early', text)
+        self.assertIn('2 more not fetched this time', text)
+        self.assertNotIn('RUN', text)                                            # nothing was fetched: nothing to measure
+        for c in self.calls():
+            self.assertFalse([a for a in c['argv'] if 'cookies' in a])
+
+    def test_a_rate_limit_stops_the_run_too(self):
+        self.script[B] = {'do': 'fail', 'stderr': 'ERROR: Unable to download webpage: HTTP Error 429: Too Many Requests'}
+        res = self.fetch(ALPHA, BETA, GAMMA)
+        self.assertEqual(len(self.calls()), 2)
+        self.assertEqual(([e['file'] for e in res['fetched']], [i['id'] for i in res['left']]), ([f'{ALPHA}.mp3'], [GAMMA]))
+        self.assertIn('limiting', res['stopped'])
+
+    def test_three_failures_in_a_row_that_are_not_about_the_video_stop_the_run(self):
+        for v in (A, B, C):
+            self.script[v] = {'do': 'fail', 'stderr': 'ERROR: [youtube] x: Unable to extract initial player response; please report this issue'}
+        res = self.fetch(ALPHA, BETA, GAMMA, watch(D))
+        self.assertEqual((len(res['failed']), len(self.calls()), len(res['left'])), (3, 3, 1))
+        self.assertIn('three videos in a row', res['stopped'])
+        self.assertIn('update yt-dlp', res['failed'][0][2])
+
+    def test_two_such_failures_and_then_a_good_video_do_not(self):
+        for v in (A, B):
+            self.script[v] = {'do': 'fail', 'stderr': 'ERROR: unable to download video data: HTTP Error 403: Forbidden'}
+        res = self.fetch(ALPHA, BETA, GAMMA, watch(D))
+        self.assertEqual((len(res['failed']), len(res['fetched']), res['stopped']), (2, 2, None))
+
+    def test_a_video_that_is_too_long_or_live_is_not_taken_and_the_run_goes_on(self):
+        self.script[A] = {'do': 'filtered', 'title': 'Ten hours of prayers'}
+        res = self.fetch(ALPHA, BETA)
+        self.assertEqual([k for _, k, _ in res['failed']], ['filtered'])
+        self.assertIn('--max-minutes', res['failed'][0][2])
+        self.assertEqual([e['file'] for e in res['fetched']], [f'{BETA}.mp3'])
+
+    def test_no_file_or_a_tiny_file_is_a_failure_and_nothing_is_moved_in(self):
+        self.script[A], self.script[B] = {'do': 'nofile'}, {'do': 'tiny'}
+        res = self.fetch(ALPHA, BETA)
+        self.assertEqual([k for _, k, _ in res['failed']], ['nofile', 'nofile'])
+        self.assertEqual([n for n in os.listdir(self.inbox) if n.endswith('.mp3')], [])
+
+    def test_a_download_that_hangs_is_stopped_and_cleaned_up(self):
+        self.script[A] = {'do': 'hang'}
+        res = self.fetch(ALPHA, timeout=1)
+        self.assertEqual(res['failed'][0][1], 'timeout')
+        self.assertIn('1 seconds', res['failed'][0][2])
+        self.assertFalse(os.path.exists(os.path.join(self.inbox, '.fetching')))
+
+    def test_a_different_file_with_the_name_fetch_would_use_is_never_replaced(self):
+        mine = self.put(f'{ALPHA}.mp3', b'mine' * 10000)
+        res = self.fetch(ALPHA, force=True)
+        self.assertEqual([k for _, k, _ in res['failed']], ['settle'])
+        self.assertIn('was not fetched by this command', res['failed'][0][2])
+        with open(mine, 'rb') as f:
+            self.assertEqual(f.read(), b'mine' * 10000)
+        self.assertEqual(self.manifest(), {})
+
+    def test_the_limit_fetches_some_and_says_how_to_go_on(self):
+        res = self.fetch(ALPHA, BETA, GAMMA, limit=2)
+        self.assertEqual((len(res['fetched']), [i['id'] for i in res['left']]), (2, [GAMMA]))
+        text = FY.summary_text(res, 'RUN CMD', limit=2)
+        for want in ('fetched 2, skipped 0, failed 0', '1 more not fetched this time (--limit 2)', 'run the same command again', 'RUN CMD'):
+            self.assertIn(want, text)
+        res = self.fetch(ALPHA, BETA, GAMMA, limit=2)
+        self.assertEqual(([e['file'] for e in res['fetched']], len(res['skipped'])), ([f'{GAMMA}.mp3'], 2))
+
+    def test_a_dry_run_contacts_nothing_and_writes_nothing(self):
+        res = self.fetch(ALPHA, watch(NEW), dry_run=True)
+        self.assertEqual(self.calls(), [])
+        self.assertFalse(os.path.exists(self.inbox))
+        self.assertEqual([i['videoId'] for i in res['planned']], [A, NEW])
+        joined = '\n'.join(self.lines)
+        self.assertIn(f'would fetch {ALPHA}', joined)
+        self.assertIn(f'[{NEW}].mp3', joined)
+
+    def test_a_missing_tool_is_an_error_only_when_something_has_to_be_fetched(self):
+        items = self.resolve(ALPHA)
+        kw = dict(inbox=self.inbox, store={'records': {}}, out=self.lines.append, run=self.run_fn)
+        with self.assertRaises(FY.ToolMissing) as c:
+            FY.run_fetch(items, ytdlp=None, ffmpeg='/x/ffmpeg', ffprobe='/x/ffprobe', **kw)
+        self.assertIn('pip install "yt-dlp[default]"', str(c.exception))
+        with self.assertRaises(FY.ToolMissing) as c:
+            FY.run_fetch(items, ytdlp=self.fake, ffmpeg=None, ffprobe=None, **kw)
+        self.assertIn('brew install ffmpeg', str(c.exception))
+        broken = os.path.join(self.tmp, 'bin', 'broken')
+        with open(broken, 'w') as f:
+            f.write('#!/bin/sh\nexit 3\n')
+        os.chmod(broken, 0o755)
+        with self.assertRaises(FY.ToolMissing) as c:
+            FY.run_fetch(items, ytdlp=broken, ffmpeg='/x/ffmpeg', ffprobe='/x/ffprobe', **kw)
+        self.assertIn('does not run', str(c.exception))
+        self.assertFalse(os.path.exists(self.inbox))                              # nothing was created by the attempts
+        self.fetch(ALPHA)                                                         # now it is fetched, and a run with no tools has nothing to do
+        res = FY.run_fetch(items, ytdlp=None, ffmpeg=None, ffprobe=None, **kw)
+        self.assertEqual(len(res['skipped']), 1)
+
+    def test_a_ffmpeg_in_another_folder_than_ffprobe_is_left_to_the_path(self):
+        self.fetch(ALPHA)
+        self.assertIn('--ffmpeg-location', self.calls()[0]['argv'])
+        FY.run_fetch(self.resolve(BETA), inbox=self.inbox, store={'records': {}}, ytdlp=self.fake, ffmpeg='/a/ffmpeg', ffprobe='/b/ffprobe', sleep=self.sleeps.append,
+                     run=self.run_fn, today=TODAY, out=self.lines.append)
+        self.assertNotIn('--ffmpeg-location', self.calls()[1]['argv'])
+
+    def test_the_process_is_started_without_a_shell_and_without_input(self):
+        seen = []
+
+        def spy(cmd, **kw):
+            seen.append((cmd, kw))
+            return self.run_fn(cmd, **kw)
+        FY.run_fetch(self.resolve(ALPHA), inbox=self.inbox, store={'records': {}}, ytdlp=self.fake, ffmpeg='/x/ffmpeg', ffprobe='/x/ffprobe', run=spy,
+                     sleep=self.sleeps.append, today=TODAY, out=self.lines.append)
+        self.assertEqual(len(seen), 2)
+        for cmd, kw in seen:
+            self.assertIsInstance(cmd, list)
+            self.assertFalse(kw.get('shell'))
+            self.assertEqual(kw.get('stdin'), subprocess.DEVNULL)
+        self.assertEqual(seen[0][0][1:], ['--version'])
+
+    def test_yt_dlp_is_given_the_runtime_that_was_found_and_a_missing_one_is_said_so(self):
+        node = {'name': 'node', 'path': '/opt/homebrew/bin/node', 'version': '22.22.0', 'ok': True}
+        self.fetch(ALPHA, js_runtime=node)
+        argv = self.calls()[0]['argv']
+        self.assertEqual(argv[argv.index('--js-runtimes') + 1], 'node:/opt/homebrew/bin/node')
+        self.assertFalse([l for l in self.lines if l.startswith('note:')])
+        self.lines.clear()
+        self.fetch(BETA)                                                          # none found: it goes on, and says what may happen
+        self.assertNotIn('--js-runtimes', self.calls()[1]['argv'])
+        self.assertTrue([l for l in self.lines if l.startswith('note: no JavaScript runtime found')])
+        self.lines.clear()
+        self.fetch(GAMMA, js_runtime={**node, 'version': '20.1.0', 'ok': False})
+        self.assertNotIn('--js-runtimes', self.calls()[2]['argv'])
+        self.assertTrue([l for l in self.lines if 'node 20.1.0 is older than yt-dlp wants (22.0.0)' in l])
+
+    def test_verbose_shows_the_command_and_what_yt_dlp_said_and_quiet_does_not(self):
+        self.script[A] = {'do': 'fail', 'stderr': 'ERROR: [youtube] AAAAAAAAAAA: Video unavailable'}
+        self.fetch(ALPHA)
+        self.assertFalse([l for l in self.lines if 'Video unavailable' in l and '|' in l])
+        self.lines.clear()
+        self.fetch(ALPHA, verbose=True)
+        text = '\n'.join(self.lines)
+        self.assertIn('--ignore-config', text)
+        self.assertIn('| ERROR: [youtube] AAAAAAAAAAA: Video unavailable', text)
+
+
+class FetchThenRun(FetchCase):
+    def run_(self, cat=None, **kw):
+        args = dict(measure_fn=Measurers().audio, essentia_fn=None, after='move', min_age=0, today=TODAY, tags_fn=lambda p: {})
+        args.update(kw)
+        return analyzer.run_inbox(self.inbox, cat or self.cat, **args)
+
+    def store(self, cat=None):
+        return measured.load_store(cat or self.cat)['records']
+
+    def manifest_text(self):
+        with open(os.path.join(self.inbox, 'fetched.json'), encoding='utf-8') as f:
+            return f.read()
+
+    def test_a_fetched_song_is_measured_with_its_source_carried_into_the_store_and_the_report(self):
+        self.fetch(ALPHA)
+        before = self.manifest_text()
+        result, report = self.run_()
+        f = result['files'][0]
+        self.assertEqual((f['status'], f['source']['url']), ('measured', watch(A)))
+        e = self.store()[ALPHA]
+        self.assertEqual(e['fetched'], {'url': watch(A), 'on': TODAY, 'by': 'yt-dlp 2026.12.01'})
+        self.assertEqual(e['url'], watch(A))                                      # the record's own link, as the checker requires
+        self.assertEqual(list(e), ['sha256', 'measuredOn', 'url', 'fetched', 'audio', 'tempo'])
+        self.assertRegex(e['fetched']['url'], r'^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$')
+        self.assertRegex(e['fetched']['on'], r'^\d{4}-\d{2}-\d{2}$')
+        self.assertIn(f'audio fetched from {watch(A)} on {TODAY}', report)
+        self.assertTrue(os.path.exists(os.path.join(self.inbox, 'done', f'{ALPHA}.mp3')))
+        self.assertEqual(self.manifest_text(), before)                            # run reads the manifest and never writes it
+        res = self.fetch(ALPHA)                                                   # and a fetch now knows the song is measured and in done/
+        self.assertEqual((res['fetched'], len(res['skipped'])), ([], 1))
+        self.assertIn('in done/', res['skipped'][0][1])
+
+    def test_the_page_of_the_measurement_is_the_record_link_that_carries_the_video_fetched(self):
+        cat = os.path.join(self.tmp, 'two-links')
+        make_catalog_dir(cat)
+        path = os.path.join(cat, 'recordings', 'test.json')
+        recs = read_json(path)
+        recs[0]['links'] = [link('https://soundcloud.com/a/b', 'soundcloud'), link(watch(A))]                # the first link is not YouTube
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(dump_records(recs))
+        self.catalog = matching.Catalog.load(cat)
+        self.fetch(ALPHA)
+        self.run_(cat=cat)
+        self.assertEqual(self.store(cat)[ALPHA]['url'], watch(A))
+
+    def test_a_fetched_file_that_needs_a_name_says_where_it_came_from_and_keeps_that_when_renamed(self):
+        self.script[NEW] = {'title': 'Mystery Song', 'uploader': 'Some Choir'}
+        self.fetch(watch(NEW))
+        result, report = self.run_()
+        self.assertIn(result['files'][0]['status'], ('unmatched', 'uncertain'))
+        self.assertIn('## Needs a name', report)
+        for want in ('Mystery Song', 'Some Choir', watch(NEW), f'fetched {TODAY}'):
+            self.assertIn(want, report)
+        os.rename(os.path.join(self.inbox, f'Mystery Song [{NEW}].mp3'), os.path.join(self.inbox, f'{BETA}.mp3'))      # a person decides what it is
+        result, report = self.run_()
+        e = self.store()[BETA]
+        self.assertEqual(e['fetched']['url'], watch(NEW))                         # found again by the contents of the file
+        self.assertEqual(e['url'], watch(B))                                      # the record's own page: that link is not the one fetched, and fetched says so
+        self.assertIn(f'audio fetched from {watch(NEW)}', report)
+
+    def test_a_file_supplied_by_hand_or_changed_after_fetching_carries_no_source(self):
+        self.put(f'{BETA}.mp3', b'mine')
+        self.fetch(ALPHA)
+        with open(os.path.join(self.inbox, f'{ALPHA}.mp3'), 'wb') as f:
+            f.write(b'changed after it was fetched')
+        result, _ = self.run_()
+        self.assertEqual(sorted(f['status'] for f in result['files']), ['measured', 'measured'])
+        self.assertTrue(all('source' not in f for f in result['files']))
+        self.assertTrue(all('fetched' not in e for e in self.store().values()))
+
+    def test_a_manifest_that_cannot_be_read_does_not_stop_a_run(self):
+        self.put(f'{ALPHA}.mp3', b'one')
+        with open(os.path.join(self.inbox, 'fetched.json'), 'w') as f:
+            f.write('not json {')
+        result, report = self.run_()
+        self.assertEqual(result['files'][0]['status'], 'measured')
+        self.assertIn('## Warnings', report)
+        self.assertIn('fetched.json', report)
+
+    def test_run_never_fetches_and_never_starts_a_process(self):
+        self.put(f'{ALPHA}.mp3', b'one')
+        with mock.patch.object(FY, 'download', side_effect=AssertionError('run must not download')), \
+                mock.patch.object(FY, 'run_fetch', side_effect=AssertionError('run must not fetch')), \
+                mock.patch.object(subprocess, 'run', side_effect=AssertionError('run must not start a process here')):
+            result, _ = self.run_()
+        self.assertEqual(result['files'][0]['status'], 'measured')
+
+
+class FetchCommandLine(FetchCase):
+    def main(self, *argv, stdin=None, tools=True, runtime=False):
+        out, err = io.StringIO(), io.StringIO()
+        found = {'yt-dlp': self.fake, 'ffmpeg': '/x/ffmpeg', 'ffprobe': '/x/ffprobe'} if tools else {'ffmpeg': '/x/ffmpeg', 'ffprobe': '/x/ffprobe'}
+        if runtime:
+            found['node'] = self.fake_node
+        self.sleeps.clear()
+        with mock.patch.object(analyzer, 'CATALOG', self.cat), mock.patch.dict(os.environ, {'LOSTLAND_MUSIC_INBOX': self.inbox}), \
+                mock.patch.object(FY, 'find_tool', lambda name, **kw: found.get(name)), mock.patch.object(FY, 'time', types.SimpleNamespace(sleep=self.sleeps.append)), \
+                mock.patch.object(subprocess, 'run', self.run_fn), contextlib.redirect_stdout(out), contextlib.redirect_stderr(err), \
+                mock.patch.object(sys, 'stdin', io.StringIO(stdin or '')):
+            code = analyzer.main(list(argv))
+        return code, out.getvalue(), err.getvalue()
+
+    def test_fetch_from_the_command_line_saves_the_files_and_prints_the_command_to_run_next(self):
+        code, out, err = self.main('fetch', ALPHA, watch(NEW))
+        self.assertEqual((code, err), (0, ''))
+        self.assertIn('fetched 2, skipped 0, failed 0', out)
+        self.assertRegex(out, r'analyzer\.py run --min-age 0 --inbox ')
+        self.assertIn('--after delete', out)
+        self.assertEqual(self.sleeps, [10.0])
+        self.assertTrue(os.path.exists(os.path.join(self.inbox, f'{ALPHA}.mp3')))
+
+    def test_a_list_file_and_the_standard_input_are_read_and_a_bad_line_is_reported(self):
+        path = os.path.join(self.tmp, 'urls.txt')
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(f'# my list\n{ALPHA}  # first\n\nnot-a-thing\n')
+        code, out, err = self.main('fetch', '--file', path)
+        self.assertEqual(code, 1)                                                # one line could not be taken
+        self.assertIn('urls.txt, line 4: not-a-thing', out)
+        self.assertIn('fetched 1', out)
+        code, out, err = self.main('fetch', '--file', '-', stdin=f'{BETA}\n')
+        self.assertEqual(code, 0, err)
+        self.assertIn('fetched 1', out)
+
+    def test_without_yt_dlp_it_says_how_to_install_it_and_fetches_nothing_but_a_dry_run_still_works(self):
+        code, out, err = self.main('fetch', ALPHA, tools=False)
+        self.assertEqual(code, 2)
+        self.assertIn('pip install "yt-dlp[default]"', err)
+        self.assertEqual([n for n in os.listdir(self.inbox) if n.endswith('.mp3')], [])
+        code, out, err = self.main('fetch', '--dry-run', ALPHA, tools=False)
+        self.assertEqual(code, 0, err)
+        self.assertIn(f'would fetch {ALPHA}', out)
+
+    def test_nothing_given_is_a_usage_error_and_a_wrong_file_is_too(self):
+        code, out, err = self.main('fetch')
+        self.assertEqual(code, 2)
+        self.assertIn('nothing to fetch', err)
+        code, out, err = self.main('fetch', '--file', os.path.join(self.tmp, 'missing.txt'))
+        self.assertEqual(code, 2)
+        self.assertIn('cannot read', err)
+
+    def test_a_second_fetch_while_one_is_going_does_nothing_but_a_run_is_not_held_up(self):
+        os.makedirs(self.inbox)
+        with analyzer.Lock(self.inbox, FY.LOCK) as got:
+            self.assertTrue(got)
+            code, out, err = self.main('fetch', ALPHA)
+            self.assertEqual(code, 0)
+            self.assertIn('another fetch is in progress', out)
+            self.assertEqual(self.calls(), [])
+            with analyzer.Lock(self.inbox) as run_got:
+                self.assertTrue(run_got)
+
+    def test_the_delay_cannot_be_set_below_the_floor(self):
+        code, out, err = self.main('fetch', '--delay', '0', ALPHA, BETA)
+        self.assertEqual(code, 0, err)
+        self.assertIn('--delay is at least 3 seconds', out)
+        self.assertEqual(self.sleeps, [3.0])
+
+    def test_the_runtime_found_on_this_computer_is_handed_to_yt_dlp(self):
+        code, out, err = self.main('fetch', ALPHA, runtime=True)
+        self.assertEqual(code, 0, err)
+        argv = self.calls()[0]['argv']
+        self.assertEqual(argv[argv.index('--js-runtimes') + 1], f'node:{self.fake_node}')
+        self.assertNotIn('no JavaScript runtime', out)
+        code, out, err = self.main('fetch', BETA)                                  # no runtime on this computer: it says so and goes on
+        self.assertEqual(code, 0, err)
+        self.assertIn('note: no JavaScript runtime found', out)
+        self.assertNotIn('--js-runtimes', self.calls()[1]['argv'])
+
+    def test_a_limit_below_zero_or_a_video_length_below_one_is_refused_and_a_delay_that_is_no_number_is_the_floor(self):
+        for args in (('--limit', '-1'), ('--max-minutes', '0')):
+            code, out, err = self.main('fetch', *args, ALPHA)
+            self.assertEqual(code, 2, args)
+            self.assertIn('--limit must be 0 or more', err)
+        self.assertEqual(self.calls(), [])
+        code, out, err = self.main('fetch', '--delay', 'nan', ALPHA, BETA)
+        self.assertEqual(code, 0, err)
+        self.assertEqual(self.sleeps, [3.0])
+
+    def test_the_help_carries_the_note_about_what_youtube_allows(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), self.assertRaises(SystemExit) as c:
+            analyzer.main(['fetch', '--help'])
+        self.assertEqual(c.exception.code, 0)
+        text = ' '.join(out.getvalue().split())
+        for want in ("YouTube's terms of service do not allow downloading", 'copyright', 'the choice is yours', 'no cookies'):
+            self.assertIn(want, text)
+
+    def test_the_command_to_run_next_is_the_one_that_is_running(self):
+        cmd = analyzer.run_command(analyzer.DEFAULT_INBOX)
+        self.assertTrue(cmd.endswith('analyzer.py run --min-age 0'), cmd)
+        self.assertIn(os.path.basename(sys.executable), cmd)
+        self.assertTrue(analyzer.run_command('/some/where else').endswith("run --min-age 0 --inbox '/some/where else'"))
+
+    def doctor(self, found, version, js=None, ejs=None):
+        out = io.StringIO()
+        with mock.patch.object(FY, 'find_tool', lambda name, **kw: found.get(name)), mock.patch.object(FY, 'tool_version', lambda p, run=None: version), \
+                mock.patch.object(FY, 'find_js_runtime', lambda *a, **k: js), mock.patch.object(FY, 'ejs_state', lambda p: ejs), \
+                mock.patch.object(ME, 'native_ready', lambda cfg: (False, 'not looked at here')), mock.patch.object(ME, 'docker_ready', lambda cfg: (False, 'not looked at here')), \
+                mock.patch.object(analyzer, 'CATALOG', self.cat), contextlib.redirect_stdout(out):
+            analyzer.cmd_doctor(argparse.Namespace(inbox=self.inbox, essentia=None, models=None))
+        return out.getvalue()
+
+    def test_doctor_says_whether_yt_dlp_and_ffmpeg_are_there_and_how_to_install_what_is_not(self):
+        both = {'yt-dlp': '/x/bin/yt-dlp', 'ffmpeg': '/opt/homebrew/bin/ffmpeg', 'ffprobe': '/opt/homebrew/bin/ffprobe'}
+        node = {'name': 'node', 'path': '/opt/homebrew/bin/node', 'version': '22.22.0', 'ok': True}
+        good = self.doctor(both, '2026.12.01', js=node, ejs='0.3.1')
+        self.assertIn('[ok] yt-dlp: 2026.12.01 (/x/bin/yt-dlp)', good)
+        self.assertIn('[ok] yt-dlp-ejs (the add-on YouTube needs): 0.3.1', good)
+        self.assertIn('[ok] ffmpeg and ffprobe: /opt/homebrew/bin/ffmpeg', good)
+        self.assertIn('[ok] JavaScript runtime: node 22.22.0 (/opt/homebrew/bin/node)', good)
+        bad = self.doctor({}, None)
+        self.assertRegex(bad, r'\[--\] yt-dlp: not found  -> \S*pip install "yt-dlp\[default\]"')
+        self.assertIn('needs your OK', bad)
+        self.assertIn('[--] ffmpeg and ffprobe: not found  -> brew install ffmpeg', bad)
+        self.assertIn('[--] JavaScript runtime: none found  -> brew install deno', bad)
+        self.assertNotIn('yt-dlp-ejs', bad)                                       # not looked for when yt-dlp itself is not there
+        self.assertIn('found but does not run', self.doctor({'yt-dlp': '/x/bin/yt-dlp', 'ffmpeg': '/x', 'ffprobe': '/x'}, None))
+        old = self.doctor(both, '2026.12.01', js={'name': 'node', 'path': '/n/node', 'version': '20.1.0', 'ok': False}, ejs=False)
+        self.assertIn('[--] JavaScript runtime: node 20.1.0 at /n/node is older than the 22.0.0 yt-dlp wants', old)
+        self.assertRegex(old, r'\[--\] yt-dlp-ejs \(the add-on YouTube needs\): not found  -> \S*pip install -U "yt-dlp\[default\]"')
+        self.assertEqual(good.count('[!!]'), bad.count('[!!]'))                   # the fetch tools are optional: they never make doctor fail
+        self.assertEqual(good.count('[!!]'), old.count('[!!]'))
+
+    def test_the_other_commands_never_start_a_download(self):
+        boom = mock.Mock(side_effect=AssertionError('only fetch may download'))
+        self.put(f'{ALPHA}.mp3', b'one')
+        with mock.patch.object(FY, 'download', boom), mock.patch.object(FY, 'run_fetch', boom), mock.patch.object(FY, 'build_command', boom), \
+                mock.patch.object(ME, 'native_ready', lambda cfg: (False, 'x')), mock.patch.object(ME, 'docker_ready', lambda cfg: (False, 'x')):
+            code, out, err = self.main('ids', '--out', '-')
+            self.assertEqual(code, 0, err)
+            self.assertIn(ALPHA, out)
+            self.assertEqual(self.main('apply')[0], 0)
+            self.assertIn('optional: fetch', self.main('doctor')[1])
+        boom.assert_not_called()
+
+
 # ---------- the checker ----------
 @unittest.skipUnless(HAVE['node'], 'needs node')
 class Checker(unittest.TestCase):
@@ -945,6 +1785,20 @@ class Checker(unittest.TestCase):
         self.fails('no recording has this id', mutate=lambda r: None, store=lambda e, all_: all_.__setitem__('not-a-recording', copy.deepcopy(e)))
         self.fails('url must be one of the recording', mutate=lambda r: None, store=lambda e, all_: e.__setitem__('url', 'https://example.org/'))
 
+    def test_a_fetched_block_names_a_youtube_address_a_day_and_a_tool_and_nothing_else(self):
+        good = {'url': 'https://www.youtube.com/watch?v=abcdefghijk', 'on': TODAY, 'by': 'yt-dlp 2026.12.01'}
+        code, out = self.broken(mutate=lambda r: None, store=lambda e, all_: e.__setitem__('fetched', dict(good)))
+        self.assertEqual(code, 0, out[-400:])
+        for bad, expected in (({**good, 'url': 'https://example.org/x'}, 'fetched.url must be the address'),
+                              ({**good, 'url': 'https://www.youtube.com/watch?v=short'}, 'fetched.url must be the address'),
+                              ({**good, 'url': 'https://youtu.be/abcdefghijk'}, 'fetched.url must be the address'),
+                              ({k: v for k, v in good.items() if k != 'url'}, 'fetched.url must be the address'),
+                              ({**good, 'on': 'yesterday'}, 'fetched.on must be a date'),
+                              ({**good, 'by': ' '}, 'fetched.by must name the tool'),
+                              ({**good, 'cookies': 'x'}, 'fetched has unknown key(s): cookies'),
+                              ('yt-dlp', 'fetched must be an object'), (None, 'fetched must be an object'), ([good], 'fetched must be an object')):
+            self.fails(expected, mutate=lambda r: None, store=lambda e, all_, b=bad: e.__setitem__('fetched', b))
+
     def test_a_rule_that_maps_a_label_to_a_word_outside_the_vocabulary_is_an_error(self):
         self.fails('which is not in vocabulary.json', mutate=lambda r: None, rules=lambda ru: ru['labelMap']['genres'].__setitem__('Jazz---Bop', 'bebop'))
         self.fails('suggestFrom', mutate=lambda r: None, rules=lambda ru: ru.__setitem__('suggestFrom', 0.99))
@@ -958,18 +1812,41 @@ class Hygiene(unittest.TestCase):
                     self.assertNotIn(os.path.splitext(f)[1].lower(), ('.mp3', '.wav', '.m4a', '.flac', '.ogg', '.opus', '.aac', '.webm', '.mp4'), os.path.join(dp, f))
 
     def test_the_analyzer_never_contacts_a_music_site(self):
-        banned = ('youtube.com/', 'googlevideo', 'yt-dlp', 'youtube_dl', 'pytube', 'urlopen', 'requests.get', 'urllib.request')
+        """No module opens a network connection itself. Only fetch_youtube.py (and analyzer.py, which names `fetch` in its help) knows a music
+        site, and the only thing that goes near the network is yt-dlp, a separate program that fetch starts."""
+        libraries = ('googlevideo', 'youtube_dl', 'pytube', 'urlopen', 'requests.get', 'urllib.request', 'http.client', 'aiohttp', 'httpx')
+        sites = ('youtube.com/', 'yt-dlp')
         for fn in sorted(os.listdir(HERE)):
             if fn.endswith('.py') and fn != os.path.basename(__file__):
                 with open(os.path.join(HERE, fn), encoding='utf-8') as f:
                     text = f.read()
-                for b in banned:
+                for b in libraries:
                     self.assertNotIn(b, text, f'{fn} mentions {b}')
+                if fn not in ('fetch_youtube.py', 'analyzer.py'):
+                    for b in sites:
+                        self.assertNotIn(b, text, f'{fn} mentions {b}')
+
+    def test_fetch_starts_yt_dlp_as_a_program_with_a_list_of_arguments_and_nothing_else(self):
+        for fn in ('fetch_youtube.py', 'analyzer.py'):
+            with open(os.path.join(HERE, fn), encoding='utf-8') as f:
+                text = f.read()
+            for b in ('shell=True', 'os.system', 'os.popen', '--cookies', '--user-agent', '--proxy', '--impersonate', 'import socket'):
+                self.assertNotIn(b, text, f'{fn} mentions {b}')
 
     def test_the_setup_files_exist(self):
         for fn in ('SETUP-MAC.md', 'README.md', 'requirements.txt', 'requirements-essentia.txt', 'Dockerfile.essentia', 'fetch-models.sh',
-                   'com.lostland.music-analyzer.plist', 'essentia_worker.py'):
+                   'com.lostland.music-analyzer.plist', 'essentia_worker.py', 'fetch_youtube.py'):
             self.assertTrue(os.path.exists(os.path.join(HERE, fn)), fn)
+
+    def test_every_guide_to_fetch_says_what_youtube_allows_and_leaves_the_choice_to_the_owner(self):
+        for path in (os.path.join(ROOT, 'tasks', 'README.md'), os.path.join(HERE, 'README.md'), os.path.join(HERE, 'SETUP-MAC.md')):
+            with open(path, encoding='utf-8') as f:
+                text = ' '.join(f.read().split())
+            self.assertIn("YouTube's terms of service do not allow downloading", text, path)
+            self.assertIn('copyright', text, path)
+            self.assertRegex(text, r"(owner's choice|choice is yours)", path)
+        with open(os.path.join(HERE, 'SETUP-MAC.md'), encoding='utf-8') as f:
+            self.assertIn('pip install "yt-dlp[default]"', f.read())             # the install line the owner is told to run, with their own OK
 
     def test_the_requirements_are_all_pinned(self):
         for fn in ('requirements.txt', 'requirements-essentia.txt'):

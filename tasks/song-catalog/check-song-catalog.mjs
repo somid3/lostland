@@ -552,6 +552,17 @@ const storeStats = { n: 0 };
       if (!/^[0-9a-f]{64}$/.test(e.sha256 ?? '')) err(w, 'sha256 must be the SHA-256 of the audio file measured (64 hex digits); the audio itself is never kept');
       if (!isDate(e.measuredOn)) err(w, 'measuredOn must be a date (YYYY-MM-DD)');
       if (!(rec.links ?? []).some((l) => l.url === e.url)) err(w, 'url must be one of the recording\'s own links');
+      if (e.fetched !== undefined) { // set when `analyzer.py fetch` saved the audio: the address it was fetched from, the day and the tool
+        const f = e.fetched;
+        if (f === null || typeof f !== 'object' || Array.isArray(f)) err(w, 'fetched must be an object: where the audio was fetched from, when, and by which tool');
+        else {
+          if (!/^https:\/\/www\.youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(f.url ?? '')) err(w, 'fetched.url must be the address the audio was fetched from: https://www.youtube.com/watch?v=<video id>');
+          if (!isDate(f.on)) err(w, 'fetched.on must be a date (YYYY-MM-DD)');
+          if (typeof f.by !== 'string' || !f.by.trim()) err(w, 'fetched.by must name the tool that fetched the audio');
+          const extra = Object.keys(f).filter((k) => !['url', 'on', 'by'].includes(k));
+          if (extra.length) err(w, `fetched has unknown key(s): ${extra.join(', ')}`);
+        }
+      }
       if (e.audio !== undefined && !(typeof e.audio?.seconds === 'number' && e.audio.seconds > 0)) err(w, 'audio.seconds must be a positive number');
       if (e.tempo !== undefined) {
         const t = e.tempo;
