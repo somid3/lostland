@@ -13,15 +13,15 @@
 # downloaded while measuring. Each measured file moves to done/ in the folder.
 # Nothing is committed: look with `git diff src/data/song-catalog` afterwards.
 #
-# Extra arguments go to `analyzer.py run`, e.g. --dry-run to look first.
+# Arguments after the folder go to `analyzer.py run`, e.g. --dry-run to look first.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 VENV="$HOME/Lostland/analyzer-venv"
 PY="$VENV/bin/python"
 ANALYZER="$REPO/tasks/music-analyzer/analyzer.py"
-INBOX="${1:-${LOSTLAND_MUSIC_INBOX:-$HOME/Lostland/music-inbox}}"
-[ $# -gt 0 ] && shift
+INBOX="${LOSTLAND_MUSIC_INBOX:-$HOME/Lostland/music-inbox}"
+if [ $# -gt 0 ] && [ "${1#-}" = "$1" ]; then INBOX="$1"; shift; fi
 
 if [ ! -d "$INBOX" ]; then
   echo "No folder at $INBOX"

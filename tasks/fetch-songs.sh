@@ -2,7 +2,8 @@
 # fetch-songs.sh: one command on the Mac Mini that saves the audio of every
 # catalog song with a YouTube link as an MP3, ready for the tempo analysis.
 #
-#   git pull && tasks/fetch-songs.sh
+#   git pull && tasks/fetch-songs.sh                  # into ~/Lostland/music-inbox
+#   git pull && tasks/fetch-songs.sh ~/Music/lostland # or into a folder you choose
 #
 # What it does, each time:
 #   1. the first time only: makes the Python environment ~/Lostland/analyzer-venv
@@ -12,15 +13,16 @@
 #   3. fetches them one at a time, 10 s apart, into the inbox; songs fetched before
 #      are skipped, so running it again only fetches what is new or failed
 #
-# The MP3s and fetched.json (where each came from) land in ~/Lostland/music-inbox,
-# or in $LOSTLAND_MUSIC_INBOX if set. Copy that whole folder to the machine that
-# measures, then run tasks/measure-songs.sh there.
+# The MP3s and fetched.json (where each came from) land in the folder given as the
+# first argument (made if missing), else $LOSTLAND_MUSIC_INBOX, else
+# ~/Lostland/music-inbox. Copy that whole folder to the machine that measures,
+# then run tasks/measure-songs.sh there.
 #
 # YouTube's terms do not allow downloading except through its own features, and
 # most recordings are protected by copyright: fetch only recordings whose artists
 # allow it, or that you have the right to use (tasks/music-analyzer/README.md).
 #
-# Extra arguments go to `analyzer.py fetch`, e.g. --dry-run to look first.
+# Arguments after the folder go to `analyzer.py fetch`, e.g. --dry-run to look first.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
@@ -28,6 +30,7 @@ VENV="$HOME/Lostland/analyzer-venv"
 PY="$VENV/bin/python"
 ANALYZER="$REPO/tasks/music-analyzer/analyzer.py"
 INBOX="${LOSTLAND_MUSIC_INBOX:-$HOME/Lostland/music-inbox}"
+if [ $# -gt 0 ] && [ "${1#-}" = "$1" ]; then INBOX="$1"; shift; fi
 
 say() { printf '\n== %s\n' "$*"; }
 
@@ -52,6 +55,7 @@ say "Installing or updating yt-dlp"
 "$PY" -m pip install -q --disable-pip-version-check -U "yt-dlp[default]"
 
 mkdir -p "$INBOX"
+INBOX="$(cd "$INBOX" && pwd)"
 say "Listing the catalog's songs"
 LIST="$INBOX/to-fetch.txt"
 "$PY" "$ANALYZER" ids --inbox "$INBOX" >/dev/null

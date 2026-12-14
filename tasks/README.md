@@ -10,11 +10,11 @@ The background jobs of lostland.com: tools that gather, measure and check things
 ## Two commands: fetch on the Mac Mini, measure here
 
 ```bash
-git pull && tasks/fetch-songs.sh      # on the Mac Mini: saves every catalog song with a YouTube link as an MP3
-tasks/measure-songs.sh ~/path/to/inbox # on the measuring Mac: tempo and loudness into the catalog
+git pull && tasks/fetch-songs.sh ~/path/to/inbox  # on the Mac Mini: saves every catalog song with a YouTube link as an MP3
+tasks/measure-songs.sh ~/path/to/inbox            # on the measuring Mac: tempo and loudness into the catalog
 ```
 
-- `fetch-songs.sh` makes `~/Lostland/analyzer-venv` the first time and installs or updates `yt-dlp` in it (a download from PyPI), lists the catalog's songs that have a YouTube link, and fetches them all into `~/Lostland/music-inbox/`, skipping what it fetched before. It needs `ffmpeg` and Node or Deno (`brew install ffmpeg deno` if it says they are missing). `--dry-run` looks first.
+- `fetch-songs.sh` makes `~/Lostland/analyzer-venv` the first time and installs or updates `yt-dlp` in it (a download from PyPI), lists the catalog's songs that have a YouTube link, and fetches them all into the folder you give it (default `~/Lostland/music-inbox/`, made if missing), skipping what it fetched before. It needs `ffmpeg` and Node or Deno (`brew install ffmpeg deno` if it says they are missing). `--dry-run` looks first.
 - Copy the **whole** inbox folder to the measuring Mac, `fetched.json` included: it holds each file's YouTube address, which the catalog keeps beside each measurement.
 - `measure-songs.sh` installs the analyzer's pinned packages the first time (Python 3.12), measures every audio file in the folder (default `~/Lostland/music-inbox/`), moves each to `done/`, and writes `REPORT.md`. Nothing is committed: see `git diff src/data/song-catalog`.
 
