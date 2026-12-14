@@ -28,7 +28,8 @@ for (const [from, to] of [[dir, out], [join(dir, 'night'), join(out, 'night')]])
   for (const file of readdirSync(from).filter((f) => /^feast-[a-z]+\.svg$/.test(f))) {
     const svg = readFileSync(join(from, file), 'utf8');
     // every animation / animation-duration / animation-delay declaration
-    const slow = svg.replace(/(animation(?:-duration|-delay)?\s*:\s*)([^;}"]+)/g, (_, prop, value) => prop + stretch(value));
+    // Painted scenes (data-painted) are drawn at the banner's pace already: copy them as they are.
+    const slow = svg.includes('data-painted') ? svg : svg.replace(/(animation(?:-duration|-delay)?\s*:\s*)([^;}"]+)/g, (_, prop, value) => prop + stretch(value));
     writeFileSync(join(to, file), slow);
     count++;
   }
