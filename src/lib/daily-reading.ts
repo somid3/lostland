@@ -3,10 +3,8 @@
  * language, in this order:
  *  1. the visitor's own choice from the "Read in" menu, kept on this device
  *     (localStorage) for later visits;
- *  2. else their country's main language (the `lostland-geo-lang` cookie,
- *     set from the visitor's IP by src/proxy.ts), when Daily has it;
- *  3. else the site's language, when Daily has it;
- *  4. else English.
+ *  2. else the site's language (the interface's), when Daily has it;
+ *  3. else English.
  * Only the visitor's own choice is ever saved.
  */
 import { DAILY_LANGUAGES } from '@/data/daily-languages';
@@ -14,7 +12,6 @@ import { isLocale } from '@/i18n/config';
 import { recentLanguages, rememberLanguage } from '@/lib/recent-languages';
 
 export const READ_LANG_KEY = 'lostland:daily-lang';
-export const GEO_COOKIE = 'lostland-geo-lang';
 
 /** Tags that name a Daily language under another code (lowercase). */
 const ALIASES: Record<string, string> = {
@@ -45,16 +42,6 @@ export function dailyCodeFor(tag: string | null | undefined): string | null {
 /** The reading language before anything on the device is known (server render, first paint). */
 export const defaultReadingLanguage = (locale: string): string => dailyCodeFor(locale) ?? 'en';
 
-function cookie(name: string): string | null {
-  const hit = document.cookie.split(/;\s*/).find((c) => c.startsWith(`${name}=`));
-  if (!hit) return null;
-  try {
-    return decodeURIComponent(hit.slice(name.length + 1));
-  } catch {
-    return null;
-  }
-}
-
 /** The reading language on this device (browser only). */
 export function readingLanguage(locale: string): string {
   try {
@@ -63,7 +50,7 @@ export function readingLanguage(locale: string): string {
   } catch {
     /* storage blocked: fall through */
   }
-  return dailyCodeFor(cookie(GEO_COOKIE)) ?? defaultReadingLanguage(locale);
+  return defaultReadingLanguage(locale);
 }
 
 /** Keeps the visitor's own choice for later visits, and in their list of languages used. */

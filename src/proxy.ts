@@ -30,8 +30,10 @@
  *   lostland-geo-country  the country of the visitor's first visit, so a
  *                         trip abroad doesn't change their language. Set
  *                         once; not readable by page scripts.
- *   lostland-geo-lang     that country's main language, for Daily's
- *                         reading language. Set once; readable by scripts.
+ *   lostland-geo-lang     that country's main language. Set once; readable
+ *                         by scripts. Daily no longer reads it: its texts
+ *                         follow the site's language unless the visitor
+ *                         picks another in "Read in".
  * The country comes from Vercel's `x-vercel-ip-country` header; the IP
  * address itself is never read, stored or logged.
  *
