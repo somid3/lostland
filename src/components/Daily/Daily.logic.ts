@@ -57,6 +57,8 @@ export interface DailyLogic {
   /** The Holy Day the shown day is, or the next one within ten days
       (with a second that follows it closely). */
   holyDay: HolyNote | null;
+  /** During the Fast ('Alá, month 19): which day of it, 1–19. */
+  fastDay: number | null;
   /** The current month's animated cover scene (Feast Cards art), once known. */
   art: string | null;
   /** The canvas over the scene that carries the month's moving layer. */
@@ -317,6 +319,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     }
     return null;
   }, [ready, offset]);
+  const fastDay = ready?.date.month === 19 ? ready.date.day : null;
   const art = ready ? artFor(ready.date) : null;
 
   /* ---- the scene by day or by night, following light / dark mode (lib/scene-mode.ts) ---- */
@@ -475,6 +478,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     state,
     bahaiLabel,
     holyDay,
+    fastDay,
     art,
     motionRef,
     scenes,

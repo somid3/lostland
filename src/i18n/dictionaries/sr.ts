@@ -64,6 +64,8 @@ export const sr: Dictionary = {
     },
     holySoon: "{when}: {name}",
     holySoonPair: "{when}: {first}, a uskoro zatim {second}",
+    fastDay: "{nth} dan posta",
+    ordinals: ["Prvi", "Drugi", "Treći", "Četvrti", "Peti", "Šesti", "Sedmi", "Osmi", "Deveti", "Deseti", "Jedanaesti", "Dvanaesti", "Trinaesti", "Četrnaesti", "Petnaesti", "Šesnaesti", "Sedamnaesti", "Osamnaesti", "Devetnaesti"],
     today: "Danas",
     bookmark: "Sačuvaj",
     removeBookmark: "Ukloni iz sačuvanih",

@@ -368,6 +368,20 @@
   border-radius: 999px;
   box-shadow: var(--shadow-1);
 }
+/* during the Fast: the day of it, and Naw-Rúz's countdown beneath */
+.daily-holyday--fast {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  border-radius: 16px;
+}
+.daily-holyday-sub {
+  font-family: var(--font-sans, inherit);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--ink-700);
+}
 /* a Holy Day still to come: quieter than the day itself */
 .daily-holyday.is-coming {
   font-family: inherit;

@@ -62,6 +62,8 @@ export const es: Dictionary = {
     },
     holySoon: "{when}: {name}",
     holySoonPair: "{when}: {first}, y poco después, {second}",
+    fastDay: "{nth} día del Ayuno",
+    ordinals: ["Primer", "Segundo", "Tercer", "Cuarto", "Quinto", "Sexto", "Séptimo", "Octavo", "Noveno", "Décimo", "Undécimo", "Duodécimo", "Decimotercer", "Decimocuarto", "Decimoquinto", "Decimosexto", "Decimoséptimo", "Decimoctavo", "Decimonoveno"],
     today: "Hoy",
     bookmark: "Guardar",
     removeBookmark: "Quitar de guardados",

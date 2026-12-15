@@ -375,8 +375,16 @@ export const Daily = (props: DailyProps) => {
         ))}
         <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
         {/* on a Holy Day, its name across the top of the scene */}
-        {logic.holyDay && (
-          <p className={`daily-holyday${logic.holyDay.days ? ' is-coming' : ''}`}>{holyLine(logic.holyDay, dict, props.locale)}</p>
+        {logic.fastDay ? (
+          // during the Fast: which day of it, with Naw-Rúz's countdown beneath
+          <p className="daily-holyday daily-holyday--fast">
+            {dict.fastDay.replace('{nth}', dict.ordinals[logic.fastDay - 1])}
+            {logic.holyDay && <span className="daily-holyday-sub">{holyLine(logic.holyDay, dict, props.locale)}</span>}
+          </p>
+        ) : (
+          logic.holyDay && (
+            <p className={`daily-holyday${logic.holyDay.days ? ' is-coming' : ''}`}>{holyLine(logic.holyDay, dict, props.locale)}</p>
+          )
         )}
         <div className="daily-dateline">
           <span className="daily-navs">

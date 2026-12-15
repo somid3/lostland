@@ -104,6 +104,10 @@ export interface Dictionary {
         is "Tomorrow" / "In 4 days" in the site's language. */
     holySoon: string;
     holySoonPair: string;
+    /** During the Fast, across the top of the scene: "{nth} Day of the Fast". */
+    fastDay: string;
+    /** "First" … "Nineteenth", as they fit before "Day of the Fast". */
+    ordinals: string[];
     today: string;
     /** Card actions. */
     bookmark: string;

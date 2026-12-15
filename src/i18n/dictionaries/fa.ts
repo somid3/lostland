@@ -65,6 +65,8 @@ export const fa: Dictionary = {
     },
     holySoon: "{when}: {name}",
     holySoonPair: "{when}: {first}، و کمی بعد {second}",
+    fastDay: "روز {nth} روزه",
+    ordinals: ["اول", "دوم", "سوم", "چهارم", "پنجم", "ششم", "هفتم", "هشتم", "نهم", "دهم", "یازدهم", "دوازدهم", "سیزدهم", "چهاردهم", "پانزدهم", "شانزدهم", "هفدهم", "هجدهم", "نوزدهم"],
     today: "امروز",
     bookmark: "ذخیره",
     removeBookmark: "حذف از ذخیره‌ها",
