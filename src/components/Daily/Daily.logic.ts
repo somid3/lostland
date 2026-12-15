@@ -20,7 +20,9 @@ import { DAILY_LANGUAGES, dailyLanguage, dirOf } from '@/data/daily-languages';
 import type { DailyCredit, DailyLanguage } from '@/data/daily-languages';
 import { FEAST_DECKS } from '@/data/feast-decks';
 import { intlLocale } from '@/i18n/format';
-import { bahaiDayForDate } from '@/lib/bahai-calendar.mjs';
+import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
+import { holyDayFor } from '@/lib/holy-days.mjs';
+import type { HolyDayKey } from '@/lib/holy-days.mjs';
 import { useBookmarks } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
@@ -52,6 +54,9 @@ export interface DailyLogic {
   state: DailyState;
   /** "7 Qawl 183 B.E." / "Ayyám-i-Há 2 · 183 B.E." — names never translate. */
   bahaiLabel: string | null;
+  /** The Holy Day the shown day is, or the next one within ten days
+      (with a second that follows it closely). */
+  holyDay: HolyNote | null;
   /** The current month's animated cover scene (Feast Cards art), once known. */
   art: string | null;
   /** The canvas over the scene that carries the month's moving layer. */
@@ -68,6 +73,9 @@ export interface DailyLogic {
   offset: number;
   goPrev: () => void;
   goNext: () => void;
+  /** The same day in the previous / next Bahá'í month. */
+  goPrevMonth: () => void;
+  goNextMonth: () => void;
   goToday: () => void;
   /** The language the texts are read in, once known, and the menu's choice. */
   readLang: string | null;
@@ -161,6 +169,11 @@ function artFor(date: BahaiDay): string | null {
   if (date.month === null) return AYYAMIHA_ART;
   return FEAST_DECKS.find((deck) => deck.feastMonth === date.month)?.coverImage ?? null;
 }
+
+/** How many days ahead a coming Holy Day is announced. */
+const HOLY_AHEAD = 10;
+/** A Holy Day today (days 0) or in `days` days, and maybe one soon after it. */
+export type HolyNote = { key: HolyDayKey; days: number; then?: HolyDayKey };
 
 function labelFor(date: BahaiDay): string {
   if (date.month === null) return `Ayyám-i-Há ${date.day} · ${date.bahaiYear} B.E.`;
@@ -281,6 +294,29 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     [ready],
   );
   const bahaiLabel = ready ? labelFor(ready.date) : null;
+  const holyDay = useMemo<HolyNote | null>(() => {
+    if (!ready) return null;
+    const now = holyDayFor(ready.date);
+    if (now) return { key: now, days: 0 };
+    const base = new Date();
+    base.setDate(base.getDate() + offset);
+    const holyIn = (n: number) => {
+      const when = new Date(base);
+      when.setDate(when.getDate() + n);
+      const date = bahaiDayForDate(when);
+      return date ? holyDayFor(date) : null;
+    };
+    for (let n = 1; n <= HOLY_AHEAD; n++) {
+      const key = holyIn(n);
+      if (!key) continue;
+      for (let m = n + 1; m <= n + HOLY_AHEAD; m++) {
+        const then = holyIn(m);
+        if (then) return { key, days: n, then };
+      }
+      return { key, days: n };
+    }
+    return null;
+  }, [ready, offset]);
   const art = ready ? artFor(ready.date) : null;
 
   /* ---- the scene by day or by night, following light / dark mode (lib/scene-mode.ts) ---- */
@@ -360,6 +396,26 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     setTurning(null);
     setOffset(next);
   };
+  /* a month back or on: the same day number in the neighbouring Bahá'í month.
+     Ayyám-i-Há is not a month: from it, back is Mulk and on is 'Alá. */
+  const skipMonth = (dir: 1 | -1) => {
+    const today = new Date();
+    const when = new Date(today);
+    when.setDate(when.getDate() + offset);
+    const date = bahaiDayForDate(when);
+    if (!date) return;
+    let year = date.bahaiYear;
+    let month = date.month === null ? (dir > 0 ? 19 : 18) : date.month + dir;
+    if (month > 19) [year, month] = [year + 1, 1];
+    if (month < 1) [year, month] = [year - 1, 19];
+    const start = feastStartDate(year, month);
+    if (!start) return;
+    const [y, m, d] = start.split('-').map(Number);
+    const target = Date.UTC(y, m - 1, d + Math.min(date.day, 19) - 1);
+    const from = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+    const days = Math.round((target - from) / 86_400_000);
+    browse(() => days);
+  };
   const shareText = (kind: Kind, text: string) => {
     if (!ready) return;
     const source = ready.pair[kind];
@@ -418,6 +474,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   return {
     state,
     bahaiLabel,
+    holyDay,
     art,
     motionRef,
     scenes,
@@ -425,6 +482,8 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     offset,
     goPrev: () => browse((o) => o - 1),
     goNext: () => browse((o) => o + 1),
+    goPrevMonth: () => skipMonth(-1),
+    goNextMonth: () => skipMonth(1),
     goToday: () => browse(() => 0),
     readLang,
     setReadLang: (code) => {

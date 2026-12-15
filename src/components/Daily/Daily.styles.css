@@ -330,6 +330,52 @@
 .daily-nav:hover {
   color: var(--ink-900);
 }
+/* a day arrow with a smaller month-skip («, ») outside it */
+.daily-navs {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.daily-nav--month {
+  width: 28px;
+  height: 28px;
+}
+.daily-nav--month svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* on a Holy Day, its name across the top of the scene */
+.daily-holyday {
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 6px 16px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--ink-900);
+  background: var(--paper-glass);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--line-200);
+  border-radius: 999px;
+  box-shadow: var(--shadow-1);
+}
+/* a Holy Day still to come: quieter than the day itself */
+.daily-holyday.is-coming {
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: var(--ink-700);
+  border-radius: 14px;
+}
 
 .daily-date {
   position: relative;
@@ -643,6 +689,21 @@
   .daily-nav {
     width: 34px;
     height: 34px;
+  }
+  .daily-navs {
+    gap: 4px;
+  }
+  .daily-nav--month {
+    width: 26px;
+    height: 26px;
+  }
+  .daily-holyday {
+    top: 12px;
+    font-size: 14px;
+    padding: 5px 13px;
+  }
+  .daily-holyday.is-coming {
+    font-size: 12px;
   }
   .daily-cite {
     gap: 10px;

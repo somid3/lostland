@@ -82,6 +82,28 @@ export interface Dictionary {
     /** Day browsing (aria-labels) and the "back to today" button. */
     prevDay: string;
     nextDay: string;
+    /** Month browsing (aria-labels): the same day a Bahá'í month back / on. */
+    prevMonth: string;
+    nextMonth: string;
+    /** A Holy Day's name, shown across the top of the scene on that day. */
+    holyDays: {
+      nawruz: string;
+      ridvan1: string;
+      ridvan9: string;
+      ridvan12: string;
+      declarationBab: string;
+      ascensionBahaullah: string;
+      martyrdomBab: string;
+      birthBab: string;
+      birthBahaullah: string;
+      dayCovenant: string;
+      ascensionAbdulBaha: string;
+    };
+    /** A Holy Day within ten days: "{when}: {name}", and with a second
+        close behind it "{when}: {first}, and soon after, {second}". {when}
+        is "Tomorrow" / "In 4 days" in the site's language. */
+    holySoon: string;
+    holySoonPair: string;
     today: string;
     /** Card actions. */
     bookmark: string;

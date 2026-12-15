@@ -96,3 +96,13 @@ export function formatScoreCorner(
 ): string {
   return fillTemplate(locale, dict.card.scoreCorner, { noun: scoreNoun, n: score });
 }
+
+/**
+ * "tomorrow", "in 4 days" — a day count ahead in the locale's own words and
+ * digits, capitalized where the script has capitals (it opens a line).
+ */
+export function formatInDays(locale: Locale, days: number): string {
+  const tag = locale === 'sr' ? 'sr-Latn' : numberTag(locale);
+  const text = new Intl.RelativeTimeFormat(tag, { numeric: 'auto' }).format(days, 'day');
+  return text.charAt(0).toLocaleUpperCase(intlLocale(locale)) + text.slice(1);
+}

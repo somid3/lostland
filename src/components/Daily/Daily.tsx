@@ -17,7 +17,7 @@ import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
 import { FreeInitial } from '@/components/FreeInitial';
 import { ShareSheet } from '@/components/ShareSheet';
-import { formatNumber, intlLocale } from '@/i18n/format';
+import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
@@ -26,7 +26,7 @@ import type { SongPart } from '@/lib/daily-texts';
 import { freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
 import { feastCardsHref, meditationHref, musicHref, savedHref, suggestSongHref, worldHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
-import type { DailyLogic } from './Daily.logic';
+import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
 import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
@@ -50,6 +50,8 @@ export const ICON = {
   song: 'M6 12V3.5l7-1.5v8.5M6 12a2 2 0 11-4 0 2 2 0 014 0zM13 10.5a2 2 0 11-4 0 2 2 0 014 0z',
   prev: 'M10 3L5 8l5 5',
   next: 'M6 3l5 5-5 5',
+  prevMonth: 'M8.5 3.5L4 8l4.5 4.5M13 3.5L8.5 8l4.5 4.5',
+  nextMonth: 'M7.5 3.5L12 8l-4.5 4.5M3 3.5L7.5 8 3 12.5',
   trash: 'M3 4.5h10M6.5 4.5v-2h3v2M4.5 4.5l.6 9h5.8l.6-9',
   info: 'M8 1.8a6.2 6.2 0 100 12.4A6.2 6.2 0 008 1.8zM8 7.2v3.6M8 5v.2',
   select: 'M2.5 4.5v-2h2M11.5 2.5h2v2M13.5 11.5v2h-2M4.5 13.5h-2v-2M5.5 6h5M5.5 8.5h5M5.5 11h3',
@@ -57,6 +59,15 @@ export const ICON = {
 };
 
 type DailyDict = ReturnType<typeof getDictionary>['daily'];
+
+/** "Naw-Rúz", or "In 4 days: Naw-Rúz", or "In 4 days: …, and soon after …". */
+function holyLine(note: HolyNote, dict: DailyDict, locale: Locale): string {
+  const name = dict.holyDays[note.key];
+  if (!note.days) return name;
+  const when = formatInDays(locale, note.days);
+  if (!note.then) return dict.holySoon.replace('{when}', when).replace('{name}', name);
+  return dict.holySoonPair.replace('{when}', when).replace('{first}', name).replace('{second}', dict.holyDays[note.then]);
+}
 
 /** "Paragraphs 3–4" — which part of the shown text a song sings, in the site's language. */
 function partLabel(part: SongPart, dict: DailyDict, locale: Locale): string {
@@ -363,10 +374,19 @@ export const Daily = (props: DailyProps) => {
           />
         ))}
         <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
+        {/* on a Holy Day, its name across the top of the scene */}
+        {logic.holyDay && (
+          <p className={`daily-holyday${logic.holyDay.days ? ' is-coming' : ''}`}>{holyLine(logic.holyDay, dict, props.locale)}</p>
+        )}
         <div className="daily-dateline">
-          <button type="button" className="daily-nav daily-nav--prev" aria-label={dict.prevDay} onClick={logic.goPrev}>
-            <Icon d={ICON.prev} />
-          </button>
+          <span className="daily-navs">
+            <button type="button" className="daily-nav daily-nav--month" aria-label={dict.prevMonth} title={dict.prevMonth} onClick={logic.goPrevMonth}>
+              <Icon d={ICON.prevMonth} />
+            </button>
+            <button type="button" className="daily-nav daily-nav--prev" aria-label={dict.prevDay} onClick={logic.goPrev}>
+              <Icon d={ICON.prev} />
+            </button>
+          </span>
           <p className="daily-date" aria-live="polite">
             {state.kind === 'ready' ? (
               <>
@@ -379,9 +399,14 @@ export const Daily = (props: DailyProps) => {
               <span className="daily-date-greg">{state.kind === 'loading' ? dict.loading : dict.unavailable}</span>
             )}
           </p>
-          <button type="button" className="daily-nav daily-nav--next" aria-label={dict.nextDay} onClick={logic.goNext}>
-            <Icon d={ICON.next} />
-          </button>
+          <span className="daily-navs">
+            <button type="button" className="daily-nav daily-nav--next" aria-label={dict.nextDay} onClick={logic.goNext}>
+              <Icon d={ICON.next} />
+            </button>
+            <button type="button" className="daily-nav daily-nav--month" aria-label={dict.nextMonth} title={dict.nextMonth} onClick={logic.goNextMonth}>
+              <Icon d={ICON.nextMonth} />
+            </button>
+          </span>
         </div>
       </div>
 
