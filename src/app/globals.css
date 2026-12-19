@@ -28,7 +28,7 @@
   --ink-900: #111111;
   --ink-700: #3d3d3d;
   --ink-500: #666666;
-  --ink-400: #8f8f8f;
+  --ink-400: #767676; /* the lightest grey that still reads 4.5:1 on white */
   --ink-300: #b3b3b3;
   /* --- theme-aware extras: text ON an ink fill, the 'deeper than ink'
      hover of a filled control, and a translucent paper for floating chips --- */
@@ -117,7 +117,7 @@ html[data-theme='dark'] {
   --ink-900: #f4f4f5;
   --ink-700: #d2d2d6;
   --ink-500: #a1a1a8;
-  --ink-400: #7e7e86;
+  --ink-400: #8e8e96; /* 4.5:1 on the dark page, still a step under ink-500 */
   --ink-300: #58585f;
   --on-ink: #121214;
   --ink-1000: #ffffff;

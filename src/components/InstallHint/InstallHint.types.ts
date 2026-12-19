@@ -32,6 +32,9 @@ export interface InstallHintLogic {
   mounted: boolean;
   /** Already running as an installed standalone app → hide the hint. */
   standalone: boolean;
+  /** Whether the steps are unfolded (folded to one line by default). */
+  open: boolean;
+  toggleOpen: () => void;
   /** Which option the top toggle shows: install the app (the default) or make it the start page. */
   mode: HintMode;
   /** Switch between the two options. */

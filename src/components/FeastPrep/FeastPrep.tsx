@@ -129,7 +129,7 @@ export const FeastPrep = (props: FeastPrepProps) => {
               {dict.emailIdeas}
             </a>
           ) : (
-            <button type="button" className="fprep-btn fprep-btn--primary" disabled>
+            <button type="button" className="fprep-btn fprep-btn--primary" disabled aria-describedby="fprep-need">
               {dict.emailIdeas}
             </button>
           )}
@@ -139,6 +139,12 @@ export const FeastPrep = (props: FeastPrepProps) => {
             </a>
           )}
         </div>
+        {/* why the email button waits: it sends the notes, so it needs some */}
+        {!logic.ideasHref && (
+          <p className="fprep-need" id="fprep-need">
+            {dict.needNotes}
+          </p>
+        )}
         <p className="fprep-private">{dict.privateNote}</p>
       </section>
     </>

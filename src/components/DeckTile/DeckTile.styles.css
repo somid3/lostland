@@ -189,9 +189,35 @@
   color: var(--ink-500);
 }
 
-/* mobile shelf: the cover is VERY big (owner O-2) — min(78vw, 330px) */
+/* mobile shelf: two columns — each cover fills its column, with
+   smaller type so a name and two lines of description fit under it */
 @media (max-width: 639px) {
   .deck-tile {
-    --card-w: min(78vw, 330px);
+    /* half the row (16px page sides, 14px gap), less room for the
+       fanned cards behind the cover */
+    --card-w: min(calc((100vw - 74px) / 2), 200px);
+    /* --card-h is computed at :root from the root width; recompute it here */
+    --card-h: calc(var(--card-w) * var(--ratio));
+  }
+  .tile-cat {
+    margin-top: 14px;
+    font-size: 10px;
+    letter-spacing: 1.1px;
+  }
+  .tile-name {
+    font-size: 17px;
+  }
+  .tile-desc {
+    font-size: 12px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+  .tile-count {
+    margin-top: 8px;
+    font-size: 11px;
+    padding: 2px 10px;
   }
 }

@@ -350,7 +350,7 @@ html[data-theme='dark'] .counter-mic.is-on .mic-dot {
   display: block;
   margin-top: 2px;
   font: 400 11px var(--font-sans);
-  color: var(--ink-400);
+  color: var(--ink-500); /* ink-400 fell under 4.5:1 at this size in dark mode */
   letter-spacing: 0.02em;
 }
 .more-panel .cslider {

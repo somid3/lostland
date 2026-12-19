@@ -178,9 +178,11 @@ const HOLY_AHEAD = 10;
 export type HolyNote = { key: HolyDayKey; days: number; then?: HolyDayKey };
 
 function labelFor(date: BahaiDay): string {
-  if (date.month === null) return `Ayyám-i-Há ${date.day} · ${date.bahaiYear} B.E.`;
+  // Non-breaking spaces keep each half whole: a narrow screen breaks the line
+  // between the day and the year, never inside "183 B.E.".
+  if (date.month === null) return `Ayyám-i-Há\u00a0${date.day} · ${date.bahaiYear}\u00a0B.E.`;
   const name = FEAST_DECKS.find((deck) => deck.feastMonth === date.month)?.name ?? '';
-  return `${date.day} ${name} ${date.bahaiYear} B.E.`;
+  return `${date.day}\u00a0${name} ${date.bahaiYear}\u00a0B.E.`;
 }
 
 const whole = (text: DailyText) => text.paras.join('\n\n');

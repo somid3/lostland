@@ -1,9 +1,8 @@
 /**
  * Route "/[locale]" — the LANDING PAGE, which is Daily: today's quote,
  * then today's prayer, chosen by the Bahá'í date, then the next-Feast
- * card. Daily's own header carries the small buttons that send visitors
- * on to Meditation and Feast Cards, so the bar above stays minimal
- * (wordmark, theme, language). Server shell + the client-side <Daily>
+ * card. The same tab bar as every other page sits above it, and doors to
+ * the other sections follow the reading. Server shell + the client-side <Daily>
  * (the date is the visitor's, so nothing date-dependent is prerendered).
  */
 import { Daily } from '@/components/Daily';
@@ -21,7 +20,7 @@ export default async function HomePage({ params }: HomePageProps) {
 
   return (
     <div className="daily-screen">
-      <SectionNav locale={locale} active="daily" variant="min" />
+      <SectionNav locale={locale} active="daily" variant="full" />
       <Daily locale={locale} />
     </div>
   );

@@ -148,6 +148,10 @@
   text-align: center;
 }
 .fprep-cards a {
+  /* a full-size tap target, still reading as a quiet text link */
+  display: inline-block;
+  padding: 10px 12px;
+  margin: -10px -12px;
   color: var(--ink-900);
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -281,4 +285,12 @@ html[data-theme='dark'] .fprep-notes {
 }
 html[data-theme='dark'] .fprep-notes::placeholder {
   color: color-mix(in srgb, #9dc0f2 45%, transparent);
+}
+
+/* under the actions while the email button waits for notes */
+.fprep-need {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  text-align: center;
+  color: var(--ink-700);
 }

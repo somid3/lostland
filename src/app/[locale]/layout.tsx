@@ -73,7 +73,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       </head>
       <body>
         {children}
-        <InstallHint />
+        <InstallHint locale={code} />
         {/* "Download source code": server-rendered, so it stays when the
             install panel hides inside the installed app */}
         <SourceFooter locale={code} />

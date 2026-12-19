@@ -46,12 +46,12 @@
   font-size: 15px;
   color: var(--ink-500);
 }
-/* the two doors to the other rooms, above the title */
+/* the doors to the other rooms, after the day's reading */
 .daily-rooms {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
-  margin-top: 18px;
+  margin-top: 40px;
 }
 .daily-room {
   display: flex;
@@ -157,8 +157,9 @@
   transform: rotate(7deg) translate(7px, 2px);
 }
 .daily-room-art--deck span:nth-child(3) {
-  border-color: var(--ink-900);
-  background: var(--ink-900);
+  /* the front card: drawn in the same 2px ink line as the ring, not filled */
+  border: 2px solid var(--ink-700);
+  background: var(--paper-0);
 }
 /* World Today: a page with its lines of print */
 .daily-room-art--page {
@@ -167,10 +168,9 @@
   justify-content: center;
   gap: 7px;
   padding: 0 10px;
-  border: 1px solid var(--line-300);
+  border: 2px solid var(--ink-700);
   border-radius: 6px;
   background: var(--paper-0);
-  box-shadow: var(--shadow-1);
 }
 .daily-room-art--page span {
   height: 3px;
@@ -211,7 +211,7 @@
 @media (max-width: 639px) {
   .daily-rooms {
     gap: 10px;
-    margin-top: 12px;
+    margin-top: 32px;
   }
   .daily-room {
     flex-direction: column;
@@ -338,8 +338,15 @@
   gap: 6px;
 }
 .daily-nav--month {
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
+  /* the visible circle stays small; the tap area reaches 44px */
+  position: relative;
+}
+.daily-nav--month::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
 }
 .daily-nav--month svg {
   width: 12px;
@@ -695,10 +702,14 @@
     padding: 0 10px 14px;
   }
   .daily-date {
-    padding: 10px 16px 11px;
+    padding: 10px 12px 11px;
   }
   .daily-date-bahai {
-    font-size: 19px;
+    font-size: 18px;
+  }
+  .daily-date-greg {
+    font-size: 12px;
+    letter-spacing: 0.02em;
   }
   .daily-nav {
     width: 34px;
@@ -708,8 +719,8 @@
     gap: 4px;
   }
   .daily-nav--month {
-    width: 26px;
-    height: 26px;
+    width: 30px;
+    height: 30px;
   }
   .daily-holyday {
     top: 12px;
@@ -906,7 +917,8 @@
   background: color-mix(in srgb, var(--ink-900) 7%, transparent);
 }
 .daily-length {
-  padding: 6px 16px;
+  min-height: 36px;
+  padding: 8px 18px;
   border: 0;
   border-radius: var(--radius-pill);
   background: none;
@@ -920,18 +932,11 @@
   box-shadow: var(--shadow-1);
 }
 
-/* a short opening line ("Glorified art Thou, O Lord my God!") stands on its
-   own beside the tile, centred on it; the prayer then begins below at full
-   width instead of wrapping around the tile's lower half */
-.daily-text p.daily-opening {
-  display: flex;
-  align-items: center;
-  margin-bottom: 0.7em;
-}
-.daily-opening .daily-initial {
-  float: none;
-  flex: none;
-  margin: 0 0.4em 0 0;
+/* a short opening line ("O My Friends!") stands alone, centred, as a
+   salutation; the illuminated letter opens the paragraph after it */
+.daily-text p.daily-salutation {
+  text-align: center;
+  margin-bottom: 0.9em;
 }
 
 /* ---------------- reading language ---------------- */
@@ -1035,11 +1040,6 @@
   content: " · ";
   font-weight: 400;
   color: var(--ink-500);
-}
-
-.daily-opening .free-initial {
-  float: none;
-  flex: none;
 }
 
 /* ---- the quote and prayer as pages of an old book ----
@@ -1357,20 +1357,34 @@ html[data-theme='dark'] .daily-songmark:focus-visible {
 .daily-readin label {
   white-space: nowrap;
 }
+/* on a phone everything stays on ONE row: the "Read in" and "Saved" words
+   step back to screen readers only (the menu and the bookmark icon say it) */
 @media (max-width: 640px) {
   .daily-bar {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    row-gap: 12px;
+    gap: 8px;
+  }
+  .daily-bar-side {
+    flex: 0 0 auto;
   }
   .daily-bar-side--end {
-    display: contents;
-  }
-  .daily-bar-side--end > .daily-chip {
-    justify-self: end;
+    flex: 1 1 auto;
+    gap: 8px;
+    min-width: 0;
   }
   .daily-readin {
-    order: 10;
-    grid-column: 1 / -1;
+    min-width: 0;
+  }
+  .daily-readin-pick select {
+    max-width: 128px;
+    text-overflow: ellipsis;
+  }
+  .daily-readin label,
+  .daily-bar-side--end .daily-chip-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }

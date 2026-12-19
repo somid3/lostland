@@ -138,7 +138,9 @@ html[data-theme='dark'] .about {
   margin: 0 auto;
   font-family: var(--font-serif);
   text-wrap: pretty;
-  animation: about-fade 1.4s ease-out 0.2s both;
+  /* the words are there at once; only a soft settle — the vines and the
+     hummingbird are what take their time */
+  animation: about-fade 0.6s ease-out both;
 }
 .about-letter {
   font-size: clamp(19px, 5.4cqi, 25px);
@@ -151,14 +153,14 @@ html[data-theme='dark'] .about {
   line-height: 1.5;
   font-style: italic;
   color: var(--ink-700);
-  animation-delay: 0.9s;
+  animation-delay: 0.3s;
 }
 .about-name {
   white-space: nowrap;
 }
 @keyframes about-fade {
   from {
-    opacity: 0;
+    opacity: 0.25;
   }
 }
 

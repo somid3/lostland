@@ -110,7 +110,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
 
       {/* the "table": the dial and its actions rest on the same recessed
           panel the play screen deals cards onto */}
-      <section className="counter-table">
+      {/* the framing line names the counter for screen readers; seen, it
+          only repeated the page's tagline, so it is no longer shown */}
+      <section className="counter-table" aria-label={dict.counter.frame}>
       {/* a soft pastel sky behind the dial: drifting clouds + sparkles */}
       <svg className="counter-sky" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <g className="sky-cloud sky-cloud--a">
@@ -223,14 +225,12 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {logic.micErr && <p className="mic-err">{dict.counter.micErr}</p>}
       </section>
 
-      {/* the reverent framing line (FR-42.2) — now below the dial */}
-      <p className="counter-frame">{dict.counter.frame}</p>
-
       {/* the CONTROLS card: microphone sensitivity + settings, fenced off
           from the journal and the calendar below it */}
       <div className="counter-controls">
-      {/* MIC SENSITIVITY — the one control under the dial (owner request:
-          it matters more than the target); applies live while listening */}
+      {/* MIC SENSITIVITY — shown only while the microphone is listening,
+          the one time it means anything; applies live */}
+      {logic.micOn && (
       <div className="cslider cslider--lead cslider--sens">
         <div className="cslider-head">
           <label className="cslider-label" htmlFor="tc-sens">
@@ -259,6 +259,7 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
           <span>{dict.counter.micSensQuiet}</span>
         </div>
       </div>
+      )}
 
       {/* MORE SETTINGS — collapsed by default so the screen stays calm
           (FR-42.4): target + dwell sliders, the two sound toggles (with the

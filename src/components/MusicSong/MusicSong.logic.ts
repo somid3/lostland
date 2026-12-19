@@ -141,8 +141,10 @@ export function useMusicSongLogic(song: Song, locale: Locale): MusicSongView {
     ].filter(Boolean);
     /* the words in the language sung, and the official page they were
        compared with (the filter groups them under the English text) */
+    // A passage can appear twice (the sung language's page and bahai.org's),
+    // so the URL is part of the key.
     const texts: SungTextView[] = song.texts.map((t) => ({
-      key: t.key,
+      key: `${t.own ?? t.key}|${t.url}`,
       label: MUSIC_TEXTS[t.own ?? t.key]?.label ?? t.key,
       url: t.url,
     }));

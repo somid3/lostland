@@ -28,6 +28,7 @@ function detectBrowser(ua: string): Browser {
 export function useInstallHintLogic(): InstallHintLogic {
   const [mounted, setMounted] = useState(false);
   const [standalone, setStandalone] = useState(false);
+  const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<HintMode>('install');
   const [os, setOs] = useState<InstallOs>('ios');
   const [browser, setBrowser] = useState<Browser>('chrome');
@@ -56,6 +57,8 @@ export function useInstallHintLogic(): InstallHintLogic {
   return {
     mounted,
     standalone,
+    open,
+    toggleOpen: () => setOpen((v) => !v),
     mode,
     selectMode: setMode,
     installTabRef,

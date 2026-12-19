@@ -25,14 +25,12 @@ import { DeckHeader } from '@/components/DeckHeader';
 import { DrawPile } from '@/components/DrawPile';
 import { EndScene } from '@/components/EndScene';
 import { FlipCard } from '@/components/FlipCard';
-import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { ModeToggle } from '@/components/ModeToggle';
 import { PlayControls } from '@/components/PlayControls';
 import { ReadingOverlay } from '@/components/ReadingOverlay';
 import { ScoreSlider } from '@/components/ScoreSlider';
-import { ThemeToggle } from '@/components/ThemeToggle';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { feastCardsHref, hubHref } from '@/lib/routes';
+import { feastCardsHref } from '@/lib/routes';
 import { usePlayScreenLogic } from './PlayScreen.logic';
 import type { PlayScreenProps } from './PlayScreen.types';
 import './PlayScreen.styles.css';
@@ -49,14 +47,6 @@ export const PlayScreen = (props: PlayScreenProps) => {
         <Link className="back-link" href={feastCardsHref(locale)}>
           {dict.play.backToDecks}
         </Link>
-        <span className="playbar-end">
-          {/* the quiet hub affordance (FR-41.2) + the locale switcher */}
-          <Link className="playbar-home" href={hubHref(locale)}>
-            {dict.nav.home}
-          </Link>
-          <ThemeToggle label={dict.nav.themeToggle} />
-          <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
-        </span>
       </nav>
 
       <DeckHeader deck={deck} cardCount={logic.total} locale={locale}>

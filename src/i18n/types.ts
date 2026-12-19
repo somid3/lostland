@@ -170,6 +170,8 @@ export interface Dictionary {
     assemblyLabel: string;
     emailIdeas: string;
     requestHost: string;
+    /** Under the email button while it waits for notes: what it needs. */
+    needNotes: string;
     /** Says the notes stay on this device and the buttons open a draft. */
     privateNote: string;
     /** Email drafts; {name} = month name, {date} = its first day. */

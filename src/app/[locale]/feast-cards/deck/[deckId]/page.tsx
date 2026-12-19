@@ -9,6 +9,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PlayScreen } from '@/components/PlayScreen';
+import { SectionNav } from '@/components/SectionNav';
 import { getDeck, listCards, listCardsByScore, listDecks } from '@/lib/repository';
 import { LOCALES, isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
@@ -48,13 +49,17 @@ export default async function DeckPage({ params }: DeckPageProps) {
   }
 
   return (
-    <PlayScreen
+    <>
+      {/* the same tab bar as every page; the deck's own "← All decks" sits under it */}
+      <SectionNav locale={locale} active="feast-cards" variant="full" />
+      <PlayScreen
       locale={locale}
       deck={deck}
       cards={listCards(deck.deckId, locale)}
       /* score-ascending order comes from the repository — the future
          DynamoDB GSI2 query — not from client-side sorting (FR-8.1). */
       sortedCards={listCardsByScore(deck.deckId, locale)}
-    />
+      />
+    </>
   );
 }

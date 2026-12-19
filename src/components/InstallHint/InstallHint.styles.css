@@ -13,6 +13,47 @@
   font-size: 12.5px;
   line-height: 1.55;
 }
+/* closed: one quiet line that opens the steps */
+.ih-bar {
+  padding: 18px 16px;
+  border-top: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
+  border-bottom: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
+  background: var(--paper-100);
+}
+.ih-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 18px;
+  border: 1px solid var(--line-200, rgba(0, 0, 0, 0.12));
+  border-radius: 999px;
+  background: var(--paper-0);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-900, #141414);
+  cursor: pointer;
+}
+.ih-toggle:hover {
+  background: color-mix(in srgb, var(--ink-900) 5%, var(--paper-0));
+}
+.ih-toggle-chev {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.2s ease;
+}
+.ih-toggle[aria-expanded='true'] .ih-toggle-chev {
+  transform: rotate(180deg);
+}
+.ih-bar.is-open {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.ih-bar.is-open + .ih-panel {
+  border-top: 0;
+  padding-top: 22px;
+}
 /* the instructions' own off-white band, so they read as one piece */
 .ih-panel {
   padding: 34px 16px 36px;
@@ -26,11 +67,18 @@
   color: var(--ink-900, #141414);
 }
 
-/* ---- segmented device toggle with a sliding thumb ---- */
+/* ---- segmented device toggle with a sliding thumb ----
+   Equal columns sized by the longest label (translations vary a lot), so
+   the thumb is one column wide and slides by whole multiples of itself. */
 .ih-seg {
   --seg-w: 102px;
+  --n: 3;
+  --s: 1; /* the way the thumb slides: right in LTR, left in RTL */
   position: relative;
-  display: inline-flex;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  max-width: 100%;
   padding: 4px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--ink-900) 7%, transparent);
@@ -39,8 +87,8 @@
   position: absolute;
   top: 4px;
   bottom: 4px;
-  left: 4px;
-  width: var(--seg-w);
+  inset-inline-start: 4px;
+  width: calc((100% - 8px) / var(--n));
   border-radius: 999px;
   background: var(--paper-0);
   box-shadow: var(--shadow-1);
@@ -50,19 +98,20 @@
   transform: translateX(0);
 }
 .ih-seg-thumb--android {
-  transform: translateX(var(--seg-w));
+  transform: translateX(calc(var(--s) * 100%));
 }
 .ih-seg-thumb--laptop {
-  transform: translateX(calc(var(--seg-w) * 2));
+  transform: translateX(calc(var(--s) * 200%));
 }
 [dir='rtl'] .ih-seg {
-  direction: ltr; /* the thumb slides by left offsets */
+  --s: -1; /* the first option sits on the right, as RTL readers expect */
 }
 .ih-seg-btn {
   position: relative;
   z-index: 1;
-  width: var(--seg-w);
-  padding: 7px 0;
+  min-width: var(--seg-w);
+  min-height: 34px;
+  padding: 7px 12px;
   border: 0;
   background: none;
   border-radius: 999px;
@@ -81,16 +130,17 @@
    control a size up, since it decides everything under it */
 .ih-seg--mode {
   --seg-w: 132px;
+  --n: 2;
 }
 .ih-seg--mode .ih-seg-btn {
-  padding: 8px 0;
+  padding: 8px 14px;
   font-size: 13px;
 }
 .ih-seg-thumb--install {
   transform: translateX(0);
 }
 .ih-seg-thumb--start {
-  transform: translateX(var(--seg-w));
+  transform: translateX(calc(var(--s) * 100%));
 }
 .install-hint .ih-seg--mode + .ih-lead {
   margin-top: 20px;
@@ -103,7 +153,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  text-align: left;
+  text-align: start;
 }
 .ih-bundle {
   padding: 12px 14px 14px;
@@ -197,26 +247,27 @@
 /* the device toggle's smaller sibling, four across */
 .ih-seg--browsers {
   --seg-w: 74px;
+  --n: 4;
   margin-top: 12px;
 }
 .ih-seg--browsers + .ih-bundles {
   margin-top: 14px;
 }
 .ih-seg--browsers .ih-seg-btn {
-  padding: 5px 0;
+  padding: 5px 8px;
   font-size: 12px;
 }
 .ih-seg-thumb--chrome {
   transform: translateX(0);
 }
 .ih-seg-thumb--edge {
-  transform: translateX(var(--seg-w));
+  transform: translateX(calc(var(--s) * 100%));
 }
 .ih-seg-thumb--safari {
-  transform: translateX(calc(var(--seg-w) * 2));
+  transform: translateX(calc(var(--s) * 200%));
 }
 .ih-seg-thumb--firefox {
-  transform: translateX(calc(var(--seg-w) * 3));
+  transform: translateX(calc(var(--s) * 300%));
 }
 /* iPhone / iPad: Safari and Chrome there can't be set to open a page, so
    the note points back to installing the app */

@@ -68,7 +68,7 @@ export const ReadingOverlay = (props: ReadingOverlayProps) => {
       {logic.sharing && (
         <ShareSheet
           locale={locale}
-          content={{ text: card.question, author: deck.name, source: 'Feast Cards', art: deck.coverImage ?? null, dayScene: true, notice: 'lostland.com' }}
+          content={{ text: card.question, author: deck.name, source: dict.hub.ffTitle, art: deck.coverImage ?? null, dayScene: true, notice: 'lostland.com' }}
           filename={`lostland-${deck.deckId}`}
           onClose={logic.closeShare}
         />

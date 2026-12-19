@@ -204,25 +204,10 @@
   display: none;
 }
 
-/* FR-25 device (b): on the FIRST flip of a session the control expands
-   into a labeled pill "⤢ Make it big". It is end-anchored (the existing
-   inset-inline-end), so it grows INTO the card's top edge and never
-   off-screen; mirrors in RTL automatically. Once "seen" (logic drops
-   .is-first) it collapses back to the 40px icon — teach once, then get
-   out of the way. */
-.enlarge-btn--v2.is-first {
-  width: auto;
-  height: 40px;
-  padding: 0 15px 0 13px;
-  gap: 8px;
-  border-radius: var(--radius-pill);
-}
-.enlarge-btn--v2.is-first .enlarge-label {
-  display: inline;
-  font: 600 12.5px var(--font-sans);
-  letter-spacing: 0.01em;
-  white-space: nowrap;
-}
+/* The first flip used to grow this into a "⤢ Make it big" pill, which
+   covered the card's header on a phone and repeated the teaching line
+   under the card. Now it stays the 40px icon in the corner, and that line
+   alone teaches it once. */
 
 /* the one-time teaching line replaces the flip-back hint — same quiet
    register as the unread-card nudge; no modal, shown once per session */

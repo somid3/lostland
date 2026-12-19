@@ -20,14 +20,12 @@
  * hub, the section links sit under the tagline with Feast Cards active,
  * and the switcher stays at its corner. Nothing else changed.
  */
-import Link from 'next/link';
 import { CategoryChips } from '@/components/CategoryChips';
 import { CollectionSwitch } from '@/components/CollectionSwitch';
 import { DeckTile } from '@/components/DeckTile';
 import { FeastBand } from '@/components/FeastBand';
 import { SectionNav } from '@/components/SectionNav';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { hubHref } from '@/lib/routes';
 import { isBelowFold } from './GalleryView.logic';
 import type { GalleryViewProps } from './GalleryView.types';
 import './GalleryView.styles.css';
@@ -44,11 +42,8 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
       <header className="site-header">
         <div className="wordmark-row">
           <span className="rule" aria-hidden="true" />
-          {/* the section wordmark — it does not translate; it also links
-              home to the hub (FR-41.2) */}
-          <Link className="wordmark-link" href={hubHref(locale)} aria-label={dict.nav.homeAria}>
-            <h1 className="wordmark">Feast Cards</h1>
-          </Link>
+          {/* the section title, in the site's language like every section */}
+          <h1 className="wordmark">{dict.hub.ffTitle}</h1>
           <span className="rule" aria-hidden="true" />
         </div>
         <p className="tagline">{dict.gallery.tagline}</p>

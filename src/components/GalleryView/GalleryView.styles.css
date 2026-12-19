@@ -125,12 +125,13 @@
   .tagline {
     font-size: 14px;
   }
-  /* 1 col; the 44px row gap leaves ~170px of the NEXT deck's stack
-     peeking above the fold at 390×844 — the scroll invitation */
+  /* two across, so a phone shows four decks a screen instead of one */
   .deck-grid {
-    grid-template-columns: 1fr;
-    row-gap: 44px;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 14px;
+    row-gap: 34px;
     margin-top: 30px;
+    padding: 0 16px 40px;
   }
   /* chip row present on phones: keep the decks the star (FR-22.3) */
   .has-chips .deck-grid {

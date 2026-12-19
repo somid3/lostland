@@ -1,3 +1,5 @@
+/* Text greys here are at least 62% ink, which keeps small type above
+   4.5:1 contrast on the card in both light and dark mode. */
 /* ============================================================
    PracticeHistory — compact calendar under the Meditation
    counter. Grayscale chrome from the shared tokens (so light and
@@ -18,7 +20,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
 }
 
 .phist-head {
@@ -40,7 +42,7 @@
 .phist-arrow {
   background: none;
   border: none;
-  color: color-mix(in srgb, var(--ink-900) 55%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
   cursor: pointer;
   font-size: 15px;
   line-height: 1;
@@ -64,7 +66,7 @@
   text-align: center;
   font-size: 9.5px;
   letter-spacing: 0.05em;
-  color: color-mix(in srgb, var(--ink-900) 40%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
   text-transform: uppercase;
 }
 
@@ -77,7 +79,7 @@
   border-radius: 7px;
   border: 1px solid transparent;
   background: transparent;
-  color: color-mix(in srgb, var(--ink-900) 42%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
   cursor: pointer;
   transition: background 120ms ease, color 120ms ease;
 }
@@ -122,7 +124,7 @@
   color: var(--ink-900);
 }
 .phist-empty {
-  color: color-mix(in srgb, var(--ink-900) 45%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
 }
 
 /* per-count pace graph (day detail): gold bars, one per repetition */
@@ -136,7 +138,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--ink-900) 45%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
 }
 .phist-pace-svg {
   display: block;
@@ -153,7 +155,7 @@
   margin: 6px 0 0;
   text-align: center;
   font-size: 10.5px;
-  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
 }
 
 .phist-legend {
@@ -163,7 +165,7 @@
   gap: 6px;
   margin: 9px 0 0;
   font-size: 10px;
-  color: color-mix(in srgb, var(--ink-900) 50%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
 }
 .phist-legend .lg {
   width: 11px;
@@ -180,7 +182,6 @@
 .phist-hint {
   margin-inline-start: 10px;
   font-style: italic;
-  opacity: 0.8;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -247,7 +248,7 @@
   font-variant-numeric: tabular-nums;
   border-radius: 50%;
   border-width: 2px;
-  color: color-mix(in srgb, var(--ink-900) 46%, transparent);
+  color: color-mix(in srgb, var(--ink-900) 62%, transparent);
   transition:
     background 160ms ease,
     color 160ms ease,

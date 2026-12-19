@@ -23,6 +23,7 @@ import type { Song } from '@/data/music';
 import { soundName } from '@/data/music/names';
 import type { Locale } from '@/i18n/config';
 import { intlLocale } from '@/i18n/format';
+import languageNamesTable from '@/data/music/language-names.json';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { FilterField, FilterGroup, FilterOption, MusicLogic, MusicQuery, SortKey } from './Music.types';
 
@@ -150,35 +151,15 @@ function passes(song: Song, query: MusicQuery, words: string[], skip?: FilterFie
 
 /* ---------- names ---------- */
 
-/** Each language's own name, for the few a browser may not name. */
-const AUTONYMS: Record<string, string> = {
-  bi: 'Bislama',
-  ss: 'siSwati',
-  xh: 'isiXhosa',
-  lo: 'ລາວ',
-  cy: 'Cymraeg',
-  ne: 'नेपाली',
-  sw: 'Kiswahili',
-  zu: 'isiZulu',
-};
-
-const languageNames = new Map<Locale, Intl.DisplayNames | null>();
+/**
+ * A sung language's name in the site's language, from a table built once by
+ * scripts/build-language-names.mjs. Never Intl.DisplayNames at render time:
+ * Node and browsers name some languages differently ("Swati" / "siSwati"),
+ * which broke hydration. A code missing from the table shows as itself.
+ */
+const LANGUAGE_NAMES = languageNamesTable as Record<string, Record<string, string>>;
 export function languageName(locale: Locale, code: string): string {
-  if (!languageNames.has(locale)) {
-    try {
-      languageNames.set(locale, new Intl.DisplayNames([intlLocale(locale)], { type: 'language' }));
-    } catch {
-      languageNames.set(locale, null);
-    }
-  }
-  let name: string | undefined;
-  try {
-    name = languageNames.get(locale)?.of(code);
-  } catch {
-    name = undefined;
-  }
-  if (!name || name === code) return AUTONYMS[code] ?? code;
-  return name.charAt(0).toLocaleUpperCase(intlLocale(locale)) + name.slice(1);
+  return LANGUAGE_NAMES[locale]?.[code] ?? LANGUAGE_NAMES.en?.[code] ?? code;
 }
 
 function optionLabel(locale: Locale, field: FilterField, value: string): string {

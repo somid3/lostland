@@ -55,13 +55,21 @@ export const WorldCard = (props: WorldCardProps) => {
       )}
       <div className="daily-text" lang="en" dir="ltr">
         {passage.paras.map((para, i) => {
-          const initial = i === 0 ? initialOf(para) : null;
+          // a short opening line stands alone as a salutation, as on Daily
+          const opener = passage.paras.length > 1 && passage.paras[0].length <= 60;
+          if (opener && i === 0)
+            return (
+              <p key={i} className="daily-salutation">
+                {para}
+              </p>
+            );
+          const initial = i === (opener ? 1 : 0) ? initialOf(para) : null;
           if (!initial) return <p key={i}>{para}</p>;
           // an illuminated tile stands in for the first letter, which stays
           // in the text, unseen, for copying (as on Daily)
           const [lead, rest] = splitInitial(para);
           return (
-            <p key={i} className={passage.paras.length > 1 && para.length <= 60 ? 'daily-opening' : undefined}>
+            <p key={i}>
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
               <img className="daily-initial" src={initialSrc(initial, logic.tint)} alt="" aria-hidden="true" />
               <span className="daily-initial-letter">{lead}</span>
