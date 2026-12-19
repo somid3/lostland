@@ -88,7 +88,6 @@ export const WorldTopicView = ({ locale, topic }: WorldTopicViewProps) => {
 
       <footer className="daily-foot wtopic-foot">
         {dict.englishNote && <p>{dict.englishNote}</p>}
-        <p>{dict.sourceNote}</p>
         <p lang="en">Copyright © Bahá’í International Community</p>
       </footer>
     </main>

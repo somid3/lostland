@@ -167,7 +167,6 @@ export const es: Dictionary = {
     openSource: "Abrir la fuente",
     excerpt: "extracto",
     englishNote: "Los textos se muestran en inglés.",
-    sourceNote: "Cada pasaje se cita palabra por palabra de su fuente, enlazada debajo.",
   },
 
   /* v4 FR-41.2/41.4 — navegación entre secciones. */

@@ -3,15 +3,14 @@
 /**
  * ThemeEmblem — a small picture of one theme, the size of Daily's
  * illuminated letters, in the hand of the Feast Cards scenes: a pastel sky
- * (a night one in dark mode), soft flat shapes with white glows, little
- * twinkling sparks, and a light gold frame with gilt sprigs at its corners
- * like Daily's letters and cards. It comes in once when it is seen, then
+ * (a night one in dark mode), a few large soft shapes with white glows,
+ * and no small details: they are seen at 84px. It comes in once when it is seen, then
  * keeps a gentle motion of its own (a bird's wings, a swaying lantern), as
  * the Feast Cards covers do. Only themes have one; their events do not.
  * Our own drawings: no figures from the writings, no sacred symbols.
  *
- *  war-and-peace              a dove with an olive sprig over a sword set
- *                             down in the grass, leaves growing up it
+ *  war-and-peace              a dove with an olive sprig over a sword laid
+ *                             down in the grass
  *  natural-disasters          the storm cloud moves off; a rainbow over
  *                             calm water, a little boat
  *  persecution-and-injustice  a lamp that keeps burning before a barred
@@ -19,9 +18,9 @@
  *  prejudice-and-racism       two hands of different colours meet; a heart
  *  oneness-of-humankind       people of every colour gather in one circle
  *  global-cooperation         a globe in a ring of gold, lanterns above
- *  equality-of-women-and-men  a bird flying on two equal wings
- *  science-and-religion       a bird with one ruled wing and one feathered,
- *                             under a sun and an orbit
+ *  equality-of-women-and-men  a bird in flight, one wing rose, one blue
+ *  science-and-religion       a bird in flight under the sun, one wing
+ *                             gold, one lavender
  *
  * Timing sits on each part (--d delay, --t length; --l when its loop
  * starts); the motions are in ThemeEmblem.styles.css. Rendering only.
@@ -38,34 +37,21 @@ const at = (d: number, t: number, more: Vars = {}) =>
 /** When a loop starts (seconds), and optionally its length. */
 const loop = (l: number, len?: number) => ({ '--l': `${l}s`, ...(len ? { '--len': `${len}s` } : {}) }) as CSSProperties;
 
-/** The Feast Cards' four-point spark. */
-const SPARK = 'M0-3Q.5-.5 3 0Q.5 .5 0 3Q-.5 .5-3 0Q-.5-.5 0-3Z';
-const Spark = ({ x, y, s = 1, l = 2 }: { x: number; y: number; s?: number; l?: number }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <path className="te-twinkle te-spark" style={loop(l)} d={SPARK} />
-  </g>
-);
 
-/** A leaf, base at the origin, pointing right. */
-const LEAF = 'M0 0C2-3.4 6-4 9.5-2.6C7 .2 3.4 1.4 0 0Z';
-
-const WING_L = 'M47 52C38 40 26 35 11 39C21 44 29 50 33 59C38 56 43 55 47 56Z';
-const WING_R = 'M53 52C62 40 74 35 89 39C79 44 71 50 67 59C62 56 57 55 53 56Z';
-
-/** A bird seen from the front: body, head and beak, wings given. */
-const Bird = ({ left, right }: { left: ReactNode; right: ReactNode }) => (
+/** A bird in flight, seen from the side, its two wings in two colours
+ *  (the far wing behind the body, the near one in front). */
+const Bird = ({ far, near }: { far: string; near: string }) => (
   <>
-    <g className="te-flap" style={{ ...loop(2.2), '--o': '100% 85%' } as CSSProperties}>
-      {left}
+    <g className="te-flap" style={{ ...loop(2.2), '--o': '30% 100%' } as CSSProperties}>
+      <path d="M50 52C52 38 60 28 73 23C69 34 65 44 61 53Z" fill={far} />
     </g>
-    <g className="te-flap" style={{ ...loop(2.2), '--o': '0% 85%' } as CSSProperties}>
-      {right}
+    <path d="M30 57L14 50L19 58L14 66L31 61Z" fill="#fffaf1" stroke="#d9c2a6" strokeWidth="1" strokeLinejoin="round" />
+    <path d="M28 58C34 50 48 48 58 50C61 45 67 43 72 45C76 46 78 49 78 51L84 52.5L78 54C76 59 68 63 58 63C46 64 34 63 28 58Z" fill="#fffaf1" stroke="#d9c2a6" strokeWidth="1" strokeLinejoin="round" />
+    <path d="M78 50.8L85 52.5L78 54.2Z" fill="#f0a65a" />
+    <circle cx="72.5" cy="48.6" r="1.5" fill="#4b3a36" />
+    <g className="te-flap" style={{ ...loop(2.2), '--o': '100% 100%' } as CSSProperties}>
+      <path d="M47 56C43 42 33 31 19 27C23 40 31 52 40 61Z" fill={near} />
     </g>
-    <ellipse cx="50" cy="55" rx="6.2" ry="11.5" fill="#fffaf1" stroke="#d9c2a6" strokeWidth=".8" />
-    <circle cx="50" cy="41.5" r="5.4" fill="#fffaf1" stroke="#d9c2a6" strokeWidth=".8" />
-    <path d="M48.6 44.6L50 48L51.4 44.6Z" fill="#f0a65a" />
-    <circle cx="48.2" cy="40.8" r=".8" fill="#4b3a36" />
-    <circle cx="51.8" cy="40.8" r=".8" fill="#4b3a36" />
   </>
 );
 
@@ -79,23 +65,12 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
       <circle cx="70" cy="34" r="8" className="te-sun" />
       <path d="M0 72Q28 60 52 68T100 64V100H0Z" className="te-hill-far" />
       <path d="M0 82Q34 74 60 82T100 80V100H0Z" className="te-hill-near" />
-      {/* the sword, laid down in the grass, leaves growing from it */}
+      {/* the sword, laid down in the grass */}
       <g className="te-rise" style={at(0.35, 0.6)}>
         <path d="M18 84H40" stroke="#a7a8b4" strokeWidth="2.8" strokeLinecap="round" />
         <path d="M40.5 80V88" stroke="#7b655f" strokeWidth="2.4" strokeLinecap="round" />
         <path d="M41 84H46" stroke="#7b655f" strokeWidth="2.2" strokeLinecap="round" />
-        <circle cx="47.6" cy="84" r="1.7" fill="#7b655f" />
       </g>
-      {[
-        [22, 83, -115, 1.1],
-        [27, 83, -70, 1.25],
-        [32, 83, -110, 1.4],
-        [36, 83, -65, 1.55],
-      ].map(([x, y, r, d]) => (
-        <g key={`${x}`} transform={`translate(${x} ${y}) rotate(${r})`}>
-          <path className="te-pop te-leaf" style={at(d, 0.35, { '--o': '0% 50%' })} d={LEAF} />
-        </g>
-      ))}
       {/* the dove flies in with its sprig, then rides the air */}
       <g className="te-fly" style={at(0.6, 1.0, { '--x': '-34px', '--y': '10px' })}>
         <g className="te-bob" style={loop(1.8)}>
@@ -110,8 +85,6 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
           <path d="M80 50.4C81.4 49.6 82.8 50 83.2 51C81.8 51.6 80.6 51.4 80 50.4Z" fill="#58826a" />
         </g>
       </g>
-      <Spark x={18} y={22} s={0.9} l={2.4} />
-      <Spark x={86} y={58} s={0.7} l={3.1} />
     </>
   ),
 
@@ -159,9 +132,6 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
       {/* the wall, and the window's arch of evening sky */}
       <rect x="0" y="0" width="100" height="100" className="te-wall" />
       <path d="M30 84V44A20 20 0 0 1 70 44V84Z" fill={`url(#te-sky-in-${id})`} />
-      <Spark x={41} y={40} s={0.7} l={1.6} />
-      <Spark x={60} y={34} s={0.55} l={2.6} />
-      <Spark x={54} y={52} s={0.45} l={3.3} />
       <g className="te-rise" style={at(0.3, 0.6)}>
         <g stroke="#6d5a54" strokeWidth="2.4" strokeLinecap="round">
           <path d="M40 26V84M50 24V84M60 26V84M31 58H69" />
@@ -203,27 +173,25 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
           <path d="M50 40C42 33.6 44.6 27.4 50 31.8C55.4 27.4 58 33.6 50 40Z" fill="#e86a7a" />
         </g>
       </g>
-      <Spark x={36} y={30} s={0.8} l={2.2} />
-      <Spark x={65} y={24} s={0.6} l={2.9} />
     </>
   ),
 
   'oneness-of-humankind': (id) => {
-    const heads = ['#8a5a3c', '#f1c9a5', '#c68e62', '#5c3b28', '#e8b896', '#a8714b', '#f6d8bd', '#6e4630', '#d7a27a', '#b88360'];
-    const robes = ['#943751', '#6393cb', '#4d8064', '#765fac', '#e9a13b', '#3aa0b8', '#d36a5c', '#8cc67c', '#b06d3a', '#6d7fd0'];
+    const heads = ['#8a5a3c', '#f1c9a5', '#c68e62', '#5c3b28', '#e8b896', '#a8714b'];
+    const robes = ['#943751', '#6393cb', '#4d8064', '#765fac', '#e9a13b', '#3aa0b8'];
     return (
       <>
         <g className="te-pulse" style={loop(1.8)}>
-          <circle cx="50" cy="54" r="22" fill={`url(#te-glow-${id})`} />
+          <circle cx="50" cy="51" r="22" fill={`url(#te-glow-${id})`} />
         </g>
         {heads.map((head, i) => {
           const a = (i / heads.length) * Math.PI * 2 - Math.PI / 2;
-          const x = +(50 + Math.cos(a) * 27).toFixed(2);
-          const y = +(54 + Math.sin(a) * 25).toFixed(2);
+          const x = +(50 + Math.cos(a) * 25).toFixed(2);
+          const y = +(49 + Math.sin(a) * 21).toFixed(2);
           const dx = Math.round(Math.cos(a * 2.3 + i) * 24);
           const dy = Math.round(Math.sin(a * 1.7 + i * 2) * 20);
           return (
-            <g key={i} transform={`translate(${x} ${y})`}>
+            <g key={i} transform={`translate(${x} ${y}) scale(1.6)`}>
               <g className="te-gather" style={at(0.15 + (i % 5) * 0.09, 0.9, { '--x': `${dx}px`, '--y': `${dy}px` })}>
                 <g className="te-bob" style={{ ...loop(1.6 + i * 0.12, 3.2) }}>
                   <path d="M-4.6 7.4Q0-1.6 4.6 7.4Z" fill={robes[i]} />
@@ -233,7 +201,7 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
             </g>
           );
         })}
-        <g transform="translate(50 54)">
+        <g transform="translate(50 51)">
           <g className="te-pop" style={at(1.3, 0.5)}>
             <path className="te-twinkle te-spark" style={loop(2)} d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z" />
           </g>
@@ -276,9 +244,6 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
         </g>
         <circle cx="50" cy="66" r="24.5" fill="none" stroke="#ffc94d" strokeWidth="2.4" />
       </g>
-      <Spark x={14} y={52} s={0.6} l={1.8} />
-      <Spark x={88} y={50} s={0.7} l={2.6} />
-      <Spark x={86} y={86} s={0.5} l={3.2} />
     </>
   ),
 
@@ -299,7 +264,7 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
       <g className="te-fly" style={at(0.3, 0.8, { '--x': '0px', '--y': '16px' })}>
         <g className="te-balance" style={at(0.9, 1.1)}>
           <g className="te-bob" style={loop(2.2, 4)}>
-            <Bird left={<path d={WING_L} fill="#e58a9a" />} right={<path d={WING_R} fill="#7aa6dc" />} />
+            <Bird far="#7aa6dc" near="#e58a9a" />
           </g>
         </g>
       </g>
@@ -312,54 +277,15 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
         <circle cx="76" cy="24" r="16" fill={`url(#te-glow-${id})`} />
       </g>
       <circle cx="76" cy="24" r="6.5" className="te-sun" />
-      {/* an orbit, as a reminder of the measured world */}
-      <g transform="rotate(-24 24 24)">
-        <ellipse cx="24" cy="24" rx="12" ry="5" fill="none" stroke="#9a8cc8" strokeWidth=".9" />
-        <g className="te-orbit" style={{ ...loop(1, 8), '--o': '24px 24px' } as CSSProperties}>
-          <circle cx="36" cy="24" r="1.6" fill="#765fac" />
-        </g>
-        <circle cx="24" cy="24" r="2.2" fill="#9a8cc8" />
-      </g>
-      <Spark x={16} y={70} s={0.6} l={2.4} />
-      <Spark x={86} y={74} s={0.7} l={3} />
       <g className="te-fly" style={at(0.3, 0.9, { '--x': '0px', '--y': '14px' })}>
         <g className="te-bob" style={loop(2.2, 4)}>
-          <Bird
-            left={
-              // ruled and measured: a lattice of straight lines in gold
-              <>
-                <path d="M47 54L34 40L11 40L33 59L47 56Z" fill="#f3d58e" />
-                <path d="M34 40L33 59M22 40L33 59M47 54L11 40M40 47L28 49" stroke="#b88b30" strokeWidth=".7" fill="none" />
-                <circle cx="34" cy="40" r="1" fill="#b88b30" />
-                <circle cx="11" cy="40" r="1" fill="#b88b30" />
-                <circle cx="33" cy="59" r="1" fill="#b88b30" />
-              </>
-            }
-            right={
-              // flowing: soft feathers
-              <>
-                <path d={WING_R} fill="#f2b6c4" />
-                <path d="M56 53C64 46 72 43 82 42M58 55C64 51 69 50 74 50M55 51C60 45 66 41 73 39" stroke="#fffaf1" strokeWidth=".9" fill="none" strokeLinecap="round" />
-              </>
-            }
-          />
+          {/* one wing gold, one lavender: the two wings of one bird */}
+          <Bird far="#9a8cc8" near="#f0c35a" />
         </g>
       </g>
     </>
   ),
 };
-
-/** The gilt sprig at a corner, as on Daily's cards (top left, mirrored). */
-const Sprig = ({ at: place }: { at: string }) => (
-  <g transform={place}>
-    <path d="M7 15V12A5 5 0 0 1 12 7H15" className="te-gilt-line" />
-    <g transform="translate(10.6 10.6) rotate(-45) scale(.7)">
-      <path d="M0 0C1.4-1.2 1.6-3 0-4.8-1.6-3-1.4-1.2 0 0Z" className="te-gilt" />
-      <path d="M0 0C1.2-.2 2.4-.9 2.9-2.1 2-2 1.1-1.4 0 0Z" className="te-gilt" />
-      <path d="M0 0C-1.2-.2-2.4-.9-2.9-2.1-2-2-1.1-1.4 0 0Z" className="te-gilt" />
-    </g>
-  </g>
-);
 
 export const ThemeEmblem = ({ slug, className }: ThemeEmblemProps) => {
   const logic = useThemeEmblemLogic();
@@ -405,14 +331,6 @@ export const ThemeEmblem = ({ slug, className }: ThemeEmblemProps) => {
           <rect x="0" y="0" width="100" height="100" fill={`url(#te-sky-${slug})`} />
           {scene(slug)}
         </g>
-      </g>
-      {/* the light gold frame and its sprigs, as round Daily's letters */}
-      <rect className="te-frame te-draw" pathLength={1} style={at(0.1, 0.9)} x="4" y="4" width="92" height="92" rx="14" />
-      <g className="te-in" style={at(0.8, 0.5)}>
-        <Sprig at="" />
-        <Sprig at="matrix(-1 0 0 1 100 0)" />
-        <Sprig at="matrix(1 0 0 -1 0 100)" />
-        <Sprig at="matrix(-1 0 0 -1 100 100)" />
       </g>
     </svg>
   );

@@ -168,7 +168,6 @@ export const en: Dictionary = {
     openSource: "Open the source",
     excerpt: "excerpt",
     englishNote: "",
-    sourceNote: "Each passage is quoted word for word from its source, linked under it.",
   },
 
   /* v4 FR-41.2/41.4 — cross-section navigation. */

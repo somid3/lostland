@@ -256,9 +256,8 @@ export interface Dictionary {
     /** The source link. */
     openSource: string;
     excerpt: string;
-    /** Footer: the texts are in English ('' in en), quoted word for word. */
+    /** Footer: the texts are in English ('' in en). */
     englishNote: string;
-    sourceNote: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */

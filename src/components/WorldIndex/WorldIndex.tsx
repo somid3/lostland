@@ -90,7 +90,6 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
 
       <footer className="daily-foot windex-foot">
         {dict.englishNote && <p>{dict.englishNote}</p>}
-        <p>{dict.sourceNote}</p>
         <p lang="en">Copyright © Bahá’í International Community</p>
       </footer>
     </main>

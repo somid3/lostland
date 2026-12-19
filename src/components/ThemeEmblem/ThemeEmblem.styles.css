@@ -1,7 +1,6 @@
 /* ThemeEmblem — a theme's small scene. Prefix: te-
-   In the hand of the Feast Cards covers (soft skies, flat shapes, white
-   glows, twinkling sparks, slow looping motion) inside the light gold frame
-   of Daily's letters. The rules first give the FINISHED scene (what a
+   In the hand of the Feast Cards covers (soft skies, a few large flat
+   shapes, white glows, slow looping motion), with no frame. The rules first give the FINISHED scene (what a
    visitor who asks for less motion sees, still); the motions below bring it
    in once when it is seen (is-waiting holds the first frame until then),
    then keep it gently alive, as the covers are. */
@@ -44,29 +43,11 @@ html[data-theme='dark'] .theme-emblem[data-theme-slug='persecution-and-injustice
 html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --te-a: #0b1328; --te-b: #15264a; --te-c: #1f3560; }
 
 /* ---------- the finished scene ---------- */
-.te-frame {
-  fill: none;
-  stroke: var(--gold-400);
-  stroke-width: 1;
-  opacity: 0.8;
-}
 .te-draw {
   stroke-dasharray: 1;
   stroke-dashoffset: 0;
 }
-.te-gilt-line {
-  fill: none;
-  stroke: var(--gold-500);
-  stroke-width: 0.9;
-  stroke-linecap: round;
-}
-.te-gilt {
-  fill: var(--gold-500);
-}
 .te-spark {
-  fill: #fff4c2;
-}
-html[data-theme='dark'] .te-spark {
   fill: #fff4c2;
 }
 .te-sun {
@@ -97,10 +78,6 @@ html[data-theme='dark'] .te-spark {
 }
 .theme-emblem .te-hang {
   --o: 50% 0%;
-}
-.theme-emblem .te-orbit {
-  transform-box: view-box;
-  transform-origin: var(--o);
 }
 
 /* ---------- coming in, once ---------- */
@@ -134,7 +111,6 @@ html[data-theme='dark'] .te-spark {
 .theme-emblem:is(.is-waiting, .is-playing) .te-flicker { animation: te-flicker var(--len, 1.8s) ease-in-out var(--l, 1.5s) infinite; }
 .theme-emblem:is(.is-waiting, .is-playing) .te-hang { animation: te-sway var(--len, 6s) ease-in-out var(--l, 2s) infinite; }
 .theme-emblem:is(.is-waiting, .is-playing) .te-turn { animation: te-turn var(--len, 14s) linear var(--l, 1s) infinite; }
-.theme-emblem:is(.is-waiting, .is-playing) .te-orbit { animation: te-spin var(--len, 8s) linear var(--l, 1s) infinite; }
 
 .theme-emblem.is-waiting,
 .theme-emblem.is-waiting * {
@@ -170,7 +146,6 @@ html[data-theme='dark'] .te-spark {
 }
 @keyframes te-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
 @keyframes te-turn { to { transform: translateX(-46px); } }
-@keyframes te-spin { to { transform: rotate(360deg); } }
 
 /* less motion: the finished scene, still */
 @media (prefers-reduced-motion: reduce) {

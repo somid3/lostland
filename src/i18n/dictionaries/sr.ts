@@ -169,7 +169,6 @@ export const sr: Dictionary = {
     openSource: "Otvori izvor",
     excerpt: "odlomak",
     englishNote: "Tekstovi su prikazani na engleskom.",
-    sourceNote: "Svaki odlomak je naveden doslovno iz izvora, čiji je link ispod njega.",
   },
 
   /* v4 FR-41.2/41.4 — navigacija između odeljaka. */
