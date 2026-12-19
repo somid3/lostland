@@ -88,10 +88,12 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
         ))}
       </div>
 
-      <footer className="daily-foot windex-foot">
-        {dict.englishNote && <p>{dict.englishNote}</p>}
-        <p lang="en">Copyright © Bahá’í International Community</p>
-      </footer>
+      {/* only in languages other than English: the texts are in English */}
+      {dict.englishNote && (
+        <footer className="daily-foot windex-foot">
+          <p>{dict.englishNote}</p>
+        </footer>
+      )}
     </main>
   );
 };

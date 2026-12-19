@@ -26,7 +26,7 @@
 .theme-emblem[data-theme-slug='oneness-of-humankind'] { --te-a: #fef6dc; --te-b: #fbe6bc; --te-c: #f6d3a2; }
 .theme-emblem[data-theme-slug='global-cooperation'] { --te-a: #1f3a5c; --te-b: #2b5372; --te-c: #34637e; }
 .theme-emblem[data-theme-slug='equality-of-women-and-men'] { --te-a: #dceeff; --te-b: #eef5fb; --te-c: #fff0dc; }
-.theme-emblem[data-theme-slug='science-and-religion'] { --te-a: #ede6ff; --te-b: #f6ecf6; --te-c: #ffe6d2; }
+.theme-emblem[data-theme-slug='science-and-religion'] { --te-a: #4a4a8a; --te-b: #8c76b8; --te-c: #f2b9a2; }
 
 /* dark mode: the night version of each sky, as the covers have */
 html[data-theme='dark'] .theme-emblem {
@@ -50,6 +50,16 @@ html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --
 .te-spark {
   fill: #fff4c2;
 }
+.te-star {
+  fill: #fff4c2;
+}
+.te-beam {
+  fill: none;
+  stroke: #fff4c2;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
 .te-sun {
   fill: #fff6d8;
 }
@@ -72,7 +82,7 @@ html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --
 
 /* parts that move turn and grow about their own box (never one placed by
    a transform attribute: that would move it) */
-.theme-emblem :is(.te-in, .te-rise, .te-pop, .te-fly, .te-leave, .te-gather, .te-drop, .te-balance, .te-twinkle, .te-pulse, .te-bob, .te-flap, .te-float, .te-drift-slow, .te-slide, .te-flicker, .te-hang, .te-turn) {
+.theme-emblem :is(.te-in, .te-rise, .te-pop, .te-fly, .te-leave, .te-gather, .te-drop, .te-balance, .te-aim, .te-twinkle, .te-pulse, .te-bob, .te-flap, .te-float, .te-drift-slow, .te-slide, .te-flicker, .te-hang, .te-turn) {
   transform-box: fill-box;
   transform-origin: var(--o, 50% 50%);
 }
@@ -95,6 +105,9 @@ html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --
 }
 .theme-emblem:is(.is-waiting, .is-playing) .te-leave {
   animation: te-leave var(--t) ease-in var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-aim {
+  animation: te-aim var(--t) var(--ease-out) var(--d) both;
 }
 .theme-emblem:is(.is-waiting, .is-playing) .te-balance {
   animation: te-balance var(--t) var(--ease-out) var(--d) both;
@@ -125,6 +138,7 @@ html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --
 @keyframes te-gather { from { opacity: 0; transform: translate(var(--x), var(--y)); } 30% { opacity: 1; } }
 @keyframes te-drop { from { opacity: 0; transform: translateY(-14px); } }
 @keyframes te-leave { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateX(var(--x)); } }
+@keyframes te-aim { from { transform: rotate(32deg); } }
 @keyframes te-balance {
   0% { transform: rotate(-14deg); }
   45% { transform: rotate(6deg); }

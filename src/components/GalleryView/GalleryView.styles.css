@@ -9,7 +9,9 @@
 
 .site-header {
   text-align: center;
-  padding: 60px 24px 16px;
+  /* the section line sits as on every other section: 44px under the
+     menu and 32px above what follows */
+  padding: 34px 24px 6px;
   position: relative; /* hosts the language switcher (end corner) */
 }
 .wordmark-row {
@@ -43,7 +45,7 @@
   color: var(--ink-1000);
 }
 .tagline {
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   font-size: 15px;
   color: var(--ink-500);
 }
@@ -117,7 +119,7 @@
 }
 @media (max-width: 639px) {
   .site-header {
-    padding: 48px 20px 6px;
+    padding: 30px 20px 8px;
   }
   .wordmark {
     font-size: 32px;

@@ -19,8 +19,8 @@
  *  oneness-of-humankind       people of every colour gather in one circle
  *  global-cooperation         a globe in a ring of gold, lanterns above
  *  equality-of-women-and-men  a bird in flight, one wing rose, one blue
- *  science-and-religion       a bird in flight under the sun, one wing
- *                             gold, one lavender
+ *  science-and-religion       a telescope on a hill turns up to a bright
+ *                             star at dusk
  *
  * Timing sits on each part (--d delay, --t length; --l when its loop
  * starts); the motions are in ThemeEmblem.styles.css. Rendering only.
@@ -273,16 +273,29 @@ const SCENES: Record<string, (id: string) => ReactNode> = {
 
   'science-and-religion': (id) => (
     <>
-      <g className="te-pulse" style={loop(1.8)}>
-        <circle cx="76" cy="24" r="16" fill={`url(#te-glow-${id})`} />
+      {/* a bright star at dusk, and a telescope on a hill that turns up
+          to find it: looking closely, and looking up */}
+      <g className="te-pulse" style={loop(1.6)}>
+        <circle cx="72" cy="27" r="20" fill={`url(#te-glow-${id})`} />
       </g>
-      <circle cx="76" cy="24" r="6.5" className="te-sun" />
-      <g className="te-fly" style={at(0.3, 0.9, { '--x': '0px', '--y': '14px' })}>
-        <g className="te-bob" style={loop(2.2, 4)}>
-          {/* one wing gold, one lavender: the two wings of one bird */}
-          <Bird far="#9a8cc8" near="#f0c35a" />
+      <g transform="translate(72 27) scale(2.2)">
+        <g className="te-pop" style={at(0.2, 0.5)}>
+          <path className="te-star" d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z" />
         </g>
       </g>
+      <path d="M0 80Q42 68 100 77V100H0Z" className="te-hill-far" />
+      <g className="te-rise" style={at(0.3, 0.6)}>
+        <path d="M36 61L25 81M36 61L47 81M36 61V81" stroke="#4b3a36" strokeWidth="2.6" strokeLinecap="round" />
+        <g transform="rotate(-40 36 60)">
+          <g className="te-aim" style={at(0.8, 1.0, { '--o': '45% 54%' })}>
+            <rect x="17" y="57" width="6" height="6" rx="1.5" fill="#b06d3a" />
+            <rect x="22" y="55" width="33" height="10" rx="3" fill="#e9a13b" />
+            <rect x="53" y="53.5" width="6" height="13" rx="2" fill="#b06d3a" />
+          </g>
+        </g>
+        <circle cx="36" cy="61" r="2.4" fill="#4b3a36" />
+      </g>
+      <path className="te-draw te-beam" pathLength={1} style={at(1.7, 0.6)} d="M55 44L66 32" />
     </>
   ),
 };
