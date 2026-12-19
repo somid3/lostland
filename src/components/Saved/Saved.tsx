@@ -61,7 +61,7 @@ export const Saved = ({ locale }: SavedProps) => {
         <form className="saved-name" onSubmit={logic.submitName}>
           <input
             type="text"
-            className="savelists-field"
+            className="saved-field"
             aria-label={dict.listName}
             placeholder={logic.nameForm.mode === 'new' ? dict.newList : dict.listName}
             maxLength={LIST_NAME_MAX}
