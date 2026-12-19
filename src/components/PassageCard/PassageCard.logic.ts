@@ -11,6 +11,8 @@
  *    Saved, the list shown), at once, and a short note that fades says
  *    which list ("Removed from “Patience”"). Still in another list, the
  *    corner stays folded; another tap takes it out of the next.
+ *  - With only the default list there is nothing to choose and nothing to
+ *    name: the corner saves and unsaves at once, with no panel and no note.
  */
 import { useCallback, useEffect, useState } from 'react';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -48,6 +50,8 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
   const [note, setNote] = useState<{ text: string; key: number } | null>(null);
 
   const inLists = entry ? bookmarks.listsFor(entry) : [];
+  const several = bookmarks.lists.length > 1;
+  const { setInList } = bookmarks;
   const saved = scope ? inLists.includes(scope) : inLists.length > 0;
   const key = entry ? keyOf(entry) : '';
 
@@ -63,6 +67,13 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
     onPickClose?.();
   }, [onPickClose]);
 
+  // Daily's selected words, with only the default list: saved straight in
+  useEffect(() => {
+    if (!pick || several) return;
+    setInList(pick, DEFAULT_LIST, true);
+    onPickClose?.();
+  }, [pick, several, setInList, onPickClose]);
+
   return {
     saved,
     turning: !!key && turnKey === key,
@@ -70,7 +81,9 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
     onCorner: () => {
       if (!entry) return;
       if (!saved) {
-        setOpen((o) => !o);
+        if (several) return setOpen((o) => !o);
+        setTurnKey(key);
+        bookmarks.setInList(entry, scope ?? DEFAULT_LIST, true);
         return;
       }
       // out of the first list it is in, in the visitor's order of lists
@@ -78,10 +91,10 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
       const list = bookmarks.lists.find((l) => l.id === from);
       setTurnKey(key);
       bookmarks.setInList(entry, from, false);
-      setNote({ text: dict.removedFrom.replace('{name}', list?.name ?? dict.saved), key: Date.now() });
+      if (several) setNote({ text: dict.removedFrom.replace('{name}', list?.name ?? dict.saved), key: Date.now() });
       onUnsaved?.(from);
     },
-    panelEntry: pick ?? (open ? entry : null),
+    panelEntry: several ? (pick ?? (open ? entry : null)) : null,
     scope,
     closePanel,
     onSaved: () => setTurnKey(key),
