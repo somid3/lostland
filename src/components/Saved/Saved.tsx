@@ -8,6 +8,7 @@
  * two pages read as one place; its own rules are prefixed saved-.
  */
 import { ICON } from '@/components/Daily/Daily';
+import { SaveLists } from '@/components/SaveLists';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -120,6 +121,7 @@ export const Saved = ({ locale }: SavedProps) => {
             saved={entry.saved}
             turning={entry.turning}
             onSave={() => logic.toggleSaved(entry)}
+            lists={logic.picking === entry.key ? <SaveLists locale={locale} entry={entry.item} onClose={logic.closePicker} /> : undefined}
             saveLabel={entry.saved ? dict.removeFromList : dict.bookmark}
             tools={
               <>

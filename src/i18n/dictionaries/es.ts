@@ -66,7 +66,7 @@ export const es: Dictionary = {
     ordinals: ["Primer", "Segundo", "Tercer", "Cuarto", "Quinto", "Sexto", "Séptimo", "Octavo", "Noveno", "Décimo", "Undécimo", "Duodécimo", "Decimotercer", "Decimocuarto", "Decimoquinto", "Decimosexto", "Decimoséptimo", "Decimoctavo", "Decimonoveno"],
     today: "Hoy",
     bookmark: "Guardar",
-    changeLists: "Guardado: elegir listas",
+    changeLists: "Guardado: toca para quitar",
     share: "Compartir",
     listen: "Escuchar",
     stopListening: "Detener",

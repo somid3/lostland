@@ -23,7 +23,7 @@ import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
-import { useBookmarks } from '@/lib/bookmarks';
+import { DEFAULT_LIST, useBookmarks } from '@/lib/bookmarks';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
@@ -122,7 +122,8 @@ export interface DailyLogic {
    *  the list picker. */
   toggleSaved: (kind: Kind) => void;
   /** The passage the list picker is open for, if any. */
-  picking: NewBookmark | null;
+  /** The passage whose lists panel is open, and on which card. */
+  picking: { entry: NewBookmark; kind: Kind } | null;
   closePicker: () => void;
   /** True for the card whose Save was just pressed: only its folded corner
    *  turns over in motion. A card that loads saved, or another day or prayer
@@ -396,17 +397,24 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   );
   const isSaved = (kind: Kind) =>
     !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
-  const [picking, setPicking] = useState<NewBookmark | null>(null);
-  /* a first tap saves to the default list at once (the corner turns over);
-     the picker then offers the visitor's other lists */
-  const openSave = (next: NewBookmark, kind?: Kind) => {
-    if (kind && !bookmarks.has(next)) setTurning(kind);
+  const [picking, setPicking] = useState<{ entry: NewBookmark; kind: Kind } | null>(null);
+  /* saving puts the passage in the default list at once (the corner turns
+     over) and opens the lists panel at the corner, for the other lists */
+  const openSave = (next: NewBookmark, kind: Kind, turn: boolean) => {
+    if (turn && !bookmarks.has(next)) setTurning(kind);
     bookmarks.save(next);
-    setPicking(next);
+    setPicking({ entry: next, kind });
   };
+  /* the corner of a saved passage takes it out of the default list, with
+     no panel, unless it is in other lists too: then the panel opens so
+     those can be unticked */
   const toggleSaved = (kind: Kind) => {
     if (!ready) return;
-    openSave(entry(kind, whole(ready.pair[kind]), false), kind);
+    const next = entry(kind, whole(ready.pair[kind]), false);
+    if (!bookmarks.has(next)) return openSave(next, kind, true);
+    const others = bookmarks.listsFor(next).filter((l) => l !== DEFAULT_LIST);
+    bookmarks.setInList(next, DEFAULT_LIST, false);
+    setPicking(others.length ? { entry: next, kind } : null);
   };
   /* another day's cards arrive at rest, already folded or not (a new prayer
      length does the same, in setPrayerLength) */
@@ -564,7 +572,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     isTurning: (kind) => turning === kind,
     selection,
     saveSelection: () => {
-      if (selection && ready) openSave(entry(selection.kind, selection.text, true));
+      if (selection && ready) openSave(entry(selection.kind, selection.text, true), selection.kind, false);
       clearSelection();
     },
     shareSelection: () => {

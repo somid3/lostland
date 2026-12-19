@@ -33,14 +33,14 @@ export const PassageCard = (props: PassageCardProps) => {
 
   return (
     // top right in every language and reading direction
-    <div id={id} className={`daily-leaf passage${saved ? ' is-folded' : ''}${props.turning ? ' is-turning' : ''}`}>
+    <div id={id} className={`daily-leaf passage${saved ? ' is-folded' : ''}${props.turning ? ' is-turning' : ''}${props.lists ? ' has-lists' : ''}`}>
       {/* the corner that folds is the Save button; it comes before the
           card, so the keyboard meets it first, as the eye does */}
       <button
         type="button"
         className="daily-save"
         aria-pressed={saved}
-        aria-haspopup="dialog"
+        aria-expanded={!!props.lists}
         aria-label={props.saveLabel}
         aria-describedby={`${id}-label`}
         title={props.saveLabel}
@@ -50,6 +50,8 @@ export const PassageCard = (props: PassageCardProps) => {
           <path d={BOOKMARK} />
         </svg>
       </button>
+      {/* the lists panel, hanging from the corner */}
+      {props.lists}
       <section className={`daily-card daily-card--${look}`} aria-labelledby={`${id}-label`}>
         {GILT.map((corner) => (
           <span key={corner} className={`daily-gilt daily-gilt--${corner}`} aria-hidden="true" />

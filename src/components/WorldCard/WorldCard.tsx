@@ -46,6 +46,7 @@ export const WorldCard = (props: WorldCardProps) => {
       saved={logic.saved}
       turning={logic.turning}
       onSave={logic.openSave}
+      lists={logic.picking ? <SaveLists locale={locale} entry={logic.picking} onClose={logic.closePicker} /> : undefined}
       saveLabel={logic.saved ? daily.changeLists : daily.bookmark}
       tools={
         tools ?? (
@@ -129,7 +130,6 @@ export const WorldCard = (props: WorldCardProps) => {
         </div>
       )}
 
-      {logic.picking && <SaveLists locale={locale} entry={logic.picking} onClose={logic.closePicker} />}
 
       {logic.sharing && (
         <ShareSheet locale={locale} content={logic.sharing} filename={`lostland-${passage.id}`} onClose={logic.closeShare} />

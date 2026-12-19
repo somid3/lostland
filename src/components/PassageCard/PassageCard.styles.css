@@ -41,3 +41,9 @@
     text-decoration: none;
   }
 }
+
+/* while its lists panel is open, the card sits above the next one, so the
+   panel can hang over it */
+.daily-leaf.has-lists {
+  z-index: 5;
+}

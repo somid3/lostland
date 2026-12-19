@@ -41,6 +41,8 @@ export interface PassageCardProps {
   tools: ReactNode;
   /** The author and source, at the end of the credit row. */
   credit: ReactNode;
+  /** The lists panel (SaveLists), shown hanging from the corner when open. */
+  lists?: ReactNode;
   /** After the card, inside the page (dialogs that belong to it). */
   children?: ReactNode;
 }

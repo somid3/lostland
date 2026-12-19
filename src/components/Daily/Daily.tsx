@@ -159,6 +159,7 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
       saved={saved}
       turning={logic.isTurning(kind)}
       onSave={() => logic.toggleSaved(kind)}
+      lists={logic.picking?.kind === kind ? <SaveLists locale={locale} entry={logic.picking.entry} onClose={logic.closePicker} /> : undefined}
       saveLabel={saved ? dict.changeLists : dict.bookmark}
       beforeText={
         // the day's prayer comes in three lengths; medium shows first
@@ -528,7 +529,6 @@ export const Daily = (props: DailyProps) => {
         </div>
       )}
 
-      {logic.picking && <SaveLists locale={props.locale} entry={logic.picking} onClose={logic.closePicker} />}
 
       {logic.sharing && (
         <ShareSheet locale={props.locale} content={logic.sharing} filename="lostland-daily" onClose={logic.closeShare} />

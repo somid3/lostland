@@ -8,7 +8,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { useBookmarks } from '@/lib/bookmarks';
+import { DEFAULT_LIST, useBookmarks } from '@/lib/bookmarks';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { moveProgramToList } from '@/lib/program-to-list';
 import { monthArt, worldBookmark } from '@/lib/world-bookmark';
@@ -70,11 +70,19 @@ export function useWorldCardLogic({ locale, passage }: WorldCardProps): WorldCar
     tint,
     saved: bookmarks.has({ text, source }),
     turning,
+    // as on Daily: saving opens the lists panel; unsaving takes the passage
+    // out of the default list, opening the panel only if it is in others
     openSave: () => {
       const entry = worldBookmark(passage);
-      if (!bookmarks.has(entry)) setTurning(true);
-      bookmarks.save(entry);
-      setPicking(entry);
+      if (!bookmarks.has(entry)) {
+        setTurning(true);
+        bookmarks.save(entry);
+        setPicking(entry);
+        return;
+      }
+      const others = bookmarks.listsFor(entry).filter((l) => l !== DEFAULT_LIST);
+      bookmarks.setInList(entry, DEFAULT_LIST, false);
+      setPicking(others.length ? entry : null);
     },
     picking,
     closePicker: useCallback(() => setPicking(null), []),

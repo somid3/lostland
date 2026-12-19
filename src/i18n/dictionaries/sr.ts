@@ -68,7 +68,7 @@ export const sr: Dictionary = {
     ordinals: ["Prvi", "Drugi", "Treći", "Četvrti", "Peti", "Šesti", "Sedmi", "Osmi", "Deveti", "Deseti", "Jedanaesti", "Dvanaesti", "Trinaesti", "Četrnaesti", "Petnaesti", "Šesnaesti", "Sedamnaesti", "Osamnaesti", "Devetnaesti"],
     today: "Danas",
     bookmark: "Sačuvaj",
-    changeLists: "Sačuvano — izaberi liste",
+    changeLists: "Sačuvano — dodirni da ukloniš",
     share: "Podeli",
     listen: "Slušaj",
     stopListening: "Zaustavi",

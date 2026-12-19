@@ -55,6 +55,9 @@ export interface SavedLogic {
   items: SavedItem[];
   /** The folded corner: unsaves (the passage stays) or saves it again. */
   toggleSaved: (entry: SavedItem) => void;
+  /** The passage whose lists panel is open (by its key). */
+  picking: string;
+  closePicker: () => void;
   /** The trash button: takes the passage off the page at once. */
   removeFromList: (entry: SavedItem) => void;
   nameForm: NameForm | null;
@@ -90,6 +93,7 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   // passages unsaved on this visit, each with the list it was taken from
   const [unsaved, setUnsaved] = useState<{ item: Bookmark; list: string }[]>([]);
   const [turning, setTurning] = useState('');
+  const [picking, setPicking] = useState('');
 
   useEffect(() => moveProgramToList(dict.programList), [dict.programList]);
 
@@ -128,11 +132,16 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       if (saved) {
         setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)), { item, list: currentId }]);
         bookmarks.removeFromList(item.id, currentId);
+        // in other lists too: the panel opens, so those can be unticked
+        setPicking(listsOf(item).some((l) => l !== currentId) ? key : '');
       } else {
         bookmarks.setInList(item, currentId, true);
         forget(key);
+        setPicking('');
       }
     },
+    picking,
+    closePicker: useCallback(() => setPicking(''), []),
     removeFromList: ({ item, key, saved }) => {
       if (saved) bookmarks.removeFromList(item.id, currentId);
       forget(key);
