@@ -90,6 +90,7 @@ export const ar: Dictionary = {
     cancel: "إلغاء",
     deleteList: "حذف القائمة",
     deleteListConfirm: "هل تريد حذف القائمة «{name}»؟ ستُزال أيضًا المقتطفات التي ليست في قائمة أخرى.",
+    confirmDelete: "تأكيد؟",
     listEmpty: "هذه القائمة فارغة.",
     listsAria: "قوائمك",
     removeFromList: "إزالة من هذه القائمة",

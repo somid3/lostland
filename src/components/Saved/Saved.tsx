@@ -85,8 +85,15 @@ export const Saved = ({ locale }: SavedProps) => {
             {dict.renameList}
           </button>
           {!logic.isDefault && (
-            <button type="button" className="saved-link" onClick={logic.deleteList}>
-              {dict.deleteList}
+            // two taps: Delete list, then Confirm? (in the other theme's colours)
+            <button
+              type="button"
+              className={`saved-delete${logic.deleteArmed ? ' is-armed' : ' saved-link'}`}
+              title={logic.deleteArmed ? dict.deleteListConfirm.replace('{name}', logic.current.name) : undefined}
+              aria-live="polite"
+              onClick={logic.deleteList}
+            >
+              {logic.deleteArmed ? dict.confirmDelete : dict.deleteList}
             </button>
           )}
         </div>

@@ -85,6 +85,7 @@ export const es: Dictionary = {
     cancel: "Cancelar",
     deleteList: "Eliminar lista",
     deleteListConfirm: "¿Eliminar la lista «{name}»? También se quitarán los pasajes que no estén en otra lista.",
+    confirmDelete: "¿Confirmar?",
     listEmpty: "Esta lista está vacía.",
     listsAria: "Tus listas",
     removeFromList: "Quitar de esta lista",

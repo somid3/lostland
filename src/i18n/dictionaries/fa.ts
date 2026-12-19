@@ -88,6 +88,7 @@ export const fa: Dictionary = {
     cancel: "انصراف",
     deleteList: "حذف فهرست",
     deleteListConfirm: "فهرست «{name}» حذف شود؟ بخش‌هایی که در فهرست دیگری نیستند نیز حذف می‌شوند.",
+    confirmDelete: "تأیید؟",
     listEmpty: "این فهرست خالی است.",
     listsAria: "فهرست‌های شما",
     removeFromList: "حذف از این فهرست",

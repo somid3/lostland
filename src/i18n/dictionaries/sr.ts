@@ -87,6 +87,7 @@ export const sr: Dictionary = {
     cancel: "Otkaži",
     deleteList: "Obriši listu",
     deleteListConfirm: "Obrisati listu „{name}“? Odlomci koji nisu ni u jednoj drugoj listi biće takođe uklonjeni.",
+    confirmDelete: "Potvrdi?",
     listEmpty: "Ova lista je prazna.",
     listsAria: "Tvoje liste",
     removeFromList: "Ukloni iz ove liste",

@@ -65,6 +65,9 @@ export interface SavedLogic {
   setName: (value: string) => void;
   submitName: (e: FormEvent) => void;
   cancelName: () => void;
+  /** Delete list: the first tap arms it ("Confirm?"), the second deletes.
+   *  A tap anywhere else, or another list shown, disarms it. */
+  deleteArmed: boolean;
   deleteList: () => void;
   sharing: ShareContent | null;
   share: (item: Bookmark) => void;
@@ -90,6 +93,21 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   const [nameForm, setNameForm] = useState<NameForm | null>(null);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   // passages unsaved on this visit, each with the list it was taken from
+  const [deleteArmed, setDeleteArmed] = useState(false);
+  // a tap anywhere but the armed button disarms it
+  useEffect(() => {
+    if (!deleteArmed) return;
+    const onDown = (e: PointerEvent) => {
+      if (!(e.target as Element).closest?.('.saved-delete')) setDeleteArmed(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setDeleteArmed(false);
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [deleteArmed]);
   const [unsaved, setUnsaved] = useState<{ item: Bookmark; list: string }[]>([]);
 
   useEffect(() => moveProgramToList(dict.programList), [dict.programList]);
@@ -122,6 +140,7 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
     show: (id) => {
       setShown(id);
       setNameForm(null);
+      setDeleteArmed(false);
     },
     items,
     currentId,
@@ -144,9 +163,11 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       setNameForm(null);
     },
     cancelName: () => setNameForm(null),
+    deleteArmed,
     deleteList: () => {
       if (currentId === DEFAULT_LIST) return;
-      if (!window.confirm(dict.deleteListConfirm.replace('{name}', current.name))) return;
+      if (!deleteArmed) return setDeleteArmed(true);
+      setDeleteArmed(false);
       bookmarks.deleteList(currentId);
       setShown(DEFAULT_LIST);
     },

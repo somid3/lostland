@@ -87,6 +87,7 @@ export const en: Dictionary = {
     cancel: "Cancel",
     deleteList: "Delete list",
     deleteListConfirm: "Delete the list “{name}”? Passages that are in no other list will be removed too.",
+    confirmDelete: "Confirm?",
     listEmpty: "This list is empty.",
     listsAria: "Your lists",
     removeFromList: "Remove from this list",

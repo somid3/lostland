@@ -87,6 +87,7 @@ export const hi: Dictionary = {
     cancel: "रद्द करें",
     deleteList: "सूची हटाएँ",
     deleteListConfirm: "सूची “{name}” हटाएँ? जो अंश किसी और सूची में नहीं हैं, वे भी हट जाएँगे।",
+    confirmDelete: "पुष्टि करें?",
     listEmpty: "यह सूची खाली है।",
     listsAria: "आपकी सूचियाँ",
     removeFromList: "इस सूची से हटाएँ",

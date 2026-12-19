@@ -138,6 +138,7 @@ export interface Dictionary {
     cancel: string;
     deleteList: string;
     deleteListConfirm: string;
+    confirmDelete: string;
     listEmpty: string;
     listsAria: string;
     removeFromList: string;
