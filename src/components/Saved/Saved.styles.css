@@ -8,6 +8,66 @@
   transform: scaleX(-1);
 }
 
+/* the lists: chips that wrap, the shown one pressed */
+.saved-lists {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.saved-lists .daily-chip.is-on {
+  border-color: var(--ink-900);
+  background: var(--ink-900);
+  color: var(--on-ink);
+}
+.saved-lists .daily-chip.is-on .daily-count {
+  background: var(--on-ink);
+  color: var(--ink-900);
+}
+.saved-lists bdi {
+  max-inline-size: 22ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* rename / delete the shown list: quiet text buttons under the chips */
+.saved-manage {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 0 18px;
+}
+.saved-link {
+  appearance: none;
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--ink-500);
+  font: 500 12.5px var(--font-sans);
+  text-decoration: underline;
+  text-decoration-color: var(--line-300);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.saved-link:hover {
+  color: var(--ink-900);
+}
+
+/* a list's name, new or renamed */
+.saved-name {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  max-inline-size: 460px;
+  margin: 0 auto 18px;
+}
+.saved-name .daily-chip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 .saved-empty {
   max-width: 420px;
   margin: 60px auto;

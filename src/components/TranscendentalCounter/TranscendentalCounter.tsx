@@ -83,11 +83,8 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the section header — the same wordmark-between-rules treatment as
           the Feast Cards shelf (the name is invariant, the line localizes) */}
       <header className="counter-header">
-        <div className="counter-wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          <h1 className="counter-wordmark">{dict.hub.trTitle}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{dict.hub.trTitle}</h1>
         <p className="counter-tagline">
           {dict.hub.trDesc}
           {/* (i) — what this practice is, for visitors new to the Bahá’í

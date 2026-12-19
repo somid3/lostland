@@ -1,9 +1,9 @@
 'use client';
 
 /**
- * WorldCard — one World passage: its words exactly as published, its author
- * and a link to its place in the source, with the passage's tools: add to
- * the program, save (it then appears in Saved), share as a picture or a
+ * WorldCard — one Themes passage: its words exactly as published, its author
+ * and a link to its place in the source, with the passage's tools: save
+ * (to Saved, in any of the visitor's lists), share as a picture or a
  * short video (ShareSheet, as on Daily), and — where Daily's song list has
  * them — its sung versions. Rendering only (WorldCard.logic.ts).
  *
@@ -12,6 +12,7 @@
  * dir="ltr", as on Daily.
  */
 import Link from 'next/link';
+import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { initialOf, initialSrc, splitInitial } from '@/lib/initials';
@@ -55,15 +56,8 @@ export const WorldCard = (props: WorldCardProps) => {
       )}
       <div className="daily-text" lang="en" dir="ltr">
         {passage.paras.map((para, i) => {
-          // a short opening line stands alone as a salutation, as on Daily
-          const opener = passage.paras.length > 1 && passage.paras[0].length <= 60;
-          if (opener && i === 0)
-            return (
-              <p key={i} className="daily-salutation">
-                {para}
-              </p>
-            );
-          const initial = i === (opener ? 1 : 0) ? initialOf(para) : null;
+          // the illuminated letter is always the first letter, as on Daily
+          const initial = i === 0 ? initialOf(para) : null;
           if (!initial) return <p key={i}>{para}</p>;
           // an illuminated tile stands in for the first letter, which stays
           // in the text, unseen, for copying (as on Daily)
@@ -98,21 +92,12 @@ export const WorldCard = (props: WorldCardProps) => {
             <>
               <button
                 type="button"
-                className={`daily-tool${logic.inProgram ? ' is-on' : ''}`}
-                aria-pressed={logic.inProgram}
-                aria-label={logic.inProgram ? dict.removeFromProgram : dict.addToProgram}
-                title={logic.inProgram ? dict.removeFromProgram : dict.addToProgram}
-                onClick={logic.toggleProgram}
-              >
-                <Icon d={logic.inProgram ? WORLD_ICON.added : WORLD_ICON.add} />
-              </button>
-              <button
-                type="button"
                 className={`daily-tool${logic.saved ? ' is-on' : ''}`}
                 aria-pressed={logic.saved}
-                aria-label={logic.saved ? daily.removeBookmark : daily.bookmark}
-                title={logic.saved ? daily.removeBookmark : daily.bookmark}
-                onClick={logic.toggleSaved}
+                aria-haspopup="dialog"
+                aria-label={logic.saved ? daily.changeLists : daily.bookmark}
+                title={logic.saved ? daily.changeLists : daily.bookmark}
+                onClick={logic.openSave}
               >
                 <Icon d={WORLD_ICON.bookmark} filled={logic.saved} />
               </button>
@@ -175,6 +160,8 @@ export const WorldCard = (props: WorldCardProps) => {
           </div>
         </div>
       )}
+
+      {logic.picking && <SaveLists locale={locale} entry={logic.picking} onClose={logic.closePicker} />}
 
       {logic.sharing && (
         <ShareSheet locale={locale} content={logic.sharing} filename={`lostland-${passage.id}`} onClose={logic.closeShare} />

@@ -1,0 +1,219 @@
+/* ThemeEmblem — a theme's small animated picture. Prefix: te-
+   The rules first give the FINISHED picture (what a visitor who asks for
+   less motion sees); the motions below play it from nothing, once, when
+   it scrolls into view (is-waiting holds the first frame until then). */
+
+.theme-emblem {
+  --te-rose: #a8362f;
+  --te-blue: #2e5ea8;
+  flex: none;
+  inline-size: 84px;
+  block-size: 84px;
+  overflow: visible;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+html[data-theme='dark'] .theme-emblem {
+  --te-rose: #d9736a;
+  --te-blue: #7099e2;
+}
+/* the parts that move turn and grow about their own box (never set on a
+   part placed by a transform attribute: it would move it) */
+.theme-emblem :is(.te-pop, .te-rise, .te-gather, .te-slide, .te-flicker, .te-balance, .te-lift, .te-break-low, .te-break-high, .te-settle) {
+  transform-box: fill-box;
+  transform-origin: var(--o, 50% 50%);
+}
+
+/* ---------- the finished picture ---------- */
+.te-frame {
+  stroke: var(--gold-400);
+  stroke-width: 0.9;
+  opacity: 0.7;
+}
+.te-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.te-ink {
+  stroke: var(--ink-700);
+  stroke-width: 3;
+}
+.te-ink circle.te-pop {
+  fill: var(--ink-700);
+  stroke: none;
+}
+.te-thin,
+.te-ink.te-thin {
+  stroke-width: 1.6;
+}
+.te-leaf-ink {
+  stroke: var(--gold-700);
+  stroke-width: 2.2;
+}
+.te-leaf {
+  fill: var(--gold-500);
+  stroke: none;
+}
+.te-fruit {
+  fill: var(--gold-700);
+  stroke: none;
+}
+.te-water {
+  stroke: var(--te-blue);
+  stroke-width: 3;
+}
+.te-water.te-thin {
+  stroke-width: 2;
+  opacity: 0.7;
+}
+.te-sun {
+  fill: var(--gold-400);
+  stroke: none;
+}
+.te-flame {
+  fill: var(--te-rose);
+  opacity: 0.9;
+}
+.te-flame-heart {
+  fill: var(--gold-300);
+}
+.te-hand {
+  stroke: var(--ink-700);
+  stroke-width: 2;
+}
+.te-hand-a {
+  fill: color-mix(in srgb, var(--ink-500) 45%, transparent);
+}
+.te-hand-b {
+  fill: color-mix(in srgb, var(--gold-400) 65%, transparent);
+}
+.te-ink-line {
+  stroke: var(--ink-700);
+  stroke-width: 2;
+}
+.te-spark {
+  stroke: var(--gold-500);
+  stroke-width: 2.4;
+}
+.te-people-0 { fill: var(--ink-500); }
+.te-people-1 { fill: var(--gold-500); }
+.te-people-2 { fill: var(--te-rose); }
+.te-people-3 { fill: var(--te-blue); }
+.te-gold-line {
+  stroke: var(--gold-500);
+  stroke-width: 2;
+}
+.te-wing {
+  stroke: none;
+  opacity: 0.85;
+}
+.te-wing-a { fill: var(--te-rose); }
+.te-wing-b { fill: var(--te-blue); }
+.te-node {
+  fill: var(--ink-700);
+  stroke: none;
+}
+/* parts that are gone by the end: the broken sword, the great wave */
+.te-break-low,
+.te-break-high,
+.te-settle {
+  opacity: 0;
+}
+
+/* ---------- the motions ---------- */
+.theme-emblem:is(.is-waiting, .is-playing) .te-draw {
+  animation: te-draw var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-pop {
+  animation: te-pop var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-rise {
+  animation: te-rise var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-gather {
+  animation: te-gather var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-slide {
+  animation: te-slide var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-flicker {
+  --o: 50% 100%;
+  animation: te-flicker var(--t) ease-in-out var(--d) 2 both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-balance {
+  animation: te-balance var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-lift {
+  animation: te-lift var(--t) ease-in-out var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-break-low {
+  animation: te-break-low 0.6s ease-in 1.1s both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-draw.te-break-high {
+  animation:
+    te-draw var(--t) var(--ease-out) var(--d) both,
+    te-break-high 0.6s ease-in 1.1s both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-draw.te-settle {
+  animation:
+    te-draw var(--t) var(--ease-out) var(--d) both,
+    te-settle 0.6s ease-in-out 1.15s both;
+}
+.theme-emblem.is-waiting,
+.theme-emblem.is-waiting * {
+  animation-play-state: paused !important;
+}
+
+@keyframes te-draw {
+  from { stroke-dashoffset: 1; }
+}
+@keyframes te-pop {
+  from { opacity: 0; transform: scale(0.3); }
+}
+@keyframes te-rise {
+  from { opacity: 0; transform: translateY(10px); }
+}
+@keyframes te-gather {
+  from { opacity: 0; transform: translate(var(--x), var(--y)); }
+  30% { opacity: 1; }
+}
+@keyframes te-slide {
+  from { opacity: 0; transform: translateX(var(--x)); }
+}
+@keyframes te-flicker {
+  0%, 100% { transform: none; }
+  25% { transform: scale(1.04, 1.1); }
+  50% { transform: scale(0.97, 0.93); }
+  75% { transform: scale(1.02, 1.06); }
+}
+@keyframes te-balance {
+  0% { transform: rotate(-16deg); }
+  45% { transform: rotate(7deg); }
+  72% { transform: rotate(-3deg); }
+  100% { transform: none; }
+}
+@keyframes te-lift {
+  0%, 100% { transform: none; }
+  50% { transform: translateY(-6px); }
+}
+@keyframes te-break-low {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translate(-4px, 4px) rotate(-10deg); }
+}
+@keyframes te-break-high {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translate(6px, -4px) rotate(14deg); }
+}
+@keyframes te-settle {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(8px) scaleY(0.6); }
+}
+
+/* less motion: the finished picture, at once */
+@media (prefers-reduced-motion: reduce) {
+  .theme-emblem,
+  .theme-emblem * {
+    animation: none !important;
+  }
+}

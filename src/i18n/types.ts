@@ -111,16 +111,37 @@ export interface Dictionary {
     today: string;
     /** Card actions. */
     bookmark: string;
-    removeBookmark: string;
+    /** The bookmark of a passage already saved: opens the list picker. */
+    changeLists: string;
     share: string;
     listen: string;
     stopListening: string;
     smallerText: string;
     largerText: string;
-    /** The Saved page: link/title, empty state, delete. */
+    /** The Saved page: link/title (also the default list's name), empty
+        state, delete. */
     saved: string;
     savedEmpty: string;
     remove: string;
+    /** Saved lists: the picker a bookmark opens ("Save to"), a new list's
+        field and button, Done; on Saved, renaming and deleting a list
+        ({name} is the list's name), an empty list, the aria of the list
+        switcher, and taking a passage out of the list shown. programList
+        names the list a visitor's old World program became. */
+    saveTo: string;
+    newList: string;
+    listName: string;
+    addList: string;
+    done: string;
+    renameList: string;
+    saveName: string;
+    cancel: string;
+    deleteList: string;
+    deleteListConfirm: string;
+    listEmpty: string;
+    listsAria: string;
+    removeFromList: string;
+    programList: string;
     /** Share sheet. */
     shareTitle: string;
     shareImage: string;
@@ -182,10 +203,10 @@ export interface Dictionary {
   };
 
   /**
-   * The World Today — passages from the Bahá’í writings for the events of
-   * our time (/[locale]/world), set in two columns: forces of
-   * disintegration and forces of integration. Also the devotional program
-   * built from them. {date} is a date already written the locale's way.
+   * Themes (formerly The World Today) — passages from the Bahá’í writings
+   * for the themes and events of our time (/[locale]/themes), set in two
+   * columns: forces of disintegration and forces of integration. {date} is
+   * a date already written the locale's way.
    */
   world: {
     /** Section name: the page heading and browser title. */
@@ -199,7 +220,6 @@ export interface Dictionary {
     /** Browser titles, and the description of the World page. */
     metaTitle: string;
     metaDescription: string;
-    programMetaTitle: string;
     /** The two columns: aria of the pair, then each column's heading and
         the plain line under it. */
     forcesAria: string;
@@ -222,29 +242,12 @@ export interface Dictionary {
     quoteLabel: string;
     prayerLabel: string;
     storyLabel: string;
-    /** Card tools and the source link. */
-    addToProgram: string;
-    removeFromProgram: string;
+    /** The source link. */
     openSource: string;
     excerpt: string;
     /** Footer: the texts are in English ('' in en), quoted word for word. */
     englishNote: string;
     sourceNote: string;
-    /** The program page: passages for a devotional gathering. */
-    program: string;
-    programTagline: string;
-    programEmpty: string;
-    findPassages: string;
-    moveUp: string;
-    moveDown: string;
-    print: string;
-    shareLink: string;
-    linkCopied: string;
-    /** A program opened from someone else's link. */
-    sharedTitle: string;
-    keepShared: string;
-    replaceNote: string;
-    unknownNote: string;
   };
 
   /** v4 (FR-41.2/41.4) — cross-section navigation labels. */

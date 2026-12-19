@@ -932,13 +932,6 @@
   box-shadow: var(--shadow-1);
 }
 
-/* a short opening line ("O My Friends!") stands alone, centred, as a
-   salutation; the illuminated letter opens the paragraph after it */
-.daily-text p.daily-salutation {
-  text-align: center;
-  margin-bottom: 0.9em;
-}
-
 /* ---------------- reading language ---------------- */
 /* the "Read in" menu: a quiet chip under the tool row */
 .daily-readin {

@@ -76,7 +76,7 @@ export const SourceCode = ({ locale }: SourceCodeProps) => {
       <SectionNav locale={locale} active="hub" variant="full" />
       <main className="sc-body">
         <header className="sc-header">
-          <h1 className="sc-title">{t.title}</h1>
+          <h1 className="visually-hidden">{t.title}</h1>
           <p className="sc-intro">{t.intro}</p>
           <div className="sc-actions">
             <a className="btn btn-primary sc-btn" href={view.repoUrl} target="_blank" rel="noopener noreferrer">

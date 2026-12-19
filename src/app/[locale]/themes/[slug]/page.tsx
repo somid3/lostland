@@ -1,5 +1,5 @@
 /**
- * Route "/[locale]/world/[slug]" — a World theme or event: an event shows
+ * Route "/[locale]/themes/[slug]" — a World theme or event: an event shows
  * its theme's passages under its own title and dates. Every theme and
  * event is built ahead of time in every locale; an unknown slug is the
  * localized Not Found.

@@ -24,6 +24,7 @@ import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
 import { useBookmarks } from '@/lib/bookmarks';
+import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
 import type { SongMatch } from '@/lib/daily-texts';
@@ -117,7 +118,12 @@ export interface DailyLogic {
   /** Bookmarks. */
   savedCount: number;
   isSaved: (kind: Kind) => boolean;
+  /** Saves the card's text to the default list (if it is new) and opens
+   *  the list picker. */
   toggleSaved: (kind: Kind) => void;
+  /** The passage the list picker is open for, if any. */
+  picking: NewBookmark | null;
+  closePicker: () => void;
   /** True for the card whose Save was just pressed: only its folded corner
    *  turns over in motion. A card that loads saved, or another day or prayer
    *  length shown in its place, is folded (or not) at once. */
@@ -390,10 +396,17 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   );
   const isSaved = (kind: Kind) =>
     !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
+  const [picking, setPicking] = useState<NewBookmark | null>(null);
+  /* a first tap saves to the default list at once (the corner turns over);
+     the picker then offers the visitor's other lists */
+  const openSave = (next: NewBookmark, kind?: Kind) => {
+    if (kind && !bookmarks.has(next)) setTurning(kind);
+    bookmarks.save(next);
+    setPicking(next);
+  };
   const toggleSaved = (kind: Kind) => {
     if (!ready) return;
-    setTurning(kind);
-    bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
+    openSave(entry(kind, whole(ready.pair[kind]), false), kind);
   };
   /* another day's cards arrive at rest, already folded or not (a new prayer
      length does the same, in setPrayerLength) */
@@ -546,10 +559,12 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     savedCount: bookmarks.items.length,
     isSaved,
     toggleSaved,
+    picking,
+    closePicker: useCallback(() => setPicking(null), []),
     isTurning: (kind) => turning === kind,
     selection,
     saveSelection: () => {
-      if (selection && ready) bookmarks.toggle(entry(selection.kind, selection.text, true));
+      if (selection && ready) openSave(entry(selection.kind, selection.text, true));
       clearSelection();
     },
     shareSelection: () => {

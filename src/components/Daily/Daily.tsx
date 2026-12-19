@@ -16,6 +16,7 @@ import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
 import { FreeInitial } from '@/components/FreeInitial';
+import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
@@ -157,7 +158,7 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
           pressing it again turns it back. It comes before the card, so the
           keyboard meets it first, as the eye does; its description names
           the card. */}
-      <button type="button" className="daily-save" aria-pressed={saved} aria-label={saved ? dict.removeBookmark : dict.bookmark} aria-describedby={`daily-label-${kind}`} title={saved ? dict.removeBookmark : dict.bookmark} onClick={() => logic.toggleSaved(kind)}>
+      <button type="button" className="daily-save" aria-pressed={saved} aria-haspopup="dialog" aria-label={saved ? dict.changeLists : dict.bookmark} aria-describedby={`daily-label-${kind}`} title={saved ? dict.changeLists : dict.bookmark} onClick={() => logic.toggleSaved(kind)}>
         <Icon d={ICON.bookmark} filled={saved} />
       </button>
       <section className={`daily-card daily-card--${kind}`}>
@@ -184,20 +185,11 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
         )}
         <div className={`daily-text${lit ? ' is-lit' : ''}`} lang={lang} dir={dir} data-daily-text={kind}>
           {text.paras.map((para, i) => {
-            // A short opening line ("O My Friends!", "He is God!") stands
-            // alone as a centred salutation; the illuminated letter then
-            // opens the first full paragraph, where it has lines to sit in.
-            const opener = text.paras.length > 1 && text.paras[0].length <= 60;
-            if (opener && i === 0)
-              return (
-                <p key={i} className="daily-salutation">
-                  {songMark(i)}
-                  {words(i, para)}
-                </p>
-              );
+            // The illuminated letter is always the text's very first letter,
+            // even when the opening line is short ("O My Friends!").
             // the free letter (with any opening ¡ ¿ or quotation mark) or the tile's
             const free = logic.initialStyle === 'free';
-            const initial = i === (opener ? 1 : 0) ? (free ? freeLetterOf(para) : initialOf(para)) : null;
+            const initial = i === 0 ? (free ? freeLetterOf(para) : initialOf(para)) : null;
             if (!initial)
               return (
                 <p key={i}>
@@ -296,11 +288,8 @@ export const Daily = (props: DailyProps) => {
   return (
     <main className="daily-body" style={{ '--daily-scale': sizeScale(logic.size) } as React.CSSProperties}>
       <header className="daily-header">
-        <div className="daily-wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          <h1 className="daily-wordmark">{full.hub.dyTitle}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
         <p className="daily-tagline">{full.hub.dyDesc}</p>
       </header>
 
@@ -587,6 +576,8 @@ export const Daily = (props: DailyProps) => {
           </button>
         </div>
       )}
+
+      {logic.picking && <SaveLists locale={props.locale} entry={logic.picking} onClose={logic.closePicker} />}
 
       {logic.sharing && (
         <ShareSheet locale={props.locale} content={logic.sharing} filename="lostland-daily" onClose={logic.closeShare} />

@@ -22,6 +22,7 @@ export function indexView(locale: Locale, dict: Dictionary): WorldIndexView {
       force,
       ...words[force],
       themes: themesOfForce(force).map((theme) => ({
+        slug: theme.slug,
         title: localTitle(theme.title, locale),
         href: worldTopicHref(locale, theme.slug),
         events: eventsOf(theme.slug).map((event) => ({

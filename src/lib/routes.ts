@@ -49,20 +49,16 @@ export function suggestSongHref(locale: Locale): string {
   return `/${locale}/suggest-song`;
 }
 
-/** World — passages from the Bahá’í writings for lasting world events. */
+/** Themes (the section once called World) — passages from the Bahá’í
+ *  writings for the themes and events of our time. The function keeps its
+ *  old name; the address is /themes. */
 export function worldHref(locale: Locale): string {
-  return `/${locale}/world`;
+  return `/${locale}/themes`;
 }
 
-/** A World theme or event page (the two share /world/[slug]). */
+/** A theme or event page (the two share /themes/[slug]). */
 export function worldTopicHref(locale: Locale, slug: string): string {
-  return `/${locale}/world/${slug}`;
-}
-
-/** The devotional program built from World passages. Given passage ids, the
- *  link carries that program itself ("?p=w-q1.w-p2"), for sharing. */
-export function worldProgramHref(locale: Locale, ids: readonly string[] = []): string {
-  return `/${locale}/world/program${ids.length ? `?p=${ids.join('.')}` : ''}`;
+  return `/${locale}/themes/${slug}`;
 }
 
 /** "Download source code" — how to get Lostland's code and host a copy.

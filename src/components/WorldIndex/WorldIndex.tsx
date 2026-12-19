@@ -1,11 +1,10 @@
 /**
- * WorldIndex — the World page (/[locale]/world): quotes, prayers and
+ * WorldIndex — the Themes page (/[locale]/themes): quotes, prayers and
  * stories from the Bahá’í writings for the events of our time, set in two
  * columns, the writings' own pair of processes: forces of disintegration
  * and forces of integration. Each column lists its themes, and under a
  * theme its events; every link opens that theme's or event's page.
- * Rendering only (WorldIndex.logic.ts); a server component with one client
- * island, the link to the program.
+ * Rendering only (WorldIndex.logic.ts); a server component.
  *
  * Wide screens set the columns side by side, the first at the reading side
  * (the right in fa and ar). On phones they stack, and a two-button bar at
@@ -13,7 +12,7 @@
  * neither sits unseen below the other.
  */
 import Link from 'next/link';
-import { WorldProgramChip } from '@/components/WorldProgramChip';
+import { ThemeEmblem } from '@/components/ThemeEmblem';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { WORLD_ICON } from '@/lib/world-icons';
 import { indexView } from './WorldIndex.logic';
@@ -30,6 +29,7 @@ const Go = () => (
 const Theme = ({ theme, eventsLabel }: { theme: WorldIndexTheme; eventsLabel: string }) => (
   <li className="windex-theme">
     <Link className="windex-row" href={theme.href}>
+      <ThemeEmblem slug={theme.slug} className="windex-emblem" />
       <span className="windex-row-title">{theme.title}</span>
       <Go />
     </Link>
@@ -56,17 +56,10 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
   return (
     <main className="daily-body windex">
       <header className="daily-header">
-        <div className="daily-wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          <h1 className="daily-wordmark">{dict.title}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{dict.title}</h1>
         <p className="daily-tagline">{dict.tagline}</p>
       </header>
-
-      <div className="windex-bar">
-        <WorldProgramChip locale={locale} />
-      </div>
 
       {/* phones: both columns' names at once, each a jump to its column */}
       <nav className="windex-jump" aria-label={dict.forcesAria}>
