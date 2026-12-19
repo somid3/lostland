@@ -90,10 +90,12 @@
 .saved-field:hover {
   border-color: var(--ink-400);
 }
+.saved-field:focus,
 .saved-field:focus-visible {
-  border-color: var(--ink-900);
-  outline: 2px solid var(--gold-500);
-  outline-offset: 1px;
+  /* while typing: the border itself turns gold, one clean line */
+  border-color: var(--gold-500);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--gold-500);
 }
 .saved-name .daily-chip:disabled {
   opacity: 0.5;
