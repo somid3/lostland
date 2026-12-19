@@ -24,7 +24,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
-import { feastCardsHref, meditationHref, musicHref, savedHref, suggestSongHref, worldHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, musicHref, suggestSongHref, worldHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
@@ -347,11 +347,6 @@ export const Daily = (props: DailyProps) => {
               <Icon d={ICON.down} />
             </span>
           </div>
-          <Link className="daily-chip" href={savedHref(props.locale)}>
-            <Icon d={ICON.bookmark} />
-            <span className="daily-chip-label">{dict.saved}</span>
-            {logic.savedCount > 0 && <span className="daily-count">{logic.savedCount}</span>}
-          </Link>
         </div>
       </div>
 

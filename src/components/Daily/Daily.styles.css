@@ -1374,8 +1374,7 @@ html[data-theme='dark'] .daily-songmark:focus-visible {
     max-width: 128px;
     text-overflow: ellipsis;
   }
-  .daily-readin label,
-  .daily-bar-side--end .daily-chip-label {
+  .daily-readin label {
     position: absolute;
     width: 1px;
     height: 1px;

@@ -116,7 +116,6 @@ export interface DailyLogic {
    *  default), or the painted tile (?initial=tile in the address). */
   initialStyle: InitialStyle;
   /** Bookmarks. */
-  savedCount: number;
   isSaved: (kind: Kind) => boolean;
   /** Saves the card's text to the default list (if it is new) and opens
    *  the list picker. */
@@ -564,7 +563,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(kind);
     },
     initialStyle,
-    savedCount: bookmarks.items.length,
     isSaved,
     toggleSaved,
     picking,
