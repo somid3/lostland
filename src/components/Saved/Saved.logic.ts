@@ -4,7 +4,12 @@
  * Saved logic — the visitor's saved passages (lib/bookmarks, kept on this
  * device), gathered in lists: which list is shown, making, renaming and
  * deleting lists, taking a passage out of the list shown, and the share
- * sheet for any one passage. A World program kept from before becomes a
+ * sheet for any one passage.
+ *
+ * The folded corner unsaves a passage from the list shown, but the passage
+ * stays on the page, its corner unfolded, so a mistaken tap can be undone
+ * with another tap. It leaves the page only with the next visit (or the
+ * trash button, which takes it away at once). A World program kept from before becomes a
  * list of its own the first time Saved opens (lib/program-to-list).
  */
 import { useCallback, useEffect, useState } from 'react';
@@ -31,15 +36,27 @@ export interface NameForm {
   value: string;
 }
 
+/** A passage on the page: saved in the list shown, or just unsaved. */
+export interface SavedItem {
+  item: Bookmark;
+  /** Stable while it is unsaved and saved again (its id may change). */
+  key: string;
+  saved: boolean;
+  turning: boolean;
+}
+
 export interface SavedLogic {
   tabs: SavedListTab[];
   /** The list shown. */
   current: SavedListTab;
   isDefault: boolean;
   show: (id: string) => void;
-  /** The passages in the list shown, newest first. */
-  items: Bookmark[];
-  removeFromList: (id: string) => void;
+  /** The passages in the list shown, newest first, with any just unsaved. */
+  items: SavedItem[];
+  /** The folded corner: unsaves (the passage stays) or saves it again. */
+  toggleSaved: (entry: SavedItem) => void;
+  /** The trash button: takes the passage off the page at once. */
+  removeFromList: (entry: SavedItem) => void;
   nameForm: NameForm | null;
   startNew: () => void;
   startRename: () => void;
@@ -47,10 +64,6 @@ export interface SavedLogic {
   submitName: (e: FormEvent) => void;
   cancelName: () => void;
   deleteList: () => void;
-  /** The passage whose lists are being changed (its folded corner). */
-  picking: Bookmark | null;
-  openLists: (item: Bookmark) => void;
-  closePicker: () => void;
   sharing: ShareContent | null;
   share: (item: Bookmark) => void;
   closeShare: () => void;
@@ -65,13 +78,18 @@ export const savedLang = (item: Bookmark) => {
   return { lang, dir: dirOf(lang) };
 };
 
+/** One passage, whatever its id: its words and their source. */
+const keyOf = (b: Bookmark) => `${b.source}\n${b.text}`;
+
 export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   const dict = getDictionary(locale).daily;
   const bookmarks = useBookmarks();
   const [shown, setShown] = useState(DEFAULT_LIST);
   const [nameForm, setNameForm] = useState<NameForm | null>(null);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
-  const [picking, setPicking] = useState<Bookmark | null>(null);
+  // passages unsaved on this visit, each with the list it was taken from
+  const [unsaved, setUnsaved] = useState<{ item: Bookmark; list: string }[]>([]);
+  const [turning, setTurning] = useState('');
 
   useEffect(() => moveProgramToList(dict.programList), [dict.programList]);
 
@@ -86,6 +104,16 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   for (const t of tabs) t.current = t.id === currentId;
   const current = tabs.find((t) => t.current) ?? tabs[0];
 
+  const inList = bookmarks.items.filter((b) => listsOf(b).includes(currentId));
+  const savedKeys = new Set(inList.map(keyOf));
+  const items: SavedItem[] = [
+    ...inList.map((item) => ({ item, saved: true })),
+    ...unsaved.filter((u) => u.list === currentId && !savedKeys.has(keyOf(u.item))).map((u) => ({ item: u.item, saved: false })),
+  ]
+    .sort((a, b) => b.item.savedAt - a.item.savedAt)
+    .map((e) => ({ ...e, key: keyOf(e.item), turning: turning === keyOf(e.item) }));
+  const forget = (key: string) => setUnsaved((list) => list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)));
+
   return {
     tabs,
     current,
@@ -94,8 +122,21 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       setShown(id);
       setNameForm(null);
     },
-    items: bookmarks.items.filter((b) => listsOf(b).includes(currentId)),
-    removeFromList: (id) => bookmarks.removeFromList(id, currentId),
+    items,
+    toggleSaved: ({ item, key, saved }) => {
+      setTurning(key);
+      if (saved) {
+        setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)), { item, list: currentId }]);
+        bookmarks.removeFromList(item.id, currentId);
+      } else {
+        bookmarks.setInList(item, currentId, true);
+        forget(key);
+      }
+    },
+    removeFromList: ({ item, key, saved }) => {
+      if (saved) bookmarks.removeFromList(item.id, currentId);
+      forget(key);
+    },
     nameForm,
     startNew: () => setNameForm({ mode: 'new', value: '' }),
     startRename: () => setNameForm({ mode: 'rename', value: current.name }),
@@ -116,9 +157,6 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       bookmarks.deleteList(currentId);
       setShown(DEFAULT_LIST);
     },
-    picking,
-    openLists: setPicking,
-    closePicker: useCallback(() => setPicking(null), []),
     sharing,
     share: (item) =>
       setSharing({

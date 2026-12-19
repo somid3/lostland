@@ -131,12 +131,20 @@ export function createList(name: string): string {
   return id;
 }
 
-/** Puts the passage in a list (saving it if it is new) or takes it out. */
-export function setInList(entry: NewBookmark, listId: string, on: boolean): void {
+/**
+ * Puts the passage in a list (saving it if it is new) or takes it out. A
+ * passage put back after being taken out keeps the time it was first saved
+ * (its savedAt), so it returns to its place rather than to the top.
+ */
+export function setInList(entry: NewBookmark & { savedAt?: number }, listId: string, on: boolean): void {
   const all = read();
   const existing = all.find((b) => same(b, entry));
   if (!existing) {
-    if (on) write([{ ...entry, id: newId(), savedAt: Date.now(), lists: [listId] }, ...all]);
+    if (on) {
+      const added: Bookmark = { ...entry, id: newId(), savedAt: entry.savedAt ?? Date.now(), lists: [listId] };
+      // newest first, so a passage put back sits where it was
+      write([...all, added].sort((a, b) => b.savedAt - a.savedAt));
+    }
     return;
   }
   const now = listsOf(existing);
@@ -156,7 +164,7 @@ export interface BookmarksApi {
   /** Saves the passage in the default list (if it is not saved yet). */
   save: (entry: NewBookmark) => void;
   /** Puts the passage in a list, or takes it out of one. */
-  setInList: (entry: NewBookmark, listId: string, on: boolean) => void;
+  setInList: (entry: NewBookmark & { savedAt?: number }, listId: string, on: boolean) => void;
   /** Takes a saved passage out of one list. */
   removeFromList: (id: string, listId: string) => void;
   /** Adds a list; returns its id ('' if the name is empty). */

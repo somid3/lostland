@@ -9,7 +9,6 @@
  */
 import { ICON } from '@/components/Daily/Daily';
 import { PassageCard } from '@/components/PassageCard';
-import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { LIST_NAME_MAX } from '@/lib/bookmarks';
@@ -97,64 +96,64 @@ export const Saved = ({ locale }: SavedProps) => {
       {logic.items.length === 0 ? (
         <p className="saved-empty">{logic.isDefault && logic.tabs.length === 1 ? dict.savedEmpty : dict.listEmpty}</p>
       ) : (
-        logic.items.map((item) => (
+        logic.items.map((entry) => (
           // the same card as Daily and Themes (PassageCard); its folded
-          // corner opens the lists the passage is in
+          // corner unsaves the passage, which stays here until the next
+          // visit, so another tap puts it back
           <PassageCard
-            key={item.id}
-            id={`saved-${item.id}`}
-            kind={item.kind}
+            key={entry.key}
+            id={`saved-${entry.item.id}`}
+            kind={entry.item.kind}
             label={
               <>
-                {item.kind === 'quote' ? dict.quoteLabel : item.kind === 'prayer' ? dict.prayerLabel : full.world.storyLabel}
-                {item.dateLabel && (
+                {entry.item.kind === 'quote' ? dict.quoteLabel : entry.item.kind === 'prayer' ? dict.prayerLabel : full.world.storyLabel}
+                {entry.item.dateLabel && (
                   <span className="saved-date" lang="en" dir="ltr">
                     {' · '}
-                    {item.dateLabel}
+                    {entry.item.dateLabel}
                   </span>
                 )}
               </>
             }
-            paras={item.text.split(/\n+/)}
-            {...savedLang(item)}
-            saved
-            onSave={() => logic.openLists(item)}
-            saveLabel={dict.changeLists}
+            paras={entry.item.text.split(/\n+/)}
+            {...savedLang(entry.item)}
+            saved={entry.saved}
+            turning={entry.turning}
+            onSave={() => logic.toggleSaved(entry)}
+            saveLabel={entry.saved ? dict.removeFromList : dict.bookmark}
             tools={
               <>
-                <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(item)}>
+                <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(entry.item)}>
                   <Icon d={ICON.share} />
                 </button>
-                <button type="button" className="daily-tool" aria-label={dict.removeFromList} title={dict.removeFromList} onClick={() => logic.removeFromList(item.id)}>
+                <button type="button" className="daily-tool" aria-label={dict.removeFromList} title={dict.removeFromList} onClick={() => logic.removeFromList(entry)}>
                   <Icon d={ICON.trash} />
                 </button>
               </>
             }
             credit={
               <>
-                <span className="daily-author" {...savedLang(item)}>
-                  {item.author}
+                <span className="daily-author" {...savedLang(entry.item)}>
+                  {entry.item.author}
                 </span>
                 <span className="daily-source">
                   {/* passages saved from Themes link to their place in the source */}
-                  <bdi {...savedLang(item)}>
-                    {item.url ? (
-                      <a className="passage-source-link" href={item.url} target="_blank" rel="noopener noreferrer">
-                        {item.source}
+                  <bdi {...savedLang(entry.item)}>
+                    {entry.item.url ? (
+                      <a className="passage-source-link" href={entry.item.url} target="_blank" rel="noopener noreferrer">
+                        {entry.item.source}
                       </a>
                     ) : (
-                      item.source
+                      entry.item.source
                     )}
                   </bdi>
-                  {item.partial ? ` (${dict.excerpt})` : ''}
+                  {entry.item.partial ? ` (${dict.excerpt})` : ''}
                 </span>
               </>
             }
           />
         ))
       )}
-
-      {logic.picking && <SaveLists locale={locale} entry={logic.picking} onClose={logic.closePicker} />}
 
       {logic.sharing && (
         <ShareSheet locale={locale} content={logic.sharing} filename="lostland-saved" onClose={logic.closeShare} />

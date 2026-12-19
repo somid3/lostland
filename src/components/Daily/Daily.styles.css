@@ -465,6 +465,9 @@
 }
 
 .daily-text {
+  /* holds the illuminated letter, so a passage shorter than the letter
+     still has its credit row below it, not beside it */
+  display: flow-root;
   font-family: var(--font-serif);
   color: var(--ink-900);
   text-align: start;
