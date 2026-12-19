@@ -147,7 +147,7 @@ export const en: Dictionary = {
     doorTitle: "Themes",
     door: "Bahá’í writings on the great themes of our time.",
     nav: "Themes",
-    tagline: "Passages from the Bahá’í writings on the themes and events of our time, to read and to share.",
+    tagline: "Passages from the Bahá’í writings on the themes and events of our time.",
     metaTitle: "Themes — Lostland",
     metaDescription: "Passages from the Bahá’í writings on the themes and events of our time, set beside the forces of disintegration and of integration: to read and to share.",
     forcesAria: "Forces at work in the world today",

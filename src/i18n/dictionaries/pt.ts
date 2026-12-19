@@ -148,7 +148,7 @@ export const pt: Dictionary = {
     doorTitle: "Temas",
     door: "Escritos bahá’ís sobre os grandes temas do nosso tempo.",
     nav: "Temas",
-    tagline: "Passagens dos escritos bahá’ís sobre os temas e acontecimentos do nosso tempo, para ler e para compartilhar.",
+    tagline: "Passagens dos escritos bahá’ís sobre os temas e acontecimentos do nosso tempo.",
     metaTitle: "Temas — Lostland",
     metaDescription: "Passagens dos escritos bahá’ís sobre os temas e acontecimentos do nosso tempo, ao lado das forças de desintegração e de integração: para ler e para compartilhar.",
     forcesAria: "Forças em ação no mundo hoje",

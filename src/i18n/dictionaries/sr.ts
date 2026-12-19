@@ -148,7 +148,7 @@ export const sr: Dictionary = {
     doorTitle: "Teme",
     door: "Bahá’í spisi o velikim temama našeg vremena.",
     nav: "Teme",
-    tagline: "Odlomci iz bahá’í spisa o temama i događajima našeg vremena, za čitanje i za deljenje.",
+    tagline: "Odlomci iz bahá’í spisa o temama i događajima našeg vremena.",
     metaTitle: "Teme — Lostland",
     metaDescription: "Odlomci iz bahá’í spisa o temama i događajima našeg vremena, uz sile dezintegracije i sile integracije: za čitanje i za deljenje.",
     forcesAria: "Sile na delu u svetu danas",
