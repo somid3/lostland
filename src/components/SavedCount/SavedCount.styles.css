@@ -1,0 +1,16 @@
+/* SavedCount — the count pill on the Saved link. Prefix: saved-count.
+   Ink on paper; inverted when the link is the active (ink) pill. */
+.saved-count {
+  min-inline-size: 18px;
+  padding: 1px 5px;
+  border-radius: var(--radius-pill);
+  background: var(--ink-900);
+  color: var(--on-ink);
+  font: 600 11px/1.45 var(--font-sans);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.is-active > .saved-count {
+  background: var(--on-ink);
+  color: var(--ink-900);
+}

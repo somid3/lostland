@@ -20,6 +20,7 @@
  */
 import Link from 'next/link';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { SavedCount } from '@/components/SavedCount';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { hubHref } from '@/lib/routes';
@@ -80,6 +81,8 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
             <path d="M4 2.5h8v11.5l-4-3-4 3z" />
           </svg>
           <span className="snav-saved-label">{saved.label}</span>
+          {/* how many are saved: a client island, read after mount */}
+          <SavedCount />
         </Link>
         <ThemeToggle label={dict.nav.themeToggle} />
         <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
