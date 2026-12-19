@@ -23,7 +23,6 @@ import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
-import { DEFAULT_LIST, useBookmarks } from '@/lib/bookmarks';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
@@ -116,18 +115,11 @@ export interface DailyLogic {
    *  default), or the painted tile (?initial=tile in the address). */
   initialStyle: InitialStyle;
   /** Bookmarks. */
-  isSaved: (kind: Kind) => boolean;
-  /** Saves the card's text to the default list (if it is new) and opens
-   *  the list picker. */
-  toggleSaved: (kind: Kind) => void;
-  /** The passage the list picker is open for, if any. */
-  /** The passage whose lists panel is open, and on which card. */
+  /** A text as it is saved (the card saves it: PassageCard.logic). */
+  entryFor: (kind: Kind) => NewBookmark | null;
+  /** A selection being saved: its words, and the card whose panel opens. */
   picking: { entry: NewBookmark; kind: Kind } | null;
   closePicker: () => void;
-  /** True for the card whose Save was just pressed: only its folded corner
-   *  turns over in motion. A card that loads saved, or another day or prayer
-   *  length shown in its place, is folded (or not) at once. */
-  isTurning: (kind: Kind) => boolean;
   /** Selection toolbar. */
   selection: SelectionBar | null;
   saveSelection: () => void;
@@ -237,8 +229,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [sourceOpen, setSourceOpen] = useState<Kind | null>(null);
   const [picked, setPicked] = useState<PrayerLength | null>(null);
   useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
-  const bookmarks = useBookmarks();
-  const [turning, setTurning] = useState<Kind | null>(null);
   const initialStyle = useSyncExternalStore(noSubscribe, styleInAddress, defaultStyle);
   const hideTimer = useRef<number | undefined>(undefined);
 
@@ -394,31 +384,10 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     },
     [ready, art, bahaiLabel],
   );
-  const isSaved = (kind: Kind) =>
-    !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
   const [picking, setPicking] = useState<{ entry: NewBookmark; kind: Kind } | null>(null);
-  /* saving puts the passage in the default list at once (the corner turns
-     over) and opens the lists panel at the corner, for the other lists */
-  const openSave = (next: NewBookmark, kind: Kind, turn: boolean) => {
-    if (turn && !bookmarks.has(next)) setTurning(kind);
-    bookmarks.save(next);
-    setPicking({ entry: next, kind });
-  };
-  /* the corner of a saved passage takes it out of the default list, with
-     no panel, unless it is in other lists too: then the panel opens so
-     those can be unticked */
-  const toggleSaved = (kind: Kind) => {
-    if (!ready) return;
-    const next = entry(kind, whole(ready.pair[kind]), false);
-    if (!bookmarks.has(next)) return openSave(next, kind, true);
-    const others = bookmarks.listsFor(next).filter((l) => l !== DEFAULT_LIST);
-    bookmarks.setInList(next, DEFAULT_LIST, false);
-    setPicking(others.length ? { entry: next, kind } : null);
-  };
   /* another day's cards arrive at rest, already folded or not (a new prayer
      length does the same, in setPrayerLength) */
   const browse = (next: (o: number) => number) => {
-    setTurning(null);
     setOffset(next);
   };
   /* a month back or on: the same day number in the neighbouring Bahá'í month.
@@ -519,7 +488,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
-      setTurning(null);
     },
     creditFor: (kind) => (ready ? creditOf(ready.pair[kind], ready.lang) : null),
     siteLink: (ready && dailyLanguage(ready.lang)?.siteLink) || null,
@@ -535,7 +503,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
-      setTurning(null);
     },
     songFor: (kind) => (songs[kind].length ? songs[kind] : null),
     sungMarks: (kind) => new Set(songs[kind].flatMap((m) => m.marks)),
@@ -563,14 +530,12 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(kind);
     },
     initialStyle,
-    isSaved,
-    toggleSaved,
+    entryFor: (kind) => (ready ? entry(kind, whole(ready.pair[kind]), false) : null),
     picking,
     closePicker: useCallback(() => setPicking(null), []),
-    isTurning: (kind) => turning === kind,
     selection,
     saveSelection: () => {
-      if (selection && ready) openSave(entry(selection.kind, selection.text, true), selection.kind, false);
+      if (selection && ready) setPicking({ entry: entry(selection.kind, selection.text, true), kind: selection.kind });
       clearSelection();
     },
     shareSelection: () => {

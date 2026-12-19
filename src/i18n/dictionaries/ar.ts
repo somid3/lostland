@@ -93,6 +93,7 @@ export const ar: Dictionary = {
     listEmpty: "هذه القائمة فارغة.",
     listsAria: "قوائمك",
     removeFromList: "إزالة من هذه القائمة",
+    removedFrom: "أُزيل من «{name}»",
     programList: "البرنامج",
     shareTitle: "مشاركة هذا النص",
     shareImage: "مشاركة صورة",

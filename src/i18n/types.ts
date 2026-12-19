@@ -141,6 +141,7 @@ export interface Dictionary {
     listEmpty: string;
     listsAria: string;
     removeFromList: string;
+    removedFrom: string;
     programList: string;
     /** Share sheet. */
     shareTitle: string;

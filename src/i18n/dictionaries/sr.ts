@@ -90,6 +90,7 @@ export const sr: Dictionary = {
     listEmpty: "Ova lista je prazna.",
     listsAria: "Tvoje liste",
     removeFromList: "Ukloni iz ove liste",
+    removedFrom: "Uklonjeno iz „{name}“",
     programList: "Program",
     shareTitle: "Podeli ovaj odlomak",
     shareImage: "Podeli sliku",

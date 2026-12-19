@@ -88,6 +88,7 @@ export const es: Dictionary = {
     listEmpty: "Esta lista está vacía.",
     listsAria: "Tus listas",
     removeFromList: "Quitar de esta lista",
+    removedFrom: "Quitado de «{name}»",
     programList: "Programa",
     shareTitle: "Compartir este pasaje",
     shareImage: "Compartir imagen",

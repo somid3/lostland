@@ -90,6 +90,7 @@ export const hi: Dictionary = {
     listEmpty: "यह सूची खाली है।",
     listsAria: "आपकी सूचियाँ",
     removeFromList: "इस सूची से हटाएँ",
+    removedFrom: "“{name}” से हटाया गया",
     programList: "कार्यक्रम",
     shareTitle: "यह अंश साझा करें",
     shareImage: "चित्र साझा करें",

@@ -12,7 +12,6 @@
  */
 import Link from 'next/link';
 import { PassageCard } from '@/components/PassageCard';
-import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { WORLD_ICON } from '@/lib/world-icons';
@@ -43,11 +42,8 @@ export const WorldCard = (props: WorldCardProps) => {
       paras={passage.paras}
       lang="en"
       dir="ltr"
-      saved={logic.saved}
-      turning={logic.turning}
-      onSave={logic.openSave}
-      lists={logic.picking ? <SaveLists locale={locale} entry={logic.picking} onClose={logic.closePicker} /> : undefined}
-      saveLabel={logic.saved ? daily.changeLists : daily.bookmark}
+      locale={locale}
+      entry={logic.entry}
       tools={
         tools ?? (
           <>

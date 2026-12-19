@@ -42,7 +42,6 @@ export interface SavedItem {
   /** Stable while it is unsaved and saved again (its id may change). */
   key: string;
   saved: boolean;
-  turning: boolean;
 }
 
 export interface SavedLogic {
@@ -53,11 +52,11 @@ export interface SavedLogic {
   show: (id: string) => void;
   /** The passages in the list shown, newest first, with any just unsaved. */
   items: SavedItem[];
-  /** The folded corner: unsaves (the passage stays) or saves it again. */
-  toggleSaved: (entry: SavedItem) => void;
-  /** The passage whose lists panel is open (by its key). */
-  picking: string;
-  closePicker: () => void;
+  /** The list shown, which the cards' corners save to and unsave from. */
+  currentId: string;
+  /** A card's corner took the passage out of the list shown: it stays on
+   *  the page, unfolded, until the next visit. */
+  keep: (item: Bookmark) => void;
   /** The trash button: takes the passage off the page at once. */
   removeFromList: (entry: SavedItem) => void;
   nameForm: NameForm | null;
@@ -92,8 +91,6 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   // passages unsaved on this visit, each with the list it was taken from
   const [unsaved, setUnsaved] = useState<{ item: Bookmark; list: string }[]>([]);
-  const [turning, setTurning] = useState('');
-  const [picking, setPicking] = useState('');
 
   useEffect(() => moveProgramToList(dict.programList), [dict.programList]);
 
@@ -115,7 +112,7 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
     ...unsaved.filter((u) => u.list === currentId && !savedKeys.has(keyOf(u.item))).map((u) => ({ item: u.item, saved: false })),
   ]
     .sort((a, b) => b.item.savedAt - a.item.savedAt)
-    .map((e) => ({ ...e, key: keyOf(e.item), turning: turning === keyOf(e.item) }));
+    .map((e) => ({ ...e, key: keyOf(e.item) }));
   const forget = (key: string) => setUnsaved((list) => list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)));
 
   return {
@@ -127,21 +124,8 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       setNameForm(null);
     },
     items,
-    toggleSaved: ({ item, key, saved }) => {
-      setTurning(key);
-      if (saved) {
-        setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)), { item, list: currentId }]);
-        bookmarks.removeFromList(item.id, currentId);
-        // in other lists too: the panel opens, so those can be unticked
-        setPicking(listsOf(item).some((l) => l !== currentId) ? key : '');
-      } else {
-        bookmarks.setInList(item, currentId, true);
-        forget(key);
-        setPicking('');
-      }
-    },
-    picking,
-    closePicker: useCallback(() => setPicking(''), []),
+    currentId,
+    keep: (item) => setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === keyOf(item))), { item, list: currentId }]),
     removeFromList: ({ item, key, saved }) => {
       if (saved) bookmarks.removeFromList(item.id, currentId);
       forget(key);

@@ -8,7 +8,6 @@
  * two pages read as one place; its own rules are prefixed saved-.
  */
 import { ICON } from '@/components/Daily/Daily';
-import { SaveLists } from '@/components/SaveLists';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -17,7 +16,6 @@ import { WORLD_ICON } from '@/lib/world-icons';
 import { savedLang, useSavedLogic } from './Saved.logic';
 import type { SavedProps } from './Saved.types';
 import '@/components/Daily/Daily.styles.css';
-import '@/components/SaveLists/SaveLists.styles.css';
 import './Saved.styles.css';
 
 const Icon = ({ d }: { d: string }) => (
@@ -118,11 +116,10 @@ export const Saved = ({ locale }: SavedProps) => {
             }
             paras={entry.item.text.split(/\n+/)}
             {...savedLang(entry.item)}
-            saved={entry.saved}
-            turning={entry.turning}
-            onSave={() => logic.toggleSaved(entry)}
-            lists={logic.picking === entry.key ? <SaveLists locale={locale} entry={entry.item} onClose={logic.closePicker} /> : undefined}
-            saveLabel={entry.saved ? dict.removeFromList : dict.bookmark}
+            locale={locale}
+            entry={entry.item}
+            scope={logic.currentId}
+            onUnsaved={() => logic.keep(entry.item)}
             tools={
               <>
                 <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(entry.item)}>

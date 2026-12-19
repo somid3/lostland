@@ -48,21 +48,14 @@
   }
 }
 
-.savelists-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 0 0 4px;
-}
 .savelists-title {
-  margin: 0;
+  margin: 0 0 4px;
   font: 600 11px var(--font-sans);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-500);
 }
-.savelists-done,
+.savelists-cancel,
 .savelists-add {
   appearance: none;
   padding: 4px 2px;
@@ -72,8 +65,9 @@
   color: var(--gold-700);
   cursor: pointer;
 }
-.savelists-done:focus-visible,
-.savelists-add:focus-visible {
+.savelists-cancel:focus-visible,
+.savelists-add:focus-visible,
+.savelists-save:focus-visible {
   outline: 2px solid var(--gold-500);
   outline-offset: 2px;
   border-radius: 4px;
@@ -130,4 +124,30 @@
 .savelists-field:focus-visible {
   outline: 2px solid var(--gold-500);
   outline-offset: 1px;
+}
+
+.savelists-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0 0;
+}
+.savelists-cancel {
+  color: var(--ink-500);
+}
+.savelists-save {
+  appearance: none;
+  min-height: 34px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--ink-900);
+  color: var(--paper-0);
+  font: 600 14px var(--font-sans);
+  cursor: pointer;
+}
+.savelists-save:disabled {
+  opacity: 0.4;
+  cursor: default;
 }

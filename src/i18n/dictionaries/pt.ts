@@ -90,6 +90,7 @@ export const pt: Dictionary = {
     listEmpty: "Esta lista está vazia.",
     listsAria: "As suas listas",
     removeFromList: "Remover desta lista",
+    removedFrom: "Removido de «{name}»",
     programList: "Programa",
     shareTitle: "Partilhar esta passagem",
     shareImage: "Partilhar imagem",

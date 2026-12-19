@@ -6,14 +6,17 @@
  * credit row (tools at the start, author and source at the end), and the
  * top right corner dog-eared while the passage is saved — the corner is
  * the Save button. Daily, Themes and Saved all render their passages with
- * it, so the three can never drift apart. Rendering only; what the tools
- * and the corner do belongs to each section.
+ * it, so the three can never drift apart. The corner saves through the
+ * same "Save to" panel everywhere (PassageCard.logic.ts); what the other
+ * tools do belongs to each section.
  *
  * The styles are Daily's (daily-* in Daily.styles.css), where the card
  * began; PassageCard.styles.css adds only the linked source line.
  */
 import { FreeInitial } from '@/components/FreeInitial';
+import { SaveLists } from '@/components/SaveLists';
 import { INITIAL_STYLE, freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
+import { usePassageCardLogic } from './PassageCard.logic';
 import type { PassageCardProps } from './PassageCard.types';
 import '@/components/Daily/Daily.styles.css';
 import './PassageCard.styles.css';
@@ -24,7 +27,9 @@ const BOOKMARK = 'M4 2.5h8v11.5l-4-3-4 3z';
 const GILT = ['tl', 'tr', 'bl', 'br'] as const;
 
 export const PassageCard = (props: PassageCardProps) => {
-  const { id, kind, paras, lang, dir, saved, initialStyle = INITIAL_STYLE } = props;
+  const { id, kind, paras, lang, dir, initialStyle = INITIAL_STYLE } = props;
+  const logic = usePassageCardLogic(props);
+  const { saved } = logic;
   const look = kind === 'prayer' ? 'prayer' : 'quote';
   const tint = tintFor(look);
   const free = initialStyle === 'free';
@@ -33,25 +38,28 @@ export const PassageCard = (props: PassageCardProps) => {
 
   return (
     // top right in every language and reading direction
-    <div id={id} className={`daily-leaf passage${saved ? ' is-folded' : ''}${props.turning ? ' is-turning' : ''}${props.lists ? ' has-lists' : ''}`}>
+    <div id={id} className={`daily-leaf passage${saved ? ' is-folded' : ''}${logic.turning ? ' is-turning' : ''}${logic.panelEntry || logic.note ? ' has-lists' : ''}`}>
       {/* the corner that folds is the Save button; it comes before the
           card, so the keyboard meets it first, as the eye does */}
       <button
         type="button"
         className="daily-save"
         aria-pressed={saved}
-        aria-expanded={!!props.lists}
-        aria-label={props.saveLabel}
+        aria-expanded={!!logic.panelEntry}
+        aria-label={logic.saveLabel}
         aria-describedby={`${id}-label`}
-        title={props.saveLabel}
-        onClick={props.onSave}
+        title={logic.saveLabel}
+        onClick={logic.onCorner}
       >
         <svg viewBox="0 0 16 16" fill={saved ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d={BOOKMARK} />
         </svg>
       </button>
-      {/* the lists panel, hanging from the corner */}
-      {props.lists}
+      {/* the "Save to" panel and the fading note float from the corner */}
+      {logic.panelEntry && <SaveLists locale={props.locale} entry={logic.panelEntry} scope={logic.scope} onClose={logic.closePanel} onSaved={logic.onSaved} />}
+      <p className="passage-note" role="status">
+        {logic.note && <span key={logic.note.key}>{logic.note.text}</span>}
+      </p>
       <section className={`daily-card daily-card--${look}`} aria-labelledby={`${id}-label`}>
         {GILT.map((corner) => (
           <span key={corner} className={`daily-gilt daily-gilt--${corner}`} aria-hidden="true" />

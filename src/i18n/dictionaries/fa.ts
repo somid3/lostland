@@ -91,6 +91,7 @@ export const fa: Dictionary = {
     listEmpty: "این فهرست خالی است.",
     listsAria: "فهرست‌های شما",
     removeFromList: "حذف از این فهرست",
+    removedFrom: "از «{name}» برداشته شد",
     programList: "برنامه",
     shareTitle: "هم‌رسانی این متن",
     shareImage: "هم‌رسانی تصویر",

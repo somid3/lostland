@@ -1,14 +1,13 @@
 'use client';
 
 /**
- * WorldCard logic — the passage's bookmark in Saved (lib/bookmarks, the
- * same store Daily uses) and the lists it is in, the share sheet, and the
- * song list. All kept on this device.
+ * WorldCard logic — the passage as Saved keeps it (saved by the card
+ * itself, PassageCard.logic, as on Daily), the share sheet, and the song
+ * list. All kept on this device.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { DEFAULT_LIST, useBookmarks } from '@/lib/bookmarks';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { moveProgramToList } from '@/lib/program-to-list';
 import { monthArt, worldBookmark } from '@/lib/world-bookmark';
@@ -20,14 +19,8 @@ import type { WorldCardProps } from './WorldCard.types';
 export interface WorldCardLogic {
   /** Rose for quotes and stories, blue for prayers (as on Daily). */
   tint: InitialTint;
-  saved: boolean;
-  /** True just after Save was pressed: the corner turns over in motion. */
-  turning: boolean;
-  /** Saves to the default list (if new) and opens the list picker. */
-  openSave: () => void;
-  /** The passage as Saved keeps it, while the list picker is open. */
-  picking: NewBookmark | null;
-  closePicker: () => void;
+  /** The passage as Saved keeps it. */
+  entry: NewBookmark;
   sharing: ShareContent | null;
   share: () => void;
   closeShare: () => void;
@@ -39,9 +32,6 @@ export interface WorldCardLogic {
 }
 
 export function useWorldCardLogic({ locale, passage }: WorldCardProps): WorldCardLogic {
-  const bookmarks = useBookmarks();
-  const [picking, setPicking] = useState<NewBookmark | null>(null);
-  const [turning, setTurning] = useState(false);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   const [songOpen, setSongOpen] = useState(false);
   const songButton = useRef<HTMLButtonElement>(null);
@@ -68,24 +58,7 @@ export function useWorldCardLogic({ locale, passage }: WorldCardProps): WorldCar
 
   return {
     tint,
-    saved: bookmarks.has({ text, source }),
-    turning,
-    // as on Daily: saving opens the lists panel; unsaving takes the passage
-    // out of the default list, opening the panel only if it is in others
-    openSave: () => {
-      const entry = worldBookmark(passage);
-      if (!bookmarks.has(entry)) {
-        setTurning(true);
-        bookmarks.save(entry);
-        setPicking(entry);
-        return;
-      }
-      const others = bookmarks.listsFor(entry).filter((l) => l !== DEFAULT_LIST);
-      bookmarks.setInList(entry, DEFAULT_LIST, false);
-      setPicking(others.length ? entry : null);
-    },
-    picking,
-    closePicker: useCallback(() => setPicking(null), []),
+    entry: worldBookmark(passage),
     sharing,
     share: () => setSharing({ text, author, source, art: monthArt(), notice: shareNotice(passage.url), tint }),
     closeShare: useCallback(() => setSharing(null), []),

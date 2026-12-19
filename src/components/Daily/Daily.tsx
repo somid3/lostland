@@ -16,7 +16,6 @@ import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
 import { PassageCard } from '@/components/PassageCard';
-import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
@@ -104,7 +103,6 @@ interface CardProps {
 }
 
 const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
-  const saved = logic.isSaved(kind);
   const song = logic.songFor(kind);
   // how the ♪ was last pressed: touch and pen take two taps to open
   const pointer = useRef('');
@@ -156,11 +154,10 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
       lang={lang}
       dir={dir}
       initialStyle={logic.initialStyle}
-      saved={saved}
-      turning={logic.isTurning(kind)}
-      onSave={() => logic.toggleSaved(kind)}
-      lists={logic.picking?.kind === kind ? <SaveLists locale={locale} entry={logic.picking.entry} onClose={logic.closePicker} /> : undefined}
-      saveLabel={saved ? dict.changeLists : dict.bookmark}
+      locale={locale}
+      entry={logic.entryFor(kind)!}
+      pick={logic.picking?.kind === kind ? logic.picking.entry : null}
+      onPickClose={logic.closePicker}
       beforeText={
         // the day's prayer comes in three lengths; medium shows first
         kind === 'prayer' &&

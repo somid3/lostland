@@ -4,6 +4,8 @@
  * wherever they are shown.
  */
 import type { HTMLAttributes, ReactNode } from 'react';
+import type { Locale } from '@/i18n/config';
+import type { NewBookmark } from '@/lib/bookmarks';
 import type { InitialStyle } from '@/lib/initials';
 
 export interface PassageCardProps {
@@ -22,13 +24,19 @@ export interface PassageCardProps {
    *  painted tile. Only a capital is illuminated: a selection saved from
    *  mid-sentence keeps its own words. */
   initialStyle?: InitialStyle;
-  /** True while the passage is saved: the top right corner is folded. */
-  saved: boolean;
-  /** True just after Save was pressed: the corner turns over in motion. */
-  turning?: boolean;
-  /** The folded corner: saves (or opens the lists for) the passage. */
-  onSave: () => void;
-  saveLabel: string;
+  locale: Locale;
+  /** The passage as it is saved. The card saves and unsaves it itself
+   *  (PassageCard.logic), the same everywhere. */
+  entry: NewBookmark & { savedAt?: number };
+  /** On Saved: the list shown. The corner is folded while the passage is in
+   *  it, and unsaving takes it out of that list. */
+  scope?: string;
+  /** The passage was taken out of a list (Saved keeps it on the page). */
+  onUnsaved?: (listId: string) => void;
+  /** Daily: a selection of the passage's words to save, which opens the
+   *  card's panel for it; onPickClose when the panel closes. */
+  pick?: NewBookmark | null;
+  onPickClose?: () => void;
   /** Under the label (Daily's prayer lengths). */
   beforeText?: ReactNode;
   /** Before a paragraph's words (Daily's ♪ beside the first sung line). */
@@ -41,8 +49,6 @@ export interface PassageCardProps {
   tools: ReactNode;
   /** The author and source, at the end of the credit row. */
   credit: ReactNode;
-  /** The lists panel (SaveLists), shown hanging from the corner when open. */
-  lists?: ReactNode;
   /** After the card, inside the page (dialogs that belong to it). */
   children?: ReactNode;
 }
