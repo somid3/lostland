@@ -23,13 +23,14 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { hubHref } from '@/lib/routes';
-import { sectionLinks } from './SectionNav.logic';
+import { savedLink, sectionLinks } from './SectionNav.logic';
 import type { SectionNavProps } from './SectionNav.types';
 import './SectionNav.styles.css';
 
 export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
   const dict = getDictionary(locale);
   const links = sectionLinks(locale, active, dict);
+  const saved = savedLink(locale, active, dict);
 
   /* the links row is shared by 'full' (in the bar) and 'fold' (in the
      gallery header) — identical markup, so the chrome reads the same */
@@ -68,6 +69,18 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
       {variant === 'full' ? linksRow : <span className="snav-mid snav-mid--min" />}
 
       <div className="snav-end">
+        {/* Saved: the visitor's own section, beside their other choices */}
+        <Link
+          className={`snav-saved${saved.isActive ? ' is-active' : ''}`}
+          href={saved.href}
+          aria-current={saved.isActive ? 'page' : undefined}
+          title={saved.label}
+        >
+          <svg viewBox="0 0 16 16" fill={saved.isActive ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M4 2.5h8v11.5l-4-3-4 3z" />
+          </svg>
+          <span className="snav-saved-label">{saved.label}</span>
+        </Link>
         <ThemeToggle label={dict.nav.themeToggle} />
         <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
       </div>

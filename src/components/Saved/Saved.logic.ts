@@ -47,6 +47,10 @@ export interface SavedLogic {
   submitName: (e: FormEvent) => void;
   cancelName: () => void;
   deleteList: () => void;
+  /** The passage whose lists are being changed (its folded corner). */
+  picking: Bookmark | null;
+  openLists: (item: Bookmark) => void;
+  closePicker: () => void;
   sharing: ShareContent | null;
   share: (item: Bookmark) => void;
   closeShare: () => void;
@@ -67,6 +71,7 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
   const [shown, setShown] = useState(DEFAULT_LIST);
   const [nameForm, setNameForm] = useState<NameForm | null>(null);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
+  const [picking, setPicking] = useState<Bookmark | null>(null);
 
   useEffect(() => moveProgramToList(dict.programList), [dict.programList]);
 
@@ -111,6 +116,9 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       bookmarks.deleteList(currentId);
       setShown(DEFAULT_LIST);
     },
+    picking,
+    openLists: setPicking,
+    closePicker: useCallback(() => setPicking(null), []),
     sharing,
     share: (item) =>
       setSharing({

@@ -189,9 +189,18 @@ export interface Dictionary {
     openCards: string;
     notesPlaceholder: string;
     assemblyLabel: string;
-    emailIdeas: string;
+    /** The secretary's phone (for WhatsApp and text), and the line under
+        it: write it with the country code. */
+    phoneLabel: string;
+    phoneHint: string;
+    /** "Send your ideas by:" and the three ways (each opens a draft in
+        the visitor's own app). */
+    sendLabel: string;
+    viaEmail: string;
+    viaWhatsApp: string;
+    viaText: string;
     requestHost: string;
-    /** Under the email button while it waits for notes: what it needs. */
+    /** Under the send buttons while they wait: notes, or someone to send to. */
     needNotes: string;
     /** Says the notes stay on this device and the buttons open a draft. */
     privateNote: string;

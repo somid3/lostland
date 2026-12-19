@@ -8,7 +8,7 @@
  * current one marked active, built from the central route helpers so the
  * nav can never drift from the real route tree (FR-40.2).
  */
-import { dailyHref, feastCardsHref, meditationHref, musicHref, worldHref } from '@/lib/routes';
+import { dailyHref, feastCardsHref, meditationHref, musicHref, savedHref, worldHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 import type { SectionId, SectionLink } from './SectionNav.types';
@@ -55,4 +55,10 @@ export function sectionLinks(
       isActive: active === 'music',
     },
   ];
+}
+
+/** Saved — the visitor's own passages, a section of its own that sits at
+ *  the bar's end beside the light/dark button and the language menu. */
+export function savedLink(locale: Locale, active: SectionId, dict: Dictionary): SectionLink {
+  return { id: 'saved', label: dict.daily.saved, href: savedHref(locale), isActive: active === 'saved' };
 }

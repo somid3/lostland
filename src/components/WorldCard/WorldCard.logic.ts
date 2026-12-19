@@ -21,6 +21,8 @@ export interface WorldCardLogic {
   /** Rose for quotes and stories, blue for prayers (as on Daily). */
   tint: InitialTint;
   saved: boolean;
+  /** True just after Save was pressed: the corner turns over in motion. */
+  turning: boolean;
   /** Saves to the default list (if new) and opens the list picker. */
   openSave: () => void;
   /** The passage as Saved keeps it, while the list picker is open. */
@@ -39,6 +41,7 @@ export interface WorldCardLogic {
 export function useWorldCardLogic({ locale, passage }: WorldCardProps): WorldCardLogic {
   const bookmarks = useBookmarks();
   const [picking, setPicking] = useState<NewBookmark | null>(null);
+  const [turning, setTurning] = useState(false);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   const [songOpen, setSongOpen] = useState(false);
   const songButton = useRef<HTMLButtonElement>(null);
@@ -66,8 +69,10 @@ export function useWorldCardLogic({ locale, passage }: WorldCardProps): WorldCar
   return {
     tint,
     saved: bookmarks.has({ text, source }),
+    turning,
     openSave: () => {
       const entry = worldBookmark(passage);
+      if (!bookmarks.has(entry)) setTurning(true);
       bookmarks.save(entry);
       setPicking(entry);
     },

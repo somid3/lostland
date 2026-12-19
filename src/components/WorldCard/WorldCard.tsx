@@ -7,21 +7,18 @@
  * short video (ShareSheet, as on Daily), and — where Daily's song list has
  * them — its sung versions. Rendering only (WorldCard.logic.ts).
  *
- * The card reuses Daily's look (daily-* classes, as Saved does). The words
- * are English on every site, so the text and credit are lang="en"
- * dir="ltr", as on Daily.
+ * The card is PassageCard, the one Daily and Saved use. The words are
+ * English on every site, so the text and credit are lang="en" dir="ltr".
  */
 import Link from 'next/link';
+import { PassageCard } from '@/components/PassageCard';
 import { SaveLists } from '@/components/SaveLists';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { initialOf, initialSrc, splitInitial } from '@/lib/initials';
 import { WORLD_ICON } from '@/lib/world-icons';
 import { suggestSongHref } from '@/lib/routes';
 import { useWorldCardLogic } from './WorldCard.logic';
 import type { WorldCardProps } from './WorldCard.types';
-import '@/components/Daily/Daily.styles.css';
-import './WorldCard.styles.css';
 
 const Icon = ({ d, filled }: { d: string; filled?: boolean }) => (
   <svg viewBox="0 0 16 16" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -35,93 +32,64 @@ export const WorldCard = (props: WorldCardProps) => {
   const dict = full.world;
   const daily = full.daily;
   const logic = useWorldCardLogic(props);
-  const labelId = `${passage.id}-label`;
 
   return (
-    // stories are set like quotes; only prayers have their own size and tint
-    <article
+    // the same card as Daily and Saved (PassageCard): gilt corners, the
+    // pen-written first letter, and the corner that folds when it is saved
+    <PassageCard
       id={passage.id}
-      className={`daily-card daily-card--${passage.kind === 'prayer' ? 'prayer' : 'quote'} wcard`}
-      aria-labelledby={label ? labelId : undefined}
-    >
-      {label && (
-        <h2 id={labelId} className="daily-label">
-          {label}
-        </h2>
-      )}
-      {passage.kind === 'quote' && (
-        <span className="daily-mark" aria-hidden="true">
-          “
-        </span>
-      )}
-      <div className="daily-text" lang="en" dir="ltr">
-        {passage.paras.map((para, i) => {
-          // the illuminated letter is always the first letter, as on Daily
-          const initial = i === 0 ? initialOf(para) : null;
-          if (!initial) return <p key={i}>{para}</p>;
-          // an illuminated tile stands in for the first letter, which stays
-          // in the text, unseen, for copying (as on Daily)
-          const [lead, rest] = splitInitial(para);
-          return (
-            <p key={i}>
-              {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG */}
-              <img className="daily-initial" src={initialSrc(initial, logic.tint)} alt="" aria-hidden="true" />
-              <span className="daily-initial-letter">{lead}</span>
-              {rest}
-            </p>
-          );
-        })}
-      </div>
-
-      <div className="wcard-cite">
-        <p className="daily-credit wcard-credit" lang="en" dir="ltr">
-          <span className="daily-author">{passage.author}</span>
-          <a className="daily-source wcard-source" href={passage.url} target="_blank" rel="noopener noreferrer" title={dict.openSource}>
-            {passage.work}, {passage.place}
-            {passage.excerpt && (
-              <>
-                {' '}
-                <bdi lang={locale}>({dict.excerpt})</bdi>
-              </>
-            )}
-            <Icon d={WORLD_ICON.external} />
-          </a>
-        </p>
-        <div className="daily-tools wcard-tools">
-          {tools ?? (
-            <>
+      kind={passage.kind}
+      label={label ?? (passage.kind === 'quote' ? dict.quoteLabel : passage.kind === 'prayer' ? dict.prayerLabel : dict.storyLabel)}
+      paras={passage.paras}
+      lang="en"
+      dir="ltr"
+      saved={logic.saved}
+      turning={logic.turning}
+      onSave={logic.openSave}
+      saveLabel={logic.saved ? daily.changeLists : daily.bookmark}
+      tools={
+        tools ?? (
+          <>
+            <button type="button" className="daily-tool" aria-label={daily.share} title={daily.share} onClick={logic.share}>
+              <Icon d={WORLD_ICON.share} />
+            </button>
+            {songs && (
               <button
                 type="button"
-                className={`daily-tool${logic.saved ? ' is-on' : ''}`}
-                aria-pressed={logic.saved}
+                className={`daily-tool${logic.songOpen ? ' is-on' : ''}`}
                 aria-haspopup="dialog"
-                aria-label={logic.saved ? daily.changeLists : daily.bookmark}
-                title={logic.saved ? daily.changeLists : daily.bookmark}
-                onClick={logic.openSave}
+                aria-label={daily.listen}
+                title={daily.listen}
+                ref={logic.songButton}
+                onClick={logic.openSong}
               >
-                <Icon d={WORLD_ICON.bookmark} filled={logic.saved} />
+                <Icon d={WORLD_ICON.song} />
               </button>
-              <button type="button" className="daily-tool" aria-label={daily.share} title={daily.share} onClick={logic.share}>
-                <Icon d={WORLD_ICON.share} />
-              </button>
-              {songs && (
-                <button
-                  type="button"
-                  className={`daily-tool${logic.songOpen ? ' is-on' : ''}`}
-                  aria-haspopup="dialog"
-                  aria-label={daily.listen}
-                  title={daily.listen}
-                  ref={logic.songButton}
-                  onClick={logic.openSong}
-                >
-                  <Icon d={WORLD_ICON.song} />
-                </button>
+            )}
+          </>
+        )
+      }
+      credit={
+        <>
+          <span className="daily-author" lang="en" dir="ltr">
+            {passage.author}
+          </span>
+          {/* the source, linked to its very place */}
+          <span className="daily-source">
+            <a className="passage-source-link" href={passage.url} target="_blank" rel="noopener noreferrer" title={dict.openSource} lang="en" dir="ltr">
+              {passage.work}, {passage.place}
+              {passage.excerpt && (
+                <>
+                  {' '}
+                  <bdi lang={locale}>({dict.excerpt})</bdi>
+                </>
               )}
-            </>
-          )}
-        </div>
-      </div>
-
+              <Icon d={WORLD_ICON.external} />
+            </a>
+          </span>
+        </>
+      }
+    >
       {/* the sung versions, as on Daily: artist, song and a link to each
           music service that has it. Nothing is embedded. */}
       {logic.songOpen && songs && (
@@ -166,6 +134,6 @@ export const WorldCard = (props: WorldCardProps) => {
       {logic.sharing && (
         <ShareSheet locale={locale} content={logic.sharing} filename={`lostland-${passage.id}`} onClose={logic.closeShare} />
       )}
-    </article>
+    </PassageCard>
   );
 };

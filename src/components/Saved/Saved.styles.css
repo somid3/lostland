@@ -1,12 +1,5 @@
 /* Saved — the bookmarks page. Prefix: saved-  (cards reuse daily-*) */
 
-.saved-back {
-  display: flex;
-  margin: 26px 0 18px;
-}
-[dir='rtl'] .saved-back svg {
-  transform: scaleX(-1);
-}
 
 /* the lists: chips that wrap, the shown one pressed */
 .saved-lists {
@@ -14,7 +7,7 @@
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
-  margin: 0 0 10px;
+  margin: 26px 0 10px;
 }
 .saved-lists .daily-chip.is-on {
   border-color: var(--ink-900);
@@ -81,16 +74,4 @@
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: none;
-}
-
-/* a passage saved from World links to its place in the source */
-.saved-source {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: var(--line-300);
-  text-underline-offset: 3px;
-}
-.saved-source:hover {
-  color: var(--ink-900);
-  text-decoration-color: currentColor;
 }

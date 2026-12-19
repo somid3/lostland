@@ -1,5 +1,6 @@
 /**
- * Route "/[locale]/saved" — the visitor's bookmarked passages from Daily.
+ * Route "/[locale]/saved" — the visitor's saved passages (from Daily and
+ * Themes), in their lists: a section of its own in the top menu.
  * Server shell + the client-side <Saved> (bookmarks live in localStorage).
  */
 import type { Metadata } from 'next';
@@ -25,7 +26,7 @@ export default async function SavedPage({ params }: SavedPageProps) {
 
   return (
     <div className="daily-screen">
-      <SectionNav locale={locale} active="daily" variant="full" />
+      <SectionNav locale={locale} active="saved" variant="full" />
       <Saved locale={locale} />
     </div>
   );
