@@ -9,7 +9,7 @@
  */
 import Link from 'next/link';
 import { WorldCard } from '@/components/WorldCard';
-import { WorldProgramChip } from '@/components/WorldProgramChip';
+import { ThemeEmblem } from '@/components/ThemeEmblem';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { WORLD_ICON } from '@/lib/world-icons';
 import { worldHref } from '@/lib/routes';
@@ -36,7 +36,6 @@ export const WorldTopicView = ({ locale, topic }: WorldTopicViewProps) => {
           <Icon d={WORLD_ICON.prev} />
           {dict.nav}
         </Link>
-        <WorldProgramChip locale={locale} />
       </div>
 
       <header className="wtopic-header">
@@ -48,6 +47,8 @@ export const WorldTopicView = ({ locale, topic }: WorldTopicViewProps) => {
             {view.theme.title}
           </Link>
         )}
+        {/* a theme (not an event) has its small animated picture */}
+        {topic.kind === 'theme' && <ThemeEmblem slug={topic.theme.slug} className="wtopic-emblem" />}
         <h1 className="wtopic-title">{view.title}</h1>
         {view.dates && <p className="wtopic-dates">{view.dates}</p>}
         {view.events.length > 0 && (
@@ -84,12 +85,12 @@ export const WorldTopicView = ({ locale, topic }: WorldTopicViewProps) => {
         </section>
       ))}
 
-
-      <footer className="daily-foot wtopic-foot">
-        {dict.englishNote && <p>{dict.englishNote}</p>}
-        <p>{dict.sourceNote}</p>
-        <p lang="en">Copyright © Bahá’í International Community</p>
-      </footer>
+      {/* only in languages other than English: the texts are in English */}
+      {dict.englishNote && (
+        <footer className="daily-foot wtopic-foot">
+          <p>{dict.englishNote}</p>
+        </footer>
+      )}
     </main>
   );
 };

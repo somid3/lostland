@@ -35,11 +35,8 @@ const MusicView = ({ locale, search }: View) => {
   return (
     <main className="music-body">
       <header className="music-header">
-        <div className="music-wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          <h1 className="music-wordmark">{dict.title}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{dict.title}</h1>
         <p className="music-tagline">{dict.tagline}</p>
       </header>
 

@@ -270,3 +270,17 @@ html[lang='ar'] body {
    returns only where the owner asked — hover/keyboard-focus reveal on
    desktop, ambient in-viewport covers on touch — and the OS
    reduced-motion switch above remains the one true kill switch. */
+
+/* Read by screen readers, not shown: a section's heading, which the menu
+   already names on screen. */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -15,7 +15,7 @@ import { DAILY_LANGUAGES } from '@/data/daily-languages';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
-import { FreeInitial } from '@/components/FreeInitial';
+import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
@@ -23,8 +23,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
-import { freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
-import { feastCardsHref, meditationHref, musicHref, savedHref, suggestSongHref, worldHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, musicHref, suggestSongHref, worldHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
@@ -103,11 +102,7 @@ interface CardProps {
   locale: Locale;
 }
 
-/** The card's gilt corners: one drawing, mirrored into each corner. */
-const GILT = ['tl', 'tr', 'bl', 'br'] as const;
-
 const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
-  const saved = logic.isSaved(kind);
   const song = logic.songFor(kind);
   // how the ♪ was last pressed: touch and pen take two taps to open
   const pointer = useRef('');
@@ -149,26 +144,24 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
       </button>
     );
   return (
-    // a page of an old book: gilt corners, and its top right corner dog-eared
-    // while the passage is saved (top right in every language and reading
-    // direction, as on main)
-    <div className={`daily-leaf${saved ? ' is-folded' : ''}${logic.isTurning(kind) ? ' is-turning' : ''}`}>
-      {/* Save is the corner that folds: pressing it turns the corner down,
-          pressing it again turns it back. It comes before the card, so the
-          keyboard meets it first, as the eye does; its description names
-          the card. */}
-      <button type="button" className="daily-save" aria-pressed={saved} aria-label={saved ? dict.removeBookmark : dict.bookmark} aria-describedby={`daily-label-${kind}`} title={saved ? dict.removeBookmark : dict.bookmark} onClick={() => logic.toggleSaved(kind)}>
-        <Icon d={ICON.bookmark} filled={saved} />
-      </button>
-      <section className={`daily-card daily-card--${kind}`}>
-        {GILT.map((corner) => (
-          <span key={corner} className={`daily-gilt daily-gilt--${corner}`} aria-hidden="true" />
-        ))}
-        <h2 className="daily-label" id={`daily-label-${kind}`}>
-          {label}
-        </h2>
-        {/* the day's prayer comes in three lengths; medium shows first */}
-        {kind === 'prayer' && logic.prayerLength && (
+    // a page of an old book (PassageCard, shared with Themes and Saved);
+    // Daily adds its prayer lengths, the sung lines and its (i) source
+    <PassageCard
+      id={`daily-${kind}`}
+      kind={kind}
+      label={label}
+      paras={text.paras}
+      lang={lang}
+      dir={dir}
+      initialStyle={logic.initialStyle}
+      locale={locale}
+      entry={logic.entryFor(kind)!}
+      pick={logic.picking?.kind === kind ? logic.picking.entry : null}
+      onPickClose={logic.closePicker}
+      beforeText={
+        // the day's prayer comes in three lengths; medium shows first
+        kind === 'prayer' &&
+        logic.prayerLength && (
           <div className="daily-lengths" role="radiogroup" aria-label={dict.lengthLabel}>
             {PRAYER_LENGTHS.map((length) => (
               <button key={length} type="button" role="radio" aria-checked={logic.prayerLength === length} className={`daily-length${logic.prayerLength === length ? ' is-on' : ''}`} onClick={() => logic.setPrayerLength(length)}>
@@ -176,112 +169,60 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
               </button>
             ))}
           </div>
-        )}
-        {kind === 'quote' && (
-          <span className="daily-mark" aria-hidden="true">
-            “
+        )
+      }
+      paraStart={songMark}
+      paraWords={words}
+      textProps={{ className: lit ? 'is-lit' : undefined, 'data-daily-text': kind }}
+      tools={
+        <>
+          <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
+            <Icon d={ICON.share} />
+          </button>
+          {song && (
+            <button type="button" className={`daily-tool${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
+              <Icon d={ICON.song} />
+            </button>
+          )}
+          {/* the source stays tucked behind an (i) until asked for */}
+          <button type="button" className={`daily-tool${sourceOpen ? ' is-on' : ''}`} aria-expanded={sourceOpen} aria-controls={`daily-source-${kind}`} aria-label={dict.sourceLabel} title={dict.sourceLabel} onClick={() => logic.toggleSource(kind)}>
+            <Icon d={ICON.info} />
+          </button>
+        </>
+      }
+      credit={
+        <>
+          <span className="daily-author" lang={lang} dir={dir}>
+            {text.author}
           </span>
-        )}
-        <div className={`daily-text${lit ? ' is-lit' : ''}`} lang={lang} dir={dir} data-daily-text={kind}>
-          {text.paras.map((para, i) => {
-            // A short opening line ("O My Friends!", "He is God!") stands
-            // alone as a centred salutation; the illuminated letter then
-            // opens the first full paragraph, where it has lines to sit in.
-            const opener = text.paras.length > 1 && text.paras[0].length <= 60;
-            if (opener && i === 0)
-              return (
-                <p key={i} className="daily-salutation">
-                  {songMark(i)}
-                  {words(i, para)}
-                </p>
-              );
-            // the free letter (with any opening ¡ ¿ or quotation mark) or the tile's
-            const free = logic.initialStyle === 'free';
-            const initial = i === (opener ? 1 : 0) ? (free ? freeLetterOf(para) : initialOf(para)) : null;
-            if (!initial)
-              return (
-                <p key={i}>
-                  {songMark(i)}
-                  {words(i, para)}
-                </p>
-              );
-            // the letter (and a space after a one-letter word like "O") stays
-            // in the text, unseen, for copy and share
-            const [lead, rest] = (free && splitFree(para)) || splitInitial(para);
-            return (
-              <p key={i}>
-                {songMark(i)}
-                {free ? (
-                  // the letter written by a pen, afresh for each new text
-                  <FreeInitial key={para} letter={initial} tint={tintFor(kind)} />
-                ) : (
-                  // an illuminated tile stands in for the first letter
-                  // eslint-disable-next-line @next/next/no-img-element -- tiny SVG
-                  <img className="daily-initial" src={initialSrc(initial, tintFor(kind))} alt="" aria-hidden="true" />
-                )}
-                <span className="daily-initial-letter">{lead}</span>
-                {words(i, rest)}
-              </p>
-            );
-          })}
-        </div>
-        <div className="daily-cite">
-          <div className="daily-tools">
-            <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
-              <Icon d={ICON.share} />
-            </button>
-            {song && (
-              <button type="button" className={`daily-tool${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
-                <Icon d={ICON.song} />
-              </button>
-            )}
-            {/* the source stays tucked behind an (i) until asked for */}
-            <button type="button" className={`daily-tool${sourceOpen ? ' is-on' : ''}`} aria-expanded={sourceOpen} aria-controls={`daily-source-${kind}`} aria-label={dict.sourceLabel} title={dict.sourceLabel} onClick={() => logic.toggleSource(kind)}>
-              <Icon d={ICON.info} />
-            </button>
-          </div>
-          <p className="daily-credit">
-            <span className="daily-author" lang={lang} dir={dir}>
-              {text.author}
-            </span>
-            {/* shown under the author once the (i) beside the tools is tapped */}
-            {sourceOpen && (
-              <span className="daily-source" id={`daily-source-${kind}`} role="status">
-                <span>
-                  <bdi lang={lang} dir={dir}>
-                    {text.source}
-                  </bdi>
-                  {text.excerpt ? ` (${dict.excerpt})` : ''}
-                </span>
-                {/* its library — the very page or PDF when a reader can open it — and its notice */}
-                {credit && (
-                  <>
-                    <span lang={lang} dir={dir}>
-                      <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
-                        {credit.name}
-                      </a>{' '}
-                      <bdi>({credit.label})</bdi>
-                    </span>
-                    <bdi lang={lang} dir={dir}>
-                      {credit.notice}
-                    </bdi>
-                  </>
-                )}
+          {/* shown under the author once the (i) beside the tools is tapped */}
+          {sourceOpen && (
+            <span className="daily-source" id={`daily-source-${kind}`} role="status">
+              <span>
+                <bdi lang={lang} dir={dir}>
+                  {text.source}
+                </bdi>
+                {text.excerpt ? ` (${dict.excerpt})` : ''}
               </span>
-            )}
-          </p>
-        </div>
-      </section>
-      {/* the corner that turns over when the passage is saved: its front is
-          the card's own corner (paper, edge and gilt), its back the back of
-          the page. The card's corner is cut away while it is folded. */}
-      <span className="daily-fold" aria-hidden="true">
-        <span className="daily-fold-front">
-          <span className="daily-gilt daily-gilt--tr" />
-        </span>
-        <span className="daily-fold-back" />
-      </span>
-    </div>
+              {/* its library — the very page or PDF when a reader can open it — and its notice */}
+              {credit && (
+                <>
+                  <span lang={lang} dir={dir}>
+                    <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
+                      {credit.name}
+                    </a>{' '}
+                    <bdi>({credit.label})</bdi>
+                  </span>
+                  <bdi lang={lang} dir={dir}>
+                    {credit.notice}
+                  </bdi>
+                </>
+              )}
+            </span>
+          )}
+        </>
+      }
+    />
   );
 };
 
@@ -296,11 +237,8 @@ export const Daily = (props: DailyProps) => {
   return (
     <main className="daily-body" style={{ '--daily-scale': sizeScale(logic.size) } as React.CSSProperties}>
       <header className="daily-header">
-        <div className="daily-wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          <h1 className="daily-wordmark">{full.hub.dyTitle}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
         <p className="daily-tagline">{full.hub.dyDesc}</p>
       </header>
 
@@ -406,11 +344,6 @@ export const Daily = (props: DailyProps) => {
               <Icon d={ICON.down} />
             </span>
           </div>
-          <Link className="daily-chip" href={savedHref(props.locale)}>
-            <Icon d={ICON.bookmark} />
-            <span className="daily-chip-label">{dict.saved}</span>
-            {logic.savedCount > 0 && <span className="daily-count">{logic.savedCount}</span>}
-          </Link>
         </div>
       </div>
 
@@ -587,6 +520,7 @@ export const Daily = (props: DailyProps) => {
           </button>
         </div>
       )}
+
 
       {logic.sharing && (
         <ShareSheet locale={props.locale} content={logic.sharing} filename="lostland-daily" onClose={logic.closeShare} />

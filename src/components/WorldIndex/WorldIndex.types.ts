@@ -1,5 +1,5 @@
 /**
- * WorldIndex types — the World page: two columns of themes, each with its
+ * WorldIndex types — the Themes page: two columns of themes, each with its
  * events.
  */
 import type { Force } from '@/data/world';
@@ -18,6 +18,8 @@ export interface WorldIndexEvent {
 
 /** A theme, linked, with the events that belong to it. */
 export interface WorldIndexTheme {
+  /** Picks its small animated picture (ThemeEmblem). */
+  slug: string;
   title: string;
   href: string;
   events: WorldIndexEvent[];

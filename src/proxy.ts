@@ -155,6 +155,11 @@ function remapLegacyPath(rest: string): string {
   // "transcendental[/…]" (the section's former name) → "meditation[/…]"
   const legacyTr = rest.match(/^transcendental(\/.*)?$/);
   if (legacyTr) return `meditation${legacyTr[1] ?? ''}`;
+  // "world/program" (the devotional program, since removed) → "themes"
+  if (/^world\/program\/?$/.test(rest)) return 'themes';
+  // "world[/…]" (the section's former name) → "themes[/…]"
+  const legacyWorld = rest.match(/^world(\/.*)?$/);
+  if (legacyWorld) return `themes${legacyWorld[1] ?? ''}`;
   return '';
 }
 

@@ -1,0 +1,170 @@
+/* ThemeEmblem — a theme's small scene. Prefix: te-
+   In the hand of the Feast Cards covers (soft skies, a few large flat
+   shapes, white glows, slow looping motion), with no frame. The rules first give the FINISHED scene (what a
+   visitor who asks for less motion sees, still); the motions below bring it
+   in once when it is seen (is-waiting holds the first frame until then),
+   then keep it gently alive, as the covers are. */
+
+.theme-emblem {
+  flex: none;
+  inline-size: 84px;
+  block-size: 84px;
+  overflow: visible;
+  /* the sky: a pastel day, as on Daily in light mode */
+  --te-a: #fff0d6;
+  --te-b: #ffd2ae;
+  --te-c: #f8aea0;
+  --te-in-a: #2c2a5e;
+  --te-in-b: #8d6aa8;
+  --te-wall: #e8d9c9;
+  --te-hill-far: #bfe0a0;
+  --te-hill-near: #8cc67c;
+}
+.theme-emblem[data-theme-slug='natural-disasters'] { --te-a: #dff1ff; --te-b: #eef4f6; --te-c: #fde6d2; }
+.theme-emblem[data-theme-slug='persecution-and-injustice'] { --te-a: #e8d9c9; --te-b: #e8d9c9; --te-c: #e8d9c9; }
+.theme-emblem[data-theme-slug='prejudice-and-racism'] { --te-a: #fff4e0; --te-b: #ffe2cc; --te-c: #ffd2c0; }
+.theme-emblem[data-theme-slug='oneness-of-humankind'] { --te-a: #fef6dc; --te-b: #fbe6bc; --te-c: #f6d3a2; }
+.theme-emblem[data-theme-slug='global-cooperation'] { --te-a: #1f3a5c; --te-b: #2b5372; --te-c: #34637e; }
+.theme-emblem[data-theme-slug='equality-of-women-and-men'] { --te-a: #dceeff; --te-b: #eef5fb; --te-c: #fff0dc; }
+.theme-emblem[data-theme-slug='science-and-religion'] { --te-a: #4a4a8a; --te-b: #8c76b8; --te-c: #f2b9a2; }
+
+/* dark mode: the night version of each sky, as the covers have */
+html[data-theme='dark'] .theme-emblem {
+  --te-a: #11142e;
+  --te-b: #1f2552;
+  --te-c: #364272;
+  --te-in-a: #0c0d24;
+  --te-in-b: #3e3170;
+  --te-wall: #4a4058;
+  --te-hill-far: #6d95bd;
+  --te-hill-near: #557ba6;
+}
+html[data-theme='dark'] .theme-emblem[data-theme-slug='persecution-and-injustice'] { --te-a: #4a4058; --te-b: #4a4058; --te-c: #4a4058; }
+html[data-theme='dark'] .theme-emblem[data-theme-slug='global-cooperation'] { --te-a: #0b1328; --te-b: #15264a; --te-c: #1f3560; }
+
+/* ---------- the finished scene ---------- */
+.te-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.te-spark {
+  fill: #fff4c2;
+}
+.te-star {
+  fill: #fff4c2;
+}
+.te-beam {
+  fill: none;
+  stroke: #fff4c2;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
+.te-sun {
+  fill: #fff6d8;
+}
+.te-hill-far {
+  fill: var(--te-hill-far);
+}
+.te-hill-near {
+  fill: var(--te-hill-near);
+}
+.te-leaf {
+  fill: #4d8064;
+}
+.te-wall {
+  fill: var(--te-wall);
+}
+/* gone by the end: the storm cloud */
+.te-leave {
+  opacity: 0;
+}
+
+/* parts that move turn and grow about their own box (never one placed by
+   a transform attribute: that would move it) */
+.theme-emblem :is(.te-in, .te-rise, .te-pop, .te-fly, .te-leave, .te-gather, .te-drop, .te-balance, .te-aim, .te-twinkle, .te-pulse, .te-bob, .te-flap, .te-float, .te-drift-slow, .te-slide, .te-flicker, .te-hang, .te-turn) {
+  transform-box: fill-box;
+  transform-origin: var(--o, 50% 50%);
+}
+.theme-emblem .te-hang {
+  --o: 50% 0%;
+}
+
+/* ---------- coming in, once ---------- */
+.theme-emblem:is(.is-waiting, .is-playing) :is(.te-in, .te-rise, .te-pop, .te-fly, .te-gather, .te-drop) {
+  animation: var(--anim) var(--t) var(--ease-out) var(--d) both;
+}
+.te-in { --anim: te-in; }
+.te-rise { --anim: te-rise; }
+.te-pop { --anim: te-pop; }
+.te-fly { --anim: te-fly; }
+.te-gather { --anim: te-gather; }
+.te-drop { --anim: te-drop; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-draw {
+  animation: te-draw var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-leave {
+  animation: te-leave var(--t) ease-in var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-aim {
+  animation: te-aim var(--t) var(--ease-out) var(--d) both;
+}
+.theme-emblem:is(.is-waiting, .is-playing) .te-balance {
+  animation: te-balance var(--t) var(--ease-out) var(--d) both;
+}
+
+/* ---------- then gently alive (the covers' motions) ---------- */
+.theme-emblem:is(.is-waiting, .is-playing) .te-twinkle { animation: te-twinkle var(--len, 3.8s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-pulse { animation: te-pulse var(--len, 5s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-bob { animation: te-bob var(--len, 4.6s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-float { animation: te-float var(--len, 5s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-flap { animation: te-flap var(--len, 1.6s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-drift-slow { animation: te-drift var(--len, 9s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-slide { animation: te-slide var(--len, 6s) linear var(--l, 0s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-flicker { animation: te-flicker var(--len, 1.8s) ease-in-out var(--l, 1.5s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-hang { animation: te-sway var(--len, 6s) ease-in-out var(--l, 2s) infinite; }
+.theme-emblem:is(.is-waiting, .is-playing) .te-turn { animation: te-turn var(--len, 14s) linear var(--l, 1s) infinite; }
+
+.theme-emblem.is-waiting,
+.theme-emblem.is-waiting * {
+  animation-play-state: paused !important;
+}
+
+@keyframes te-in { from { opacity: 0; transform: scale(0.94); } }
+@keyframes te-draw { from { stroke-dashoffset: 1; } }
+@keyframes te-rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes te-pop { from { opacity: 0; transform: scale(0.3); } }
+@keyframes te-fly { from { opacity: 0; transform: translate(var(--x), var(--y)); } 35% { opacity: 1; } }
+@keyframes te-gather { from { opacity: 0; transform: translate(var(--x), var(--y)); } 30% { opacity: 1; } }
+@keyframes te-drop { from { opacity: 0; transform: translateY(-14px); } }
+@keyframes te-leave { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateX(var(--x)); } }
+@keyframes te-aim { from { transform: rotate(32deg); } }
+@keyframes te-balance {
+  0% { transform: rotate(-14deg); }
+  45% { transform: rotate(6deg); }
+  72% { transform: rotate(-2.5deg); }
+  100% { transform: none; }
+}
+@keyframes te-twinkle { 0%, 100% { transform: scale(0.5); opacity: 0.3; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes te-pulse { 0%, 100% { transform: scale(0.92); opacity: 0.8; } 50% { transform: scale(1.08); opacity: 1; } }
+@keyframes te-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@keyframes te-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes te-flap { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.72); } }
+@keyframes te-drift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+@keyframes te-slide { to { transform: translateX(-24px); } }
+@keyframes te-flicker {
+  0%, 100% { transform: none; }
+  25% { transform: scale(1.04, 1.1); }
+  50% { transform: scale(0.97, 0.93); }
+  75% { transform: scale(1.02, 1.06); }
+}
+@keyframes te-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes te-turn { to { transform: translateX(-46px); } }
+
+/* less motion: the finished scene, still */
+@media (prefers-reduced-motion: reduce) {
+  .theme-emblem,
+  .theme-emblem * {
+    animation: none !important;
+  }
+}

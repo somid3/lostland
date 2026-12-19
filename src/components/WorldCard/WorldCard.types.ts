@@ -18,9 +18,9 @@ export interface WorldCardProps {
   passage: WorldPassage;
   /** Sung versions, or null for none (no music button). */
   songs: SongLink[] | null;
-  /** Shown above the words where kinds are mixed ("2 · Prayer" in a
-   *  program); a theme page groups the kinds under headings instead. */
+  /** Shown above the words where kinds are mixed; a theme page groups
+   *  the kinds under headings instead. */
   label?: string;
-  /** Replaces the card's own tools (the program page's move and remove). */
+  /** Replaces the card's own tools. */
   tools?: ReactNode;
 }

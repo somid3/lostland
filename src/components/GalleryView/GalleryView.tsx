@@ -40,12 +40,8 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
       <SectionNav locale={locale} active="feast-cards" variant="full" />
 
       <header className="site-header">
-        <div className="wordmark-row">
-          <span className="rule" aria-hidden="true" />
-          {/* the section title, in the site's language like every section */}
-          <h1 className="wordmark">{dict.hub.ffTitle}</h1>
-          <span className="rule" aria-hidden="true" />
-        </div>
+        {/* the menu already names the section: the heading is for screen readers */}
+        <h1 className="visually-hidden">{dict.hub.ffTitle}</h1>
         <p className="tagline">{dict.gallery.tagline}</p>
       </header>
 

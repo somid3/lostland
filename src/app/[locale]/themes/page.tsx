@@ -1,5 +1,5 @@
 /**
- * Route "/[locale]/world" — The World Today: quotes, prayers and stories from the
+ * Route "/[locale]/themes" — The World Today: quotes, prayers and stories from the
  * Bahá’í writings for the events of our time, in two columns: forces of
  * disintegration and forces of integration, each by theme and event.
  * Server shell around <WorldIndex> (src/data/world holds the passages).

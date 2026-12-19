@@ -65,6 +65,10 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.wtopic-emblem {
+  display: block;
+  margin: 4px auto 14px;
+}
 .wtopic-title {
   margin: 0;
   font: 400 36px/1.2 var(--font-serif);

@@ -11,8 +11,9 @@
  *     force has no theme (the page sets the two side by side);
  *   - an event points at a missing theme, or has dates that are not
  *     ISO ("2022-02-24", "2026-03", "1979");
- *   - two themes or events share a slug, or a slug is taken by a page
- *     (/world/program), or two passages share an id;
+ *   - two themes or events share a slug, or a slug is taken by a page of
+ *     the section's own (none since the program was removed), or two
+ *     passages share an id;
  *   - a link does not belong to the passage's publisher.
  * Warns when a title lacks a translation (English is shown instead) or a
  * theme has no passages.
@@ -27,8 +28,9 @@ const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const DATA = path.join(ROOT, 'src', 'data', 'world');
 const CONFIG_FILE = path.join(ROOT, 'src', 'i18n', 'config.ts');
 
-/** Slugs the World section already uses for its own pages. */
-const RESERVED = ['program'];
+/** Slugs the Themes section (/themes) uses for its own pages. The program
+ *  (/world/program) was removed, so there are none now. */
+const RESERVED = [];
 const KINDS = ['quote', 'prayer', 'story'];
 /** The two columns of the page: the writings' pair of processes. */
 const FORCES = ['disintegration', 'integration'];

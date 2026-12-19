@@ -20,7 +20,7 @@
 /* header: the Daily wordmark between two hairlines */
 .music-header {
   text-align: center;
-  padding: 26px 0 4px;
+  padding: 26px 0 6px;
 }
 .music-wordmark-row {
   display: flex;
@@ -231,5 +231,12 @@
   .music-sort select {
     flex: 1;
     min-width: 0;
+  }
+}
+
+/* phones: the section line sits as on every other section */
+@media (max-width: 639px) {
+  .music-header {
+    padding-bottom: 0;
   }
 }

@@ -23,7 +23,7 @@ import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
-import { useBookmarks } from '@/lib/bookmarks';
+import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
 import type { SongMatch } from '@/lib/daily-texts';
@@ -115,13 +115,11 @@ export interface DailyLogic {
    *  default), or the painted tile (?initial=tile in the address). */
   initialStyle: InitialStyle;
   /** Bookmarks. */
-  savedCount: number;
-  isSaved: (kind: Kind) => boolean;
-  toggleSaved: (kind: Kind) => void;
-  /** True for the card whose Save was just pressed: only its folded corner
-   *  turns over in motion. A card that loads saved, or another day or prayer
-   *  length shown in its place, is folded (or not) at once. */
-  isTurning: (kind: Kind) => boolean;
+  /** A text as it is saved (the card saves it: PassageCard.logic). */
+  entryFor: (kind: Kind) => NewBookmark | null;
+  /** A selection being saved: its words, and the card whose panel opens. */
+  picking: { entry: NewBookmark; kind: Kind } | null;
+  closePicker: () => void;
   /** Selection toolbar. */
   selection: SelectionBar | null;
   saveSelection: () => void;
@@ -231,8 +229,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [sourceOpen, setSourceOpen] = useState<Kind | null>(null);
   const [picked, setPicked] = useState<PrayerLength | null>(null);
   useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
-  const bookmarks = useBookmarks();
-  const [turning, setTurning] = useState<Kind | null>(null);
   const initialStyle = useSyncExternalStore(noSubscribe, styleInAddress, defaultStyle);
   const hideTimer = useRef<number | undefined>(undefined);
 
@@ -388,17 +384,10 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     },
     [ready, art, bahaiLabel],
   );
-  const isSaved = (kind: Kind) =>
-    !!ready && bookmarks.has({ text: whole(ready.pair[kind]), source: ready.pair[kind].source });
-  const toggleSaved = (kind: Kind) => {
-    if (!ready) return;
-    setTurning(kind);
-    bookmarks.toggle(entry(kind, whole(ready.pair[kind]), false));
-  };
+  const [picking, setPicking] = useState<{ entry: NewBookmark; kind: Kind } | null>(null);
   /* another day's cards arrive at rest, already folded or not (a new prayer
      length does the same, in setPrayerLength) */
   const browse = (next: (o: number) => number) => {
-    setTurning(null);
     setOffset(next);
   };
   /* a month back or on: the same day number in the neighbouring Bahá'í month.
@@ -499,7 +488,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
-      setTurning(null);
     },
     creditFor: (kind) => (ready ? creditOf(ready.pair[kind], ready.lang) : null),
     siteLink: (ready && dailyLanguage(ready.lang)?.siteLink) || null,
@@ -515,7 +503,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
-      setTurning(null);
     },
     songFor: (kind) => (songs[kind].length ? songs[kind] : null),
     sungMarks: (kind) => new Set(songs[kind].flatMap((m) => m.marks)),
@@ -543,13 +530,12 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       setSongOpen(kind);
     },
     initialStyle,
-    savedCount: bookmarks.items.length,
-    isSaved,
-    toggleSaved,
-    isTurning: (kind) => turning === kind,
+    entryFor: (kind) => (ready ? entry(kind, whole(ready.pair[kind]), false) : null),
+    picking,
+    closePicker: useCallback(() => setPicking(null), []),
     selection,
     saveSelection: () => {
-      if (selection && ready) bookmarks.toggle(entry(selection.kind, selection.text, true));
+      if (selection && ready) setPicking({ entry: entry(selection.kind, selection.text, true), kind: selection.kind });
       clearSelection();
     },
     shareSelection: () => {

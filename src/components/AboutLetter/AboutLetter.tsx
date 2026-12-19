@@ -149,7 +149,7 @@ export const AboutLetter = ({ locale }: AboutLetterProps) => {
           {view.corners.map((corner) => (
             <Corner key={corner.place} {...corner} />
           ))}
-          <h1 id="about-title" className="about-title">
+          <h1 id="about-title" className="visually-hidden">
             {view.title}
           </h1>
           <p className="about-letter">

@@ -2,9 +2,15 @@
 
 /**
  * Bookmarks — passages the visitor saved for later (Daily quotes, prayers,
- * or a selected part of one; World quotes, prayers and stories). Kept on
- * this device only (localStorage), like every other Lostland preference;
- * nothing is sent anywhere.
+ * or a selected part of one; Themes quotes, prayers and stories), gathered
+ * in lists. Kept on this device only (localStorage), like every other
+ * Lostland preference; nothing is sent anywhere.
+ *
+ * Every passage is kept once, under the old key (lostland:bookmarks), with
+ * the ids of the lists it is in; a passage saved before there were lists
+ * has none written and is in the default list. The lists the visitor made
+ * are kept under lostland:saved-lists. A passage that leaves its last list
+ * is forgotten.
  */
 import { useCallback, useEffect, useState } from 'react';
 
@@ -31,9 +37,26 @@ export interface Bookmark {
   /** World only: the passage's place in its source, linked from Saved. */
   url?: string;
   savedAt: number;
+  /** The lists it is in. Unset in passages saved before there were lists:
+   *  those are in the default list only. */
+  lists?: string[];
 }
 
-export type NewBookmark = Omit<Bookmark, 'id' | 'savedAt'>;
+export type NewBookmark = Omit<Bookmark, 'id' | 'savedAt' | 'lists'>;
+
+/** A list the visitor made. The default list is not stored: it is always
+ *  there, called "Saved" in the site's language unless renamed. */
+export interface SavedList {
+  id: string;
+  /** null: the default list's name in the site's language. */
+  name: string | null;
+}
+
+/** The default list: every passage is saved here unless taken out. */
+export const DEFAULT_LIST = 'saved';
+export const LISTS_KEY = 'lostland:saved-lists';
+/** The longest a list's name may be. */
+export const LIST_NAME_MAX = 60;
 
 export const BOOKMARKS_KEY = 'lostland:bookmarks';
 const CHANGED = 'lostland:bookmarks-changed';
@@ -60,20 +83,106 @@ function write(list: Bookmark[]): void {
 const same = (a: { text: string; source: string }, b: { text: string; source: string }) =>
   a.text === b.text && a.source === b.source;
 
+/** The lists a saved passage is in. */
+export const listsOf = (b: Bookmark): string[] => b.lists ?? [DEFAULT_LIST];
+
+const newId = () => `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+
+/** The default list first, then the visitor's own, oldest first. */
+function readLists(): SavedList[] {
+  let own: SavedList[] = [];
+  try {
+    const raw = window.localStorage.getItem(LISTS_KEY);
+    const parsed: unknown = raw ? JSON.parse(raw) : [];
+    if (Array.isArray(parsed))
+      own = parsed.filter(
+        (l): l is SavedList =>
+          !!l && typeof l === 'object' && typeof (l as SavedList).id === 'string' && (typeof (l as SavedList).name === 'string' || (l as SavedList).name === null),
+      );
+  } catch {
+    /* private mode / corrupt value: only the default list */
+  }
+  const def = own.find((l) => l.id === DEFAULT_LIST) ?? { id: DEFAULT_LIST, name: null };
+  return [def, ...own.filter((l) => l.id !== DEFAULT_LIST)];
+}
+
+function writeLists(lists: SavedList[]): void {
+  try {
+    // the default list is written only once it has a name of its own
+    const keep = lists.filter((l) => l.id !== DEFAULT_LIST || l.name !== null);
+    window.localStorage.setItem(LISTS_KEY, JSON.stringify(keep));
+  } catch {
+    /* storage full or blocked — the change is simply not kept */
+  }
+  window.dispatchEvent(new Event(CHANGED));
+}
+
+const tidyName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, LIST_NAME_MAX);
+
+/**
+ * Adds a list and returns its id ('' for an empty name). Outside a hook so
+ * that a one-off move (lib/program-to-list) can use it.
+ */
+export function createList(name: string): string {
+  const clean = tidyName(name);
+  if (!clean) return '';
+  const id = `l-${newId()}`;
+  writeLists([...readLists(), { id, name: clean }]);
+  return id;
+}
+
+/**
+ * Puts the passage in a list (saving it if it is new) or takes it out. A
+ * passage put back after being taken out keeps the time it was first saved
+ * (its savedAt), so it returns to its place rather than to the top.
+ */
+export function setInList(entry: NewBookmark & { savedAt?: number }, listId: string, on: boolean): void {
+  const all = read();
+  const existing = all.find((b) => same(b, entry));
+  if (!existing) {
+    if (on) {
+      const added: Bookmark = { ...entry, id: newId(), savedAt: entry.savedAt ?? Date.now(), lists: [listId] };
+      // newest first, so a passage put back sits where it was
+      write([...all, added].sort((a, b) => b.savedAt - a.savedAt));
+    }
+    return;
+  }
+  const now = listsOf(existing);
+  const next = on ? [...new Set([...now, listId])] : now.filter((l) => l !== listId);
+  write(next.length ? all.map((b) => (b.id === existing.id ? { ...b, lists: next } : b)) : all.filter((b) => b.id !== existing.id));
+}
+
 export interface BookmarksApi {
-  /** Newest first. Empty until mounted (hydration-safe). */
+  /** Every saved passage, newest first. Empty until mounted (hydration-safe). */
   items: Bookmark[];
+  /** The lists, the default first. Only the default until mounted. */
+  lists: SavedList[];
+  /** True if the passage is in any list. */
   has: (entry: { text: string; source: string }) => boolean;
-  /** Saves the passage, or removes it if it is already saved. */
-  toggle: (entry: NewBookmark) => void;
-  remove: (id: string) => void;
+  /** The lists the passage is in (none if it is not saved). */
+  listsFor: (entry: { text: string; source: string }) => string[];
+  /** Saves the passage in the default list (if it is not saved yet). */
+  save: (entry: NewBookmark) => void;
+  /** Puts the passage in a list, or takes it out of one. */
+  setInList: (entry: NewBookmark & { savedAt?: number }, listId: string, on: boolean) => void;
+  /** Takes a saved passage out of one list. */
+  removeFromList: (id: string, listId: string) => void;
+  /** Adds a list; returns its id ('' if the name is empty). */
+  createList: (name: string) => string;
+  renameList: (id: string, name: string) => void;
+  /** Deletes a list (never the default); passages in no other list go too. */
+  deleteList: (id: string) => void;
 }
 
 export function useBookmarks(): BookmarksApi {
   const [items, setItems] = useState<Bookmark[]>([]);
+  const [lists, setLists] = useState<SavedList[]>([{ id: DEFAULT_LIST, name: null }]);
 
   useEffect(() => {
-    const sync = () => setItems(read());
+    const sync = () => {
+      setItems(read());
+      setLists(readLists());
+    };
     sync();
     window.addEventListener(CHANGED, sync);
     window.addEventListener('storage', sync); // another tab
@@ -85,14 +194,40 @@ export function useBookmarks(): BookmarksApi {
 
   const has = useCallback((entry: { text: string; source: string }) => items.some((b) => same(b, entry)), [items]);
 
-  const toggle = useCallback((entry: NewBookmark) => {
-    const list = read();
-    const existing = list.find((b) => same(b, entry));
-    if (existing) write(list.filter((b) => b.id !== existing.id));
-    else write([{ ...entry, id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, savedAt: Date.now() }, ...list]);
+  const listsFor = useCallback(
+    (entry: { text: string; source: string }) => {
+      const found = items.find((b) => same(b, entry));
+      return found ? listsOf(found) : [];
+    },
+    [items],
+  );
+
+  const save = useCallback((entry: NewBookmark) => {
+    if (!read().some((b) => same(b, entry))) setInList(entry, DEFAULT_LIST, true);
   }, []);
 
-  const remove = useCallback((id: string) => write(read().filter((b) => b.id !== id)), []);
+  const removeFromList = useCallback((id: string, listId: string) => {
+    const all = read();
+    const found = all.find((b) => b.id === id);
+    if (found) setInList(found, listId, false);
+  }, []);
 
-  return { items, has, toggle, remove };
+  const renameList = useCallback((id: string, name: string) => {
+    const clean = tidyName(name);
+    if (!clean) return;
+    writeLists(readLists().map((l) => (l.id === id ? { ...l, name: clean } : l)));
+  }, []);
+
+  const deleteList = useCallback((id: string) => {
+    if (id === DEFAULT_LIST) return;
+    writeLists(readLists().filter((l) => l.id !== id));
+    const kept: Bookmark[] = [];
+    for (const b of read()) {
+      const next = listsOf(b).filter((l) => l !== id);
+      if (next.length) kept.push(next.length === listsOf(b).length ? b : { ...b, lists: next });
+    }
+    write(kept);
+  }, []);
+
+  return { items, lists, has, listsFor, save, setInList, removeFromList, createList, renameList, deleteList };
 }

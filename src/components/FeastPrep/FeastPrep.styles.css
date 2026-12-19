@@ -236,6 +236,28 @@
   background: var(--ink-900);
   color: var(--on-ink);
 }
+/* the three ways to send the ideas, side by side */
+.fprep-send {
+  margin-top: 20px;
+}
+.fprep-send-label {
+  margin: 0;
+  font: 600 13px var(--font-sans);
+  color: var(--ink-700);
+}
+.fprep-actions--send {
+  margin-top: 10px;
+}
+.fprep-actions--send .fprep-btn {
+  flex: 1 1 120px;
+}
+.fprep-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-500);
+}
 .fprep-btn:disabled {
   opacity: 0.35;
   cursor: default;

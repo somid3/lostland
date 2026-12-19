@@ -5,9 +5,10 @@
  * a private notepad for ideas and consultation topics, and when the gold
  * ornament above the panel may be drawn.
  *
- * Nothing here leaves the device: the notes and the Assembly's address
- * live in localStorage, and the two buttons only open the visitor's OWN
- * mail app with a draft (mailto:) — the site never sends anything.
+ * Nothing here leaves the device: the notes and the Assembly's email and
+ * its secretary's phone live in localStorage, and the buttons only open a
+ * draft in the visitor's OWN app — mail (mailto:), WhatsApp (wa.me) or
+ * messages (sms:). The site never sends anything.
  *
  * STATIC-EXPORT SAFETY: "today" is resolved after mount, like Daily.
  */
@@ -20,6 +21,7 @@ import type { FeastPrepProps, UpcomingFeast } from './FeastPrep.types';
 
 export const NOTES_KEY = 'lostland:feast-notes';
 export const ASSEMBLY_KEY = 'lostland:assembly-email';
+export const PHONE_KEY = 'lostland:assembly-phone';
 
 /* the gold ornament above the panel is drawn once it is on screen, by the
    same watcher that holds the Daily initial's pen: false until most of it
@@ -33,8 +35,15 @@ export interface FeastPrepLogic {
   setNotes: (value: string) => void;
   assemblyEmail: string;
   setAssemblyEmail: (value: string) => void;
-  /** mailto: drafts; ideasHref is null while the notepad is empty. */
-  ideasHref: string | null;
+  /** The secretary's phone, for WhatsApp and text messages. */
+  phone: string;
+  setPhone: (value: string) => void;
+  /** Drafts of the ideas, by email, WhatsApp and text. Each is ready (not
+   *  null) once there are notes or someone to send it to: the email once
+   *  there is an address, the other two once there is a phone. */
+  emailHref: string | null;
+  whatsappHref: string | null;
+  textHref: string | null;
   hostHref: string | null;
 }
 
@@ -90,17 +99,34 @@ function mailto(address: string, subject: string, body: string): string {
   return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
+/** The phone as typed, kept to + and digits ("+1 (555) 010-2030" → "+15550102030"). */
+const dialable = (phone: string) => phone.trim().replace(/(?!^\+)[^\d]/g, '');
+
+/** A WhatsApp draft: to the number (digits only, with its country code)
+ *  if there is one, else WhatsApp asks whom to send it to. */
+function whatsapp(phone: string, body: string): string {
+  const digits = dialable(phone).replace(/^\+/, '').replace(/^00/, '');
+  return `https://wa.me/${digits}?text=${encodeURIComponent(body)}`;
+}
+
+/** A text-message draft ("?&body=" is read by both iPhone and Android). */
+function textMessage(phone: string, body: string): string {
+  return `sms:${dialable(phone)}?&body=${encodeURIComponent(body)}`;
+}
+
 export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
   const dict = getDictionary(locale).feastPrep;
   const [feast, setFeast] = useState<UpcomingFeast | null>(null);
   const [notes, setNotesState] = useState('');
   const [assemblyEmail, setAssemblyState] = useState('');
+  const [phone, setPhoneState] = useState('');
 
   useEffect(() => {
     setFeast(resolve(locale, new Date()));
     try {
       setNotesState(window.localStorage.getItem(NOTES_KEY) ?? '');
       setAssemblyState(window.localStorage.getItem(ASSEMBLY_KEY) ?? '');
+      setPhoneState(window.localStorage.getItem(PHONE_KEY) ?? '');
     } catch {
       /* storage unavailable — start empty */
     }
@@ -114,19 +140,24 @@ export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
     setAssemblyState(value);
     remember(ASSEMBLY_KEY, value.trim());
   }, []);
+  const setPhone = useCallback((value: string) => {
+    setPhoneState(value);
+    remember(PHONE_KEY, value.trim());
+  }, []);
 
   const vars = feast ? { name: feast.name, date: feast.dateLabel } : null;
-  const ideasHref =
-    vars && notes.trim()
-      ? mailto(
-          assemblyEmail,
-          fillTemplate(locale, dict.ideasSubject, vars),
-          `${fillTemplate(locale, dict.ideasIntro, vars)}\n\n${notes.trim()}\n`,
-        )
-      : null;
+  const written = notes.trim();
+  const hasEmail = assemblyEmail.includes('@');
+  const hasPhone = dialable(phone).replace(/^\+/, '').length >= 6;
+  // the ideas: the greeting, then the notes (if any yet)
+  const ideas = vars ? `${fillTemplate(locale, dict.ideasIntro, vars)}${written ? `\n\n${written}` : ''}\n` : '';
+  const emailHref =
+    vars && (written || hasEmail) ? mailto(assemblyEmail, fillTemplate(locale, dict.ideasSubject, vars), ideas) : null;
+  const whatsappHref = vars && (written || hasPhone) ? whatsapp(phone, ideas) : null;
+  const textHref = vars && (written || hasPhone) ? textMessage(phone, ideas) : null;
   const hostHref = vars
     ? mailto(assemblyEmail, fillTemplate(locale, dict.hostSubject, vars), `${fillTemplate(locale, dict.hostBody, vars)}\n`)
     : null;
 
-  return { feast, notes, setNotes, assemblyEmail, setAssemblyEmail, ideasHref, hostHref };
+  return { feast, notes, setNotes, assemblyEmail, setAssemblyEmail, phone, setPhone, emailHref, whatsappHref, textHref, hostHref };
 }
