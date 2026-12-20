@@ -1,13 +1,13 @@
-# YouTube catalog — progress (auto-written 2026-12-19 18:48 PST)
+# YouTube catalog — progress (auto-written 2026-12-19 19:07 PST)
 
 | item | count |
 |---|---|
 | candidate video IDs (all traces) | 180884 |
 | leads not promoted (weak search hits, kept unjudged) | 75713 |
-| metadata fetched | 51698 |
+| metadata fetched | 54082 |
 | metadata unavailable (private/removed) | 26 |
 | still in fetch queue | 114760 (fetcher skips done ones) |
-| listings done (searches, playlists, channel tabs) | 16770 |
+| listings done (searches, playlists, channel tabs) | 17193 |
 | site pages crawled (Bahá'í Blog / BahaiTeachings) | 4386 / 10351 |
 | judge batches in / out | 214 / 216 |
 
@@ -15,7 +15,7 @@ Stats from the last assemble:
 
 ```json
 {
- "meta_fetched": 51690,
+ "meta_fetched": 54082,
  "model_judged": 34370,
  "rule_judged": 16818,
  "accepted": 18672,

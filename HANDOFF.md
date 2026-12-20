@@ -103,7 +103,9 @@ Verdicts are keyed by video id, so judging a batch again only replaces its rows.
 
 ## Where it stood at export
 
-See progress.md for the numbers. Still open:
+All jobs on the original machine were stopped on 2026-12-19 around 19:10 PST, before this
+snapshot was taken, so it is the latest state and no other machine is working on it. See
+progress.md for the numbers. Still open:
 - About 114,000 queued videos had no metadata yet. Two-thirds of them are priority-4 weak leads.
 - Thousands of playlists and channel tabs were not yet listed, and the related trace was part way.
 - 161 accepted rows tagged `lb` (Luxembourgish) look wrong and need a check.
