@@ -196,30 +196,57 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <button type="button" className="counter-restart" onClick={logic.reset}>
           {dict.counter.reset}
         </button>
-        {/* LISTEN — on-device utterance counting; each spoken repetition
-            commits one count (same path as a hold: gaps/history/chimes) */}
-        <button
-          type="button"
-          className={`counter-mic${logic.micOn ? ' is-on' : ''}`}
-          aria-pressed={logic.micOn}
-          onClick={logic.toggleMic}
-        >
-          <span className="mic-dot" aria-hidden="true" />
-          {logic.micOn ? dict.counter.micStop : dict.counter.micStart}
-        </button>
-        {/* (i) — the on-device privacy note for the microphone */}
-        <button
-          type="button"
-          className={`mic-info-btn${logic.micInfoOpen ? ' is-open' : ''}`}
-          aria-expanded={logic.micInfoOpen}
-          aria-label={dict.counter.micInfo}
-          onClick={logic.toggleMicInfo}
-        >
-          i
-        </button>
+        {logic.noMic ? (
+          /* NO MICROPHONE — a greyed-out pill where the mic button would
+             be, and beside it, like the mic's own (i), an (i) that opens
+             how counting with a microphone works */
+          <SectionInfo
+            className="counter-nomic"
+            tagline={
+              <span className="nomic-pill">
+                <span className="mic-dot" aria-hidden="true" />
+                {dict.counter.noMic}
+              </span>
+            }
+            label={dict.counter.noMicInfoLabel}
+            title={dict.counter.noMicTitle}
+            intro={dict.counter.noMicIntro}
+            tips={[
+              { icon: INFO_ICON.mic, text: dict.counter.noMicPlug },
+              { icon: INFO_ICON.hold, text: dict.counter.noMicSay },
+              { icon: INFO_ICON.sliders, text: dict.counter.noMicSens },
+              { icon: INFO_ICON.info, text: dict.counter.micInfo },
+            ]}
+            closeLabel={dict.sectionInfo.close}
+          />
+        ) : (
+          <>
+            {/* LISTEN — on-device utterance counting; each spoken repetition
+                commits one count (same path as a hold: gaps/history/chimes) */}
+            <button
+              type="button"
+              className={`counter-mic${logic.micOn ? ' is-on' : ''}`}
+              aria-pressed={logic.micOn}
+              onClick={logic.toggleMic}
+            >
+              <span className="mic-dot" aria-hidden="true" />
+              {logic.micOn ? dict.counter.micStop : dict.counter.micStart}
+            </button>
+            {/* (i) — the on-device privacy note for the microphone */}
+            <button
+              type="button"
+              className={`mic-info-btn${logic.micInfoOpen ? ' is-open' : ''}`}
+              aria-expanded={logic.micInfoOpen}
+              aria-label={dict.counter.micInfo}
+              onClick={logic.toggleMicInfo}
+            >
+              i
+            </button>
+          </>
+        )}
       </div>
-      {logic.micInfoOpen && <p className="mic-privacy">{dict.counter.micInfo}</p>}
-      {logic.micErr && <p className="mic-err">{dict.counter.micErr}</p>}
+      {logic.micInfoOpen && !logic.noMic && <p className="mic-privacy">{dict.counter.micInfo}</p>}
+      {logic.micErr && !logic.noMic && <p className="mic-err">{dict.counter.micErr}</p>}
       </section>
 
       {/* the CONTROLS card: microphone sensitivity + settings, fenced off

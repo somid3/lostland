@@ -325,6 +325,16 @@ export interface Dictionary {
     micErr: string;
     /** The (i) privacy note: on-device analysis, nothing leaves the phone. */
     micInfo: string;
+    /** No microphone on this device: the bar's text, its (i)'s label, and
+        the dialog that (i) opens (heading, intro, then one line each on
+        plugging one in, how to speak, and the sensitivity slider). */
+    noMic: string;
+    noMicInfoLabel: string;
+    noMicTitle: string;
+    noMicIntro: string;
+    noMicPlug: string;
+    noMicSay: string;
+    noMicSens: string;
     /** The (i) at the end of the tagline, for visitors new to the Bahá’í
         Faith: its aria-label ("About this practice") and the short note it
         opens (the daily ninety-five "Alláh-u-Abhá", said slowly; thoughts

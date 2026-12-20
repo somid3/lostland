@@ -44,7 +44,7 @@ import {
 import type { CounterSettings } from '@/lib/counter-storage';
 import { dayKey, loadJournalText, recordProgress, saveJournalText } from '@/lib/meditation-history';
 import { deleteJournalClip, loadJournalClip, saveJournalClip } from '@/lib/journal-store';
-import { startVoiceCounter } from '@/lib/voice-counter';
+import { hasMicrophone, startVoiceCounter, watchMicrophones } from '@/lib/voice-counter';
 import type { VoiceCounterHandle } from '@/lib/voice-counter';
 import { fillTemplate, formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -95,6 +95,9 @@ export function useTranscendentalCounterLogic(
   const [micOn, setMicOn] = useState(false);
   const [micErr, setMicErr] = useState(false);
   const [micInfoOpen, setMicInfoOpen] = useState(false);
+  /** No microphone on this device: the mic button gives way to a quiet
+      "No microphone found" bar. False on the server and until checked. */
+  const [noMic, setNoMic] = useState(false);
   const [journalText, setJournalText] = useState('');
   const [journalClipUrl, setJournalClipUrl] = useState<string | null>(null);
   const [journalRecording, setJournalRecording] = useState(false);
@@ -816,14 +819,35 @@ export function useTranscendentalCounterLogic(
       });
       voiceRef.current = handle;
       setMicOn(true);
-    } catch {
-      setMicErr(true); // denied / no device / insecure context
+    } catch (err) {
       setMicOn(false);
+      // no device at all: show the "No microphone found" bar instead
+      if (err instanceof DOMException && err.name === 'NotFoundError') setNoMic(true);
+      else setMicErr(true); // denied / insecure context
     }
   }, [commit, rolloverIfNewDay, stopMic]);
 
   /** The (i) privacy note beside the mic button (plain UI disclosure). */
   const toggleMicInfo = useCallback(() => setMicInfoOpen((v) => !v), []);
+
+  /* is there a microphone? Checked after mount (never prompts), and again
+     whenever a device is plugged in or out */
+  useEffect(() => {
+    let live = true;
+    const check = () => {
+      void hasMicrophone().then((has) => {
+        if (!live) return;
+        setNoMic(!has);
+        if (has) setMicErr(false);
+      });
+    };
+    check();
+    const unwatch = watchMicrophones(check);
+    return () => {
+      live = false;
+      unwatch();
+    };
+  }, []);
 
   /* release the microphone if the user leaves the screen */
   useEffect(() => {
@@ -1007,6 +1031,7 @@ export function useTranscendentalCounterLogic(
     showVolumeSlider: settings.soundtrack !== 0 && !isMobile,
     micOn,
     micErr,
+    noMic,
     toggleMic,
     micInfoOpen,
     toggleMicInfo,

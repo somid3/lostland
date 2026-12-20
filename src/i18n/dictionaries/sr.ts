@@ -211,6 +211,13 @@ export const sr: Dictionary = {
     micErr: 'Mikrofon nije dostupan',
     micInfo:
       'Zvuk nikada ne napušta uređaj. Sva analiza brojanja obavlja se na telefonu i briše se po završetku meditacije.',
+    noMic: "Mikrofon nije pronađen",
+    noMicInfoLabel: "O brojanju pomoću mikrofona",
+    noMicTitle: "Brojanje pomoću mikrofona",
+    noMicIntro: "Uz mikrofon, Meditacija može da broji umesto vas: svaki put kada naglas izgovorite rečenicu, doda se jedan.",
+    noMicPlug: "Priključite ili uključite mikrofon ili slušalice s mikrofonom i dozvolite ovom sajtu da ih koristi kada pregledač zatraži. Tada se ovde pojavljuje dugme za mikrofon.",
+    noMicSay: "Izgovorite svako ponavljanje jasno, uz kratku pauzu pre sledećeg.",
+    noMicSens: "Dok sluša, klizač Osetljivost mikrofona vam omogućava da birate između šapata i glasnog izgovora.",
     practiceInfoLabel: 'O ovoj praksi',
     practiceInfo:
       'Bahaiji svakog dana ponavljaju „Alláh-u-Abhá“ (Bog je Najslavniji) devedeset pet puta. Da bi se um razbistrio, ponavljaj ove reči polako, devedeset pet puta. Ako se jave misli, odloži ih na stranu, kao da ih stavljaš u malu kutiju, i nastavi da razbistravaš um.',
