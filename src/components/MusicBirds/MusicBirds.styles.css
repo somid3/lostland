@@ -21,8 +21,6 @@
   --mbird-skin: #ecc9a2;
   margin: 8px 0 0;
   padding-block: 10px 6px;
-  /* a swing or a flight never widens the page */
-  overflow-x: clip;
 }
 html[data-theme='dark'] .mbirds {
   --mbird-night: 42%;

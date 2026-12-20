@@ -7,6 +7,9 @@
 .music-screen {
   min-height: 100vh;
   display: flow-root;
+  /* the songbirds' monkey swings its card out past the column; the page
+     still never scrolls sideways */
+  overflow-x: clip;
   background: var(--paper-50);
   color: var(--ink-900);
 }
