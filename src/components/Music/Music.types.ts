@@ -2,7 +2,6 @@
  * Music types — the song catalog page: filters kept in the address,
  * counts per choice, and the sorted list.
  */
-import type { RefObject } from 'react';
 import type { Locale } from '@/i18n/config';
 import type { Song } from '@/data/music';
 
@@ -12,7 +11,24 @@ export interface MusicProps {
 
 /** The filter groups, in the order the panel shows them. Each is also the
  *  name of its parameter in the address (?genre=folk,pop&lang=es). */
-export type FilterField = 'genre' | 'voices' | 'instruments' | 'tempo' | 'mood' | 'length' | 'lang' | 'text';
+
+export type FilterField =
+  | 'genre'
+  | 'voices'
+  | 'instruments'
+  | 'tempo'
+  | 'mood'
+  | 'length'
+  | 'lang'
+  | 'text'
+  | 'author'
+  | 'artist'
+  | 'channel'
+  | 'platform';
+
+/** The Filters list groups them: how a song sounds, the words it sings,
+ *  and the recording itself. */
+export type FilterSection = 'sound' | 'words' | 'recording';
 
 export type SortKey = 'popular' | 'title' | 'length';
 
@@ -40,32 +56,47 @@ export interface FilterOption {
 
 export interface FilterGroup {
   field: FilterField;
+  section: FilterSection;
   label: string;
   options: FilterOption[];
   /** The chosen values' names, comma-separated ('' when none). */
   summary: string;
 }
 
+/** One chosen value, as the search box shows it. */
+export interface FilterChip {
+  field: FilterField;
+  value: string;
+  fieldLabel: string;
+  label: string;
+}
+
+/** A choice whose name matches what is typed, offered as a filter. */
+export interface FilterSuggestion extends FilterChip {
+  count: number;
+}
+
 export interface MusicLogic {
   /** The songs that match, in the chosen order. */
   songs: Song[];
   total: number;
-  /** In display order: groups with a value first. */
+  /** Every filter, in its fixed order. */
   groups: FilterGroup[];
-  /** The row of filters (its reordering is animated). */
-  rowRef: RefObject<HTMLDivElement | null>;
+  /** The chosen values, in the order their groups were first used. */
+  chips: FilterChip[];
+  /** Filters that match the typed words (none under two letters). */
+  suggestions: FilterSuggestion[];
   query: MusicQuery;
-  /** How many groups (and the search) narrow the list. */
+  /** How many chosen values (and the search) narrow the list. */
   activeCount: number;
   /** The search box's own text (the address follows it). */
   searchText: string;
   setSearch: (text: string) => void;
   toggle: (field: FilterField, value: string) => void;
+  /** Add one value and empty the typed words (a suggestion was picked). */
+  pick: (field: FilterField, value: string) => void;
   /** Empty one group. */
   clearField: (field: FilterField) => void;
-  /** While a drop-down is open the row keeps its order (so the list being
-   *  ticked does not jump away); it moves when the drop-down closes. */
-  holdRow: (open: boolean) => void;
   setSort: (sort: SortKey) => void;
   clear: () => void;
 }
