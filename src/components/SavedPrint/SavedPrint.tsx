@@ -2,7 +2,7 @@
 
 /**
  * SavedPrint — a saved list as a printed devotional: white pages, one
- * passage a page, each numbered by its place in the list. A small bar on
+ * passage or song a page, each numbered by its place in the list. A small bar on
  * screen (Back, the list's name, Print) is left off the paper.
  * Rendering only (SavedPrint.logic.ts).
  */
@@ -14,7 +14,8 @@ import type { SavedPrintProps } from './SavedPrint.types';
 import './SavedPrint.styles.css';
 
 export const SavedPrint = ({ locale }: SavedPrintProps) => {
-  const dict = getDictionary(locale).daily;
+  const full = getDictionary(locale);
+  const dict = full.daily;
   const logic = useSavedPrintLogic({ locale });
 
   return (
@@ -31,8 +32,42 @@ export const SavedPrint = ({ locale }: SavedPrintProps) => {
 
       {logic.ready && logic.pages.length === 0 && <p className="devotional-empty">{dict.printEmpty}</p>}
 
-      {logic.pages.map((page) => (
-        <article key={page.key} className="devotional-page">
+      {logic.pages.map((page) =>
+        page.song ? (
+          // a song: its name, who sings it and what it sings; at its foot,
+          // like a passage's source, the artist and where to hear it
+          <article key={page.key} className="devotional-page devotional-song">
+            <p className="devotional-number">{page.number}</p>
+            <h2 className="devotional-song-title" dir="auto">
+              {page.song.title}
+            </h2>
+            <p className="devotional-song-artist" dir="auto">
+              {page.song.artist}
+            </p>
+            {page.song.meta.length > 0 && <p className="devotional-song-meta">{page.song.meta.join(' · ')}</p>}
+            {page.song.sings.length > 0 && (
+              <p className="devotional-song-sings">
+                <span className="devotional-song-label">{full.music.sings}</span>
+                {page.song.sings.map((label) => (
+                  <bdi key={label} className="devotional-song-text">
+                    {label}
+                  </bdi>
+                ))}
+              </p>
+            )}
+            <footer className="devotional-foot">
+              <p className="devotional-author" dir="auto">
+                {page.song.artist}
+              </p>
+              {page.song.listen.map((l) => (
+                <p key={l.address} className="devotional-source">
+                  {l.platform} · <bdi dir="ltr">{l.address}</bdi>
+                </p>
+              ))}
+            </footer>
+          </article>
+        ) : (
+          <article key={page.key} className="devotional-page">
           <p className="devotional-number">{page.number}</p>
           <div className="devotional-text" lang={page.lang} dir={page.dir}>
             {page.paras.map((p, i) =>
@@ -65,8 +100,9 @@ export const SavedPrint = ({ locale }: SavedPrintProps) => {
               </p>
             )}
           </footer>
-        </article>
-      ))}
+          </article>
+        ),
+      )}
     </main>
   );
 };

@@ -144,8 +144,8 @@ export const SIZE_KEY = 'lostland:daily-size';
 const SIZES = [0.9, 1, 1.15, 1.32];
 export const sizeScale = (step: number) => SIZES[step] ?? 1;
 
-/** The small print of a shared picture: the source's notice, its address, the site. */
-export const shareNotice = (credit: DailyCredit) => `${credit.notice.replace(/^Copyright\s+/, '')} · ${credit.label} · lostland.com`;
+/** The small print of a shared picture: the source's notice and its address. */
+export const shareNotice = (credit: DailyCredit) => `${credit.notice.replace(/^Copyright\s+/, '')} · ${credit.label}`;
 
 /** The source a text's credit names (the language's usual one unless it says otherwise). */
 export function creditOf(text: DailyText, yearLang: string): DailyCredit {

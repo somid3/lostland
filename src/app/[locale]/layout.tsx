@@ -21,8 +21,7 @@ import type { ReactNode } from 'react';
 import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { OfflineSupport } from '@/components/OfflineSupport';
-import { InstallHint } from '@/components/InstallHint';
-import { SourceFooter } from '@/components/SourceFooter';
+import { SiteFooter } from '@/components/SiteFooter';
 import '../globals.css';
 
 interface LocaleLayoutProps {
@@ -73,10 +72,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       </head>
       <body>
         {children}
-        <InstallHint locale={code} />
-        {/* "Download source code": server-rendered, so it stays when the
-            install panel hides inside the installed app */}
-        <SourceFooter locale={code} />
+        {/* the one footer: the six sections, install buttons, About and code */}
+        <SiteFooter locale={code} />
         <OfflineSupport />
       </body>
     </html>

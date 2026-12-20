@@ -28,6 +28,8 @@ const ICON = {
   play: 'M5 3.2v9.6L12.6 8z',
   bookmark: 'M4 2.5h8v11.5l-4-3-4 3z',
   out: 'M9.5 2.5h4v4M13.5 2.5L7.5 8.5M11.5 9.5v4h-9v-9h4',
+  // the same arrow out of a tray as Daily's share
+  share: 'M8 10V2.5M5 5l3-3 3 3M3 9v4.5h10V9',
 };
 
 const Icon = ({ d }: { d: string }) => (
@@ -36,11 +38,40 @@ const Icon = ({ d }: { d: string }) => (
   </svg>
 );
 
-export const MusicSong = ({ song, locale, scope, onUnsaved }: MusicSongProps) => {
-  const dict = getDictionary(locale).music;
+export const MusicSong = ({ song, locale, scope, onUnsaved, tools }: MusicSongProps) => {
+  const full = getDictionary(locale);
+  const dict = full.music;
   const view = useMusicSongLogic(song, locale, scope, onUnsaved);
   const { save } = view;
   const sourcesId = `music-src-${song.id}`;
+  // share: the song's main link
+  const shareLabel = view.copied ? full.daily.linkCopied : full.daily.share;
+  const share = (
+    <button
+      type="button"
+      className={`daily-tool${view.copied ? ' is-on' : ''}`}
+      aria-label={shareLabel}
+      title={shareLabel}
+      aria-live="polite"
+      onClick={view.share}
+    >
+      <Icon d={ICON.share} />
+    </button>
+  );
+  // the (i): after share, as on a passage
+  const info = (
+    <button
+      type="button"
+      className={`msong-info${view.sourcesOpen ? ' is-on' : ''}`}
+      aria-expanded={view.sourcesOpen}
+      aria-controls={sourcesId}
+      aria-label={dict.sources}
+      title={dict.sources}
+      onClick={view.toggleSources}
+    >
+      <Icon d={ICON.info} />
+    </button>
+  );
 
   return (
     <div className={`daily-leaf msong-leaf${save.saved ? ' is-folded' : ''}${save.turning ? ' is-turning' : ''}${save.panelEntry || save.note ? ' has-lists' : ''}`}>
@@ -70,9 +101,30 @@ export const MusicSong = ({ song, locale, scope, onUnsaved }: MusicSongProps) =>
         <div className="msong-head">
           <div className="msong-titles">
             {/* titles and names are shown as their pages write them */}
-            <h2 className="msong-title" id={`msong-${song.id}-title`} dir="auto">
-              {song.title}
-            </h2>
+            {/* the title, and the main way to hear the song on the same line
+                (under it on phones); a long title ends in … before it */}
+            <div className="msong-titleline">
+              <h2 className="msong-title" id={`msong-${song.id}-title`} dir="auto" title={song.title}>
+                {song.title}
+              </h2>
+              {view.primary && (
+                <a
+                  className={`msong-watch msong-watch--${view.primary.key}`}
+                  href={view.primary.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={view.primary.label}
+                  title={view.primary.label}
+                >
+                  <span className="msong-watch-play" aria-hidden="true">
+                    <svg viewBox="0 0 16 16">
+                      <path d={ICON.play} />
+                    </svg>
+                  </span>
+                  {view.primary.platform}
+                </a>
+              )}
+            </div>
             <p className="msong-artist" dir="auto">
               {song.artist}
             </p>
@@ -111,23 +163,20 @@ export const MusicSong = ({ song, locale, scope, onUnsaved }: MusicSongProps) =>
         </div>
 
         <div className="msong-listen">
+          {/* the page's own buttons first, as on a passage card */}
+          {/* at the lower left, in a passage's order: (on Saved, up and
+              down,) share, then the (i) */}
+          <span className="msong-tools">
+            {tools}
+            {share}
+            {info}
+          </span>
           {view.listen.map((l) => (
             <a key={l.url} className="msong-play" href={l.url} target="_blank" rel="noopener noreferrer" aria-label={l.label} title={l.label}>
               <Icon d={ICON.play} />
               {l.platform}
             </a>
           ))}
-          <button
-            type="button"
-            className={`msong-info${view.sourcesOpen ? ' is-on' : ''}`}
-            aria-expanded={view.sourcesOpen}
-            aria-controls={sourcesId}
-            aria-label={dict.sources}
-            title={dict.sources}
-            onClick={view.toggleSources}
-          >
-            <Icon d={ICON.info} />
-          </button>
         </div>
 
         {view.sourcesOpen && (

@@ -8,8 +8,9 @@
  * month scenes. The most heard sits in the middle, the others out from it
  * by turns, the birds on each side facing it. Every 5 seconds one of them
  * flutters its wings, each in turn. Two friends keep them company, neither
- * a song: a hummingbird hovering above, and a monkey hanging by its tail
- * from the branch's far end, who holds the sixth most heard on a card.
+ * a bird: a hummingbird hovering above, and a monkey hanging by its tail
+ * from the branch after the third bird (three birds, the monkey, two
+ * birds), who holds the sixth most heard on a card.
  * Nothing is random, so every visit and the server render agree.
  *
  * Pressing a bird sends it flying off; then the filters empty, its title
@@ -28,6 +29,8 @@ import type { Bird, Monkey, MusicBirdsLogic } from './MusicBirds.types';
 /** Five birds, and the monkey's card. */
 const COUNT = 6;
 const BIRDS = 5;
+/** The monkey's place along the branch: after the third bird. */
+const MONKEY_AT = 3;
 /** A bird's width in pixels: the least heard of the seven, and the most. */
 const SMALLEST = 60;
 const LARGEST = 90;
@@ -95,13 +98,18 @@ export function useMusicBirdsLogic(locale: Locale, onShow: (title: string) => vo
     const least = Math.sqrt(top[Math.min(top.length, BIRDS) - 1].popularity ?? 1);
     const ranks = ORDER.filter((rank) => rank < Math.min(top.length, BIRDS));
     const held = top[BIRDS];
-    /* one more stretch of branch past the birds, for the monkey */
+    /* one more stretch of branch among the birds, for the monkey: after
+       the third (or after them all, if there are fewer) */
     const stretches = ranks.length + 1;
+    const at = Math.min(MONKEY_AT, ranks.length);
+    /* a bird's place along the branch, the monkey's stretch skipped */
+    const placeOf = (i: number) => (i < at ? i : i + 1);
     const middle = (ranks.length - 1) / 2;
-    const end = stretch(ranks.length, stretches, 0.4, false, true);
+    const hang = stretch(at, stretches, 0.4, at === 0, at === ranks.length);
     const monkey: Monkey = {
-      branch: end.d,
-      style: { '--top': `${end.top}px` } as CSSProperties,
+      at,
+      branch: hang.d,
+      style: { '--top': `${hang.top}px` } as CSSProperties,
       song: held
         ? {
             id: held.id,
@@ -113,7 +121,8 @@ export function useMusicBirdsLogic(locale: Locale, onShow: (title: string) => vo
         : null,
     };
     const birds = ranks.map((rank, i) => {
-      const branch = stretch(i, stretches, 0.4, i === 0, false);
+      const place = placeOf(i);
+      const branch = stretch(place, stretches, 0.4, place === 0, place === stretches - 1);
       const turn = FLUTTER_TURN.indexOf(i);
       const song = top[rank];
       const share = most === least ? 1 : (Math.sqrt(song.popularity ?? 0) - least) / (most - least);

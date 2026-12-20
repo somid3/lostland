@@ -2025,12 +2025,12 @@
   {
     "id": "bahai-song-project-kuna-mtu",
     "title": "Kuna Mtu",
-    "artist": "bahá'í song project",
+    "artist": "Bahá'í song project",
     "year": 2017,
     "yearBasis": "first upload on YouTube",
     "lang": "sw",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "by": "bahá'í song project", "count": {"metric": "views", "n": 32449, "read": "2026-12-12"}}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=xtnS-cye3YM", "by": "Bahá'í song project", "count": {"metric": "views", "n": 32449, "read": "2026-12-12"}}
     ],
     "popularity": 32449,
     "texts": [

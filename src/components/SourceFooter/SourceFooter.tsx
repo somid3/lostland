@@ -1,7 +1,7 @@
 /**
  * SourceFooter — rendering only (helpers in SourceFooter.logic.ts).
- * One quiet line under the install panel, on every page, at the start
- * (left in left-to-right languages): the "Lostland" wordmark, leading home;
+ * One quiet line under the install panel, on every page, centred: the
+ * "Lostland" wordmark, leading home;
  * "About", leading to /[locale]/about (its only link); and "Download code",
  * leading to /[locale]/source. A server component placed by the
  * root layout, so unlike the install panel (which hides once Lostland is

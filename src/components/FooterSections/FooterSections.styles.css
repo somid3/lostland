@@ -1,0 +1,62 @@
+/* ============================================================
+   FooterSections — the six sections in one centred row at the
+   top of the footer (two or more rows on phones), under a
+   hairline. Prefix: footer-sections. Set like the top bar's
+   links (.snav-link): the current section is the ink-filled pill.
+   ============================================================ */
+.footer-sections {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 6px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 16px 0;
+  border-top: 1px solid var(--line-200, rgba(0, 0, 0, 0.12));
+}
+.footer-sections-link {
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font: 600 13px var(--font-sans);
+  letter-spacing: 0.01em;
+  color: var(--ink-500);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--t-fast), background var(--t-fast);
+}
+.footer-sections-link:hover {
+  color: var(--ink-900);
+  background: var(--paper-100);
+}
+.footer-sections-link:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+.footer-sections-link.is-active {
+  background: var(--ink-900);
+  color: var(--on-ink);
+}
+.footer-sections-link.is-active:hover {
+  background: var(--ink-1000);
+}
+/* Saved's count pill, as in the top bar */
+.footer-sections-link .saved-count {
+  display: inline-block;
+  margin-inline-start: 6px;
+}
+
+@media (max-width: 479px) {
+  .footer-sections {
+    gap: 2px;
+  }
+  .footer-sections-link {
+    padding: 6px 10px;
+    font-size: 12.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-sections-link {
+    transition: none;
+  }
+}

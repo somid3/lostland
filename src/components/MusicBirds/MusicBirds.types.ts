@@ -32,9 +32,11 @@ export interface Bird {
   facesBack: boolean;
 }
 
-/** The monkey's stretch of branch, past the birds; where it hangs; the
+/** The monkey's stretch of branch, among the birds; where it hangs; the
  *  song on the card it holds (the sixth most heard), if there is one. */
 export interface Monkey {
+  /** How many birds come before it along the branch (3: after the third). */
+  at: number;
   branch: string;
   style: CSSProperties;
   song: Pick<Bird, 'id' | 'title' | 'artist' | 'heard' | 'label'> | null;

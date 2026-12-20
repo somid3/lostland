@@ -13,6 +13,14 @@ export interface MusicSearchProps {
   music: MusicLogic;
 }
 
+/** One choice offered under the empty box to try. */
+export interface TryChoice {
+  field: FilterField;
+  value: string;
+  label: string;
+  fieldLabel: string;
+}
+
 /** The filters of one section of the list. */
 export interface FilterSectionView {
   section: FilterSection;
@@ -74,4 +82,6 @@ export interface MusicSearchLogic {
   removeChip: (field: FilterField, value: string) => void;
   /** Tick or untick a choice; `row` is where a new chip flies from. */
   tickOption: (row: HTMLElement | null, field: FilterField, value: string, adding: boolean) => void;
+  /** Choices to try, shown under the box while nothing is chosen or typed. */
+  tries: TryChoice[];
 }

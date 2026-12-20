@@ -393,8 +393,8 @@ html[data-theme='dark'] .mbird-eye {
   }
 }
 
-/* ---------- the monkey, hanging by its tail from the branch's far end,
-   holding a song on a card ---------- */
+/* ---------- the monkey, hanging by its tail from the branch after the
+   third bird, holding a song on a card ---------- */
 .mbird-end {
   --mw: 52px; /* the monkey's width */
   --reach: 4px; /* how far its tail reaches down before the monkey */
@@ -660,22 +660,15 @@ html[data-theme='dark'] .mbird-humming-beak {
   .mbird-btn {
     padding-inline: 1px;
   }
-  /* a short stub of branch; the monkey hangs a little past its end, its
-     tail long enough that the card hangs below the birds' tags */
+  /* a short stretch of branch; the monkey hangs from it, its tail long
+     enough that the card hangs below the birds' tags */
   .mbird-end {
     --mw: 34px;
     --reach: 52px;
     --cw: 78px;
     flex-basis: 20px;
   }
-  .mbird-monkey {
-    inset-inline-start: calc(50% - var(--mw) / 2 + 3px);
-  }
-  /* the card lines up with the monkey's outer side, so it reaches in
-     toward the birds and never past the page's edge */
-  .mbird-tag.is-held {
-    translate: calc(var(--side) * -1 * ((var(--cw) - var(--mw)) / 2 + 30px)) 0;
-  }
+  /* between the birds, the card hangs centred under the monkey */
   .mbird-humming {
     inline-size: 32px;
   }
@@ -692,7 +685,7 @@ html[data-theme='dark'] .mbird-humming-beak {
     inline-size: calc(100% + var(--spill) / 2);
     margin-inline: 0 calc(var(--spill) / -2);
   }
-  .mbird:nth-last-child(2) .mbird-tag {
+  .mbird:last-child .mbird-tag {
     inline-size: calc(100% + var(--spill) / 2);
     margin-inline: calc(var(--spill) / -2) 0;
   }

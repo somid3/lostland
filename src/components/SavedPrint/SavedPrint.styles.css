@@ -8,8 +8,7 @@ html.devotional-print body {
   color-scheme: light;
 }
 /* the site's footers stay off this page */
-html.devotional-print .source-footer,
-html.devotional-print .install-hint {
+html.devotional-print .site-footer {
   display: none;
 }
 
@@ -125,6 +124,44 @@ html.devotional-print .devotional-page .free-initial--blue {
   color: #888;
 }
 
+/* a song's page: its name centred like a title page, in the same serif;
+   its foot (artist, where to hear it) at the start, as a passage's is */
+.devotional-song {
+  text-align: center;
+}
+.devotional-song .devotional-foot {
+  text-align: start;
+}
+.devotional-song-title {
+  margin: 0;
+  font: 400 30px/1.2 var(--font-serif);
+  color: #111;
+}
+.devotional-song-artist {
+  margin: 0.4em 0 0;
+  font: italic 400 19px var(--font-serif);
+  color: #333;
+}
+.devotional-song-meta {
+  margin: 0.8em 0 0;
+  font: 400 13px var(--font-sans);
+  color: #666;
+}
+.devotional-song-sings {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+  margin: 36px 0 0;
+  font: italic 400 16px/1.5 var(--font-serif);
+}
+.devotional-song-label {
+  flex-basis: 100%;
+  font: 600 11px var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888;
+}
 @media print {
   @page {
     margin: 22mm 20mm;

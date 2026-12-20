@@ -23,7 +23,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
-import { feastCardsHref, meditationHref, musicHref, musicSongHref, worldHref } from '@/lib/routes';
+import { musicSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
@@ -372,14 +372,31 @@ export const Daily = (props: DailyProps) => {
         </div>
       </div>
 
-      {/* the quiet tool row (its tips (i) sits at the end of the tagline): back to today, text size, reading language, saved passages */}
+      {/* one centred row: back to today (on another day), the reading
+          language, then the text size */}
       <div className="daily-bar">
-        <div className="daily-bar-side">
-          {logic.offset !== 0 && (
-            <button type="button" className="daily-chip" onClick={logic.goToday}>
-              {dict.today}
-            </button>
-          )}
+        {logic.offset !== 0 && (
+          <button type="button" className="daily-chip" onClick={logic.goToday}>
+            {dict.today}
+          </button>
+        )}
+        {/* the language the texts are read in, apart from the site's */}
+        <div className="daily-readin">
+          <label htmlFor="daily-readin">{dict.readIn}</label>
+          <span className="daily-readin-pick">
+            <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
+              {/* languages read in before come first, as their own group */}
+              {readIn.recent.length ? (
+                <>
+                  <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
+                  <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
+                </>
+              ) : (
+                readIn.rest.map(languageOption)
+              )}
+            </select>
+            <Icon d={ICON.down} />
+          </span>
         </div>
         <div className="daily-size" role="group">
           <button type="button" className="daily-chip daily-chip--a" aria-label={dict.smallerText} disabled={logic.size === 0} onClick={logic.smaller}>
@@ -388,26 +405,6 @@ export const Daily = (props: DailyProps) => {
           <button type="button" className="daily-chip daily-chip--A" aria-label={dict.largerText} disabled={logic.size === 3} onClick={logic.larger}>
             A
           </button>
-        </div>
-        <div className="daily-bar-side daily-bar-side--end">
-          {/* the language the texts are read in, apart from the site's */}
-          <div className="daily-readin">
-            <label htmlFor="daily-readin">{dict.readIn}</label>
-            <span className="daily-readin-pick">
-              <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
-                {/* languages read in before come first, as their own group */}
-                {readIn.recent.length ? (
-                  <>
-                    <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
-                    <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
-                  </>
-                ) : (
-                  readIn.rest.map(languageOption)
-                )}
-              </select>
-              <Icon d={ICON.down} />
-            </span>
-          </div>
         </div>
       </div>
 
@@ -422,67 +419,6 @@ export const Daily = (props: DailyProps) => {
 
       {/* getting ready for the next Nineteen-Day Feast */}
       <FeastPrep locale={props.locale} />
-
-      {/* the other rooms, after the day's reading so Daily comes first;
-          the tab bar above also reaches them. Same order as that bar. */}
-      <nav className="daily-rooms" aria-label={full.nav.sectionsAria}>
-        <Link className="daily-room" href={worldHref(props.locale)}>
-          <span className="daily-room-art daily-room-art--page" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
-          <span className="daily-room-text">
-            <span className="daily-room-title">{full.world.doorTitle}</span>
-            <span className="daily-room-desc">{full.world.door}</span>
-          </span>
-          <span className="daily-room-go" aria-hidden="true">
-            <Icon d={ICON.next} />
-          </span>
-        </Link>
-        <Link className="daily-room" href={feastCardsHref(props.locale)}>
-          <span className="daily-room-art daily-room-art--deck" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
-          <span className="daily-room-text">
-            <span className="daily-room-title">{full.hub.ffTitle}</span>
-            <span className="daily-room-desc">{full.hub.ffDesc}</span>
-          </span>
-          <span className="daily-room-go" aria-hidden="true">
-            <Icon d={ICON.next} />
-          </span>
-        </Link>
-        <Link className="daily-room" href={meditationHref(props.locale)}>
-          <span className="daily-room-art daily-room-art--ring" aria-hidden="true">
-            <span />
-          </span>
-          <span className="daily-room-text">
-            <span className="daily-room-title">{full.hub.trTitle}</span>
-            <span className="daily-room-desc">{full.hub.trDesc}</span>
-          </span>
-          <span className="daily-room-go" aria-hidden="true">
-            <Icon d={ICON.next} />
-          </span>
-        </Link>
-        <Link className="daily-room" href={musicHref(props.locale)}>
-          <span className="daily-room-art daily-room-art--wave" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-            <span />
-            <span />
-          </span>
-          <span className="daily-room-text">
-            <span className="daily-room-title">{full.music.title}</span>
-            <span className="daily-room-desc">{full.music.door}</span>
-          </span>
-          <span className="daily-room-go" aria-hidden="true">
-            <Icon d={ICON.next} />
-          </span>
-        </Link>
-      </nav>
 
       {/* a link the reading language's terms ask to be clear with every text */}
       {logic.siteLink && (

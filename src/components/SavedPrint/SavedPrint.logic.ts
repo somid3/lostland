@@ -2,8 +2,11 @@
 
 /**
  * SavedPrint logic — one saved list as a devotional to print: its quotes,
- * prayers and stories (songs are left out) in the order the visitor gave
- * them on Saved, numbered from 1. The list comes from ?list= after mount
+ * prayers, stories and songs in the order the visitor gave them on Saved,
+ * numbered from 1. A song's page names it (title, artist, length, language,
+ * year, the texts it sings) and, at its foot like a passage's source, the
+ * artist and where to hear it, each address written out as paper has no
+ * links (the main one first, as on its card). Its words are not printed. The list comes from ?list= after mount
  * (static-export safe); a list that is gone falls back to the default.
  *
  * Each page: its number, the text with its first letter illuminated (still,
@@ -14,6 +17,13 @@
  * white whatever the theme, and the site's footers stay out of the way.
  */
 import { useEffect, useState } from 'react';
+import { MUSIC_TEXTS, SONGS } from '@/data/music';
+import type { Song } from '@/data/music';
+import { PLATFORM_NAMES } from '@/data/music/people';
+import { languageName } from '@/components/Music/Music.logic';
+import { formatLength } from '@/components/MusicSong/MusicSong.logic';
+import type { Locale } from '@/i18n/config';
+import { formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { DEFAULT_LIST, inListOrder, listsOf, useBookmarks } from '@/lib/bookmarks';
 import type { Bookmark } from '@/lib/bookmarks';
@@ -40,6 +50,21 @@ export interface PrintPage {
   notice: string;
   lang: string;
   dir: 'ltr' | 'rtl';
+  /** Set on a song's page, in place of a passage's text. */
+  song?: PrintSong;
+}
+
+/** A song on paper: what it is, what it sings, where to hear it. */
+export interface PrintSong {
+  title: string;
+  artist: string;
+  /** Length, language sung, year: those known. */
+  meta: string[];
+  /** The texts it sings, by the names Music gives them. */
+  sings: string[];
+  /** Each site it is on, with its address written out; the main one
+   *  (YouTube when it is there, as on the card) first. */
+  listen: { platform: string; address: string }[];
 }
 
 export interface SavedPrintLogic {
@@ -80,6 +105,44 @@ const toPage = (b: Bookmark, n: string): PrintPage => ({
   ...savedLang(b),
 });
 
+/** An address to type: without the scheme and "www.". */
+const addressOf = (url: string) => url.replace(/^https?:\/\//, '').replace(/^www\./, '');
+
+/** A saved song's page, or null if the song has left the catalog. */
+function songPage(b: Bookmark, n: string, locale: Locale): PrintPage | null {
+  const song: Song | undefined = SONGS.find((s) => s.id === b.songId);
+  if (!song) return null;
+  const sings = [...new Set(song.texts.map((t) => MUSIC_TEXTS[t.own ?? t.key]?.label ?? t.key))];
+  return {
+    key: b.id,
+    number: n,
+    paras: [],
+    initial: null,
+    author: song.artist,
+    source: '',
+    partial: false,
+    notice: '',
+    lang: song.lang,
+    dir: 'ltr',
+    song: {
+      title: song.title,
+      artist: song.artist,
+      meta: [
+        song.seconds != null ? formatLength(locale, song.seconds) : '',
+        languageName(locale, song.lang),
+        song.year ? formatNumber(locale, song.year) : '',
+      ].filter(Boolean),
+      sings,
+      listen: [...song.links]
+        .sort((a, b) => Number(b.platform === 'youtube') - Number(a.platform === 'youtube'))
+        .map((l) => ({
+          platform: PLATFORM_NAMES[l.platform] ?? addressOf(l.url).split('/')[0],
+          address: addressOf(l.url),
+        })),
+    },
+  };
+}
+
 export function useSavedPrintLogic({ locale }: SavedPrintProps): SavedPrintLogic {
   const dict = getDictionary(locale).daily;
   const bookmarks = useBookmarks();
@@ -94,15 +157,22 @@ export function useSavedPrintLogic({ locale }: SavedPrintProps): SavedPrintLogic
 
   const list = bookmarks.lists.find((l) => l.id === listId) ?? bookmarks.lists[0];
   const digits = new Intl.NumberFormat(locale);
-  const passages = inListOrder(
-    bookmarks.items.filter((b) => b.kind !== 'song' && listsOf(b).includes(list.id)),
+  const saved = inListOrder(
+    bookmarks.items.filter((b) => listsOf(b).includes(list.id)),
     bookmarks.order[list.id],
   );
+  // numbered after songs no longer in the catalog are left out
+  const pages: PrintPage[] = [];
+  for (const b of saved) {
+    const n = digits.format(pages.length + 1);
+    const page = b.kind === 'song' ? songPage(b, n, locale) : toPage(b, n);
+    if (page) pages.push(page);
+  }
 
   return {
     ready: listId !== null,
     listName: list.name ?? dict.saved,
-    pages: passages.map((b, i) => toPage(b, digits.format(i + 1))),
+    pages,
     backHref: savedHref(locale),
     print: () => window.print(),
   };

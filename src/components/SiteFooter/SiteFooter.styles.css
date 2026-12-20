@@ -1,0 +1,13 @@
+/* ============================================================
+   SiteFooter — the footer on every page. Prefix: site-footer.
+   It only spaces its three parts; the sections row
+   (FooterSections), the install buttons and the bottom line
+   keep their own styles.
+   ============================================================ */
+.site-footer {
+  margin-top: 56px;
+}
+/* the install panel's own top margin is taken by the footer's */
+.site-footer .install-hint {
+  margin-top: 8px;
+}

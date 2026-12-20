@@ -46,198 +46,6 @@
   font-size: 15px;
   color: var(--ink-500);
 }
-/* the doors to the other rooms, after the day's reading */
-.daily-rooms {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin-top: 40px;
-}
-.daily-room {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  min-height: 92px;
-  padding: 14px 18px;
-  border: 1px solid var(--line-300);
-  border-radius: var(--radius-panel);
-  background: var(--paper-0);
-  box-shadow: var(--shadow-1);
-  color: var(--ink-900);
-  text-decoration: none;
-  transition:
-    transform var(--t-med) var(--ease-out),
-    box-shadow var(--t-med) var(--ease-out),
-    border-color var(--t-fast);
-}
-@media (hover: hover) and (pointer: fine) {
-  .daily-room:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-3);
-    border-color: var(--ink-300);
-  }
-}
-.daily-room:focus-visible {
-  outline: 2px solid var(--ink-900);
-  outline-offset: 3px;
-}
-.daily-room-text {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  text-align: start;
-}
-.daily-room-title {
-  font-family: var(--font-serif);
-  font-size: 22px;
-  line-height: 1.15;
-}
-.daily-room-desc {
-  font-size: 12.5px;
-  line-height: 1.4;
-  color: var(--ink-500);
-  /* every door's description stays within two lines */
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
-  overflow: hidden;
-}
-.daily-room-go {
-  flex: none;
-  color: var(--ink-400);
-}
-.daily-room-go svg {
-  display: block;
-  width: 16px;
-  height: 16px;
-}
-[dir='rtl'] .daily-room-go svg {
-  transform: scaleX(-1);
-}
-/* the marks: Meditation's ring with one settled dot, Feast Cards' deck */
-.daily-room-art {
-  position: relative;
-  flex: none;
-  width: 58px;
-  height: 58px;
-}
-.daily-room-art--ring {
-  border: 2px solid var(--ink-700);
-  border-radius: 50%;
-}
-.daily-room-art--ring span {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 7px;
-  height: 7px;
-  margin: -3.5px 0 0 -3.5px;
-  border-radius: 50%;
-  background: var(--ink-500);
-}
-.daily-room-art--deck span {
-  position: absolute;
-  top: 4px;
-  left: 50%;
-  width: 36px;
-  height: 50px;
-  margin-left: -18px;
-  border: 1px solid var(--line-300);
-  border-radius: 6px;
-  background: var(--paper-0);
-  box-shadow: var(--shadow-1);
-}
-.daily-room-art--deck span:nth-child(1) {
-  transform: rotate(-7deg) translate(-7px, 2px);
-}
-.daily-room-art--deck span:nth-child(2) {
-  transform: rotate(7deg) translate(7px, 2px);
-}
-.daily-room-art--deck span:nth-child(3) {
-  /* the front card: drawn in the same 2px ink line as the ring, not filled */
-  border: 2px solid var(--ink-700);
-  background: var(--paper-0);
-}
-/* World Today: a page with its lines of print */
-.daily-room-art--page {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 7px;
-  padding: 0 10px;
-  border: 2px solid var(--ink-700);
-  border-radius: 6px;
-  background: var(--paper-0);
-}
-.daily-room-art--page span {
-  height: 3px;
-  border-radius: 2px;
-  background: var(--ink-500);
-}
-.daily-room-art--page span:first-child {
-  height: 5px;
-  background: var(--ink-900);
-}
-.daily-room-art--page span:last-child {
-  width: 60%;
-}
-/* Music: a quiet sound wave */
-.daily-room-art--wave {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
-.daily-room-art--wave span {
-  width: 5px;
-  border-radius: 3px;
-  background: var(--ink-700);
-}
-.daily-room-art--wave span:nth-child(1),
-.daily-room-art--wave span:nth-child(5) {
-  height: 14px;
-}
-.daily-room-art--wave span:nth-child(2),
-.daily-room-art--wave span:nth-child(4) {
-  height: 30px;
-}
-.daily-room-art--wave span:nth-child(3) {
-  height: 46px;
-  background: var(--ink-900);
-}
-@media (max-width: 639px) {
-  .daily-rooms {
-    gap: 10px;
-    margin-top: 32px;
-  }
-  .daily-room {
-    flex-direction: column;
-    gap: 10px;
-    min-height: 0;
-    padding: 16px 10px 14px;
-  }
-  .daily-room-text {
-    text-align: center;
-  }
-  .daily-room-title {
-    font-size: 19px;
-  }
-  .daily-room-desc,
-  .daily-room-go {
-    display: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .daily-room {
-    transition: none;
-  }
-  .daily-room:hover {
-    transform: none;
-  }
-}
 
 /* the hero: the month's scene in a rounded frame, date on a glass plate */
 .daily-hero {
@@ -569,19 +377,15 @@ html[data-theme='dark'] .daily-tool--song.is-on {
   border-color: var(--gold-300);
 }
 
-/* tool row under the hero */
+/* tool row under the hero, centred: Today (on another day), the reading
+   language, then the text size */
 .daily-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  justify-content: center;
+  gap: 10px 16px;
   margin: 0 0 18px;
-}
-.daily-bar-side {
-  flex: 1;
-  display: flex;
-}
-.daily-bar-side--end {
-  justify-content: flex-end;
 }
 .daily-size {
   display: flex;
@@ -771,9 +575,6 @@ html[data-theme='dark'] .daily-tool--song.is-on {
 .daily-chip.is-on {
   border-color: var(--ink-900);
   color: var(--ink-900);
-}
-.daily-bar-side {
-  gap: 8px;
 }
 .daily-tips-scrim {
   position: fixed;
@@ -1386,27 +1187,15 @@ html[data-theme='dark'] .daily-songmark:focus-visible {
   }
 }
 
-/* the reading language sits just before Saved on one line; where the row
-   is too narrow for all of it, the language drops to its own line below */
-.daily-bar-side--end {
-  flex: 1 0 auto; /* room for the language menu and Saved; the left side gives way */
-}
 .daily-readin label {
   white-space: nowrap;
 }
-/* on a phone everything stays on ONE row: the "Read in" and "Saved" words
-   step back to screen readers only (the menu and the bookmark icon say it) */
+/* on a phone everything stays on ONE row: the "Read in" words step back
+   to screen readers only (the menu says it) */
 @media (max-width: 640px) {
   .daily-bar {
+    flex-wrap: nowrap;
     gap: 8px;
-  }
-  .daily-bar-side {
-    flex: 0 0 auto;
-  }
-  .daily-bar-side--end {
-    flex: 1 1 auto;
-    gap: 8px;
-    min-width: 0;
   }
   .daily-readin {
     min-width: 0;

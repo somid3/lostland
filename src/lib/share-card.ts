@@ -319,11 +319,20 @@ export async function createShareCard(content: ShareContent, palette: SharePalet
     ctx.textAlign = 'center';
     ctx.font = `22px ${SANS}`;
     ctx.fillStyle = SOFT;
-    ctx.fillText(content.notice, W / 2, H - 44);
+    ctx.fillText(smallPrint(content.notice), W / 2, H - 44);
   };
 
   draw(STILL);
   return { canvas, draw };
+}
+
+/** The notice as drawn: a passage's source and copyright, without the
+ *  site's own address (passages saved before kept it in their notice). A
+ *  notice that is only the address, as a Feast Card question's, stays. */
+export function smallPrint(notice: string): string {
+  const parts = notice.split(' · ');
+  const kept = parts.filter((part) => !/^lostland\.com$/i.test(part.trim()));
+  return kept.length ? kept.join(' · ') : notice;
 }
 
 export type ShareOutcome = 'shared' | 'downloaded' | 'cancelled';

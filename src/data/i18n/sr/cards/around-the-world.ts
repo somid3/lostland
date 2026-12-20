@@ -9,7 +9,7 @@ import type { DeckCardTranslations } from '@/lib/types';
 export const aroundTheWorldCardsSr: DeckCardTranslations = {
   'around-the-world-001': 'Gde se nalazi Bahai svetski centar? (Answer: u Hajfi, u Svetoj zemlji)',
   'around-the-world-002': 'Matični hram Zapada stoji uz jezero Mičigen u kom gradu? (Answer: Vilmet, Ilinois, SAD)',
-  'around-the-world-003': 'Koliko strana ima svaki bahai Dom bogosluženja? (Answer: devet)',
+  'around-the-world-003': 'Koliko strana ima svaki Bahai Dom bogosluženja? (Answer: devet)',
   'around-the-world-004': 'Hram Lotos godišnje prima milione — u kom gradu? (Answer: Nju Delhi, Indija)',
   'around-the-world-005': 'Terasasti vrtovi na gori Karmel okružuju čije svetilište? (Answer: Bábovo svetilište)',
   'around-the-world-006': 'Prvi hram kog kontinenta stoji u Kampali, u Ugandi? (Answer: Afrike)',
@@ -19,7 +19,7 @@ export const aroundTheWorldCardsSr: DeckCardTranslations = {
   'around-the-world-010': 'Koja pacifička ostrvska država ima Dom bogosluženja u Apiji? (Answer: Samoa)',
   'around-the-world-011': 'Evropski kontinentalni hram stoji blizu kog nemačkog grada? (Answer: Frankfurta)',
   'around-the-world-012': 'Kontinentalni hram kruniše brdo iznad koje prestonice čuvene po kanalu? (Answer: Panama Sitija, Panama)',
-  'around-the-world-013': "Prvi bahai Dom bogosluženja sagrađen je u kom gradu? (Answer: u 'Iškabadu, današnjem Ašhabadu, Turkmenistan)",
+  'around-the-world-013': "Prvi Bahai Dom bogosluženja sagrađen je u kom gradu? (Answer: u 'Iškabadu, današnjem Ašhabadu, Turkmenistan)",
   'around-the-world-014': 'Jedan od prvih mesnih Domova bogosluženja otvoren je 2017. u Batambangu — u kojoj zemlji? (Answer: Kambodži)',
   'around-the-world-015': 'Godine 2021. mesni hram otvoren je na ostrvu Tana — u kojoj državi? (Answer: Vanuatu)',
 };

@@ -1,0 +1,27 @@
+/**
+ * SiteFooter — rendering only (helpers in SiteFooter.logic.ts).
+ * The one footer at the bottom of every page, placed once by the root
+ * layout: a centred row of the six sections (FooterSections), then the install buttons
+ * (InstallHint), then the quiet line with the wordmark, "About" and
+ * "Download code" (SourceFooter).
+ */
+import { FooterSections } from '@/components/FooterSections';
+import { InstallHint } from '@/components/InstallHint';
+import { SourceFooter } from '@/components/SourceFooter';
+import { footerSections, footerSectionsLabel } from './SiteFooter.logic';
+import type { SiteFooterProps } from './SiteFooter.types';
+import './SiteFooter.styles.css';
+
+export const SiteFooter = ({ locale }: SiteFooterProps) => {
+  return (
+    <footer className="site-footer">
+      {/* a client island: it highlights the page's section and shows
+          how many are saved */}
+      <FooterSections sections={footerSections(locale)} label={footerSectionsLabel(locale)} />
+      <InstallHint locale={locale} />
+      {/* server-rendered, so it stays when the install panel hides
+          inside the installed app */}
+      <SourceFooter locale={locale} />
+    </footer>
+  );
+};

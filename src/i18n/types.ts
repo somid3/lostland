@@ -116,6 +116,8 @@ export interface Dictionary {
     /** The bookmark of a passage already saved: opens the list picker. */
     changeLists: string;
     share: string;
+    /** A song's link went to the clipboard (no share sheet in this browser). */
+    linkCopied: string;
     listen: string;
     stopListening: string;
     smallerText: string;
@@ -595,6 +597,10 @@ export interface Dictionary {
         back from one filter's choices (narrow screens), and the three
         headings of the Filters list. */
     searchOrFilter: string;
+    /** The word before the filters to try under the empty search box, and
+        that row's name for screen readers. */
+    tryWord: string;
+    tryLabel: string;
     filters: string;
     allFilters: string;
     groupSound: string;

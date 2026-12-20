@@ -1,8 +1,8 @@
 /**
- * French — the Bibliothèque bahá’íe de référence (bibliotheque-bahaie.fr):
- * "la source officielle francophone des écrits bahá’ís" of the bahá’ís of
+ * French — the Bibliothèque Bahá’íe de référence (bibliotheque-bahaie.fr):
+ * "la source officielle francophone des écrits Bahá’ís" of the Bahá’ís of
  * France, whose site and domain are, it says, the property of the
- * Assemblée spirituelle nationale des bahá’ís de France. Its books are PDF
+ * Assemblée spirituelle nationale des Bahá’ís de France. Its books are PDF
  * files it sets itself (translations of the Commission de traduction):
  *  - Les Paroles cachées (The Hidden Words);
  *  - Florilège d’Écrits de Bahá’u’lláh (= Gleanings, sections I–CLXVI);
@@ -15,7 +15,7 @@
  * The library has no prayer book, no Prayers and Meditations and nothing
  * of the Báb's. Its terms ("Mentions légales", after bahai.org/legal) allow
  * the Content to be used if its intent is not distorted, with the notice
- * « Copyright © Communauté internationale bahá’íe »; commercial use needs
+ * « Copyright © Communauté internationale Bahá’íe »; commercial use needs
  * permission first.
  *
  * Three of its prayers are short: Daily shows them in turn, every third
@@ -37,11 +37,11 @@ export const language = {
   credits: {
     // the notice the library's terms ask for, with a link to the library
     'bibliotheque-bahaie': {
-      name: 'Bibliothèque bahá’íe de référence',
-      publisher: 'Assemblée spirituelle nationale des bahá’ís de France',
+      name: 'Bibliothèque Bahá’íe de référence',
+      publisher: 'Assemblée spirituelle nationale des Bahá’ís de France',
       url: 'https://bibliotheque-bahaie.fr/',
       label: 'bibliotheque-bahaie.fr',
-      notice: 'Copyright © Communauté internationale bahá’íe',
+      notice: 'Copyright © Communauté internationale Bahá’íe',
     },
   },
 };
