@@ -36,6 +36,15 @@
   display: block;
 }
 
+/* day art in light mode, night art in dark mode (DeckCover.tsx) */
+.ff-cover .cover-art--night,
+html[data-theme='dark'] .ff-cover .cover-art--day {
+  display: none;
+}
+html[data-theme='dark'] .ff-cover .cover-art--night {
+  display: block;
+}
+
 /* Ken Burns idle (FR-11.4): scale 1 → 1.08 slow pan, 28s, alternate.
    Four origin variants cycle by sortOrder so neighbors never sync. */
 .kb {

@@ -12,6 +12,7 @@
  * object-fit: cover, so legacy 1:2 art and 9:16 clips crop safely (FR-12.7).
  */
 import { FEAST_MOTIFS } from '@/data/feast-motifs';
+import { nightArt } from '@/lib/scene-mode';
 import { useDeckCoverLogic } from './DeckCover.logic';
 import type { DeckCoverProps } from './DeckCover.types';
 import './DeckCover.styles.css';
@@ -42,16 +43,33 @@ export const DeckCover = (props: DeckCoverProps) => {
     >
       {logic.showImage ? (
         /* Poster art (FR-7.3): paints at 0ms, Ken Burns keeps it alive
-           (FR-11.4). Alt text is the accessible name (video is decorative). */
-        <img
-          className={`cover-art${kbClass}`}
-          src={deck.coverImage}
-          alt={coverAlt}
-          width={300}
-          height={600}
-          loading={lazy ? 'lazy' : undefined}
-          onError={logic.onImageError}
-        />
+           (FR-11.4). Alt text is the accessible name (video is decorative).
+           The day art in light mode, its night version (same scene by
+           moonlight) in dark mode: both are in the page and CSS shows the
+           one for <html data-theme>, which is set before the first paint,
+           so the wrong one never flashes. A hidden lazy image is not
+           fetched. */
+        <>
+          <img
+            className={`cover-art cover-art--day${kbClass}`}
+            src={deck.coverImage}
+            alt={coverAlt}
+            width={300}
+            height={600}
+            loading={lazy ? 'lazy' : undefined}
+            onError={logic.onImageError}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element -- an animated SVG, as the day art above */}
+          <img
+            className={`cover-art cover-art--night${kbClass}`}
+            src={nightArt(deck.coverImage)}
+            alt={coverAlt}
+            width={300}
+            height={600}
+            loading={lazy ? 'lazy' : undefined}
+            onError={logic.onImageError}
+          />
+        </>
       ) : motif ? (
         /* Feast cover (FR-32.5, content rule 10): soft white line-motif
            over the attribute's gradient. NO text, symbols, or Figures on
