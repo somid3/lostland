@@ -191,12 +191,16 @@ html[data-theme='dark'] .mbird-eye {
   flex-direction: column;
   align-items: center;
   gap: 1px;
-  inline-size: 100%;
+  /* a little wider than its bird's room, so neighbouring cards may
+     overlap a touch; the one pointed at comes to the front */
+  inline-size: calc(100% + var(--spill, 14px));
+  margin-inline: calc(var(--spill, 14px) / -2);
   margin-block-start: 16px;
   padding: 7px 8px 6px;
-  border: 1px solid var(--line-200);
-  border-radius: 6px;
+  border: 1.5px solid var(--gold-400);
+  border-radius: 12px;
   background: var(--paper-0);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--gold-700) 14%, transparent);
   text-align: center;
   transform-origin: 50% -16px;
   animation: mbird-hop 520ms var(--ease-out) var(--enter) both;
@@ -272,7 +276,11 @@ html[data-theme='dark'] .mbird-eye {
 .mbird-btn:hover .mbird-tag,
 .mbird-btn:focus-visible .mbird-tag {
   rotate: 3deg;
-  border-color: var(--line-300);
+  border-color: var(--gold-500);
+}
+.mbird:hover,
+.mbird:focus-within {
+  z-index: 3;
 }
 [dir='rtl'] .mbird-btn:hover .mbird-tag,
 [dir='rtl'] .mbird-btn:focus-visible .mbird-tag {
@@ -448,6 +456,7 @@ html[data-theme='dark'] .mbird-eye {
 /* the card, in its hands: no thread, and it hangs from the top */
 .mbird-tag.is-held {
   inline-size: var(--cw);
+  margin-inline: 0;
   margin-block-start: -7px;
   transform-origin: 50% 0;
   animation: none;
@@ -457,7 +466,7 @@ html[data-theme='dark'] .mbird-eye {
 }
 .mbird-monkey-btn:hover .mbird-tag,
 .mbird-monkey-btn:focus-visible .mbird-tag {
-  border-color: var(--line-300);
+  border-color: var(--gold-500);
 }
 /* pressed: a big happy swing before its song shows */
 .mbird-end.is-flying .mbird-monkey {
@@ -676,7 +685,18 @@ html[data-theme='dark'] .mbird-humming-beak {
     padding-block-start: 34px;
   }
   .mbird-tag {
-    padding-inline: 2px;
+    --spill: 8px;
+    padding-inline: 3px;
+    border-radius: 10px;
+  }
+  /* the outer cards spill only inward, never past the page's edge */
+  .mbird:first-child .mbird-tag {
+    inline-size: calc(100% + var(--spill) / 2);
+    margin-inline: 0 calc(var(--spill) / -2);
+  }
+  .mbird:nth-last-child(2) .mbird-tag {
+    inline-size: calc(100% + var(--spill) / 2);
+    margin-inline: calc(var(--spill) / -2) 0;
   }
   .mbird-name {
     font-size: 12.5px;
