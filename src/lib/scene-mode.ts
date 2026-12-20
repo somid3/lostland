@@ -1,7 +1,8 @@
 /**
  * Scene mode — Daily's month scene by day or by night.
  *
- * Every Bahá'í-month scene (public/images/decks/feast-*.svg) has a night
+ * Every Bahá'í-month scene (public/images/decks/feast-*.svg), and every
+ * other deck cover, has a night
  * version drawn by the same generator (scripts/build-svg-covers.mjs) in
  * public/images/decks/night/, with the sun turned to a moon, the clouds to
  * stars and the colours moonlit. Light mode shows the day scene, dark mode
@@ -23,9 +24,11 @@ export const SCENE_FOLLOWS_SUN = false;
 /** Shared with ThemeToggle (its THEME_STORAGE_KEY): set once the visitor picks a mode. */
 const THEME_STORAGE_KEY = 'lostland:theme';
 
-const MONTH_SCENE = /(\/decks\/(?:slow\/)?)(feast-[a-z]+\.svg)$/;
+/** A deck cover or month scene (or a month scene's slowed copy). */
+const MONTH_SCENE = /(\/decks\/(?:slow\/)?)([a-z-]+\.svg)$/;
 
-/** The night version of a month scene (also its slowed copy); other art is returned as it is. */
+/** The night version of a deck cover or month scene (also its slowed copy);
+ *  other art is returned as it is. Every SVG cover has one. */
 export function nightArt(art: string): string {
   return art.includes('/night/') ? art : art.replace(MONTH_SCENE, '$1night/$2');
 }

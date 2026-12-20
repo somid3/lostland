@@ -69,8 +69,10 @@ function applyFilter(selected: ChipKey): void {
     if (!match) return;
     tile.style.setProperty('--fi', String(shown)); // restagger VISIBLE set
     // Fold honesty (R-4): first EAGER_TILE_COUNT visible posters load eager.
-    const img = tile.querySelector<HTMLImageElement>('img.cover-art');
-    if (img) img.loading = shown < EAGER_TILE_COUNT ? 'eager' : 'lazy';
+    // the day and night posters (only the one shown is fetched when lazy)
+    tile.querySelectorAll<HTMLImageElement>('img.cover-art').forEach((img) => {
+      img.loading = shown < EAGER_TILE_COUNT ? 'eager' : 'lazy';
+    });
     shown += 1;
   });
 

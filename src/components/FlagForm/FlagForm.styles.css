@@ -1,0 +1,242 @@
+/* ============================================================
+   FlagForm — the form a flag opens. Prefix: flag-
+   One calm column like the Source page: grayscale, the flagged
+   words set in serif as on their card, plain radio rows, and
+   fields drawn as hairlines that darken while typing. Logical
+   properties mirror it for fa and ar.
+   ============================================================ */
+.flag-screen {
+  min-height: 100vh;
+  display: flow-root;
+  background: var(--paper-50);
+  color: var(--ink-900);
+}
+.flag-body {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 8px 24px 56px;
+}
+
+.flag-header {
+  padding: 30px 0 6px;
+  text-align: center;
+}
+.flag-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  line-height: 1.2;
+  color: var(--ink-900);
+}
+.flag-intro {
+  max-width: 28em;
+  margin: 10px auto 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--ink-700);
+  text-align: center;
+}
+
+.flag-form {
+  display: grid;
+  gap: 26px;
+  margin-block-start: 24px;
+}
+
+/* what is flagged: a quiet card with the words as they appear */
+.flag-target {
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line-200);
+  border-radius: var(--radius-card);
+  background: var(--paper-0);
+}
+.flag-target figcaption {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+.flag-target blockquote {
+  margin: 8px 0 0;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-900);
+  overflow-wrap: anywhere;
+}
+.flag-by {
+  margin-block-start: 6px;
+  font-size: 13.5px;
+  color: var(--ink-500);
+}
+
+/* a question and its choices */
+.flag-group {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+.flag-group legend {
+  padding: 0;
+  margin-block-end: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+.flag-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 4px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--ink-700);
+  cursor: pointer;
+}
+.flag-choice:hover {
+  background: var(--paper-100);
+}
+.flag-choice input {
+  inline-size: 17px;
+  block-size: 17px;
+  margin: 0;
+  flex: none;
+  accent-color: var(--ink-900);
+}
+
+/* fields */
+.flag-field {
+  display: grid;
+  gap: 6px;
+}
+.flag-field label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+.flag-contact .flag-field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-700);
+}
+.flag-optional {
+  font-weight: 400;
+  color: var(--ink-400);
+}
+.flag-field input,
+.flag-field textarea {
+  inline-size: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line-300);
+  border-radius: 10px;
+  background: var(--paper-0);
+  color: var(--ink-900);
+  font: 400 15px/1.5 var(--font-sans);
+  transition: border-color var(--t-fast);
+}
+.flag-field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+.flag-field input:focus,
+.flag-field textarea:focus {
+  outline: none;
+  border-color: var(--ink-900);
+}
+.flag-field input:focus-visible,
+.flag-field textarea:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 1px;
+}
+.flag-field [aria-invalid='true'] {
+  border-color: var(--danger, #b3261e);
+}
+.flag-hint {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-500);
+}
+.flag-error {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--danger, #b3261e);
+}
+html[data-theme='dark'] .flag-error,
+html[data-theme='dark'] .flag-field [aria-invalid='true'] {
+  color: #f2b8b5;
+  border-color: #f2b8b5;
+}
+html[data-theme='dark'] .flag-field input,
+html[data-theme='dark'] .flag-field textarea {
+  color: var(--ink-900);
+}
+
+.flag-contact {
+  display: grid;
+  gap: 14px;
+  margin-block-start: 10px;
+  padding-inline-start: 31px;
+}
+
+/* the robots' field: out of sight and out of reach */
+.flag-trap {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.flag-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+}
+.flag-back {
+  font-size: 15px;
+  color: var(--ink-500);
+  text-decoration: none;
+}
+.flag-back:hover {
+  color: var(--ink-900);
+  text-decoration: underline;
+}
+.flag-send {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--ink-900);
+  color: var(--on-ink);
+  font: 600 15px var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+.flag-send:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.flag-send:focus-visible,
+.flag-back:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+
+.flag-thanks {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  margin-block-start: 12px;
+  font-size: 15.5px;
+  color: var(--ink-700);
+  text-align: center;
+}

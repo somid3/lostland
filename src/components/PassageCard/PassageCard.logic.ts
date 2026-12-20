@@ -18,6 +18,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { DEFAULT_LIST, useBookmarks } from '@/lib/bookmarks';
 import type { NewBookmark } from '@/lib/bookmarks';
+import type { FlagTarget } from '@/lib/flag';
 import type { PassageCardProps } from './PassageCard.types';
 
 /** How long the note stays before it is gone (it fades at the end). */
@@ -37,6 +38,12 @@ export interface PassageCardLogic {
   onSaved: () => void;
   /** The fading note, keyed so a second one starts afresh. */
   note: { text: string; key: number } | null;
+  /** The source (and the tiny flag) are shown: the (i) was tapped. */
+  sourceOpen: boolean;
+  toggleSource: () => void;
+  sourceLabel: string;
+  /** What the tiny flag reports. */
+  flagTarget: Omit<FlagTarget, 'from'>;
 }
 
 const keyOf = (e: { text: string; source: string }) => `${e.source}\n${e.text}`;
@@ -48,6 +55,9 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
   const [open, setOpen] = useState(false);
   const [turnKey, setTurnKey] = useState('');
   const [note, setNote] = useState<{ text: string; key: number } | null>(null);
+  // the passage whose source is open: another passage in the card (a new
+  // day, another language) starts with its source closed
+  const [sourceFor, setSourceFor] = useState('');
 
   const inLists = entry ? bookmarks.listsFor(entry) : [];
   const several = bookmarks.lists.length > 1;
@@ -99,5 +109,18 @@ export function usePassageCardLogic(props: PassageCardProps): PassageCardLogic {
     closePanel,
     onSaved: () => setTurnKey(key),
     note,
+    sourceOpen: !!key && sourceFor === key,
+    toggleSource: () => setSourceFor((open) => (open === key ? '' : key)),
+    sourceLabel: dict.sourceLabel,
+    /** What the tiny flag reports: the passage's first words, its author
+     *  and source, in the language it is shown in. */
+    flagTarget: {
+      type: 'text',
+      kind: entry.kind,
+      title: entry.text,
+      by: entry.author,
+      ref: entry.source,
+      lang: entry.lang ?? props.lang,
+    },
   };
 }

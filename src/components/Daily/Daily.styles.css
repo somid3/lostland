@@ -877,6 +877,11 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.daily-song-links .daily-song-flag {
+  align-self: center;
+  margin-block: -6px;
+  margin-inline-start: auto;
+}
 .daily-song-foot {
   display: flex;
   align-items: center;

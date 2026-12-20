@@ -17,9 +17,13 @@
  * All motion is CSS inside each file, so it plays when the cover is used as
  * an <img> and stops under prefers-reduced-motion. No text on the art.
  *
- * welcome-circle.svg was drawn by hand first and is NOT produced here.
+ * Every cover also gets a night version in public/images/decks/night/,
+ * shown in dark mode (see "night" below).
+ *
+ * welcome-circle.svg was drawn by hand first and is NOT produced here; its
+ * night version is made from it.
  */
-import { mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -95,8 +99,8 @@ const THEMES = {
 /** The theme of the scene currently being drawn (set by the write loop). */
 let T = THEMES.sky;
 
-/* ---------- night: the Feast scenes for Daily's dark mode ----------
- * Each month scene is drawn a second time with NIGHT on and written to
+/* ---------- night: every scene for dark mode ----------
+ * Each scene (month scenes and game decks) is drawn a second time with NIGHT on and written to
  * public/images/decks/night/. The kit swaps what the night changes (the sun
  * becomes a full moon, drifting clouds become small drifting star clusters,
  * birds go to roost, butterflies become fireflies), a star field is laid
@@ -618,8 +622,8 @@ const scenes = {
       return `
       ${sparks([[40, 50, 0, 0.8, GOLD], [110, 30, 1.4, 0.7], [262, 60, 2.2, 0.8, ROSE2]])}
       <circle class="pulse" cx="150" cy="268" r="150" fill="url(#halo)"/>
-      <g transform="translate(150 268)"><g class="spin slow" stroke="${BUTTER2}" stroke-width="5" stroke-linecap="round" opacity="0.8">${rays}<circle r="118" fill="none" stroke="none"/></g></g>
-      <g class="float"><circle cx="150" cy="268" r="60" fill="${BUTTER2}"/><circle cx="150" cy="268" r="46" fill="${LEMON}" opacity="0.85"/></g>
+      <g transform="translate(150 268)"><g class="spin slow" stroke="${NIGHT ? lit('#efe8cc') : BUTTER2}" stroke-width="${NIGHT ? 2.5 : 5}" stroke-linecap="round" opacity="${NIGHT ? 0.28 : 0.8}">${rays}<circle r="118" fill="none" stroke="none"/></g></g>
+      <g class="float">${NIGHT ? moonDisc(150, 268, 54) : `<circle cx="150" cy="268" r="60" fill="${BUTTER2}"/><circle cx="150" cy="268" r="46" fill="${LEMON}" opacity="0.85"/>`}</g>
       ${bird(0, 120, 1, 6)}${bird(26, 150, 0.8, 9)}${bird(-20, 96, 0.7, 30)}
       ${mountains(400, [[60, 150, 110], [250, 170, 120]], LAV2)}
       ${mountains(430, [[150, 150, 130], [10, 110, 90], [296, 110, 90]], PLUM)}
@@ -663,9 +667,9 @@ const scenes = {
       ${sparks([[34, 60, 0, 0.8, BUTTER2], [266, 64, 1.4, 0.8], [30, 330, 2.4, 0.7, ROSE2], [272, 340, 0.6, 0.7]])}
       <circle cx="150" cy="232" r="98" fill="none" stroke="${W}" stroke-width="2" opacity="0.5"/>
       <circle class="pulse" cx="150" cy="232" r="76" fill="url(#halo)"/>
-      <g transform="translate(150 232)"><g class="spin slow" stroke="${BUTTER2}" stroke-width="4" stroke-linecap="round" opacity="0.9">
+      <g transform="translate(150 232)"><g class="spin slow" stroke="${NIGHT ? lit('#efe8cc') : BUTTER2}" stroke-width="${NIGHT ? 2.5 : 4}" stroke-linecap="round" opacity="${NIGHT ? 0.35 : 0.9}">
         ${Array.from({ length: 9 }, (_, i) => `<path d="M0 -44 V-58" transform="rotate(${i * 40})"/>`).join('')}<circle r="58" fill="none" stroke="none"/></g></g>
-      <circle cx="150" cy="232" r="34" fill="${BUTTER2}"/><circle cx="150" cy="232" r="24" fill="${LEMON}" opacity="0.85"/>
+      ${NIGHT ? moonDisc(150, 232, 30) : `<circle cx="150" cy="232" r="34" fill="${BUTTER2}"/><circle cx="150" cy="232" r="24" fill="${LEMON}" opacity="0.85"/>`}
       ${ring}
       <path d="M0 392 Q90 360 170 384 T300 376 V480 H0Z" fill="url(#hillNear)"/>
       <path d="M0 440 Q120 414 300 444 V480 H0Z" fill="${T.front}" opacity="0.6"/>
@@ -1584,13 +1588,18 @@ for (const [id, scene] of Object.entries(scenes)) {
 }
 console.log(`\n${Object.keys(scenes).length} covers written to public/images/decks/`);
 
-/* ---------- night pass: the Feast scenes again, for Daily's dark mode ---------- */
+/* ---------- night pass: every scene again, for dark mode ----------
+ * The month scenes are Daily's dark-mode header; every cover is Feast
+ * Cards' in dark mode. The game decks come after the month scenes, so the
+ * month scenes' star fields (seeded in order) stay as they were. */
 const NIGHT_OUT = join(OUT, 'night');
 mkdirSync(NIGHT_OUT, { recursive: true });
 NIGHT = true;
-FEAST = true;
 let seed = 101;
-for (const [id, scene] of Object.entries(feastScenes)) {
+const nightOrder = [...Object.keys(feastScenes), ...Object.keys(scenes).filter((id) => !(id in feastScenes))];
+for (const id of nightOrder) {
+  const scene = scenes[id];
+  FEAST = id in feastScenes;
   const opts = scene.night ?? {};
   KEEP_CLOUDS = !!opts.keepClouds;
   const day = THEMES[scene.theme] ?? THEMES.sky;
@@ -1605,6 +1614,35 @@ for (const [id, scene] of Object.entries(feastScenes)) {
     .replace(/\n\s*\n/g, '\n');
   writeFileSync(join(NIGHT_OUT, `${id}.svg`), svg);
   console.log(`✓ night/${id}.svg  (${(svg.length / 1024).toFixed(1)} kB)`);
+}
+
+/* welcome-circle.svg is drawn by hand, so its night is made from the file:
+ * the night sky for its peach theme, the sun's glow turned to moonlight
+ * (the sun's disc stays, a pale moon), stars over the sky, and every other
+ * colour through the same moonlight pass. */
+{
+  const day = readFileSync(join(OUT, 'welcome-circle.svg'), 'utf8');
+  const [top, mid, low] = NIGHT_SKY.peach;
+  const swaps = [
+    [/(<linearGradient id="sky"[^>]*>\s*<stop offset="0" stop-color=")#[0-9a-f]{6}/, `$1@${top.slice(1)}`],
+    [/(<stop offset="0.55" stop-color=")#ffe8da/, `$1@${mid.slice(1)}`],
+    [/(<stop offset="1" stop-color=")#ffd4c1/, `$1@${low.slice(1)}`],
+    [/(<radialGradient id="sun"[^>]*>\s*<stop offset="0" stop-color=")#fff1b8"/, '$1@e6e4ff" stop-opacity="0.55"'],
+    [/(<radialGradient id="sun"[\s\S]*?<stop offset="0.45" stop-color=")#ffffff" stop-opacity="0.85"/, '$1@d8d6ff" stop-opacity="0.22"'],
+    [/(<radialGradient id="sun"[\s\S]*?<stop offset="1" stop-color=")#ffffff"/, '$1@d8d6ff"'],
+    [/(<circle cx="222" cy="92" r="26" fill=")#fffbe2"/, '$1@f4f1dc"'],
+    [/(<rect width="300" height="480" fill="url\(#sky\)"\/>)/, `$1${starField(26, 250, (seed += 7))}`],
+    [/<!-- Welcome Circle — animated deck cover\./, '<!-- Welcome Circle at night, by moonlight: made from welcome-circle.svg by scripts/build-svg-covers.mjs; edit the day file. Animated deck cover.'],
+  ];
+  let svg = day;
+  for (const [re, to] of swaps) {
+    if (!re.test(svg)) throw new Error(`welcome-circle night: no match for ${re}`);
+    svg = svg.replace(re, to);
+  }
+  // the sparkles become stars (lit), the clouds stay as faint night clouds
+  svg = svg.replace(/(<!-- sparkles -->\s*<g fill=")#ffffff"/, '$1@f4f2ff"');
+  writeFileSync(join(NIGHT_OUT, 'welcome-circle.svg'), moonlight(svg));
+  console.log('✓ night/welcome-circle.svg  (from the hand-drawn day file)');
 }
 NIGHT = false;
 FEAST = false;

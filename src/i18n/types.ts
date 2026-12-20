@@ -675,4 +675,59 @@ export interface Dictionary {
     familyLetter: string;
     hope: string;
   };
+
+  /**
+   * Flag: the tiny flag beside every passage, song and card, and the form
+   * it opens (/[locale]/flag), where a visitor says what is wrong.
+   */
+  flag: {
+    /** The flag button's label (screen readers, tooltip). */
+    button: string;
+    /** Browser title of the form. */
+    metaTitle: string;
+    title: string;
+    intro: string;
+    /** Above the few words of what is flagged. */
+    flagging: string;
+    typeText: string;
+    typeSong: string;
+    typeCard: string;
+    reasonLegend: string;
+    reasons: {
+      copyright: string;
+      translation: string;
+      authority: string;
+      notSpiritual: string;
+      authorRemoval: string;
+      alteredWords: string;
+      wrongCredit: string;
+      brokenLink: string;
+      other: string;
+    };
+    message: string;
+    /** After the message's label when it may be left empty. */
+    optional: string;
+    /** Under the message: {left} is how many characters remain. */
+    charsLeft: string;
+    contactLegend: string;
+    anonymous: string;
+    identified: string;
+    name: string;
+    email: string;
+    phone: string;
+    phoneHint: string;
+    contactHint: string;
+    errReason: string;
+    errMessage: string;
+    errEmail: string;
+    errPhone: string;
+    errContact: string;
+    errSend: string;
+    submit: string;
+    sending: string;
+    thanksTitle: string;
+    thanksBody: string;
+    back: string;
+    missing: string;
+  };
 }

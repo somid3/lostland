@@ -23,10 +23,10 @@ export function useRecentMenu(items: LanguageMenuItem[]): RecentMenu {
   return useMemo(() => {
     const remembering = items.map((item) => ({
       ...item,
-      onPick: () => {
+      onPick: (e?: React.MouseEvent) => {
         // a site language Daily also reads in joins Daily's list too
         rememberLanguage('ui', item.code, dailyCodeFor(item.code));
-        item.onPick();
+        item.onPick(e);
       },
     }));
     return splitByRecent(remembering, (item) => item.code, used);

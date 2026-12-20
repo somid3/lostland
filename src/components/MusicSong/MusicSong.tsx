@@ -6,6 +6,7 @@
  * site. The (i) opens every page each fact came from, as Daily's does.
  */
 import Link from 'next/link';
+import { FlagButton } from '@/components/FlagButton';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { dailyHref } from '@/lib/routes';
 import { useMusicSongLogic } from './MusicSong.logic';
@@ -30,7 +31,7 @@ export const MusicSong = ({ song, locale }: MusicSongProps) => {
   const sourcesId = `music-src-${song.id}`;
 
   return (
-    <article className="msong">
+    <article className="msong" id={`msong-${song.id}`}>
       <div className="msong-head">
         <div className="msong-titles">
           {/* titles and names are shown as their pages write them */}
@@ -96,7 +97,16 @@ export const MusicSong = ({ song, locale }: MusicSongProps) => {
 
       {view.sourcesOpen && (
         <div className="msong-sources" id={sourcesId}>
-          <h3 className="msong-sources-title">{dict.sources}</h3>
+          <div className="msong-sources-head">
+            <h3 className="msong-sources-title">{dict.sources}</h3>
+            {/* the tiny flag, with the sources: this song should not be here, or is wrong */}
+            <FlagButton
+              locale={locale}
+              target={{ type: 'song', title: song.title, by: song.artist, ref: song.id, lang: song.lang }}
+              anchor={`msong-${song.id}`}
+              className="msong-flag"
+            />
+          </div>
           <ul>
             {view.sources.map((s) => (
               <li key={s.key}>

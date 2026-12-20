@@ -213,9 +213,16 @@
 
 /* the calendar sits outside .counter-body, so subtract that page gutter to
    line its edges up exactly with the controls and journal cards */
+/* as wide as the counter card above it: the counter's column is 560px
+   with 24px padding (18px on phones), so the card is at most 512px */
 .phist {
-  width: min(calc(100% - 36px), 400px);
+  width: min(calc(100% - 36px), 512px);
   max-width: none;
+}
+@media (min-width: 640px) {
+  .phist {
+    width: min(calc(100% - 48px), 512px);
+  }
 }
 
 /* ------------------------------------------------------------

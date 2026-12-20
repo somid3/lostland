@@ -14,7 +14,7 @@
  * cap once the registry reaches seven entries (designer chrome note §4).
  */
 import { useCallback, useEffect, useMemo, useRef } from 'react';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import {
   LOCALE_COOKIE,
   LOCALE_COOKIE_MAX_AGE,
@@ -37,8 +37,9 @@ export interface LanguageMenuItem {
   /** Current page's path under this locale (same deck, same screen). */
   href: string;
   isCurrent: boolean;
-  /** Persist cookie + close popover; pre-bound per item (R-2). */
-  onPick: () => void;
+  /** Persist cookie + close popover; pre-bound per item (R-2). Keeps
+   *  the page's query string (the flag form's subject, Music's filters). */
+  onPick: (e?: React.MouseEvent) => void;
 }
 
 export interface LanguageSwitcherLogic {
@@ -52,6 +53,7 @@ export interface LanguageSwitcherLogic {
 
 export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitcherLogic {
   const pathname = usePathname() ?? '/';
+  const router = useRouter();
   const detailsRef = useRef<HTMLDetailsElement>(null);
 
   /** Current page's path with only the locale segment swapped. */
@@ -71,7 +73,7 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
    * the only place a language is saved: opening a page in another language
    * never changes it. The proxy sends bare "/" here on later visits.
    */
-  const onPick = useCallback((code: Locale, href: string) => {
+  const onPick = useCallback((code: Locale, href: string, e?: React.MouseEvent) => {
     document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${LOCALE_COOKIE_MAX_AGE};samesite=lax`;
     // Safari keeps a cookie written by a script for 7 days at most. This
     // quiet request lets the proxy write the same pick from the server,
@@ -83,7 +85,15 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
       keepalive: true,
     }).catch(() => {});
     if (detailsRef.current) detailsRef.current.open = false;
-  }, []);
+    // the same page in the other language, with its query string (read
+    // now: Music rewrites it as filters change). A modified click (new
+    // tab) is left to the browser.
+    const search = window.location.search;
+    if (search && e && !e.defaultPrevented && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+      e.preventDefault();
+      router.push(`${href}${search}`);
+    }
+  }, [router]);
 
   // Derive the full menu once per path/locale change; handlers pre-bound.
   const items = useMemo<LanguageMenuItem[]>(
@@ -96,7 +106,7 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
           dir: info.dir,
           href,
           isCurrent: info.code === currentLocale,
-          onPick: () => onPick(info.code, href), // bound HERE, not in the TSX (R-2)
+          onPick: (e?: React.MouseEvent) => onPick(info.code, href, e), // bound HERE, not in the TSX (R-2)
         };
       }),
     [currentLocale, hrefFor, onPick],

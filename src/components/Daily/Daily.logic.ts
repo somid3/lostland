@@ -124,9 +124,6 @@ export interface DailyLogic {
   selection: SelectionBar | null;
   saveSelection: () => void;
   shareSelection: () => void;
-  /** Which card's source is showing (its (i) was tapped), if any. */
-  sourceOpen: Kind | null;
-  toggleSource: (kind: Kind) => void;
   /** The quote and the chosen prayer, once loaded. */
   pair: DailyPair | null;
   /** Which of the day's three prayers is showing (null: old single-prayer data). */
@@ -226,9 +223,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     document.addEventListener('pointerdown', onDown);
     return () => document.removeEventListener('pointerdown', onDown);
   }, [songHeld]);
-  const [sourceOpen, setSourceOpen] = useState<Kind | null>(null);
   const [picked, setPicked] = useState<PrayerLength | null>(null);
-  useEffect(() => setSourceOpen(null), [offset]); // a new day starts closed
   const initialStyle = useSyncExternalStore(noSubscribe, styleInAddress, defaultStyle);
   const hideTimer = useRef<number | undefined>(undefined);
 
@@ -268,9 +263,9 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     };
   }, [locale, offset, readLang]);
   useEffect(() => {
-    // another language: its own texts, so the open song list and source close
+    // another language: its own texts, so the open song list closes (the
+    // card closes its own source: PassageCard)
     setSongOpen(null);
-    setSourceOpen(null);
   }, [readLang]);
 
   /* ---- prayer length: medium unless the visitor picks another (kept for
@@ -499,7 +494,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     prayerLength: hasLengths ? prayerLength : null,
     setPrayerLength: (length) => {
       setPicked(length);
-      setSourceOpen(null);
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
@@ -542,8 +536,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       if (selection) shareText(selection.kind, selection.text);
       clearSelection();
     },
-    sourceOpen,
-    toggleSource: (kind) => setSourceOpen((open) => (open === kind ? null : kind)),
     tipsOpen,
     toggleTips: () => setTipsOpen((open) => !open),
     closeTips: () => setTipsOpen(false),

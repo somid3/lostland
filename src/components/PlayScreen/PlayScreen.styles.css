@@ -217,6 +217,17 @@
 }
 
 /* --- invitation microcopy + FR-14.6 unread-last-card nudge --- */
+.card-attach .card-flag {
+  pointer-events: auto;
+  position: absolute;
+  /* centred on the hint line under the card, at its end corner: the
+     hint's 16px gap + half its 18px line − half the 28px button */
+  top: calc(var(--card-h) + 16px + 9px - 14px);
+  inset-inline-end: -4px;
+}
+.slot-zone.is-flipped .flip-hint {
+  padding-inline: 30px;
+}
 .flip-hint {
   font-size: 12px;
   color: var(--ink-400);
