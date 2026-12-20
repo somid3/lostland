@@ -134,10 +134,6 @@ export interface DailyLogic {
   /** Which of the day's three prayers is showing (null: old single-prayer data). */
   prayerLength: PrayerLength | null;
   setPrayerLength: (length: PrayerLength) => void;
-  /** The (i) tips dialog. */
-  tipsOpen: boolean;
-  toggleTips: () => void;
-  closeTips: () => void;
   /** Share sheet. */
   sharing: ShareContent | null;
   share: (kind: Kind) => void;
@@ -239,7 +235,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [size, setSize] = useState(1);
   const [selection, setSelection] = useState<SelectionBar | null>(null);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
-  const [tipsOpen, setTipsOpen] = useState(false);
   const [songOpen, setSongOpen] = useState<Kind | null>(null);
   const [songOnMusic, setSongOnMusic] = useState<(string | null)[]>([]);
   // the ♪'s highlight: lit by hover or focus, or held by a first tap
@@ -495,19 +490,18 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       window.clearTimeout(hideTimer.current);
     };
   }, []);
-  /* ---- the tips dialog and the song box: Escape closes them ---- */
+  /* ---- the song box: Escape closes it ---- */
   useEffect(() => {
-    if (!tipsOpen && !songOpen) return;
+    if (!songOpen) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return;
-      setTipsOpen(false);
       setSongOpen(null);
       setSongLit(null);
       setSongHeld(null);
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
-  }, [tipsOpen, songOpen]);
+  }, [songOpen]);
 
   const clearSelection = () => {
     document.getSelection()?.removeAllRanges();
@@ -598,9 +592,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       if (selection) shareText(selection.kind, selection.text);
       clearSelection();
     },
-    tipsOpen,
-    toggleTips: () => setTipsOpen((open) => !open),
-    closeTips: () => setTipsOpen(false),
     sharing,
     share: (kind) => ready && shareText(kind, whole(ready.pair[kind])),
     closeShare: useCallback(() => setSharing(null), []),

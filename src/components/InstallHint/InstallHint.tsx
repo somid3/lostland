@@ -3,8 +3,8 @@
 /**
  * InstallHint — a footer that shows how to save Lostland as an app, or how to
  * make it the browser's start page.
- * A toggle on top picks between the two ("Install as app" / "Make start page");
- * under it the user picks their device with a sliding iPhone / Android / Laptop
+ * Two buttons pick between the two ("Install as an app" / "Make start page");
+ * clicking one opens its steps, clicking it again folds them. Under them the user picks their device with a sliding iPhone / Android / Laptop
  * toggle, and the steps for that device animate in one after another (a small,
  * calm reveal), bundled per browser under its logo. For the start page: on a
  * laptop, one card at a time for Chrome, Edge, Safari or Firefox (a third,
@@ -13,8 +13,7 @@
  * open a page, a short note that points back to installing the app. Hidden once
  * already installed (standalone).
  *
- * Folded by default to one line ("Install Lostland as an app"), so it doesn't
- * take a screen at the foot of every page; the copy is in every site language
+ * Folded by default to the two buttons, so it doesn't take a screen at the foot of every page; the copy is in every site language
  * (src/i18n/install-copy.ts).
  */
 import type { ReactElement } from 'react';
@@ -177,9 +176,8 @@ export const InstallHint = ({ locale }: { locale: Locale }) => {
     mounted,
     standalone,
     open,
-    toggleOpen,
     mode,
-    selectMode,
+    choose,
     installTabRef,
     showInstall,
     os,
@@ -204,40 +202,26 @@ export const InstallHint = ({ locale }: { locale: Locale }) => {
 
   return (
     <footer className="install-hint" dir={getLocaleInfo(locale).dir} lang={locale}>
-      {/* folded: one line that opens the steps */}
-      <div className={`ih-bar${open ? ' is-open' : ''}`}>
-        <button
-          type="button"
-          className="ih-toggle"
-          aria-expanded={open}
-          aria-controls="ih-panel"
-          onClick={toggleOpen}
-        >
-          {open ? c.hide : c.open}
-          <Chevron />
-        </button>
+      {/* two buttons: each opens its own steps, and folds them again */}
+      <div className={`ih-bar${open ? ' is-open' : ''}`} role="group" aria-label={c.chooseWhat}>
+        {modeTabs.map((tab) => (
+          <button
+            key={tab.id}
+            ref={tab.id === 'install' ? installTabRef : undefined}
+            type="button"
+            className={`ih-toggle${open && mode === tab.id ? ' is-active' : ''}`}
+            aria-expanded={open && mode === tab.id}
+            aria-controls="ih-panel"
+            onClick={() => choose(tab.id)}
+          >
+            {tab.label}
+            <Chevron />
+          </button>
+        ))}
       </div>
 
       {open && (
         <div className="ih-panel" id="ih-panel">
-          {/* what to set up: the app itself, or the browser's start page */}
-          <div className="ih-seg ih-seg--mode" role="tablist" aria-label={c.chooseWhat}>
-            <span className={`ih-seg-thumb ih-seg-thumb--${mode}`} aria-hidden="true" />
-            {modeTabs.map((tab) => (
-              <button
-                key={tab.id}
-                ref={tab.id === 'install' ? installTabRef : undefined}
-                type="button"
-                role="tab"
-                aria-selected={mode === tab.id}
-                className={`ih-seg-btn${mode === tab.id ? ' is-active' : ''}`}
-                onClick={() => selectMode(tab.id)}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </div>
-
           <p className="ih-lead">{c.leads[mode][os]}</p>
 
           <div className="ih-seg" role="tablist" aria-label={c.chooseDevice}>

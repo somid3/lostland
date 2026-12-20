@@ -33,7 +33,7 @@ import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
    settings + reduced-motion (split for the 500-line master limit) */
 import './TranscendentalCounter.styles.css';
 import './TranscendentalCounter.cues.css';
-import { SectionInfo } from '@/components/SectionInfo';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 /** Pastel petals, cycling round the ring (the deck-cover palette). */
 const PETALS = ['#f39fbd', '#f8b296', '#f2c94c', '#7fcfb1', '#7fb6ee', '#b3a2f0'];
@@ -88,7 +88,21 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
         <h1 className="visually-hidden">{dict.hub.trTitle}</h1>
         {/* (i) — what this practice is, for visitors new to the Bahá’í
             Faith; far from the microphone's privacy (i) under the dial */}
-        <SectionInfo className="counter-tagline" tagline={dict.hub.trDesc} label={dict.counter.practiceInfoLabel} note={dict.counter.practiceInfo} />
+        <SectionInfo
+          className="counter-tagline"
+          tagline={dict.hub.trDesc}
+          label={dict.counter.practiceInfoLabel}
+          title={dict.sectionInfo.meditationTitle}
+          intro={dict.counter.practiceInfo}
+          tips={[
+            { icon: INFO_ICON.hold, text: dict.sectionInfo.meditationHold },
+            { icon: INFO_ICON.mic, text: dict.sectionInfo.meditationMic },
+            { icon: INFO_ICON.sliders, text: dict.sectionInfo.meditationMore },
+            { icon: INFO_ICON.note, text: dict.sectionInfo.meditationNotes },
+            { icon: INFO_ICON.calendar, text: dict.sectionInfo.meditationPast },
+          ]}
+          closeLabel={dict.sectionInfo.close}
+        />
       </header>
 
       {/* the "table": the dial and its actions rest on the same recessed

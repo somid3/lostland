@@ -19,7 +19,7 @@ import { indexView } from './WorldIndex.logic';
 import type { WorldIndexProps, WorldIndexTheme } from './WorldIndex.types';
 import '@/components/Daily/Daily.styles.css';
 import './WorldIndex.styles.css';
-import { SectionInfo } from '@/components/SectionInfo';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 const Go = () => (
   <svg className="windex-go" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -59,7 +59,21 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
       <header className="daily-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.title}</h1>
-        <SectionInfo className="daily-tagline" tagline={dict.tagline} label={full.hub.infoLabel} note={dict.info} />
+        <SectionInfo
+          className="daily-tagline"
+          tagline={dict.tagline}
+          label={full.hub.infoLabel}
+          title={full.sectionInfo.themesTitle}
+          intro={full.sectionInfo.themesIntro}
+          tips={[
+            { icon: INFO_ICON.themes, text: full.sectionInfo.themesPick },
+            { icon: INFO_ICON.bookmark, text: full.sectionInfo.themesSave },
+            { icon: INFO_ICON.share, text: full.daily.tipShare },
+            { icon: INFO_ICON.song, text: full.daily.tipSong },
+            { icon: INFO_ICON.info, text: full.sectionInfo.themesSource },
+          ]}
+          closeLabel={full.sectionInfo.close}
+        />
       </header>
 
       {/* phones: both columns' names at once, each a jump to its column */}

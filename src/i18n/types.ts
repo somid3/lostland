@@ -238,8 +238,6 @@ export interface Dictionary {
     /** The short name in the top bar (tight at 320px). */
     nav: string;
     tagline: string;
-    /** The note the tagline's (i) opens: how to use the section. */
-    info: string;
     /** Browser titles, and the description of the World page. */
     metaTitle: string;
     metaDescription: string;
@@ -411,8 +409,6 @@ export interface Dictionary {
 
   gallery: {
     tagline: string;
-    /** The note the tagline's (i) opens: how to use the section. */
-    info: string;
     footer: string;
     /** aria-label of the deck grid. */
     gridAria: string;
@@ -561,8 +557,6 @@ export interface Dictionary {
     /** The home page's door: a two-line description. */
     door: string;
     tagline: string;
-    /** The note the tagline's (i) opens: how to use the section. */
-    info: string;
     /** After the tagline: how many songs the page lists ({n}). */
     listed: string;
     /** Search box and its label. */
@@ -774,5 +768,39 @@ export interface Dictionary {
     thanksBody: string;
     back: string;
     missing: string;
+  };
+
+  /** The (i) dialog at the end of each section's description: a title, a short
+   *  description, then what the section can do. Meditation's description is
+   *  `counter.practiceInfo`; Daily's title and tips live in `daily`; Themes
+   *  reuses Daily's share and song tips. */
+  sectionInfo: {
+    close: string;
+    dailyIntro: string;
+    meditationTitle: string;
+    meditationHold: string;
+    meditationMic: string;
+    meditationMore: string;
+    meditationNotes: string;
+    meditationPast: string;
+    themesTitle: string;
+    themesIntro: string;
+    themesPick: string;
+    themesSave: string;
+    themesSource: string;
+    feastTitle: string;
+    feastIntro: string;
+    feastPick: string;
+    feastReveal: string;
+    feastEnlarge: string;
+    feastMode: string;
+    feastResume: string;
+    musicTitle: string;
+    musicIntro: string;
+    musicSearch: string;
+    musicFilters: string;
+    musicListen: string;
+    musicSources: string;
+    musicStart: string;
   };
 }

@@ -29,7 +29,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { isBelowFold } from './GalleryView.logic';
 import type { GalleryViewProps } from './GalleryView.types';
 import './GalleryView.styles.css';
-import { SectionInfo } from '@/components/SectionInfo';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps) => {
   const dict = getDictionary(locale);
@@ -43,7 +43,21 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
       <header className="site-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.hub.ffTitle}</h1>
-        <SectionInfo className="tagline" tagline={dict.gallery.tagline} label={dict.hub.infoLabel} note={dict.gallery.info} />
+        <SectionInfo
+          className="tagline"
+          tagline={dict.gallery.tagline}
+          label={dict.hub.infoLabel}
+          title={dict.sectionInfo.feastTitle}
+          intro={dict.sectionInfo.feastIntro}
+          tips={[
+            { icon: INFO_ICON.deck, text: dict.sectionInfo.feastPick },
+            { icon: INFO_ICON.reveal, text: dict.sectionInfo.feastReveal },
+            { icon: INFO_ICON.enlarge, text: dict.sectionInfo.feastEnlarge },
+            { icon: INFO_ICON.shuffle, text: dict.sectionInfo.feastMode },
+            { icon: INFO_ICON.resume, text: dict.sectionInfo.feastResume },
+          ]}
+          closeLabel={dict.sectionInfo.close}
+        />
       </header>
 
       {/* FR-35: the date-aware hero — current + next Feast, computed live

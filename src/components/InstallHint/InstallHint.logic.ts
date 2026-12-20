@@ -1,8 +1,8 @@
 'use client';
 
 /**
- * InstallHint logic — keep which option the top toggle shows (install the app,
- * or make it the start page), pick the default device tab from the user agent
+ * InstallHint logic — keep which of the two footer buttons is open (install the
+ * app, or make it the start page), pick the default device tab from the user agent
  * (they can switch it), pick the default browser for the start-page steps the
  * same way, and detect whether we're already installed (standalone → hide the
  * hint). All browser reads happen after mount so the server shell never
@@ -58,9 +58,15 @@ export function useInstallHintLogic(): InstallHintLogic {
     mounted,
     standalone,
     open,
-    toggleOpen: () => setOpen((v) => !v),
     mode,
-    selectMode: setMode,
+    choose: (next: HintMode) => {
+      // the open button again folds it; the other one switches to its steps
+      if (open && mode === next) setOpen(false);
+      else {
+        setMode(next);
+        setOpen(true);
+      }
+    },
     installTabRef,
     showInstall: () => {
       setMode('install');
