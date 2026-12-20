@@ -3,6 +3,7 @@
  * book. Daily, Themes and Saved all use it, so the writings look the same
  * wherever they are shown.
  */
+import type { SourceRow } from '@/components/SourceBox';
 import type { HTMLAttributes, ReactNode } from 'react';
 import type { Locale } from '@/i18n/config';
 import type { NewBookmark } from '@/lib/bookmarks';
@@ -50,10 +51,13 @@ export interface PassageCardProps {
   tools: ReactNode;
   /** The author, at the end of the credit row, in the passage's language. */
   author: string;
-  /** The source and its library, tucked behind the (i): shown under the
-   *  author, with the tiny flag, once the (i) is tapped. The same on Daily,
-   *  Themes and Saved. */
-  source: ReactNode;
+  /** The source and its library, tucked behind the (i): shown in a box
+   *  under the credit, with the tiny flag, once the (i) is tapped. The same
+   *  box as Music's (SourceBox), on Daily, Themes and Saved. */
+  sources: SourceRow[];
+  /** A box of the section's own under the credit row, before the source
+   *  (Daily: the song's links, once its ♪ is tapped). */
+  panel?: ReactNode;
   /** After the card, inside the page (dialogs that belong to it). */
   children?: ReactNode;
 }

@@ -36,7 +36,12 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
   const option = (o: FilterOption) => (
     <li key={o.value}>
       <label className={`msearch-opt${o.unknown ? ' is-unknown' : ''}${o.disabled ? ' is-disabled' : ''}`}>
-        <input type="checkbox" checked={o.selected} disabled={o.disabled} onChange={() => music.toggle(active.field, o.value)} />
+        <input
+          type="checkbox"
+          checked={o.selected}
+          disabled={o.disabled}
+          onChange={(e) => logic.tickOption(e.currentTarget.closest('label'), active.field, o.value, e.currentTarget.checked)}
+        />
         <span className="msearch-opt-name" dir="auto">
           {o.label}
         </span>
@@ -51,7 +56,7 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
         <Icon d={ICON.search} className="msearch-glass" />
         <div className="msearch-toks">
           {music.chips.map((c) => (
-            <span key={`${c.field}:${c.value}`} className="msearch-chip">
+            <span key={`${c.field}:${c.value}`} className="msearch-chip" data-flip={`${c.field}:${c.value}`}>
               <span className="msearch-chip-field">{c.fieldLabel}</span>
               <span className="msearch-chip-value" dir="auto">
                 {c.label}
@@ -60,7 +65,7 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
                 type="button"
                 className="msearch-chip-x"
                 aria-label={dict.removeFilter.replace('{name}', `${c.fieldLabel}: ${c.label}`)}
-                onClick={() => music.toggle(c.field, c.value)}
+                onClick={() => logic.removeChip(c.field, c.value)}
               >
                 <Icon d={ICON.close} />
               </button>
@@ -70,6 +75,7 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
             ref={logic.inputRef}
             type="text"
             className="msearch-input"
+            data-flip="input"
             role="combobox"
             aria-label={dict.search}
             aria-autocomplete="list"
@@ -98,7 +104,12 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
         >
           <Icon d={ICON.filters} />
           <span className="msearch-btn-text">{dict.filters}</span>
-          {music.chips.length > 0 && <span className="msearch-btn-n">{n(music.chips.length)}</span>}
+          {music.chips.length > 0 && (
+            /* keyed by the number, so it pops each time the number changes */
+            <span key={music.chips.length} className="msearch-btn-n">
+              {n(music.chips.length)}
+            </span>
+          )}
         </button>
       </div>
 
@@ -136,7 +147,7 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
         <div
           id={logic.panelId}
           ref={logic.panelRef}
-          className={`msearch-panel${logic.drilled ? ' is-drilled' : ''}`}
+          className={`msearch-panel${logic.drilled ? ' is-drilled' : ''}${logic.returned ? ' is-returned' : ''}`}
           role="group"
           aria-label={dict.filtersAria}
           onKeyDown={logic.onPanelKey}
@@ -172,7 +183,8 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
             ))}
           </div>
 
-          <div className="msearch-options" data-col="options" role="group" aria-label={active.label}>
+          {/* keyed by the filter: its choices arrive fresh, scrolled to the top */}
+          <div key={active.field} className="msearch-options" data-col="options" role="group" aria-label={active.label}>
             <div className="msearch-options-head">
               <button type="button" className="msearch-back" onClick={logic.back}>
                 <Icon d={ICON.chevron} className="msearch-chev" />
@@ -213,7 +225,6 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
               {dict.done}
             </button>
           </div>
-          <p className="msearch-basis">{dict.basisNote}</p>
         </div>
       )}
     </div>

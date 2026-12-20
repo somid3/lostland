@@ -1,0 +1,688 @@
+/* ============================================================
+   MusicBirds — the most heard songs as songbirds on a branch.
+   Prefix: mbird-
+   Five round birds in the colours of Daily's month scenes sit
+   along one uneven branch, the most heard in the middle; a paper
+   tag hangs under each. They hop in, bob and look about, and
+   every 5 seconds one flutters its wings, each in turn; pointed
+   at or focused, a bird turns its head and sings; pressed, it
+   flies off and its song is shown.
+   By night the colours deepen toward the dark site's card grey.
+   Reduced motion: they sit still.
+   ============================================================ */
+
+.mbirds {
+  --perch: 108px; /* from the top of the stage to the branch */
+  --mbird-night: 0%;
+  --mbird-dusk: #232327;
+  --mbird-bark: #8a6a4a;
+  --mbird-leaf: #6dbb86;
+  --mbird-fur: #9b6b43;
+  --mbird-skin: #ecc9a2;
+  margin: 8px 0 0;
+  padding-block: 10px 6px;
+  /* a swing or a flight never widens the page */
+  overflow-x: clip;
+}
+html[data-theme='dark'] .mbirds {
+  --mbird-night: 42%;
+  --mbird-bark: #6f5a46;
+  --mbird-leaf: #4f8a62;
+  --mbird-fur: #7a573a;
+  --mbird-skin: #b89c7e;
+}
+.mbirds-title {
+  margin: 0 0 6px;
+  text-align: center;
+  color: var(--ink-500);
+  font-size: 13.5px;
+}
+
+.mbirds-branch {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 0;
+  max-inline-size: 700px;
+  list-style: none;
+}
+.mbird {
+  position: relative;
+  flex: 1 1 0;
+  min-inline-size: 0;
+  display: flex;
+  justify-content: center;
+}
+/* the branch: each bird's own stretch of one curve (MusicBirds.logic),
+   so the stretches join into one uneven branch */
+.mbird-branch {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(var(--perch) - 12px);
+  inline-size: 100%;
+  block-size: 24px;
+  overflow: visible;
+  fill: var(--mbird-bark);
+}
+/* the curve runs left to right; mirrored where the text reads the other way */
+[dir='rtl'] .mbird-branch {
+  scale: -1 1;
+}
+/* a few leaves along it */
+.mbird:nth-child(2)::after,
+.mbird:nth-child(4)::after {
+  content: '';
+  position: absolute;
+  /* on the branch's top under this bird (--top, from the curve) */
+  top: calc(var(--perch) - 12px + var(--top) - 7px);
+  inset-inline-start: 6%;
+  inline-size: 18px;
+  block-size: 9px;
+  border-radius: 0 100%;
+  background: var(--mbird-leaf);
+  rotate: -18deg;
+}
+.mbird:nth-child(4)::after {
+  top: calc(var(--perch) - 12px + var(--top) + 6px);
+  inset-inline-start: auto;
+  inset-inline-end: 4%;
+  rotate: 14deg;
+}
+
+.mbird-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  inline-size: 100%;
+  max-inline-size: 124px;
+  padding: 0 4px 4px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mbird-btn:focus-visible {
+  outline: none;
+}
+.mbird-btn:focus-visible .mbird-tag {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+
+/* the bird, standing on the branch */
+.mbird-perch {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  inline-size: 100%;
+  block-size: var(--perch);
+  padding-block-end: 1px;
+}
+.mbird-bob {
+  display: block;
+  inline-size: var(--size);
+  /* its feet on the branch's top, wherever the curve puts it */
+  margin-block-end: calc(11px - var(--top));
+  animation:
+    mbird-hop 520ms var(--ease-out) var(--enter) both,
+    mbird-bob 2.8s ease-in-out var(--delay) infinite;
+}
+.mbird-art {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+  transform-origin: 50% 100%;
+}
+/* which way it faces (--dir: the reading direction × its own --face) */
+.mbird-art {
+  scale: var(--dir) 1;
+}
+.mbird-body,
+.mbird-tail {
+  fill: color-mix(in srgb, var(--hue), var(--mbird-dusk) var(--mbird-night));
+}
+.mbird-wing {
+  fill: color-mix(in srgb, var(--hue), #3a2a22 calc(var(--mbird-night) + 16%));
+  opacity: 0.55;
+  /* a quick flutter when its turn comes (MusicBirds.logic) */
+  transform-box: fill-box;
+  transform-origin: 85% 30%;
+  animation: mbird-flutter var(--flutter-cycle) linear var(--flutter-at) infinite;
+}
+.mbird-belly {
+  fill: #ffffff;
+  opacity: calc(0.38 - var(--mbird-night) / 400%);
+}
+.mbird-eye {
+  fill: #2b2420;
+}
+html[data-theme='dark'] .mbird-eye {
+  fill: #141414;
+}
+.mbird-cheek {
+  fill: #f39fbd;
+  opacity: 0.6;
+}
+.mbird-beak {
+  fill: #f7a541;
+}
+.mbird-feet {
+  fill: none;
+  stroke: var(--mbird-bark);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.mbird-head {
+  transform-box: fill-box;
+  transform-origin: 30% 80%;
+  animation: mbird-look 11s ease-in-out var(--look) infinite;
+  transition: rotate 260ms var(--ease-out);
+}
+
+/* the tag, hanging under the branch on a thread */
+.mbird-tag {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  inline-size: 100%;
+  margin-block-start: 16px;
+  padding: 7px 8px 6px;
+  border: 1px solid var(--line-200);
+  border-radius: 6px;
+  background: var(--paper-0);
+  text-align: center;
+  transform-origin: 50% -16px;
+  animation: mbird-hop 520ms var(--ease-out) var(--enter) both;
+  transition:
+    rotate 300ms var(--ease-out),
+    border-color var(--t-fast);
+}
+.mbird-tag::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  inline-size: 1px;
+  block-size: 13px;
+  background: var(--line-300);
+}
+.mbird-name {
+  display: -webkit-box;
+  max-inline-size: 100%;
+  overflow: hidden;
+  font: 400 14px/1.2 var(--font-serif);
+  color: var(--ink-900);
+  /* whole words where they fit; only a word too long for the tag breaks */
+  overflow-wrap: break-word;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.mbird-by {
+  display: -webkit-box;
+  max-inline-size: 100%;
+  overflow: hidden;
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: var(--ink-500);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+.mbird-heard {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--ink-400);
+  white-space: nowrap;
+}
+.mbird-heard svg {
+  inline-size: 7px;
+  block-size: 7px;
+  fill: currentColor;
+}
+
+/* the song: notes rising from its beak while pointed at or focused */
+.mbird-notes {
+  position: absolute;
+  inset-inline-end: calc(50% - var(--size) / 2 - 6px);
+  bottom: calc(var(--size) * 0.7);
+  pointer-events: none;
+}
+.mbird-notes span {
+  position: absolute;
+  bottom: 0;
+  inset-inline-start: 0;
+  font-size: 14px;
+  line-height: 1;
+  color: color-mix(in srgb, var(--hue), var(--ink-900) 35%);
+  opacity: 0;
+}
+.mbird-btn:hover .mbird-head,
+.mbird-btn:focus-visible .mbird-head {
+  animation: none;
+  rotate: -16deg;
+}
+.mbird-btn:hover .mbird-tag,
+.mbird-btn:focus-visible .mbird-tag {
+  rotate: 3deg;
+  border-color: var(--line-300);
+}
+[dir='rtl'] .mbird-btn:hover .mbird-tag,
+[dir='rtl'] .mbird-btn:focus-visible .mbird-tag {
+  rotate: -3deg;
+}
+.mbird-btn:hover .mbird-notes span,
+.mbird-btn:focus-visible .mbird-notes span {
+  animation: mbird-note 1.5s ease-out infinite;
+}
+.mbird-notes span:nth-child(2) {
+  animation-delay: 0.45s !important;
+}
+.mbird-notes span:nth-child(3) {
+  animation-delay: 0.9s !important;
+}
+
+/* pressed: it flies up and away, toward the end of the line */
+.mbird,
+.mbirds {
+  --side: 1;
+}
+[dir='rtl'] .mbird,
+[dir='rtl'] .mbirds {
+  --side: -1;
+}
+.mbird {
+  --dir: calc(var(--side) * var(--face, 1));
+}
+/* one looking back sings from its other side */
+.mbird.faces-back .mbird-notes {
+  inset-inline-end: auto;
+  inset-inline-start: calc(50% - var(--size) / 2 - 6px);
+}
+.mbird.is-flying .mbird-bob {
+  animation: mbird-fly 560ms ease-in forwards;
+}
+.mbird.is-flying .mbird-notes {
+  display: none;
+}
+
+@keyframes mbird-hop {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+@keyframes mbird-bob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -2px;
+  }
+}
+/* a glance about now and then */
+/* 0.8 s of a 25 s turn: three quick beats, then still */
+@keyframes mbird-flutter {
+  0%,
+  3.4%,
+  100% {
+    rotate: 0deg;
+  }
+  0.55%,
+  1.65%,
+  2.75% {
+    rotate: -34deg;
+  }
+  1.1%,
+  2.2% {
+    rotate: 8deg;
+  }
+}
+@keyframes mbird-look {
+  0%,
+  62%,
+  100% {
+    rotate: 0deg;
+  }
+  66%,
+  72% {
+    rotate: -12deg;
+  }
+  76%,
+  82% {
+    rotate: 8deg;
+  }
+}
+@keyframes mbird-note {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.8);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--dir) * 12px), -34px) scale(1.05);
+  }
+}
+@keyframes mbird-fly {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(calc(var(--dir) * 4px), -14px) rotate(calc(var(--dir) * -8deg));
+  }
+  100% {
+    transform: translate(calc(var(--dir) * 140px), -170px) rotate(calc(var(--dir) * -16deg));
+    opacity: 0;
+  }
+}
+
+/* ---------- the monkey, hanging by its tail from the branch's far end,
+   holding a song on a card ---------- */
+.mbird-end {
+  --mw: 52px; /* the monkey's width */
+  --reach: 4px; /* how far its tail reaches down before the monkey */
+  --cw: 100px; /* the card's width */
+  position: relative;
+  flex: 0 0 104px;
+  min-block-size: calc(var(--perch) + var(--reach) + var(--mw) * 1.9 + 72px);
+}
+.mbird-monkey {
+  position: absolute;
+  z-index: 2;
+  /* the tail's loop over the branch, around the branch's middle */
+  top: calc(var(--perch) - 12px + var(--top) + 4px - var(--mw) * 0.133);
+  inset-inline-start: calc(50% - var(--mw) / 2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  inline-size: var(--mw);
+  /* it swings about the branch */
+  transform-origin: 50% 0;
+  animation:
+    mbird-hop 520ms var(--ease-out) 400ms both,
+    mbird-swing 3.8s ease-in-out infinite alternate;
+}
+.mbird-monkey-hook,
+.mbird-monkey-art {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  flex: none;
+  overflow: visible;
+}
+.mbird-monkey-reach {
+  inline-size: calc(var(--mw) * 3.2 / 60);
+  block-size: var(--reach);
+  margin-block: -1px;
+  background: var(--mbird-fur);
+}
+.mbird-monkey-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mbird-monkey-btn:focus-visible {
+  outline: none;
+}
+.mbird-monkey-btn:focus-visible .mbird-tag {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+/* the card, in its hands: no thread, and it hangs from the top */
+.mbird-tag.is-held {
+  inline-size: var(--cw);
+  margin-block-start: -7px;
+  transform-origin: 50% 0;
+  animation: none;
+}
+.mbird-tag.is-held::before {
+  display: none;
+}
+.mbird-monkey-btn:hover .mbird-tag,
+.mbird-monkey-btn:focus-visible .mbird-tag {
+  border-color: var(--line-300);
+}
+/* pressed: a big happy swing before its song shows */
+.mbird-end.is-flying .mbird-monkey {
+  animation: mbird-whee 520ms ease-in-out;
+}
+@keyframes mbird-whee {
+  30% {
+    rotate: -24deg;
+  }
+  70% {
+    rotate: 18deg;
+  }
+}
+.mbird-monkey-fur {
+  fill: var(--mbird-fur);
+}
+.mbird-monkey-belly,
+.mbird-monkey-face {
+  fill: var(--mbird-skin);
+}
+.mbird-monkey-eye {
+  fill: #2b2420;
+}
+.mbird-monkey-line {
+  fill: none;
+  stroke: #6b4a2e;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+.mbird-monkey-arms,
+.mbird-monkey-legs {
+  fill: none;
+  stroke: var(--mbird-fur);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.mbird-monkey-tail {
+  fill: none;
+  stroke: var(--mbird-fur);
+  stroke-width: 3.2;
+  stroke-linecap: round;
+}
+@keyframes mbird-swing {
+  from {
+    rotate: -7deg;
+  }
+  to {
+    rotate: 7deg;
+  }
+}
+
+/* ---------- the hummingbird, hovering about in the sky above ---------- */
+.mbirds-stage {
+  position: relative;
+  padding-block-start: 42px;
+}
+.mbird-humming {
+  position: absolute;
+  z-index: 3;
+  inline-size: 40px;
+  pointer-events: none;
+  /* the path is in the reading direction; mirrored where it reads the other way */
+  scale: var(--side) 1;
+  animation: mbird-hover 20s ease-in-out infinite;
+}
+.mbird-humming-turn {
+  display: block;
+  animation: mbird-hover-turn 20s steps(1, end) infinite;
+}
+.mbird-humming-art {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+  animation: mbird-hum 0.7s ease-in-out infinite alternate;
+}
+.mbird-humming-body,
+.mbird-humming-tail {
+  fill: color-mix(in srgb, #2fa58a, var(--mbird-dusk) var(--mbird-night));
+}
+.mbird-humming-throat {
+  fill: color-mix(in srgb, #f2685f, var(--mbird-dusk) var(--mbird-night));
+}
+.mbird-humming-eye {
+  fill: #1b1b1b;
+}
+.mbird-humming-beak {
+  fill: none;
+  stroke: #3a2f28;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+html[data-theme='dark'] .mbird-humming-beak {
+  stroke: #b9aa98;
+}
+.mbird-humming-wings {
+  fill: color-mix(in srgb, #9fd3f0, var(--mbird-dusk) var(--mbird-night));
+  opacity: 0.75;
+  transform-box: fill-box;
+  transform-origin: 40% 100%;
+  animation: mbird-whir 70ms linear infinite alternate;
+}
+/* from flower to flower: dart, hover, dart; turning to face its way */
+@keyframes mbird-hover {
+  0%,
+  8% {
+    inset-inline-start: 8%;
+    top: 26px;
+  }
+  16%,
+  30% {
+    inset-inline-start: 31%;
+    top: 4px;
+  }
+  38%,
+  50% {
+    inset-inline-start: 66%;
+    top: 20px;
+  }
+  58%,
+  70% {
+    inset-inline-start: 84%;
+    top: 2px;
+  }
+  80%,
+  90% {
+    inset-inline-start: 47%;
+    top: 12px;
+  }
+  100% {
+    inset-inline-start: 8%;
+    top: 26px;
+  }
+}
+@keyframes mbird-hover-turn {
+  0% {
+    scale: 1 1;
+  }
+  /* it heads back from 70% */
+  70% {
+    scale: -1 1;
+  }
+}
+@keyframes mbird-hum {
+  from {
+    translate: 0 -1.5px;
+  }
+  to {
+    translate: 0 1.5px;
+  }
+}
+@keyframes mbird-whir {
+  from {
+    scale: 1 1;
+  }
+  to {
+    scale: 1 -0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mbird-humming {
+    inset-inline-start: 20%;
+    top: 8px;
+  }
+  .mbird-bob,
+  .mbird-tag,
+  .mbird-head,
+  .mbird-wing,
+  .mbird-monkey,
+  .mbird-humming,
+  .mbird-humming-turn,
+  .mbird-humming-art,
+  .mbird-humming-wings,
+  .mbird-btn:hover .mbird-notes span,
+  .mbird-btn:focus-visible .mbird-notes span {
+    animation: none;
+  }
+  .mbird-tag,
+  .mbird-head {
+    transition: none;
+  }
+}
+
+/* phones: the same branch, birds and tags a little smaller */
+@media (max-width: 559px) {
+  .mbirds {
+    --perch: 92px;
+  }
+  .mbird-bob {
+    inline-size: calc(var(--size) * 0.82);
+  }
+  .mbird-btn {
+    padding-inline: 1px;
+  }
+  /* a short stub of branch; the monkey hangs a little past its end, its
+     tail long enough that the card hangs below the birds' tags */
+  .mbird-end {
+    --mw: 34px;
+    --reach: 52px;
+    --cw: 78px;
+    flex-basis: 20px;
+  }
+  .mbird-monkey {
+    inset-inline-start: calc(50% - var(--mw) / 2 + 3px);
+  }
+  /* the card lines up with the monkey's outer side, so it reaches in
+     toward the birds and never past the page's edge */
+  .mbird-tag.is-held {
+    translate: calc(var(--side) * -1 * ((var(--cw) - var(--mw)) / 2 + 30px)) 0;
+  }
+  .mbird-humming {
+    inline-size: 32px;
+  }
+  .mbirds-stage {
+    padding-block-start: 34px;
+  }
+  .mbird-tag {
+    padding-inline: 2px;
+  }
+  .mbird-name {
+    font-size: 12.5px;
+  }
+  .mbird-by,
+  .mbird-heard {
+    font-size: 10.5px;
+  }
+}

@@ -8,6 +8,7 @@
  */
 import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
+import { MusicBirds } from '@/components/MusicBirds';
 import { MusicSearch } from '@/components/MusicSearch';
 import { MusicSong } from '@/components/MusicSong';
 import { formatNumber } from '@/i18n/format';
@@ -15,6 +16,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicLogic } from './Music.logic';
 import type { MusicProps, SortKey } from './Music.types';
 import './Music.styles.css';
+import { SectionInfo } from '@/components/SectionInfo';
 
 /** `search`: the address's query string (empty before it can be read). */
 type View = MusicProps & { search: string };
@@ -29,54 +31,65 @@ const MusicView = ({ locale, search }: View) => {
       <header className="music-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.title}</h1>
-        <p className="music-tagline">{dict.tagline}</p>
+        <SectionInfo
+          className="music-tagline"
+          tagline={`${dict.tagline} ${dict.listed.replace('{n}', n(logic.total))}`}
+          label={getDictionary(locale).hub.infoLabel}
+          note={dict.info}
+        />
       </header>
 
       <MusicSearch locale={locale} music={logic} />
 
-      <div className="music-status">
-        <p aria-live="polite">
-          {dict.count.replace('{n}', n(logic.songs.length)).replace('{total}', n(logic.total))}
-        </p>
-        {logic.activeCount > 0 && (
-          <button type="button" className="music-clear" onClick={logic.clear}>
-            {dict.clear}
-          </button>
-        )}
-        <label className="music-sort">
-          <span>{dict.sort}</span>
-          <span className="music-sort-box">
-            <select value={logic.query.sort} onChange={(e) => logic.setSort(e.target.value as SortKey)}>
-              <option value="popular">{dict.sortPopular}</option>
-              <option value="title">{dict.sortTitle}</option>
-              <option value="length">{dict.sortLength}</option>
-            </select>
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M4 6l4 4 4-4" />
-            </svg>
-          </span>
-        </label>
-      </div>
-
-      {logic.songs.length === 0 ? (
-        <div className="music-empty">
-          <p className="music-empty-title">{dict.empty}</p>
-          <p>{dict.emptyHint}</p>
-          <button type="button" className="music-clear music-clear--big" onClick={logic.clear}>
-            {dict.clear}
-          </button>
-        </div>
+      {/* nothing chosen yet: the most heard float in place of the list */}
+      {logic.activeCount === 0 ? (
+        <MusicBirds locale={locale} title={dict.balloonsTop} hideTitle onShow={logic.searchOnly} />
       ) : (
-        <ol className="music-list">
-          {logic.songs.map((s) => (
-            <li key={s.id}>
-              <MusicSong song={s} locale={locale} />
-            </li>
-          ))}
-        </ol>
-      )}
+        <>
+          <div className="music-status">
+            <p aria-live="polite">
+              {dict.count.replace('{n}', n(logic.songs.length)).replace('{total}', n(logic.total))}
+            </p>
+            <button type="button" className="music-clear" onClick={logic.clear}>
+              {dict.clear}
+            </button>
+            <label className="music-sort">
+              <span>{dict.sort}</span>
+              <span className="music-sort-box">
+                <select value={logic.query.sort} onChange={(e) => logic.setSort(e.target.value as SortKey)}>
+                  <option value="popular">{dict.sortPopular}</option>
+                  <option value="title">{dict.sortTitle}</option>
+                  <option value="length">{dict.sortLength}</option>
+                </select>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" />
+                </svg>
+              </span>
+            </label>
+          </div>
 
-      <p className="music-foot">{dict.foot}</p>
+          {logic.songs.length === 0 ? (
+            <>
+              <div className="music-empty">
+                <p className="music-empty-title">{dict.empty}</p>
+                <p>{dict.emptyHint}</p>
+                <button type="button" className="music-clear music-clear--big" onClick={logic.clear}>
+                  {dict.clear}
+                </button>
+              </div>
+              <MusicBirds locale={locale} title={dict.balloonsTitle} onShow={logic.searchOnly} />
+            </>
+          ) : (
+            <ol className="music-list">
+              {logic.songs.map((s) => (
+                <li key={s.id}>
+                  <MusicSong song={s} locale={locale} />
+                </li>
+              ))}
+            </ol>
+          )}
+        </>
+      )}
     </main>
   );
 };

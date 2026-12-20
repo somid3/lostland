@@ -90,6 +90,16 @@
   margin-top: -6.5px;
   color: var(--ink-500);
   pointer-events: none;
+  transition: transform var(--t-fast) var(--ease-out);
+}
+/* the arrow turns while the menu is open (where the browser can tell) */
+.music-sort-box:has(select:open) svg {
+  transform: rotate(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .music-sort-box svg {
+    transition: none;
+  }
 }
 
 .music-clear:focus-visible,
@@ -165,14 +175,6 @@
   color: var(--ink-900);
 }
 
-.music-foot {
-  margin: 30px auto 0;
-  max-width: 560px;
-  text-align: center;
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--ink-500);
-}
 
 @media (max-width: 479px) {
   .music-body {

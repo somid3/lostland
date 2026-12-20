@@ -10,13 +10,11 @@
  * The card is PassageCard, the one Daily and Saved use. The words are
  * English on every site, so the text and credit are lang="en" dir="ltr".
  */
-import Link from 'next/link';
 import { FlagButton } from '@/components/FlagButton';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { WORLD_ICON } from '@/lib/world-icons';
-import { suggestSongHref } from '@/lib/routes';
 import { useWorldCardLogic } from './WorldCard.logic';
 import type { WorldCardProps } from './WorldCard.types';
 
@@ -68,19 +66,26 @@ export const WorldCard = (props: WorldCardProps) => {
         )
       }
       author={passage.author}
-      source={
+      sources={[
         // behind the card's (i): the source, linked to its very place
-        <a className="passage-source-link" href={passage.url} target="_blank" rel="noopener noreferrer" title={dict.openSource} lang="en" dir="ltr">
-          {passage.work}, {passage.place}
-          {passage.excerpt && (
+        {
+          key: 'source',
+          uses: (
             <>
-              {' '}
-              <bdi lang={locale}>({dict.excerpt})</bdi>
+              <bdi lang="en" dir="ltr">
+                {passage.work}, {passage.place}
+              </bdi>
+              {passage.excerpt && (
+                <>
+                  {' '}
+                  <bdi lang={locale}>({dict.excerpt})</bdi>
+                </>
+              )}
             </>
-          )}
-          <Icon d={WORLD_ICON.external} />
-        </a>
-      }
+          ),
+          url: passage.url,
+        },
+      ]}
     >
       {/* the sung versions, as on Daily: artist, song and a link to each
           music service that has it. Nothing is embedded. */}
@@ -116,9 +121,6 @@ export const WorldCard = (props: WorldCardProps) => {
               ))}
             </ul>
             <div className="daily-song-foot">
-              <Link className="daily-song-suggest" href={suggestSongHref(locale)}>
-                {daily.songSuggest}
-              </Link>
               <button type="button" className="daily-chip" autoFocus onClick={logic.closeSong}>
                 {daily.close}
               </button>

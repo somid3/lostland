@@ -1,13 +1,15 @@
 'use client';
 
 /**
- * Saved — the bookmarked passages, newest first, one list at a time: the
+ * Saved — the bookmarked passages and songs, newest first, one list at a time: the
  * default list ("Saved") and any the visitor made, chosen at the top, with
  * new, rename and delete. Rendering only (Saved.logic.ts).
  * Reuses the Daily page's header, card and tool styles (daily-*), so the
  * two pages read as one place; its own rules are prefixed saved-.
  */
+import Link from 'next/link';
 import { ICON } from '@/components/Daily/Daily';
+import { MusicSong } from '@/components/MusicSong';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -17,6 +19,10 @@ import { savedLang, useSavedLogic } from './Saved.logic';
 import type { SavedProps } from './Saved.types';
 import '@/components/Daily/Daily.styles.css';
 import './Saved.styles.css';
+
+/** Up, and the printer of "Print as a devotional". */
+const UP = 'M4 9.5l4-4 4 4';
+const PRINTER = 'M4.5 6V2.5h7V6M4.5 11.5h-2v-5h11v5h-2M4.5 9.5h7v4h-7z';
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -99,20 +105,58 @@ export const Saved = ({ locale }: SavedProps) => {
         </div>
       )}
 
+      {logic.canPrint && !logic.nameForm && (
+        <div className="saved-print">
+          <Link className="daily-chip" href={logic.printHref}>
+            <Icon d={PRINTER} />
+            {dict.printDevotional}
+          </Link>
+        </div>
+      )}
+
       {logic.items.length === 0 ? (
         <p className="saved-empty">{logic.isDefault && logic.tabs.length === 1 ? dict.savedEmpty : dict.listEmpty}</p>
       ) : (
-        logic.items.map((entry) => (
+        logic.items.map((entry, index) => {
+          // up and down: the visitor's own order, kept per list
+          const moves = (
+            <>
+              <button type="button" className="daily-tool saved-move" aria-label={dict.moveUp} title={dict.moveUp} disabled={index === 0} onClick={() => logic.move(index, -1)}>
+                <Icon d={UP} />
+              </button>
+              <button
+                type="button"
+                className="daily-tool saved-move"
+                aria-label={dict.moveDown}
+                title={dict.moveDown}
+                disabled={index === logic.items.length - 1}
+                onClick={() => logic.move(index, 1)}
+              >
+                <Icon d={ICON.down} />
+              </button>
+            </>
+          );
+          // a song: its card from Music, whose corner saves the same way
+          if (entry.item.kind === 'song') {
+            const song = logic.songOf(entry.item);
+            return song ? (
+              <div key={entry.key} className="saved-song">
+                <MusicSong song={song} locale={locale} scope={logic.currentId} onUnsaved={() => logic.keep(entry.item)} />
+              </div>
+            ) : null;
+          }
+          const kind = entry.item.kind;
+          return (
           // the same card as Daily and Themes (PassageCard); its folded
           // corner unsaves the passage, which stays here until the next
           // visit, so another tap puts it back
           <PassageCard
             key={entry.key}
             id={`saved-${entry.item.id}`}
-            kind={entry.item.kind}
+            kind={kind}
             label={
               <>
-                {entry.item.kind === 'quote' ? dict.quoteLabel : entry.item.kind === 'prayer' ? dict.prayerLabel : full.world.storyLabel}
+                {kind === 'quote' ? dict.quoteLabel : kind === 'prayer' ? dict.prayerLabel : full.world.storyLabel}
                 {entry.item.dateLabel && (
                   <span className="saved-date" lang="en" dir="ltr">
                     {' · '}
@@ -129,33 +173,30 @@ export const Saved = ({ locale }: SavedProps) => {
             onUnsaved={() => logic.keep(entry.item)}
             tools={
               <>
+                {moves}
                 <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(entry.item)}>
                   <Icon d={ICON.share} />
-                </button>
-                <button type="button" className="daily-tool" aria-label={dict.removeFromList} title={dict.removeFromList} onClick={() => logic.removeFromList(entry)}>
-                  <Icon d={ICON.trash} />
                 </button>
               </>
             }
             author={entry.item.author}
-            source={
+            sources={[
               // behind the card's (i); passages saved from Themes link to
               // their place in the source
-              <span>
-                <bdi {...savedLang(entry.item)}>
-                  {entry.item.url ? (
-                    <a className="passage-source-link" href={entry.item.url} target="_blank" rel="noopener noreferrer">
-                      {entry.item.source}
-                    </a>
-                  ) : (
-                    entry.item.source
-                  )}
-                </bdi>
-                {entry.item.partial ? ` (${dict.excerpt})` : ''}
-              </span>
-            }
+              {
+                key: 'source',
+                uses: (
+                  <>
+                    <bdi {...savedLang(entry.item)}>{entry.item.source}</bdi>
+                    {entry.item.partial ? ` (${dict.excerpt})` : ''}
+                  </>
+                ),
+                ...(entry.item.url ? { url: entry.item.url } : {}),
+              },
+            ]}
           />
-        ))
+          );
+        })
       )}
 
       {logic.sharing && (

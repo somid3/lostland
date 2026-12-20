@@ -35,6 +35,8 @@ export interface MusicSearchLogic {
   open: boolean;
   /** Narrow screens show one level at a time: true once a filter is opened. */
   drilled: boolean;
+  /** Narrow screens: the first level was come back to (it slides in). */
+  returned: boolean;
   sections: FilterSectionView[];
   /** The filter whose choices are shown. */
   active: FilterGroup;
@@ -68,4 +70,8 @@ export interface MusicSearchLogic {
   onPanelKey: (e: KeyboardEvent<HTMLDivElement>) => void;
   pickSuggestion: (index: number) => void;
   setHighlighted: (index: number) => void;
+  /** Remove a chip (it shrinks away first). */
+  removeChip: (field: FilterField, value: string) => void;
+  /** Tick or untick a choice; `row` is where a new chip flies from. */
+  tickOption: (row: HTMLElement | null, field: FilterField, value: string, adding: boolean) => void;
 }

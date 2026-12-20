@@ -9,6 +9,9 @@ export interface FreeInitialProps {
   letter: string;
   /** Ink: rose for a quote, blue for a prayer. */
   tint: InitialTint;
+  /** Shown already written, with no pen: for print, where nothing is
+   *  scrolled into view. */
+  still?: boolean;
 }
 
 /** One stroke of the pen, timed. */

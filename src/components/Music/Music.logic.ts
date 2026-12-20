@@ -20,8 +20,9 @@
  * (basis "unknown", or no length) matches the value `unknown`, so it is
  * never silently dropped by a filter.
  */
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useMemo, useState, useEffect } from 'react';
 import { MUSIC_TEXTS, SONGS, VOCABULARY } from '@/data/music';
+import { markSongCard } from '@/lib/song-card-mark';
 import type { Song } from '@/data/music';
 import { soundName } from '@/data/music/names';
 import { PLATFORM_NAMES, authorId, authorName } from '@/data/music/people';
@@ -253,6 +254,17 @@ function sorter(sort: SortKey, locale: Locale): (a: Song, b: Song) => number {
 /* ---------- the hook ---------- */
 
 export function useMusicLogic(locale: Locale, search: string): MusicLogic {
+  /* opened for one song (Daily's Listen card): show its card, then drop
+     ?song= so a reload or later search does not mark it again */
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('song');
+    if (!id) return;
+    params.delete('song');
+    const rest = params.toString();
+    window.history.replaceState(null, '', rest ? `?${rest}` : window.location.pathname);
+    markSongCard(id);
+  }, []);
   const query = useMemo(() => parseQuery(new URLSearchParams(search)), [search]);
   const [searchText, setSearchText] = useState(query.q);
 
@@ -375,6 +387,13 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
     write(q);
   }, []);
 
+  /* a songbird pressed: every filter goes, and its title is searched */
+  const searchOnly = useCallback((text: string) => {
+    setSearchText(text);
+    const q = current();
+    write({ filters: EMPTY_FILTERS(), order: [], q: text, sort: q.sort });
+  }, []);
+
   const clear = useCallback(() => {
     setSearchText('');
     const q = current();
@@ -395,6 +414,7 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
     pick,
     clearField,
     setSort,
+    searchOnly,
     clear,
   };
 }

@@ -1,0 +1,56 @@
+/* ============================================================
+   SectionInfo — the (i) at the end of a section's description,
+   and the note it opens. A quiet circle, like the microphone's
+   (i) under the Meditation dial; the negative block margin keeps
+   the 24px target from making the tagline's line taller.
+   ============================================================ */
+.section-info-btn {
+  appearance: none;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  margin-block: -4px;
+  margin-inline-start: 8px;
+  padding: 0;
+  vertical-align: middle;
+  border-radius: 50%;
+  border: 1px solid var(--line-300);
+  background: transparent;
+  color: var(--ink-500);
+  font: italic 600 12px var(--font-serif);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--t-fast), border-color var(--t-fast);
+}
+.section-info-btn:hover,
+.section-info-btn.is-open {
+  border-color: var(--ink-900);
+  color: var(--ink-900);
+}
+.section-info-btn:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+/* the note it opens (no display rule here, so [hidden] keeps it closed).
+   The font family is inherited, so Persian and Arabic keep their own stack. */
+.section-info-note {
+  margin: 12px auto 0;
+  max-width: 440px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-700);
+  text-wrap: pretty;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-info-btn {
+    transition: none;
+  }
+}
+@media print {
+  .section-info-btn {
+    display: none;
+  }
+}

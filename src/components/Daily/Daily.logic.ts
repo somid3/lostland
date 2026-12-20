@@ -27,6 +27,7 @@ import type { HolyDayKey } from '@/lib/holy-days.mjs';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { songsFor } from '@/lib/daily-texts';
+import { musicSongIds } from '@/lib/music-match';
 import type { SongMatch } from '@/lib/daily-texts';
 import { INITIAL_STYLE, initialStyleFrom, tintFor } from '@/lib/initials';
 import type { InitialStyle } from '@/lib/initials';
@@ -99,7 +100,10 @@ export interface DailyLogic {
   sungMarks: (kind: Kind) => Set<number>;
   /** The card whose floating song player is open, if any. */
   songOpen: Kind | null;
-  openSong: (kind: Kind) => void;
+  /** For the open Listen card: each recording's song on the Music page
+   *  (its catalog id), or null where Music does not list it yet. */
+  songOnMusic: (string | null)[];
+  toggleSong: (kind: Kind) => void;
   closeSong: () => void;
   /** True while the card's sung words are highlighted: its ♪ is hovered or
    *  focused, tapped once on a touch screen, or its Listen card is open. */
@@ -237,6 +241,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [sharing, setSharing] = useState<ShareContent | null>(null);
   const [tipsOpen, setTipsOpen] = useState(false);
   const [songOpen, setSongOpen] = useState<Kind | null>(null);
+  const [songOnMusic, setSongOnMusic] = useState<(string | null)[]>([]);
   // the ♪'s highlight: lit by hover or focus, or held by a first tap
   const [songLit, setSongLit] = useState<Kind | null>(null);
   const [songHeld, setSongHeld] = useState<Kind | null>(null);
@@ -324,6 +329,19 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     }),
     [ready],
   );
+  /* which of the open Listen card's recordings Music lists: the catalog is
+     fetched only now, never with the page */
+  useEffect(() => {
+    setSongOnMusic([]);
+    if (!songOpen || !songs[songOpen].length) return;
+    let live = true;
+    musicSongIds(songs[songOpen].map((m) => m.song))
+      .then((ids) => live && setSongOnMusic(ids))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [songOpen, songs]);
   const bahaiLabel = ready ? labelFor(ready.date) : null;
   const holyDay = useMemo<HolyNote | null>(() => {
     if (!ready) return null;
@@ -477,7 +495,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       window.clearTimeout(hideTimer.current);
     };
   }, []);
-  /* ---- tips and song dialogs: Escape closes them ---- */
+  /* ---- the tips dialog and the song box: Escape closes them ---- */
   useEffect(() => {
     if (!tipsOpen && !songOpen) return;
     const onKey = (e: KeyboardEvent) => {
@@ -537,7 +555,15 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     songFor: (kind) => (songs[kind].length ? songs[kind] : null),
     sungMarks: (kind) => new Set(songs[kind].flatMap((m) => m.marks)),
     songOpen,
-    openSong: setSongOpen,
+    songOnMusic,
+    // the gold ♪ in the tools opens the song box under the card, and closes it
+    toggleSong: (kind) => {
+      if (songOpen === kind) {
+        setSongOpen(null);
+        setSongLit(null);
+        setSongHeld(null);
+      } else setSongOpen(kind);
+    },
     closeSong: () => {
       setSongOpen(null);
       setSongLit(null);

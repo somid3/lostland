@@ -2,7 +2,8 @@
 
 /**
  * Bookmarks — passages the visitor saved for later (Daily quotes, prayers,
- * or a selected part of one; Themes quotes, prayers and stories), gathered
+ * or a selected part of one; Themes quotes, prayers and stories) and songs
+ * from Music, gathered
  * in lists. Kept on this device only (localStorage), like every other
  * Lostland preference; nothing is sent anywhere.
  *
@@ -11,6 +12,10 @@
  * has none written and is in the default list. The lists the visitor made
  * are kept under lostland:saved-lists. A passage that leaves its last list
  * is forgotten.
+ *
+ * Each list's order, once the visitor has moved a passage up or down, is
+ * kept under lostland:saved-order ({ listId: [bookmark ids] }). A passage
+ * not in it (saved since) comes first, newest first, as before.
  */
 import { useCallback, useEffect, useState } from 'react';
 
@@ -20,8 +25,8 @@ export interface Bookmark {
   text: string;
   author: string;
   source: string;
-  /** 'story' comes only from World. */
-  kind: 'quote' | 'prayer' | 'story';
+  /** 'story' comes only from World, 'song' only from Music. */
+  kind: 'quote' | 'prayer' | 'story' | 'song';
   /** True when only part of the text was selected (or, from World, when
    *  the passage is an excerpt of its paragraph). */
   partial: boolean;
@@ -36,6 +41,8 @@ export interface Bookmark {
   notice?: string;
   /** World only: the passage's place in its source, linked from Saved. */
   url?: string;
+  /** Music only: the song's id in the catalog, by which Saved shows its card. */
+  songId?: string;
   savedAt: number;
   /** The lists it is in. Unset in passages saved before there were lists:
    *  those are in the default list only. */
@@ -59,6 +66,7 @@ export const LISTS_KEY = 'lostland:saved-lists';
 export const LIST_NAME_MAX = 60;
 
 export const BOOKMARKS_KEY = 'lostland:bookmarks';
+export const ORDER_KEY = 'lostland:saved-order';
 const CHANGED = 'lostland:bookmarks-changed';
 
 function read(): Bookmark[] {
@@ -117,6 +125,43 @@ function writeLists(lists: SavedList[]): void {
   window.dispatchEvent(new Event(CHANGED));
 }
 
+type ListOrder = Record<string, string[]>;
+
+function readOrder(): ListOrder {
+  try {
+    const raw = window.localStorage.getItem(ORDER_KEY);
+    const parsed: unknown = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? (parsed as ListOrder) : {};
+  } catch {
+    return {}; // private mode / corrupt value: newest first
+  }
+}
+
+function writeOrder(order: ListOrder): void {
+  try {
+    window.localStorage.setItem(ORDER_KEY, JSON.stringify(order));
+  } catch {
+    /* storage full or blocked — the order is simply not kept */
+  }
+  window.dispatchEvent(new Event(CHANGED));
+}
+
+/**
+ * Sorts a list's passages into the visitor's order: those never placed
+ * (saved since the last move) first, newest first, then the placed ones.
+ */
+export function inListOrder<T extends { id: string; savedAt: number }>(items: T[], order: string[] | undefined): T[] {
+  const at = new Map((order ?? []).map((id, i) => [id, i]));
+  return [...items].sort((a, b) => {
+    const ia = at.get(a.id);
+    const ib = at.get(b.id);
+    if (ia === undefined && ib === undefined) return b.savedAt - a.savedAt;
+    if (ia === undefined) return -1;
+    if (ib === undefined) return 1;
+    return ia - ib;
+  });
+}
+
 const tidyName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, LIST_NAME_MAX);
 
 /**
@@ -136,12 +181,13 @@ export function createList(name: string): string {
  * passage put back after being taken out keeps the time it was first saved
  * (its savedAt), so it returns to its place rather than to the top.
  */
-export function setInList(entry: NewBookmark & { savedAt?: number }, listId: string, on: boolean): void {
+export function setInList(entry: NewBookmark & { savedAt?: number; id?: string }, listId: string, on: boolean): void {
   const all = read();
   const existing = all.find((b) => same(b, entry));
   if (!existing) {
     if (on) {
-      const added: Bookmark = { ...entry, id: newId(), savedAt: entry.savedAt ?? Date.now(), lists: [listId] };
+      // a passage put back keeps its id too, and so its place in a list's order
+      const added: Bookmark = { ...entry, id: entry.id ?? newId(), savedAt: entry.savedAt ?? Date.now(), lists: [listId] };
       // newest first, so a passage put back sits where it was
       write([...all, added].sort((a, b) => b.savedAt - a.savedAt));
     }
@@ -172,16 +218,22 @@ export interface BookmarksApi {
   renameList: (id: string, name: string) => void;
   /** Deletes a list (never the default); passages in no other list go too. */
   deleteList: (id: string) => void;
+  /** Each list's order, as the visitor arranged it (bookmark ids). */
+  order: ListOrder;
+  /** Keeps a list's order: the bookmark ids, top first. */
+  setOrder: (listId: string, ids: string[]) => void;
 }
 
 export function useBookmarks(): BookmarksApi {
   const [items, setItems] = useState<Bookmark[]>([]);
   const [lists, setLists] = useState<SavedList[]>([{ id: DEFAULT_LIST, name: null }]);
+  const [order, setOrderState] = useState<ListOrder>({});
 
   useEffect(() => {
     const sync = () => {
       setItems(read());
       setLists(readLists());
+      setOrderState(readOrder());
     };
     sync();
     window.addEventListener(CHANGED, sync);
@@ -221,6 +273,9 @@ export function useBookmarks(): BookmarksApi {
   const deleteList = useCallback((id: string) => {
     if (id === DEFAULT_LIST) return;
     writeLists(readLists().filter((l) => l.id !== id));
+    const { [id]: _gone, ...rest } = readOrder();
+    void _gone;
+    writeOrder(rest);
     const kept: Bookmark[] = [];
     for (const b of read()) {
       const next = listsOf(b).filter((l) => l !== id);
@@ -229,5 +284,9 @@ export function useBookmarks(): BookmarksApi {
     write(kept);
   }, []);
 
-  return { items, lists, has, listsFor, save, setInList, removeFromList, createList, renameList, deleteList };
+  const setOrder = useCallback((listId: string, ids: string[]) => {
+    writeOrder({ ...readOrder(), [listId]: ids });
+  }, []);
+
+  return { items, lists, has, listsFor, save, setInList, removeFromList, createList, renameList, deleteList, order, setOrder };
 }

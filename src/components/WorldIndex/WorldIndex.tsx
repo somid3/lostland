@@ -19,6 +19,7 @@ import { indexView } from './WorldIndex.logic';
 import type { WorldIndexProps, WorldIndexTheme } from './WorldIndex.types';
 import '@/components/Daily/Daily.styles.css';
 import './WorldIndex.styles.css';
+import { SectionInfo } from '@/components/SectionInfo';
 
 const Go = () => (
   <svg className="windex-go" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -58,7 +59,7 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
       <header className="daily-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.title}</h1>
-        <p className="daily-tagline">{dict.tagline}</p>
+        <SectionInfo className="daily-tagline" tagline={dict.tagline} label={full.hub.infoLabel} note={dict.info} />
       </header>
 
       {/* phones: both columns' names at once, each a jump to its column */}

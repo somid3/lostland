@@ -1,0 +1,154 @@
+/* SavedPrint — a saved list as a printed devotional. Prefix: devotional-
+   Always white, in both themes: the colours are fixed, not the theme's. */
+
+html.devotional-print,
+html.devotional-print body {
+  background: #fff;
+  color: #111;
+  color-scheme: light;
+}
+/* the site's footers stay off this page */
+html.devotional-print .source-footer,
+html.devotional-print .install-hint {
+  display: none;
+}
+
+.devotional {
+  max-inline-size: 640px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  background: #fff;
+  color: #111;
+}
+
+/* on screen only: Back, the list's name, Print */
+.devotional-bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-block-end: 1px solid #e4e4e4;
+  background: #fff;
+}
+.devotional-list {
+  flex: 1;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 600 14px var(--font-sans);
+  color: #555;
+}
+.devotional-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 16px;
+  border: 1px solid #d4d4d4;
+  border-radius: 999px;
+  background: #fff;
+  color: #222;
+  font: 600 13px var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+.devotional-btn--print {
+  border-color: #111;
+  background: #111;
+  color: #fff;
+}
+.devotional-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.devotional-empty {
+  margin: 80px 0;
+  text-align: center;
+  color: #666;
+}
+
+/* one passage: a page of its own on paper, set apart by a rule on screen;
+   the source details sit at its foot */
+.devotional-page {
+  display: flex;
+  flex-direction: column;
+  padding: 56px 0 48px;
+  border-block-end: 1px solid #eee;
+  /* the illuminated letter in its light colours, whatever the theme */
+  --gold-300: #e6c674;
+  --gold-400: #d1a94e;
+  --gold-500: #b88b30;
+  --gold-700: #85601b;
+}
+html.devotional-print .devotional-page .free-initial {
+  --free-ink: #a8362f;
+}
+html.devotional-print .devotional-page .free-initial--blue {
+  --free-ink: #2e5ea8;
+}
+.devotional-number {
+  margin: 0 0 28px;
+  text-align: center;
+  font: 400 20px var(--font-serif);
+  color: #444;
+}
+.devotional-text p {
+  margin: 0 0 1em;
+  font: 400 19px/1.65 var(--font-serif);
+}
+.devotional-initial-letter {
+  /* the real letter: kept for copying, never drawn */
+  font-size: 0;
+}
+.devotional-foot {
+  margin-block-start: auto;
+  padding-block-start: 40px;
+  text-align: start;
+}
+.devotional-author {
+  margin: 0 0 0.2em;
+  font: italic 400 16px var(--font-serif);
+}
+.devotional-source {
+  margin: 0;
+  font: 400 13px/1.5 var(--font-sans);
+  color: #666;
+}
+.devotional-notice {
+  margin: 0.6em 0 0;
+  font: 400 10.5px var(--font-sans);
+  color: #888;
+}
+
+@media print {
+  @page {
+    margin: 22mm 20mm;
+  }
+  .devotional-bar {
+    display: none;
+  }
+  .devotional {
+    max-inline-size: none;
+    padding: 0;
+  }
+  .devotional-page {
+    /* a full page, so the foot sits at its bottom; a long prayer runs on */
+    min-height: 100vh;
+    padding: 0;
+    border: 0;
+    break-after: page;
+  }
+  .devotional-page:last-child {
+    break-after: auto;
+  }
+  .devotional-text p {
+    font-size: 13.5pt;
+    orphans: 3;
+    widows: 3;
+  }
+}

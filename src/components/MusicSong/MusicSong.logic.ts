@@ -14,6 +14,8 @@ import type { Locale } from '@/i18n/config';
 import { formatNumber, intlLocale } from '@/i18n/format';
 import { PLATFORM_NAMES } from '@/data/music/people';
 import { getDictionary } from '@/i18n/get-dictionary';
+import { useSaveCorner } from '@/lib/save-corner';
+import { songBookmark } from '@/lib/song-bookmark';
 import type { ListenLink, MusicSongView, SongChip, SourceRow, SungTextView } from './MusicSong.types';
 
 const numberTag = (locale: Locale) => (locale === 'ar' ? 'ar-u-nu-arab' : locale === 'fa' ? 'fa-IR' : intlLocale(locale));
@@ -26,7 +28,7 @@ export function formatLength(locale: Locale, seconds: number): string {
 }
 
 /** "12K", "1.2M": short for a list. */
-function compact(locale: Locale, n: number): string {
+export function compact(locale: Locale, n: number): string {
   return new Intl.NumberFormat(numberTag(locale), { notation: 'compact', maximumFractionDigits: 1 }).format(n);
 }
 
@@ -121,8 +123,10 @@ function sourcesOf(song: Song, locale: Locale): SourceRow[] {
   return rows;
 }
 
-export function useMusicSongLogic(song: Song, locale: Locale): MusicSongView {
+export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, onUnsaved?: (listId: string) => void): MusicSongView {
   const [sourcesOpen, setSourcesOpen] = useState(false);
+  const entry = useMemo(() => songBookmark(song), [song]);
+  const save = useSaveCorner(entry, { locale, scope, onUnsaved });
   const view = useMemo(() => {
     const dict = getDictionary(locale).music;
     const meta = [
@@ -156,6 +160,7 @@ export function useMusicSongLogic(song: Song, locale: Locale): MusicSongView {
 
   return {
     ...view,
+    save,
     sourcesOpen,
     toggleSources: useCallback(() => setSourcesOpen((o) => !o), []),
   };

@@ -3,10 +3,16 @@
  */
 import type { Locale } from '@/i18n/config';
 import type { Song } from '@/data/music';
+import type { SaveCorner } from '@/lib/save-corner';
 
 export interface MusicSongProps {
   song: Song;
   locale: Locale;
+  /** On Saved: the list shown. The corner is folded while the song is in
+   *  it, and unsaving takes it out of that list. */
+  scope?: string;
+  /** The song was taken out of a list (Saved keeps it on the page). */
+  onUnsaved?: (listId: string) => void;
 }
 
 /** A genre / voice / instrument / mood chip. */
@@ -45,6 +51,8 @@ export interface SourceRow {
 }
 
 export interface MusicSongView {
+  /** The top right corner: Save, as on Daily's passages. */
+  save: SaveCorner;
   meta: string[];
   heard: string | null;
   heardExact: string | null;

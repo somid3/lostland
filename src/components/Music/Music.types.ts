@@ -98,5 +98,7 @@ export interface MusicLogic {
   /** Empty one group. */
   clearField: (field: FilterField) => void;
   setSort: (sort: SortKey) => void;
+  /** Empty every filter and search for these words alone. */
+  searchOnly: (text: string) => void;
   clear: () => void;
 }

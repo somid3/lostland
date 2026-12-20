@@ -15,7 +15,6 @@ import { DAILY_LANGUAGES } from '@/data/daily-languages';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
-import { FlagButton } from '@/components/FlagButton';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
@@ -24,12 +23,13 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { defaultReadingLanguage } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
-import { feastCardsHref, meditationHref, musicHref, suggestSongHref, worldHref } from '@/lib/routes';
+import { feastCardsHref, meditationHref, musicHref, musicSongHref, worldHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
 import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
 import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
+import { SectionInfo } from '@/components/SectionInfo';
 
 /* small line icons (16px grid, currentColor) */
 /** One entry of the "Read in" menu, named in its own language. */
@@ -53,7 +53,6 @@ export const ICON = {
   prevMonth: 'M8.5 3.5L4 8l4.5 4.5M13 3.5L8.5 8l4.5 4.5',
   nextMonth: 'M7.5 3.5L12 8l-4.5 4.5M3 3.5L7.5 8 3 12.5',
   trash: 'M3 4.5h10M6.5 4.5v-2h3v2M4.5 4.5l.6 9h5.8l.6-9',
-  info: 'M8 1.8a6.2 6.2 0 100 12.4A6.2 6.2 0 008 1.8zM8 7.2v3.6M8 5v.2',
   select: 'M2.5 4.5v-2h2M11.5 2.5h2v2M13.5 11.5v2h-2M4.5 13.5h-2v-2M5.5 6h5M5.5 8.5h5M5.5 11h3',
   down: 'M4 6.5l4 4 4-4',
 };
@@ -117,7 +116,7 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
   const lit = first >= 0 && logic.isSongLit(kind);
   const words = (i: number, s: string) => (sung.has(i) ? <span className="daily-sung">{s}</span> : s);
   // a small ♪ in the margin beside the first line a song sings: hover (or
-  // focus) lights the sung words, a click opens the Listen card; on a touch
+  // focus) lights the sung words, a click opens the song box; on a touch
   // screen the first tap lights them and the second opens it
   const songMark = (i: number) =>
     song &&
@@ -126,7 +125,8 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
         type="button"
         className={`daily-songmark${lit ? ' is-on' : ''}`}
         lang={locale}
-        aria-haspopup="dialog"
+        aria-expanded={logic.songOpen === kind}
+        aria-controls={`daily-${kind}-song`}
         aria-label={`${dict.listen}: ${song.map((m) => m.song.title).join(', ')}`}
         title={dict.listen}
         onPointerEnter={(e) => e.pointerType === 'mouse' && logic.lightSong(kind)}
@@ -178,7 +178,15 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
         <>
           {/* the song leads the row, filled gold so the eye finds it */}
           {song && (
-            <button type="button" className={`daily-tool daily-tool--song${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
+            <button
+              type="button"
+              className={`daily-tool daily-tool--song${logic.songOpen === kind ? ' is-on' : ''}`}
+              aria-expanded={logic.songOpen === kind}
+              aria-controls={`daily-${kind}-song`}
+              aria-label={dict.listen}
+              title={dict.listen}
+              onClick={() => logic.toggleSong(kind)}
+            >
               <Icon d={ICON.song} />
             </button>
           )}
@@ -187,32 +195,87 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
           </button>
         </>
       }
-      author={text.author}
-      source={
-        // behind the card's (i): the source, its library — the very page or
-        // PDF when a reader can open it — and its notice
-        <>
-          <span>
-            <bdi lang={lang} dir={dir}>
-              {text.source}
-            </bdi>
-            {text.excerpt ? ` (${dict.excerpt})` : ''}
-          </span>
-          {credit && (
-            <>
-              <span lang={lang} dir={dir}>
-                <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
-                  {credit.name}
-                </a>{' '}
-                <bdi>({credit.label})</bdi>
-              </span>
-              <bdi lang={lang} dir={dir}>
-                {credit.notice}
-              </bdi>
-            </>
-          )}
-        </>
+      panel={
+        // the song box, under the credit as the (i)'s source is: each sung
+        // version (artist, title, genre, which part it sings, and its
+        // language when not the text's) with a link to each service that
+        // has it and to the song on Music. Nothing is embedded.
+        song &&
+        logic.songOpen === kind && (
+          <div className="source-box daily-songbox" id={`daily-${kind}-song`}>
+            <div className="source-box-head">
+              <h3 className="source-box-title">{dict.listen}</h3>
+            </div>
+            {/* the songs in the text's own language, then the same passage's in others */}
+            <ul className="daily-song-list">
+              {song.map(({ song: rec, part, other }, i) => (
+                <li key={`${rec.lang}|${rec.artist}|${rec.title}`}>
+                  <span className="daily-song-artist">{rec.artist}</span>
+                  <span className="daily-song-title" lang={rec.lang}>
+                    {rec.title}
+                  </span>
+                  {rec.genre && <span className="daily-song-genre">{genreName(rec.genre, locale)}</span>}
+                  <span className="daily-song-part">
+                    {other && <span className="daily-song-lang">{languageName(rec.lang, locale)}</span>}
+                    {partLabel(part, dict, locale)}
+                  </span>
+                  <span className="daily-song-links">
+                    {PLAYERS.filter((id) => rec[id]).map((id) => (
+                      <a key={id} href={rec[id]} target="_blank" rel="noopener noreferrer">
+                        {PLAYER_NAMES[id]}
+                      </a>
+                    ))}
+                    {logic.songOnMusic[i] && (
+                      <Link className="daily-song-music" href={musicSongHref(locale, rec.title, logic.songOnMusic[i])}>
+                        {dict.songOnMusic}
+                      </Link>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
       }
+      author={text.author}
+      sources={[
+        // behind the card's (i): the source and its library — the very page
+        // or PDF when a reader can open it — then the library's notice
+        {
+          key: 'source',
+          uses: (
+            <>
+              <bdi lang={lang} dir={dir}>
+                {text.source}
+              </bdi>
+              {text.excerpt ? ` (${dict.excerpt})` : ''}
+            </>
+          ),
+          ...(credit
+            ? {
+                url: text.u ?? credit.url,
+                shown: (
+                  <bdi lang={lang} dir={dir}>
+                    {credit.name}
+                  </bdi>
+                ),
+                note: <bdi dir="ltr">{credit.label}</bdi>,
+              }
+            : {}),
+        },
+        ...(credit
+          ? [
+              {
+                key: 'notice',
+                note: (
+                  <bdi lang={lang} dir={dir}>
+                    {credit.notice}
+                  </bdi>
+                ),
+              },
+            ]
+          : []),
+      ]}
     />
   );
 };
@@ -222,7 +285,6 @@ export const Daily = (props: DailyProps) => {
   const dict = full.daily;
   const readIn = splitByRecent(DAILY_LANGUAGES, (l) => l.code, useRecentLanguages('reading'));
   const logic = useDailyLogic(props);
-  const openSong = logic.songOpen ? logic.songFor(logic.songOpen) : null;
   const { state } = logic;
 
   return (
@@ -230,7 +292,7 @@ export const Daily = (props: DailyProps) => {
       <header className="daily-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
-        <p className="daily-tagline">{full.hub.dyDesc}</p>
+        <SectionInfo className="daily-tagline" tagline={full.hub.dyDesc} label={dict.tips} open={logic.tipsOpen} onToggle={logic.toggleTips} />
       </header>
 
       {/* the hero: this Bahá'í month's animated scene (the same art as its
@@ -296,12 +358,9 @@ export const Daily = (props: DailyProps) => {
         </div>
       </div>
 
-      {/* the quiet tool row: back to today, text size, reading language, saved passages */}
+      {/* the quiet tool row (its tips (i) sits at the end of the tagline): back to today, text size, reading language, saved passages */}
       <div className="daily-bar">
         <div className="daily-bar-side">
-          <button type="button" className={`daily-chip daily-chip--icon${logic.tipsOpen ? ' is-on' : ''}`} aria-label={dict.tips} title={dict.tips} aria-expanded={logic.tipsOpen} onClick={logic.toggleTips}>
-            <Icon d={ICON.info} />
-          </button>
           {logic.offset !== 0 && (
             <button type="button" className="daily-chip" onClick={logic.goToday}>
               {dict.today}
@@ -421,55 +480,6 @@ export const Daily = (props: DailyProps) => {
             <bdi>({logic.siteLink.label})</bdi>
           </p>
         </footer>
-      )}
-
-      {/* music note — a floating list of the sung versions, one below the
-          other with a rule between them: artist, song name, its genre where
-          Apple Music gives one, which part it sings (and its language when
-          not the text's), and a link to each service that has it. Nothing is
-          embedded. */}
-      {openSong && (
-        <div className="daily-tips-scrim" onClick={logic.closeSong}>
-          <div className="daily-tips daily-song" role="dialog" aria-modal="true" aria-labelledby="daily-song-title" onClick={(e) => e.stopPropagation()}>
-            <h2 id="daily-song-title">{dict.listen}</h2>
-            {/* the songs in the text's own language, then the same passage's in others */}
-            <ul className="daily-song-list">
-              {openSong.map(({ song: rec, part, other }) => (
-                <li key={`${rec.lang}|${rec.artist}|${rec.title}`}>
-                  <span className="daily-song-artist">{rec.artist}</span>
-                  <span className="daily-song-title" lang={rec.lang}>
-                    {rec.title}
-                  </span>
-                  {rec.genre && <span className="daily-song-genre">{genreName(rec.genre, props.locale)}</span>}
-                  <span className="daily-song-part">
-                    {other && <span className="daily-song-lang">{languageName(rec.lang, props.locale)}</span>}
-                    {partLabel(part, dict, props.locale)}
-                  </span>
-                  <span className="daily-song-links">
-                    {PLAYERS.filter((id) => rec[id]).map((id) => (
-                      <a key={id} href={rec[id]} target="_blank" rel="noopener noreferrer">
-                        {PLAYER_NAMES[id]}
-                      </a>
-                    ))}
-                    <FlagButton
-                      locale={props.locale}
-                      target={{ type: 'song', title: rec.title, by: rec.artist, ref: `${rec.work}/${rec.section}`, lang: rec.lang }}
-                      className="daily-song-flag"
-                    />
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <div className="daily-song-foot">
-              <Link className="daily-song-suggest" href={suggestSongHref(props.locale)}>
-                {dict.songSuggest}
-              </Link>
-              <button type="button" className="daily-chip" autoFocus onClick={logic.closeSong}>
-                {dict.close}
-              </button>
-            </div>
-          </div>
-        </div>
       )}
 
       {/* (i) — a floating card of tips; a tap anywhere outside closes it */}
