@@ -262,6 +262,40 @@ html[data-theme='dark'] .counter-mic.is-on .mic-dot {
   font: 500 11.5px var(--font-sans);
   color: #c2572b;
 }
+.counter-nomic {
+  /* no microphone: the pill and its (i) sit side by side, as the mic
+     button and its (i) do */
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+}
+/* the mic pill's exact shape, greyed out like a disabled button */
+.nomic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--paper-0);
+  border: 1px solid var(--line-300);
+  color: var(--ink-700);
+  border-radius: var(--radius-pill);
+  font: 600 11.5px var(--font-sans);
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  opacity: 0.5;
+  cursor: not-allowed;
+  user-select: none;
+}
+.nomic-pill .mic-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line-300);
+}
+/* its (i) matches the mic's own (i) beside the live button */
+.counter-nomic .section-info-btn {
+  margin-block: 0;
+  margin-inline-start: 8px;
+}
 @media (prefers-reduced-motion: reduce) {
   /* the pulse stops; the pill holds its steady red */
   .counter-mic.is-on,

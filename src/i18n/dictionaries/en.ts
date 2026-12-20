@@ -210,6 +210,13 @@ export const en: Dictionary = {
     micErr: 'Microphone unavailable',
     micInfo:
       'Audio is never sent outside the device. All analysis for counting is done on the phone and discarded when the meditation ends.',
+    noMic: "No microphone found",
+    noMicInfoLabel: "About counting with a microphone",
+    noMicTitle: "Counting with a microphone",
+    noMicIntro: "With a microphone, Meditation can count for you: each time you say the phrase aloud, it adds one.",
+    noMicPlug: "Plug in or turn on a microphone or headset, and allow this site to use it when your browser asks. The microphone button then appears here.",
+    noMicSay: "Say each repetition clearly, with a short pause before the next.",
+    noMicSens: "While it listens, the Microphone sensitivity slider lets you choose between a whisper and out loud.",
     practiceInfoLabel: 'About this practice',
     practiceInfo:
       'Each day, Bahá’ís repeat “Alláh-u-Abhá” (God is the Most Glorious) ninety-five times. To clear the mind, repeat it slowly, ninety-five times. If thoughts come, place them aside, as if in a small box, and continue to clear the mind.',

@@ -211,6 +211,13 @@ export const pt: Dictionary = {
     micErr: 'Microfone indisponível',
     micInfo:
       'O áudio nunca sai do dispositivo. Toda a análise é feita no telefone e descartada quando a meditação termina.',
+    noMic: "Nenhum microfone encontrado",
+    noMicInfoLabel: "Sobre contar com o microfone",
+    noMicTitle: "Contar com o microfone",
+    noMicIntro: "Com um microfone, a Meditação pode contar por você: cada vez que diz a frase em voz alta, soma uma.",
+    noMicPlug: "Conecte ou ligue um microfone ou fone com microfone, e permita que este site o use quando o navegador pedir. O botão do microfone aparecerá então aqui.",
+    noMicSay: "Diga cada repetição com clareza, com uma pequena pausa antes da seguinte.",
+    noMicSens: "Enquanto escuta, o controle Sensibilidade do microfone permite escolher entre sussurrar e falar em voz alta.",
     practiceInfoLabel: 'Sobre esta prática',
     practiceInfo:
       'Todos os dias, os bahá’ís repetem “Alláh-u-Abhá” (Deus é o Mais Glorioso) noventa e cinco vezes. Para esvaziar a mente, repita-o devagar, noventa e cinco vezes. Se surgirem pensamentos, deixe-os de lado, como se os guardasse numa pequena caixa, e volte a esvaziar a mente.',

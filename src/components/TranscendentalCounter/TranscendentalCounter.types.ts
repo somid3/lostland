@@ -128,6 +128,8 @@ export interface TranscendentalCounterLogic {
   /** Listen mode: mic-based auto-counting (utterance detection, on-device). */
   micOn: boolean;
   micErr: boolean;
+  /** No microphone on this device: a "No microphone found" bar replaces the button. */
+  noMic: boolean;
   toggleMic: () => void;
   /** The (i) privacy note beside the mic button. */
   micInfoOpen: boolean;

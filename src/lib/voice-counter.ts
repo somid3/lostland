@@ -248,3 +248,30 @@ export async function startVoiceCounter(opts: {
     },
   };
 }
+
+/**
+ * Is there a microphone to listen with? Browsers list a device's audio
+ * inputs (without their names) before any permission is asked, so this
+ * never prompts. With no mediaDevices at all (an insecure page, an old
+ * browser) the answer is no; if the list itself cannot be read, assume
+ * yes, and let Track with microphone find out.
+ */
+export async function hasMicrophone(): Promise<boolean> {
+  const md = typeof navigator !== 'undefined' ? navigator.mediaDevices : undefined;
+  if (!md?.getUserMedia) return false;
+  if (!md.enumerateDevices) return true;
+  try {
+    const devices = await md.enumerateDevices();
+    return devices.some((d) => d.kind === 'audioinput');
+  } catch {
+    return true;
+  }
+}
+
+/** Call `onChange` when a microphone or headset is plugged in or out. */
+export function watchMicrophones(onChange: () => void): () => void {
+  const md = typeof navigator !== 'undefined' ? navigator.mediaDevices : undefined;
+  if (!md?.addEventListener) return () => {};
+  md.addEventListener('devicechange', onChange);
+  return () => md.removeEventListener('devicechange', onChange);
+}
