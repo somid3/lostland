@@ -12,18 +12,9 @@ import { soundName } from '@/data/music/names';
 import { languageName } from '@/components/Music/Music.logic';
 import type { Locale } from '@/i18n/config';
 import { formatNumber, intlLocale } from '@/i18n/format';
+import { PLATFORM_NAMES } from '@/data/music/people';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { ListenLink, MusicSongView, SongChip, SourceRow, SungTextView } from './MusicSong.types';
-
-/** Brand names — never translated. */
-const PLATFORM_NAMES: Record<string, string> = {
-  youtube: 'YouTube',
-  soundcloud: 'SoundCloud',
-  spotify: 'Spotify',
-  bahaiblog: 'Bahá’í Blog',
-  applemusic: 'Apple Music',
-  bandcamp: 'Bandcamp',
-};
 
 const numberTag = (locale: Locale) => (locale === 'ar' ? 'ar-u-nu-arab' : locale === 'fa' ? 'fa-IR' : intlLocale(locale));
 

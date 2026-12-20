@@ -13,22 +13,51 @@
  * value (the order of its parameters), so the row shows those groups first
  * in that order, for whoever opens the link.
  *
+ * A value that holds a comma (an artist's name) is written with %2C in
+ * its place, so the comma between two values stays readable in a link.
+ *
  * Unknown is a real choice: a song whose field nothing written states
  * (basis "unknown", or no length) matches the value `unknown`, so it is
  * never silently dropped by a filter.
  */
-import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { MUSIC_TEXTS, SONGS, VOCABULARY } from '@/data/music';
 import type { Song } from '@/data/music';
 import { soundName } from '@/data/music/names';
+import { PLATFORM_NAMES, authorId, authorName } from '@/data/music/people';
 import type { Locale } from '@/i18n/config';
 import { intlLocale } from '@/i18n/format';
 import languageNamesTable from '@/data/music/language-names.json';
 import { getDictionary } from '@/i18n/get-dictionary';
-import type { FilterField, FilterGroup, FilterOption, MusicLogic, MusicQuery, SortKey } from './Music.types';
+import type {
+  FilterChip,
+  FilterField,
+  FilterGroup,
+  FilterOption,
+  FilterSection,
+  FilterSuggestion,
+  MusicLogic,
+  MusicQuery,
+  SortKey,
+} from './Music.types';
 
 export const UNKNOWN = 'unknown';
-const FIELDS: FilterField[] = ['genre', 'voices', 'instruments', 'tempo', 'mood', 'length', 'lang', 'text'];
+const FIELDS: FilterField[] = [
+  'genre', 'voices', 'instruments', 'tempo', 'mood', 'length',
+  'lang', 'text', 'author',
+  'artist', 'channel', 'platform',
+];
+/** The three groups the Filters list shows them in. */
+const SECTION: Record<FilterField, FilterSection> = {
+  genre: 'sound', voices: 'sound', instruments: 'sound', tempo: 'sound', mood: 'sound', length: 'sound',
+  lang: 'words', text: 'words', author: 'words',
+  artist: 'recording', channel: 'recording', platform: 'recording',
+};
+/** Lists ordered by how many songs each choice has, most first (the rest
+ *  keep the vocabulary's order, or the alphabet). */
+const BY_COUNT: FilterField[] = ['author', 'artist', 'channel', 'platform'];
+/** How many suggestions the box offers for what is typed. */
+const MAX_SUGGESTIONS = 6;
 const SORTS: SortKey[] = ['popular', 'title', 'length'];
 const LENGTHS = ['short', 'medium', 'long'] as const;
 /** Groups whose zero-count choices stay visible (greyed): short fixed lists. */
@@ -57,13 +86,25 @@ export function valuesOf(song: Song, field: FilterField): string[] {
   }
   if (field === 'length') return [lengthBucket(song.seconds)];
   if (field === 'lang') return [song.lang];
-  return song.texts.map((t) => t.key);
+  if (field === 'text') return song.texts.map((t) => t.key);
+  if (field === 'artist') return [song.artist];
+  if (field === 'platform') return [...new Set(song.links.map((l) => l.platform))];
+  if (field === 'channel') {
+    const by = [...new Set(song.links.flatMap((l) => (l.by ? [l.by] : [])))];
+    return by.length ? by : [UNKNOWN];
+  }
+  /* author: who wrote the words sung */
+  const authors = [...new Set(song.texts.flatMap((t) => (MUSIC_TEXTS[t.key]?.author ? [authorId(MUSIC_TEXTS[t.key].author as string)] : [])))];
+  return authors.length ? authors : [UNKNOWN];
 }
 
 /* ---------- the address ---------- */
 
 const EMPTY_FILTERS = (): Record<FilterField, string[]> =>
   Object.fromEntries(FIELDS.map((f) => [f, []])) as unknown as Record<FilterField, string[]>;
+
+const escapeValue = (v: string) => v.replace(/%/g, '%25').replace(/,/g, '%2C');
+const unescapeValue = (v: string) => v.replace(/%2C/gi, ',').replace(/%25/g, '%');
 
 const isField = (k: string): k is FilterField => (FIELDS as string[]).includes(k);
 
@@ -73,7 +114,7 @@ export function parseQuery(params: URLSearchParams | null): MusicQuery {
   const order: FilterField[] = [];
   for (const [key, raw] of params) {
     if (!isField(key) || order.includes(key)) continue;
-    const values = [...new Set(raw.split(',').map((v) => v.trim()).filter(Boolean))];
+    const values = [...new Set(raw.split(',').map((v) => unescapeValue(v.trim())).filter(Boolean))];
     if (!values.length) continue;
     filters[key] = values;
     order.push(key);
@@ -84,10 +125,11 @@ export function parseQuery(params: URLSearchParams | null): MusicQuery {
 
 export function queryString(query: MusicQuery): string {
   const out = new URLSearchParams();
-  for (const f of query.order) if (query.filters[f].length) out.set(f, query.filters[f].join(','));
+  for (const f of query.order) if (query.filters[f].length) out.set(f, query.filters[f].map(escapeValue).join(','));
   if (query.q.trim()) out.set('q', query.q);
   if (query.sort !== 'popular') out.set('sort', query.sort);
-  /* keep commas readable in a shared link */
+  /* keep the commas between values readable in a shared link (a comma
+     inside a value is %252C here, and stays so) */
   return out.toString().replace(/%2C/g, ',');
 }
 
@@ -111,7 +153,7 @@ function write(query: MusicQuery): void {
 
 /* ---------- matching ---------- */
 
-const fold = (s: string) =>
+export const fold = (s: string) =>
   s
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
@@ -168,6 +210,9 @@ function optionLabel(locale: Locale, field: FilterField, value: string): string 
   if (field === 'length') return dict[value as (typeof LENGTHS)[number]];
   if (field === 'lang') return languageName(locale, value);
   if (field === 'text') return MUSIC_TEXTS[value]?.label ?? value;
+  if (field === 'author') return authorName(locale, value);
+  if (field === 'artist' || field === 'channel') return value;
+  if (field === 'platform') return PLATFORM_NAMES[value] ?? dict.platformOther;
   return soundName(locale, value);
 }
 
@@ -176,9 +221,19 @@ function universe(field: FilterField, locale: Locale): string[] {
   const sound = SOUND[field];
   if (sound) return [...VOCABULARY[sound], UNKNOWN];
   if (field === 'length') return [...LENGTHS, UNKNOWN];
-  const seen = new Set(SONGS.flatMap((s) => valuesOf(s, field)));
+  const seen = new Map<string, number>();
+  for (const s of SONGS) for (const v of valuesOf(s, field)) seen.set(v, (seen.get(v) ?? 0) + 1);
   const coll = new Intl.Collator(intlLocale(locale));
-  return [...seen].sort((a, b) => coll.compare(optionLabel(locale, field, a), optionLabel(locale, field, b)));
+  const byName = (a: string, b: string) => coll.compare(optionLabel(locale, field, a), optionLabel(locale, field, b));
+  const values = [...seen.keys()].filter((v) => v !== UNKNOWN);
+  values.sort(BY_COUNT.includes(field) ? (a, b) => (seen.get(b) ?? 0) - (seen.get(a) ?? 0) || byName(a, b) : byName);
+  /* Unknown goes last, as in the fixed lists */
+  return seen.has(UNKNOWN) ? [...values, UNKNOWN] : values;
+}
+
+/** The dictionary's name of a group. */
+function fieldLabel(locale: Locale, field: FilterField): string {
+  return getDictionary(locale).music[field === 'lang' ? 'language' : field];
 }
 
 /* ---------- order ---------- */
@@ -195,44 +250,9 @@ function sorter(sort: SortKey, locale: Locale): (a: Song, b: Song) => number {
   return byPop;
 }
 
-/* ---------- the row ---------- */
-
-/**
- * When the filters change places, each slides from where it was to where
- * it is (a FLIP animation); nothing moves with reduced motion.
- */
-function useRowFlip(orderKey: string) {
-  const rowRef = useRef<HTMLDivElement | null>(null);
-  const last = useRef(new Map<string, DOMRect>());
-  useLayoutEffect(() => {
-    const row = rowRef.current;
-    if (!row) return;
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const next = new Map<string, DOMRect>();
-    for (const el of row.querySelectorAll<HTMLElement>('[data-field]')) {
-      const rect = el.getBoundingClientRect();
-      next.set(el.dataset.field ?? '', rect);
-      const was = last.current.get(el.dataset.field ?? '');
-      if (!still && was && el.animate) {
-        const dx = was.left - rect.left;
-        const dy = was.top - rect.top;
-        if (dx || dy) {
-          el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], {
-            duration: 240,
-            easing: 'cubic-bezier(0.22, 0.61, 0.36, 1)',
-          });
-        }
-      }
-    }
-    last.current = next;
-  }, [orderKey]);
-  return rowRef;
-}
-
 /* ---------- the hook ---------- */
 
 export function useMusicLogic(locale: Locale, search: string): MusicLogic {
-  const dict = getDictionary(locale).music;
   const query = useMemo(() => parseQuery(new URLSearchParams(search)), [search]);
   const [searchText, setSearchText] = useState(query.q);
 
@@ -243,20 +263,9 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
     [query, words, locale],
   );
 
-  /* groups with a value first, in the order they got one; the rest keep
-     their usual place. While a drop-down is open the row holds still. */
-  const [held, setHeld] = useState<FilterField[] | null>(null);
-  const liveOrder = useMemo(() => [...query.order, ...FIELDS.filter((f) => !query.order.includes(f))], [query.order]);
-  const rowOrder = held ?? liveOrder;
-  const liveKey = liveOrder.join();
-  const holdRow = useCallback(
-    (open: boolean) => setHeld(open ? (liveKey.split(',') as FilterField[]) : null),
-    [liveKey],
-  );
-
   const groups = useMemo<FilterGroup[]>(
     () =>
-      rowOrder.map((field) => {
+      FIELDS.map((field) => {
         /* counts of a group ignore its own choice, so the other choices
            say how many songs they would add */
         const pool = SONGS.filter((s) => passes(s, query, words, field));
@@ -279,23 +288,71 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
         const chosen = query.filters[field].map((v) => optionLabel(locale, field, v));
         return {
           field,
-          label: dict[field === 'lang' ? 'language' : field],
+          section: SECTION[field],
+          label: fieldLabel(locale, field),
           options,
           /* Persian and Arabic separate with the Arabic comma */
           summary: chosen.join(locale === 'fa' || locale === 'ar' ? '، ' : ', '),
         };
       }),
-    [query, words, locale, dict, rowOrder],
+    [query, words, locale],
   );
 
-  const rowRef = useRowFlip(groups.map((g) => g.field).join());
+  /* every chosen value, in the order its group was first used */
+  const chips = useMemo<FilterChip[]>(
+    () =>
+      query.order.flatMap((field) =>
+        query.filters[field].map((value) => ({
+          field,
+          value,
+          fieldLabel: fieldLabel(locale, field),
+          label: optionLabel(locale, field, value),
+        })),
+      ),
+    [query, locale],
+  );
 
-  const activeCount = FIELDS.filter((f) => query.filters[f].length).length + (query.q.trim() ? 1 : 0);
+  /* what is typed, offered as filters: any choice whose name holds every
+     typed word. Counted without the typed words themselves (they narrow
+     the list as a plain search until one of these is picked). */
+  const suggestions = useMemo<FilterSuggestion[]>(() => {
+    const typed = fold(searchText).split(/\s+/).filter(Boolean);
+    if (typed.join('').length < 2) return [];
+    const bare = { ...query, q: '' };
+    const found: (FilterSuggestion & { rank: number })[] = [];
+    for (const field of FIELDS) {
+      const pool = SONGS.filter((s) => passes(s, bare, [], field));
+      for (const value of universe(field, locale)) {
+        if (value === UNKNOWN || query.filters[field].includes(value)) continue;
+        const label = optionLabel(locale, field, value);
+        const name = fold(label);
+        if (!typed.every((w) => name.includes(w))) continue;
+        const count = pool.filter((s) => valuesOf(s, field).includes(value)).length;
+        if (!count) continue;
+        found.push({ field, value, fieldLabel: fieldLabel(locale, field), label, count, rank: name.startsWith(typed[0]) ? 0 : 1 });
+      }
+    }
+    return found
+      .sort((a, b) => a.rank - b.rank || b.count - a.count)
+      .slice(0, MAX_SUGGESTIONS)
+      .map(({ field, value, fieldLabel: name, label, count }) => ({ field, value, fieldLabel: name, label, count }));
+  }, [searchText, query, locale]);
+
+  const activeCount = chips.length + (query.q.trim() ? 1 : 0);
 
   const toggle = useCallback((field: FilterField, value: string) => {
     const q = current();
     const list = q.filters[field];
     q.filters[field] = list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
+    write(withOrder(q, field));
+  }, []);
+
+  /* a suggestion picked: it becomes a filter, and the typed words go */
+  const pick = useCallback((field: FilterField, value: string) => {
+    setSearchText('');
+    const q = current();
+    if (!q.filters[field].includes(value)) q.filters[field] = [...q.filters[field], value];
+    q.q = '';
     write(withOrder(q, field));
   }, []);
 
@@ -328,14 +385,15 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
     songs,
     total: SONGS.length,
     groups,
-    rowRef,
+    chips,
+    suggestions,
     query,
     activeCount,
     searchText,
     setSearch,
     toggle,
+    pick,
     clearField,
-    holdRow,
     setSort,
     clear,
   };

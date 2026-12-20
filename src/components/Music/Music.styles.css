@@ -49,81 +49,47 @@
   color: var(--ink-500);
 }
 
-/* search · sort · (narrow screens) filter toggle */
-.music-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin: 26px 0 14px;
-}
-.music-search {
-  flex: 1 1 240px;
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 40px;
-  padding: 0 14px;
-  border: 1px solid var(--line-300);
-  border-radius: var(--radius-pill);
-  background: var(--paper-0);
-  color: var(--ink-500);
-}
-.music-search svg {
-  flex: none;
-  width: 15px;
-  height: 15px;
-}
-.music-search input {
-  flex: 1;
-  min-width: 0;
-  border: 0;
-  outline: 0;
-  background: transparent;
-  color: var(--ink-900);
-  font: 15px var(--font-sans);
-}
-.music-search input::placeholder {
-  color: var(--ink-400);
-}
-.music-search:focus-within {
-  border-color: var(--ink-900);
-}
-
+/* the order of the list, at the end of the count line */
 .music-sort {
   display: flex;
   align-items: center;
   gap: 8px;
+  margin-inline-start: auto;
   font: 600 12.5px var(--font-sans);
   color: var(--ink-500);
 }
+/* the menu's own arrow is replaced by one drawn like the page's icons,
+   with room around it */
+.music-sort-box {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+}
 .music-sort select {
-  min-height: 40px;
-  padding: 0 12px;
+  appearance: none;
+  min-height: 34px;
+  max-width: 100%;
+  padding-block: 0;
+  padding-inline: 14px 34px;
   border: 1px solid var(--line-300);
   border-radius: var(--radius-pill);
   background: var(--paper-0);
   color: var(--ink-900);
-  font: 13.5px var(--font-sans);
-  max-width: 100%;
+  font: 600 13px var(--font-sans);
+  cursor: pointer;
 }
-
-/* the filters: one compact row of drop-downs that wraps */
-.music-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.music-sort select:hover {
+  background: var(--paper-100);
 }
-.music-filter-slot {
-  min-width: 0;
-  max-width: 100%;
-}
-.music-basis {
-  margin: 12px 0 0;
-  font-size: 12.5px;
-  line-height: 1.55;
+.music-sort-box svg {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 12px;
+  width: 13px;
+  height: 13px;
+  margin-top: -6.5px;
   color: var(--ink-500);
+  pointer-events: none;
 }
 
 .music-clear:focus-visible,
@@ -132,12 +98,12 @@
   outline-offset: 2px;
 }
 
-/* "12 of 110 songs" · Clear filters */
+/* "12 of 110 songs" · Clear filters · Sort */
 .music-status {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 8px 12px;
   min-height: 34px;
   margin: 18px 4px 10px;
   font-size: 13.5px;
@@ -221,16 +187,12 @@
   .music-tagline {
     font-size: 14px;
   }
-  .music-search {
-    flex-basis: 100%;
-  }
-  .music-sort {
-    flex: 1;
-    min-width: 0;
-  }
-  .music-sort select {
-    flex: 1;
-    min-width: 0;
+  .music-sort span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 }
 

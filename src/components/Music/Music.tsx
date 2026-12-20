@@ -1,28 +1,20 @@
 'use client';
 
 /**
- * Music — the whole song catalog with filters. Rendering only (logic in
+ * Music — the whole song catalog, under its one search box (MusicSearch). Rendering only (logic in
  * Music.logic.ts). The filters live in the address, read with
  * useSearchParams inside a Suspense boundary so the page itself stays
  * prerendered: the fallback is the same list, unfiltered.
  */
 import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { MusicFilter } from '@/components/MusicFilter';
+import { MusicSearch } from '@/components/MusicSearch';
 import { MusicSong } from '@/components/MusicSong';
 import { formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicLogic } from './Music.logic';
 import type { MusicProps, SortKey } from './Music.types';
 import './Music.styles.css';
-
-const SEARCH_ICON = 'M7 12.5a5.5 5.5 0 100-11 5.5 5.5 0 000 11zM11 11l3.5 3.5';
-
-const Icon = ({ d }: { d: string }) => (
-  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d={d} />
-  </svg>
-);
 
 /** `search`: the address's query string (empty before it can be read). */
 type View = MusicProps & { search: string };
@@ -40,41 +32,7 @@ const MusicView = ({ locale, search }: View) => {
         <p className="music-tagline">{dict.tagline}</p>
       </header>
 
-      <div className="music-bar">
-        <label className="music-search">
-          <Icon d={SEARCH_ICON} />
-          <input
-            type="search"
-            value={logic.searchText}
-            placeholder={dict.search}
-            aria-label={dict.search}
-            onChange={(e) => logic.setSearch(e.target.value)}
-          />
-        </label>
-        <label className="music-sort">
-          <span>{dict.sort}</span>
-          <select value={logic.query.sort} onChange={(e) => logic.setSort(e.target.value as SortKey)}>
-            <option value="popular">{dict.sortPopular}</option>
-            <option value="title">{dict.sortTitle}</option>
-            <option value="length">{dict.sortLength}</option>
-          </select>
-        </label>
-      </div>
-
-      <div className="music-filters" ref={logic.rowRef} role="group" aria-label={dict.filtersAria}>
-        {logic.groups.map((g) => (
-          <div key={g.field} className="music-filter-slot" data-field={g.field}>
-            <MusicFilter
-              group={g}
-              locale={locale}
-              onToggle={(value) => logic.toggle(g.field, value)}
-              onClear={() => logic.clearField(g.field)}
-              onOpenChange={logic.holdRow}
-            />
-          </div>
-        ))}
-      </div>
-      <p className="music-basis">{dict.basisNote}</p>
+      <MusicSearch locale={locale} music={logic} />
 
       <div className="music-status">
         <p aria-live="polite">
@@ -85,6 +43,19 @@ const MusicView = ({ locale, search }: View) => {
             {dict.clear}
           </button>
         )}
+        <label className="music-sort">
+          <span>{dict.sort}</span>
+          <span className="music-sort-box">
+            <select value={logic.query.sort} onChange={(e) => logic.setSort(e.target.value as SortKey)}>
+              <option value="popular">{dict.sortPopular}</option>
+              <option value="title">{dict.sortTitle}</option>
+              <option value="length">{dict.sortLength}</option>
+            </select>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4" />
+            </svg>
+          </span>
+        </label>
       </div>
 
       {logic.songs.length === 0 ? (

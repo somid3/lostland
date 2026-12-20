@@ -554,8 +554,8 @@ export interface Dictionary {
     sortPopular: string;
     sortTitle: string;
     sortLength: string;
-    /** The filter row: its aria; one drop-down's "Clear" and "Done" (the
-        narrow-screen sheet); and "Clear filters" for all of them. */
+    /** The Filters list: its aria; one filter's "Clear"; "Done", which
+        closes the list; and "Clear filters" for all of them. */
     filtersAria: string;
     clearOne: string;
     done: string;
@@ -569,6 +569,30 @@ export interface Dictionary {
     language: string;
     length: string;
     text: string;
+    /** The one search box: its placeholder, the Filters button, the way
+        back from one filter's choices (narrow screens), and the three
+        headings of the Filters list. */
+    searchOrFilter: string;
+    filters: string;
+    allFilters: string;
+    groupSound: string;
+    groupWords: string;
+    groupRecording: string;
+    /** More filter group names: who wrote the words, who performs, the
+        channel the recording is on, and the site (a platform that has no
+        brand name here shows platformOther). */
+    author: string;
+    artist: string;
+    channel: string;
+    platform: string;
+    platformOther: string;
+    /** Above a long list of choices; above the typed words' matching
+        filters; a chip's remove button ({name} is "Genre: Folk"); and a
+        narrowed list with nothing left. */
+    narrow: string;
+    addFilter: string;
+    removeFilter: string;
+    noMatch: string;
     /** Choice for songs whose value nothing written states. */
     unknown: string;
     /** Length buckets. */
@@ -577,7 +601,7 @@ export interface Dictionary {
     long: string;
     /** "{n} of {total} songs". */
     count: string;
-    /** Under the filters: where the sound details come from. */
+    /** At the foot of the Filters list: where the sound details come from. */
     basisNote: string;
     /** Tooltips of a chip: stated by a page, inferred from one, or measured
         from the recording's audio. */
