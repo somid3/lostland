@@ -1,5 +1,5 @@
 /** SourceFooter — types for the quiet line at the bottom of every page:
- *  "About" and "Download source code". */
+ *  the wordmark, "About" and "Download code". */
 import type { Locale } from '@/i18n/config';
 
 export interface SourceFooterProps {
@@ -13,8 +13,10 @@ export interface SourceFooterLink {
   label: string;
 }
 
-/** Both of the line's links. */
+/** The line's links. */
 export interface SourceFooterLinks {
+  /** The "Lostland" wordmark, leading home. */
+  home: SourceFooterLink;
   about: SourceFooterLink;
   source: SourceFooterLink;
 }

@@ -408,7 +408,7 @@ export const es: Dictionary = {
 
   /* "Descargar el código fuente": la línea al pie de cada página, y su página. */
   source: {
-    footerLink: "Descargar el código fuente",
+    footerLink: "Descargar el código",
     metaTitle: "Código fuente — Lostland",
     metaDescription: "Lostland es gratuito y de código abierto. Descarga su código desde GitHub y aloja tu propia copia.",
     title: "Descargar el código fuente",

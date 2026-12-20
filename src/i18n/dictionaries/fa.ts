@@ -412,7 +412,7 @@ export const fa: Dictionary = {
 
   /* «دانلود کد منبع»: خط پایین هر صفحه، و صفحهٔ خودش. */
   source: {
-    footerLink: "دانلود کد منبع",
+    footerLink: "دانلود کد",
     metaTitle: "کد منبع — Lostland",
     metaDescription: "Lostland رایگان و متن‌باز است. کد آن را از GitHub دانلود کنید و نسخهٔ خودتان را میزبانی کنید.",
     title: "دانلود کد منبع",

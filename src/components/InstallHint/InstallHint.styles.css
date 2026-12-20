@@ -7,18 +7,16 @@
    ============================================================ */
 .install-hint {
   margin-top: 56px;
-  padding: 0 0 calc(64px + env(safe-area-inset-bottom, 0px));
+  padding: 0 0 24px;
   text-align: center;
   color: var(--ink-500, #5a5a5a);
   font-size: 12.5px;
   line-height: 1.55;
 }
-/* closed: one quiet line that opens the steps */
+/* closed: one quiet line that opens the steps, on the page's own
+   background (no band) */
 .ih-bar {
   padding: 18px 16px;
-  border-top: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
-  border-bottom: 1px solid var(--line-200, rgba(0, 0, 0, 0.1));
-  background: var(--paper-100);
 }
 .ih-toggle {
   display: inline-flex;
@@ -291,19 +289,6 @@
   margin: 26px 0 0;
   opacity: 0.72;
 }
-.ih-wordmark {
-  display: block;
-  height: 22px;
-  width: auto;
-  margin: 56px auto 0;
-  opacity: 0.7;
-}
-/* the wordmark PNG is black: flip it to white in dark mode */
-html[data-theme='dark'] .ih-wordmark {
-  filter: invert(1);
-  opacity: 0.85;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .ih-bundle,
   .ih-step,

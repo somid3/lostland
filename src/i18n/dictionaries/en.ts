@@ -410,7 +410,7 @@ export const en: Dictionary = {
 
   /* "Download source code": the line at the bottom of every page, and its page. */
   source: {
-    footerLink: "Download source code",
+    footerLink: "Download code",
     metaTitle: "Source code — Lostland",
     metaDescription: "Lostland is free and open source. Download its code from GitHub and host your own copy.",
     title: "Download source code",

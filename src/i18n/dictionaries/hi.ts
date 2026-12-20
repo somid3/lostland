@@ -410,7 +410,7 @@ export const hi: Dictionary = {
 
   /* "सोर्स कोड डाउनलोड करें": हर पेज के नीचे की पंक्ति, और उसका पेज। */
   source: {
-    footerLink: "सोर्स कोड डाउनलोड करें",
+    footerLink: "कोड डाउनलोड करें",
     metaTitle: "सोर्स कोड — Lostland",
     metaDescription: "Lostland मुफ़्त और ओपन सोर्स है। इसका कोड GitHub से डाउनलोड करें और अपनी प्रति होस्ट करें।",
     title: "सोर्स कोड डाउनलोड करें",

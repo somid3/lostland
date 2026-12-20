@@ -5,10 +5,10 @@
  */
 import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { aboutHref, sourceHref } from '@/lib/routes';
+import { aboutHref, hubHref, sourceHref } from '@/lib/routes';
 import type { SourceFooterLink, SourceFooterLinks } from './SourceFooter.types';
 
-/** "Download source code" → /[locale]/source. */
+/** "Download code" → /[locale]/source. */
 export function sourceFooterLink(locale: Locale): SourceFooterLink {
   return { href: sourceHref(locale), label: getDictionary(locale).source.footerLink };
 }
@@ -18,7 +18,11 @@ export function aboutFooterLink(locale: Locale): SourceFooterLink {
   return { href: aboutHref(locale), label: getDictionary(locale).about.footerLink };
 }
 
-/** The line's two links, "About" first. */
+/** The line's links: the wordmark (home), then "About", then the source. */
 export function footerLinks(locale: Locale): SourceFooterLinks {
-  return { about: aboutFooterLink(locale), source: sourceFooterLink(locale) };
+  return {
+    home: { href: hubHref(locale), label: 'Lostland' },
+    about: aboutFooterLink(locale),
+    source: sourceFooterLink(locale),
+  };
 }

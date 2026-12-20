@@ -1,8 +1,9 @@
 /**
  * SourceFooter — rendering only (helpers in SourceFooter.logic.ts).
- * One quiet line under the install panel, on every page: "About", leading
- * to /[locale]/about (its only link), and "Download source code", leading
- * to /[locale]/source. A server component placed by the
+ * One quiet line under the install panel, on every page, at the start
+ * (left in left-to-right languages): the "Lostland" wordmark, leading home;
+ * "About", leading to /[locale]/about (its only link); and "Download code",
+ * leading to /[locale]/source. A server component placed by the
  * root layout, so unlike the install panel (which hides once Lostland is
  * installed) it also shows inside the installed app.
  */
@@ -51,6 +52,10 @@ export const SourceFooter = ({ locale }: SourceFooterProps) => {
   const links = footerLinks(locale);
   return (
     <div className="source-footer">
+      {/* the wordmark is the site brand — it does not translate */}
+      <Link className="sf-brand" href={links.home.href}>
+        Lostland
+      </Link>
       <Link className="sf-link" href={links.about.href}>
         <LeafIcon />
         {links.about.label}

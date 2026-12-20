@@ -414,7 +414,7 @@ export const ar: Dictionary = {
 
   /* «تنزيل الشيفرة المصدرية»: السطر أسفل كل صفحة، وصفحته. */
   source: {
-    footerLink: "تنزيل الشيفرة المصدرية",
+    footerLink: "تنزيل الشيفرة",
     metaTitle: "الشيفرة المصدرية — Lostland",
     metaDescription: "Lostland مجاني ومفتوح المصدر. نزّل شيفرته من GitHub واستضف نسختك الخاصة.",
     title: "تنزيل الشيفرة المصدرية",

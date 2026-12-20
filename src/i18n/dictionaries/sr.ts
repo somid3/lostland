@@ -410,7 +410,7 @@ export const sr: Dictionary = {
 
   /* „Preuzmite izvorni kod”: red na dnu svake stranice, i njegova stranica. */
   source: {
-    footerLink: "Preuzmite izvorni kod",
+    footerLink: "Preuzmite kod",
     metaTitle: "Izvorni kod — Lostland",
     metaDescription: "Lostland je besplatan i otvorenog koda. Preuzmite njegov kod sa GitHuba i postavite sopstvenu kopiju.",
     title: "Preuzmite izvorni kod",

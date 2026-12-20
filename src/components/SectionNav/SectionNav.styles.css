@@ -30,7 +30,7 @@
 .snav-mark {
   font-family: var(--font-serif);
   font-size: 19px;
-  letter-spacing: 0.04em;
+  letter-spacing: -0.01em;
   color: var(--ink-900);
   white-space: nowrap;
 }
