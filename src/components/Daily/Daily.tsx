@@ -29,7 +29,7 @@ import type { DailyLogic, HolyNote } from './Daily.logic';
 import { PRAYER_LENGTHS } from './Daily.types';
 import type { DailyProps, DailyText } from './Daily.types';
 import './Daily.styles.css';
-import { SectionInfo } from '@/components/SectionInfo';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 /* small line icons (16px grid, currentColor) */
 /** One entry of the "Read in" menu, named in its own language. */
@@ -292,7 +292,21 @@ export const Daily = (props: DailyProps) => {
       <header className="daily-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
-        <SectionInfo className="daily-tagline" tagline={full.hub.dyDesc} label={dict.tips} open={logic.tipsOpen} onToggle={logic.toggleTips} />
+        <SectionInfo
+          className="daily-tagline"
+          tagline={full.hub.dyDesc}
+          label={dict.tips}
+          title={dict.tipsTitle}
+          intro={full.sectionInfo.dailyIntro}
+          tips={[
+            { icon: INFO_ICON.select, text: dict.tipSelect },
+            { icon: INFO_ICON.share, text: dict.tipShare },
+            { icon: INFO_ICON.bookmark, text: dict.tipSave },
+            { icon: INFO_ICON.song, text: dict.tipSong },
+            { icon: INFO_ICON.next, text: dict.tipBrowse },
+          ]}
+          closeLabel={full.sectionInfo.close}
+        />
       </header>
 
       {/* the hero: this Bahá'í month's animated scene (the same art as its
@@ -480,36 +494,6 @@ export const Daily = (props: DailyProps) => {
             <bdi>({logic.siteLink.label})</bdi>
           </p>
         </footer>
-      )}
-
-      {/* (i) — a floating card of tips; a tap anywhere outside closes it */}
-      {logic.tipsOpen && (
-        <div className="daily-tips-scrim" onClick={logic.closeTips}>
-          <div className="daily-tips" role="dialog" aria-modal="true" aria-labelledby="daily-tips-title" onClick={(e) => e.stopPropagation()}>
-            <h2 id="daily-tips-title">{dict.tipsTitle}</h2>
-            <ul>
-              {(
-                [
-                  [ICON.select, dict.tipSelect],
-                  [ICON.share, dict.tipShare],
-                  [ICON.bookmark, dict.tipSave],
-                  [ICON.song, dict.tipSong],
-                  [ICON.next, dict.tipBrowse],
-                ] as const
-              ).map(([icon, tip]) => (
-                <li key={tip}>
-                  <span className="daily-tips-icon">
-                    <Icon d={icon} />
-                  </span>
-                  {tip}
-                </li>
-              ))}
-            </ul>
-            <button type="button" className="daily-chip" autoFocus onClick={logic.closeTips}>
-              {dict.close}
-            </button>
-          </div>
-        </div>
       )}
 
       {/* Save / Share for the words currently selected */}

@@ -16,13 +16,14 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicLogic } from './Music.logic';
 import type { MusicProps, SortKey } from './Music.types';
 import './Music.styles.css';
-import { SectionInfo } from '@/components/SectionInfo';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 /** `search`: the address's query string (empty before it can be read). */
 type View = MusicProps & { search: string };
 
 const MusicView = ({ locale, search }: View) => {
-  const dict = getDictionary(locale).music;
+  const full = getDictionary(locale);
+  const dict = full.music;
   const logic = useMusicLogic(locale, search);
   const n = (v: number) => formatNumber(locale, v);
 
@@ -34,8 +35,17 @@ const MusicView = ({ locale, search }: View) => {
         <SectionInfo
           className="music-tagline"
           tagline={`${dict.tagline} ${dict.listed.replace('{n}', n(logic.total))}`}
-          label={getDictionary(locale).hub.infoLabel}
-          note={dict.info}
+          label={full.hub.infoLabel}
+          title={full.sectionInfo.musicTitle}
+          intro={full.sectionInfo.musicIntro}
+          tips={[
+            { icon: INFO_ICON.search, text: full.sectionInfo.musicSearch },
+            { icon: INFO_ICON.filter, text: full.sectionInfo.musicFilters },
+            { icon: INFO_ICON.play, text: full.sectionInfo.musicListen },
+            { icon: INFO_ICON.info, text: full.sectionInfo.musicSources },
+            { icon: INFO_ICON.star, text: full.sectionInfo.musicStart },
+          ]}
+          closeLabel={full.sectionInfo.close}
         />
       </header>
 

@@ -1,2 +1,3 @@
 export { SectionInfo } from './SectionInfo';
-export type { SectionInfoProps } from './SectionInfo.types';
+export { INFO_ICON } from './SectionInfo.icons';
+export type { SectionInfoProps, SectionInfoTip } from './SectionInfo.types';

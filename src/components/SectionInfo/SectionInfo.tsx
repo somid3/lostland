@@ -1,26 +1,50 @@
 'use client';
 /**
  * SectionInfo — a section's description with a quiet (i) at its end, the
- * same on every section (Daily, Meditation, Themes, Music, Feast Cards).
- * The (i) opens a short note under the line, or, on Daily, the floating
- * tips card the section draws itself.
+ * same on every section (Daily, Meditation, Themes, Feast Cards, Music).
+ * The (i) opens a floating card: a heading, a short description of the
+ * section, then what it can do, one line each with a small glyph. A tap
+ * outside the card, Close or Escape closes it.
  */
+import { createPortal } from 'react-dom';
 import { useSectionInfoLogic } from './SectionInfo.logic';
 import type { SectionInfoProps } from './SectionInfo.types';
 import './SectionInfo.styles.css';
 
-export const SectionInfo = ({ tagline, className, label, note, open, onToggle }: SectionInfoProps) => {
-  const logic = useSectionInfoLogic({ open, onToggle });
+const Glyph = ({ d }: { d: string }) => (
+  <svg
+    viewBox="0 0 16 16"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d={d} />
+  </svg>
+);
+
+export const SectionInfo = ({
+  tagline,
+  className,
+  label,
+  title,
+  intro,
+  tips,
+  closeLabel,
+}: SectionInfoProps) => {
+  const logic = useSectionInfoLogic();
   return (
     <>
       <p className={className}>
         {tagline}
         <button
+          ref={logic.buttonRef}
           type="button"
           className={`section-info-btn${logic.isOpen ? ' is-open' : ''}`}
           aria-expanded={logic.isOpen}
-          aria-controls={note ? logic.noteId : undefined}
-          aria-haspopup={note ? undefined : 'dialog'}
+          aria-haspopup="dialog"
           aria-label={label}
           title={label}
           onClick={logic.toggle}
@@ -28,11 +52,41 @@ export const SectionInfo = ({ tagline, className, label, note, open, onToggle }:
           i
         </button>
       </p>
-      {note && (
-        <p id={logic.noteId} className="section-info-note" hidden={!logic.isOpen}>
-          {note}
-        </p>
-      )}
+      {/* drawn into <body>, so no section's own layers (Music's birds) cover it */}
+      {logic.isOpen &&
+        createPortal(
+          <div className="section-info-scrim" onClick={logic.close}>
+            <div
+              className="section-info-dialog"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby={logic.titleId}
+              onClick={(e) => e.stopPropagation()}
+            >
+              <h2 id={logic.titleId}>{title}</h2>
+              <p className="section-info-intro">{intro}</p>
+              <ul>
+                {tips.map((tip) => (
+                  <li key={tip.text}>
+                    <span className="section-info-icon">
+                      <Glyph d={tip.icon} />
+                    </span>
+                    {tip.text}
+                  </li>
+                ))}
+              </ul>
+              <button
+                type="button"
+                className="section-info-close"
+                autoFocus
+                onClick={logic.close}
+              >
+                {closeLabel}
+              </button>
+            </div>
+          </div>,
+          document.body,
+        )}
     </>
   );
 };
