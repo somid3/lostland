@@ -1,7 +1,7 @@
 /* ============================================================
    InstallHint — an interactive "add to home screen" footer.
-   A toggle on top picks "install as app" or "make start page";
-   under it a sliding device toggle, and the chosen device's steps
+   Two buttons, "install as an app" and "make start page", each
+   open their own steps; under them a sliding device toggle, and the chosen device's steps
    rise in one-by-one. Shared by every route;
    the page theme (light / dark) recolors it through the tokens.
    ============================================================ */
@@ -13,9 +13,13 @@
   font-size: 12.5px;
   line-height: 1.55;
 }
-/* closed: one quiet line that opens the steps, on the page's own
+/* closed: two quiet buttons that open the steps, on the page's own
    background (no band) */
 .ih-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
   padding: 18px 16px;
 }
 .ih-toggle {
@@ -36,6 +40,10 @@
 .ih-toggle:hover {
   background: color-mix(in srgb, var(--ink-900) 5%, var(--paper-0));
 }
+.ih-toggle.is-active {
+  background: var(--paper-100);
+  border-color: color-mix(in srgb, var(--ink-900) 30%, transparent);
+}
 .ih-toggle-chev {
   width: 14px;
   height: 14px;
@@ -46,7 +54,6 @@
 }
 .ih-bar.is-open {
   border-bottom: 0;
-  padding-bottom: 0;
 }
 .ih-bar.is-open + .ih-panel {
   border-top: 0;
@@ -126,23 +133,6 @@
 
 /* the toggle on top (install the app / make it the start page): the same
    control a size up, since it decides everything under it */
-.ih-seg--mode {
-  --seg-w: 132px;
-  --n: 2;
-}
-.ih-seg--mode .ih-seg-btn {
-  padding: 8px 14px;
-  font-size: 13px;
-}
-.ih-seg-thumb--install {
-  transform: translateX(0);
-}
-.ih-seg-thumb--start {
-  transform: translateX(calc(var(--s) * 100%));
-}
-.install-hint .ih-seg--mode + .ih-lead {
-  margin-top: 20px;
-}
 
 /* ---- one card per browser: its logo and name, then its own steps ---- */
 .ih-bundles {

@@ -32,14 +32,13 @@ export interface InstallHintLogic {
   mounted: boolean;
   /** Already running as an installed standalone app → hide the hint. */
   standalone: boolean;
-  /** Whether the steps are unfolded (folded to one line by default). */
+  /** Whether the steps are unfolded (folded to two buttons by default). */
   open: boolean;
-  toggleOpen: () => void;
-  /** Which option the top toggle shows: install the app (the default) or make it the start page. */
+  /** Which button's steps show: install the app or make it the start page. */
   mode: HintMode;
-  /** Switch between the two options. */
-  selectMode: (mode: HintMode) => void;
-  /** The "Install as app" tab, so focus can land on it after "Show me how". */
+  /** A button was clicked: open its steps, or fold them if they're already open. */
+  choose: (mode: HintMode) => void;
+  /** The "Install as an app" button, so focus can land on it after "Show me how". */
   installTabRef: RefObject<HTMLButtonElement | null>;
   /**
    * The iPhone note's "Show me how": switch to installing the app and move

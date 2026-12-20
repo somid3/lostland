@@ -21,16 +21,14 @@ export interface InstallStep {
 type Os = 'ios' | 'android' | 'laptop';
 
 export interface InstallCopy {
-  /** The one-line footer button that opens the steps. */
-  open: string;
-  /** Closes them again. */
-  hide: string;
+  /** The two footer buttons; each opens its own steps. */
   modeInstall: string;
   modeStart: string;
   /** The line over the device toggle: what the steps below will do. */
   leads: { install: Record<Os, string>; start: Record<Os, string> };
   /** The third device tab ("Laptop"); iPhone / iPad and Android are names. */
   laptop: string;
+  /** Names the pair of footer buttons for screen readers. */
   chooseWhat: string;
   chooseDevice: string;
   chooseBrowser: string;
@@ -57,9 +55,7 @@ const s = (pre: string, strong: string, post: string): InstallStep => ({ pre, st
 
 export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   en: {
-    open: 'Install Lostland as an app',
-    hide: 'Hide',
-    modeInstall: 'Install as app',
+    modeInstall: 'Install as an app',
     modeStart: 'Make start page',
     leads: {
       install: {
@@ -131,8 +127,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   es: {
-    open: 'Instalar Lostland como app',
-    hide: 'Ocultar',
     modeInstall: 'Instalar como app',
     modeStart: 'Página de inicio',
     leads: {
@@ -205,8 +199,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   pt: {
-    open: 'Instalar o Lostland como app',
-    hide: 'Ocultar',
     modeInstall: 'Instalar como app',
     modeStart: 'Página inicial',
     leads: {
@@ -279,8 +271,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   fa: {
-    open: 'نصب Lostland به‌صورت برنامه',
-    hide: 'بستن',
     modeInstall: 'نصب به‌صورت برنامه',
     modeStart: 'صفحهٔ آغازین',
     leads: {
@@ -353,8 +343,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   ar: {
-    open: 'ثبّت Lostland كتطبيق',
-    hide: 'إخفاء',
     modeInstall: 'التثبيت كتطبيق',
     modeStart: 'صفحة البدء',
     leads: {
@@ -427,8 +415,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   hi: {
-    open: 'Lostland को ऐप की तरह इंस्टॉल करें',
-    hide: 'छिपाएँ',
     modeInstall: 'ऐप की तरह इंस्टॉल करें',
     modeStart: 'शुरुआती पेज बनाएँ',
     leads: {
@@ -501,8 +487,6 @@ export const INSTALL_COPY: Record<Locale, InstallCopy> = {
   },
 
   sr: {
-    open: 'Instalirajte Lostland kao aplikaciju',
-    hide: 'Sakrij',
     modeInstall: 'Instaliraj kao aplikaciju',
     modeStart: 'Početna stranica',
     leads: {
