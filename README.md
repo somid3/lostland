@@ -43,7 +43,9 @@ npm start
 
 ## Put it online
 
-Lostland needs a host that runs Next.js as a Node.js server: a small proxy (`src/proxy.ts`) sends each visitor to their language, so a host that only serves static files is not enough. It needs no environment variables, keys or database.
+Lostland needs a host that runs Next.js as a Node.js server: a small proxy (`src/proxy.ts`) sends each visitor to their language, so a host that only serves static files is not enough. It needs no keys or database, and only one optional environment variable:
+
+- `FLAG_WEBHOOK_URL`: where flags are sent. Every passage, song and card has a small flag that opens a form (`/[locale]/flag`) for reporting a problem with it; the form posts to `/api/flag`. With this set to a webhook address (a Slack or Discord incoming webhook, or anything that accepts JSON), each flag is posted there as a readable `text` line plus the full report. Without it, flags are written to the server's log.
 
 **Vercel**
 

@@ -45,10 +45,15 @@ export interface PassageCardProps {
   paraWords?: (i: number, words: string) => ReactNode;
   /** Extra attributes for the words' box (Daily: data-daily-text, is-lit). */
   textProps?: HTMLAttributes<HTMLDivElement> & Record<`data-${string}`, string>;
-  /** The small tool buttons at the start of the credit row. */
+  /** The section's own tool buttons at the start of the credit row (share,
+   *  listen, remove …). The card adds the (i) after them. */
   tools: ReactNode;
-  /** The author and source, at the end of the credit row. */
-  credit: ReactNode;
+  /** The author, at the end of the credit row, in the passage's language. */
+  author: string;
+  /** The source and its library, tucked behind the (i): shown under the
+   *  author, with the tiny flag, once the (i) is tapped. The same on Daily,
+   *  Themes and Saved. */
+  source: ReactNode;
   /** After the card, inside the page (dialogs that belong to it). */
   children?: ReactNode;
 }

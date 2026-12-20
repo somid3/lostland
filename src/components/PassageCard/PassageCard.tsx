@@ -3,7 +3,9 @@
 /**
  * PassageCard — one passage of the writings as Daily first set it: a page
  * of an old book with gilt corners, the first letter illuminated, the
- * credit row (tools at the start, author and source at the end), and the
+ * credit row (the tools and the (i) at the start, the author at the end,
+ * and under it, once the (i) is tapped, the source and the tiny flag — the
+ * same on all three), and the
  * top right corner dog-eared while the passage is saved — the corner is
  * the Save button. Daily, Themes and Saved all render their passages with
  * it, so the three can never drift apart. The corner saves through the
@@ -13,6 +15,7 @@
  * The styles are Daily's (daily-* in Daily.styles.css), where the card
  * began; PassageCard.styles.css adds only the linked source line.
  */
+import { FlagButton } from '@/components/FlagButton';
 import { FreeInitial } from '@/components/FreeInitial';
 import { SaveLists } from '@/components/SaveLists';
 import { INITIAL_STYLE, freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
@@ -22,6 +25,7 @@ import '@/components/Daily/Daily.styles.css';
 import './PassageCard.styles.css';
 
 const BOOKMARK = 'M4 2.5h8v11.5l-4-3-4 3z';
+const INFO = 'M8 1.8a6.2 6.2 0 100 12.4A6.2 6.2 0 008 1.8zM8 7.2v3.6M8 5v.2';
 
 /** The card's gilt corners: one drawing, mirrored into each corner. */
 const GILT = ['tl', 'tr', 'bl', 'br'] as const;
@@ -105,8 +109,38 @@ export const PassageCard = (props: PassageCardProps) => {
           })}
         </div>
         <div className="daily-cite">
-          <div className="daily-tools">{props.tools}</div>
-          <p className="daily-credit">{props.credit}</p>
+          <div className="daily-tools">
+            {props.tools}
+            {/* the source stays tucked behind an (i) until asked for */}
+            <button
+              type="button"
+              className={`daily-tool${logic.sourceOpen ? ' is-on' : ''}`}
+              aria-expanded={logic.sourceOpen}
+              aria-controls={`${id}-source`}
+              aria-label={logic.sourceLabel}
+              title={logic.sourceLabel}
+              onClick={logic.toggleSource}
+            >
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d={INFO} />
+              </svg>
+            </button>
+          </div>
+          <p className="daily-credit">
+            <span className="daily-author" lang={lang} dir={dir}>
+              {props.author}
+            </span>
+            {/* shown under the author once the (i) is tapped, with the tiny
+                flag: something about this passage is wrong */}
+            {logic.sourceOpen && (
+              <>
+                <span className="daily-source" id={`${id}-source`} role="status">
+                  {props.source}
+                </span>
+                <FlagButton locale={props.locale} target={logic.flagTarget} anchor={id} className="passage-flag" />
+              </>
+            )}
+          </p>
         </div>
       </section>
       {/* the corner that turns over when the passage is saved: its front is

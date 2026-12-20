@@ -1,0 +1,33 @@
+/* FlagButton — the tiny flag. Prefix: flag-btn */
+.flag-btn {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+  /* red, but small and soft: it shows only behind an (i) or a turned card */
+  color: var(--danger, #b3261e);
+  opacity: 0.8;
+  transition: opacity var(--t-fast), background var(--t-fast);
+}
+html[data-theme='dark'] .flag-btn {
+  color: #ef6f63;
+}
+.flag-btn svg {
+  inline-size: 13px;
+  block-size: 13px;
+}
+.flag-btn:hover {
+  opacity: 1;
+  background: var(--paper-100);
+}
+.flag-btn:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 1px;
+  opacity: 1;
+}
+/* the pennant points the way the text reads */
+[dir='rtl'] .flag-btn svg {
+  transform: scaleX(-1);
+}

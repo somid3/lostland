@@ -11,6 +11,8 @@
  * components, middleware, and scripts alike.
  */
 import type { Locale } from '@/i18n/config';
+import { flagQuery } from './flag';
+import type { FlagTarget } from './flag';
 
 /** The app home. Since Daily became the landing page, this IS Daily. */
 export function hubHref(locale: Locale): string {
@@ -77,4 +79,11 @@ export function musicHref(locale: Locale): string {
  *  Linked only from the quiet line at the bottom of every page. */
 export function aboutHref(locale: Locale): string {
   return `/${locale}/about`;
+}
+
+/** "Flag" — the form where a visitor says why a passage, song or card
+ *  should be looked at again. What is flagged rides in the query string
+ *  (src/lib/flag.ts); nothing about the visitor does. */
+export function flagHref(locale: Locale, target: FlagTarget): string {
+  return `/${locale}/flag?${flagQuery(target)}`;
 }

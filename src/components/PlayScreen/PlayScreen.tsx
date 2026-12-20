@@ -24,6 +24,7 @@ import Link from 'next/link';
 import { DeckHeader } from '@/components/DeckHeader';
 import { DrawPile } from '@/components/DrawPile';
 import { EndScene } from '@/components/EndScene';
+import { FlagButton } from '@/components/FlagButton';
 import { FlipCard } from '@/components/FlipCard';
 import { ModeToggle } from '@/components/ModeToggle';
 import { PlayControls } from '@/components/PlayControls';
@@ -164,6 +165,15 @@ export const PlayScreen = (props: PlayScreenProps) => {
                           {dict.card.enlargeLabel}
                         </span>
                       </button>
+                      {/* the tiny flag under the card's end corner, only
+                          once its words can be read */}
+                      {logic.flipped && (
+                        <FlagButton
+                          locale={locale}
+                          target={{ type: 'card', title: logic.active.question, by: deck.name, ref: logic.active.cardId, lang: locale }}
+                          className="card-flag"
+                        />
+                      )}
                     </div>
 
                     <p

@@ -15,6 +15,7 @@ import { DAILY_LANGUAGES } from '@/data/daily-languages';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
+import { FlagButton } from '@/components/FlagButton';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
@@ -106,7 +107,6 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
   const song = logic.songFor(kind);
   // how the ♪ was last pressed: touch and pen take two taps to open
   const pointer = useRef('');
-  const sourceOpen = logic.sourceOpen === kind;
   const credit = logic.creditFor(kind);
   const { lang, dir } = logic.langFor(kind);
   // the paragraphs the songs sing; the ♪ sits beside the first of them. With
@@ -184,41 +184,31 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
               <Icon d={ICON.song} />
             </button>
           )}
-          {/* the source stays tucked behind an (i) until asked for */}
-          <button type="button" className={`daily-tool${sourceOpen ? ' is-on' : ''}`} aria-expanded={sourceOpen} aria-controls={`daily-source-${kind}`} aria-label={dict.sourceLabel} title={dict.sourceLabel} onClick={() => logic.toggleSource(kind)}>
-            <Icon d={ICON.info} />
-          </button>
         </>
       }
-      credit={
+      author={text.author}
+      source={
+        // behind the card's (i): the source, its library — the very page or
+        // PDF when a reader can open it — and its notice
         <>
-          <span className="daily-author" lang={lang} dir={dir}>
-            {text.author}
+          <span>
+            <bdi lang={lang} dir={dir}>
+              {text.source}
+            </bdi>
+            {text.excerpt ? ` (${dict.excerpt})` : ''}
           </span>
-          {/* shown under the author once the (i) beside the tools is tapped */}
-          {sourceOpen && (
-            <span className="daily-source" id={`daily-source-${kind}`} role="status">
-              <span>
-                <bdi lang={lang} dir={dir}>
-                  {text.source}
-                </bdi>
-                {text.excerpt ? ` (${dict.excerpt})` : ''}
+          {credit && (
+            <>
+              <span lang={lang} dir={dir}>
+                <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
+                  {credit.name}
+                </a>{' '}
+                <bdi>({credit.label})</bdi>
               </span>
-              {/* its library — the very page or PDF when a reader can open it — and its notice */}
-              {credit && (
-                <>
-                  <span lang={lang} dir={dir}>
-                    <a href={text.u ?? credit.url} target="_blank" rel="noopener noreferrer">
-                      {credit.name}
-                    </a>{' '}
-                    <bdi>({credit.label})</bdi>
-                  </span>
-                  <bdi lang={lang} dir={dir}>
-                    {credit.notice}
-                  </bdi>
-                </>
-              )}
-            </span>
+              <bdi lang={lang} dir={dir}>
+                {credit.notice}
+              </bdi>
+            </>
           )}
         </>
       }
@@ -460,6 +450,11 @@ export const Daily = (props: DailyProps) => {
                         {PLAYER_NAMES[id]}
                       </a>
                     ))}
+                    <FlagButton
+                      locale={props.locale}
+                      target={{ type: 'song', title: rec.title, by: rec.artist, ref: `${rec.work}/${rec.section}`, lang: rec.lang }}
+                      className="daily-song-flag"
+                    />
                   </span>
                 </li>
               ))}

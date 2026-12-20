@@ -11,6 +11,7 @@
  * English on every site, so the text and credit are lang="en" dir="ltr".
  */
 import Link from 'next/link';
+import { FlagButton } from '@/components/FlagButton';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -66,25 +67,19 @@ export const WorldCard = (props: WorldCardProps) => {
           </>
         )
       }
-      credit={
-        <>
-          <span className="daily-author" lang="en" dir="ltr">
-            {passage.author}
-          </span>
-          {/* the source, linked to its very place */}
-          <span className="daily-source">
-            <a className="passage-source-link" href={passage.url} target="_blank" rel="noopener noreferrer" title={dict.openSource} lang="en" dir="ltr">
-              {passage.work}, {passage.place}
-              {passage.excerpt && (
-                <>
-                  {' '}
-                  <bdi lang={locale}>({dict.excerpt})</bdi>
-                </>
-              )}
-              <Icon d={WORLD_ICON.external} />
-            </a>
-          </span>
-        </>
+      author={passage.author}
+      source={
+        // behind the card's (i): the source, linked to its very place
+        <a className="passage-source-link" href={passage.url} target="_blank" rel="noopener noreferrer" title={dict.openSource} lang="en" dir="ltr">
+          {passage.work}, {passage.place}
+          {passage.excerpt && (
+            <>
+              {' '}
+              <bdi lang={locale}>({dict.excerpt})</bdi>
+            </>
+          )}
+          <Icon d={WORLD_ICON.external} />
+        </a>
       }
     >
       {/* the sung versions, as on Daily: artist, song and a link to each
@@ -110,6 +105,12 @@ export const WorldCard = (props: WorldCardProps) => {
                         {link.name}
                       </a>
                     ))}
+                    <FlagButton
+                      locale={locale}
+                      target={{ type: 'song', title: song.title, by: song.artist, ref: passage.id }}
+                      anchor={passage.id}
+                      className="daily-song-flag"
+                    />
                   </span>
                 </li>
               ))}

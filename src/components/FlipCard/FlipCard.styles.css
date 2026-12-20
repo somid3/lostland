@@ -107,6 +107,10 @@
   color: var(--ink-700);
   white-space: nowrap;
   pointer-events: none;
+  /* its own layer (z-index, shadow) does not inherit the face's hidden
+     back, so without this it shows through the turned card, mirrored */
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 /* no faked italic for Arabic or Devanagari script (as on the face) */
 html[lang='fa'] .ff-back-number,

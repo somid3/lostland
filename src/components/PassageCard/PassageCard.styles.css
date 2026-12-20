@@ -30,9 +30,18 @@
   vertical-align: -1px;
 }
 
+/* the tiny flag, on its own line under the source the (i) shows; its
+   28px target reaches past the text edge so the icon lines up with it */
+.passage-flag {
+  margin-block: 2px -6px;
+  margin-inline-end: -8px;
+  animation: daily-fade 200ms var(--ease-out) both;
+}
+
 @media print {
   .passage .daily-save,
   .passage .daily-tools,
+  .passage-flag,
   .passage-source-link svg {
     display: none;
   }

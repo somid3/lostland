@@ -603,7 +603,7 @@ html[data-theme='dark'] .counter-mic.is-on .mic-dot {
    the user explicitly records; never the counting microphone).
    ============================================================ */
 .journal {
-  width: min(100%, 400px);
+  width: 100%; /* as wide as the counter card above */
   margin: 26px auto 0;
   border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);
   border-radius: 12px;
@@ -697,7 +697,7 @@ html[data-theme='dark'] .counter-mic.is-on .mic-dot {
    screen reads as distinct, equal sections (owner request).
    ============================================================ */
 .counter-controls {
-  width: min(100%, 400px);
+  width: 100%; /* as wide as the counter card above */
   margin: 22px auto 0;
   padding: 6px 14px 14px;
   border: 1px solid color-mix(in srgb, var(--ink-900) 14%, transparent);

@@ -137,25 +137,22 @@ export const Saved = ({ locale }: SavedProps) => {
                 </button>
               </>
             }
-            credit={
-              <>
-                <span className="daily-author" {...savedLang(entry.item)}>
-                  {entry.item.author}
-                </span>
-                <span className="daily-source">
-                  {/* passages saved from Themes link to their place in the source */}
-                  <bdi {...savedLang(entry.item)}>
-                    {entry.item.url ? (
-                      <a className="passage-source-link" href={entry.item.url} target="_blank" rel="noopener noreferrer">
-                        {entry.item.source}
-                      </a>
-                    ) : (
-                      entry.item.source
-                    )}
-                  </bdi>
-                  {entry.item.partial ? ` (${dict.excerpt})` : ''}
-                </span>
-              </>
+            author={entry.item.author}
+            source={
+              // behind the card's (i); passages saved from Themes link to
+              // their place in the source
+              <span>
+                <bdi {...savedLang(entry.item)}>
+                  {entry.item.url ? (
+                    <a className="passage-source-link" href={entry.item.url} target="_blank" rel="noopener noreferrer">
+                      {entry.item.source}
+                    </a>
+                  ) : (
+                    entry.item.source
+                  )}
+                </bdi>
+                {entry.item.partial ? ` (${dict.excerpt})` : ''}
+              </span>
             }
           />
         ))
