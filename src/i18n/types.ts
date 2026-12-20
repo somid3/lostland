@@ -62,6 +62,8 @@ export interface Dictionary {
     /** Daily card: name (invariant), description, CTA. */
     dyTitle: string;
     dyDesc: string;
+    /** The (i) at the end of a section's description: its spoken name. */
+    infoLabel: string;
     dyEnter: string;
   };
 
@@ -142,6 +144,15 @@ export interface Dictionary {
     listEmpty: string;
     listsAria: string;
     removeFromList: string;
+    /** Saved: moving a passage up or down its list, and printing the list
+        as a devotional (one passage a page): its button, the print view's
+        Print and Back, and what it says when the list has nothing to print. */
+    moveUp: string;
+    moveDown: string;
+    printDevotional: string;
+    print: string;
+    backToSaved: string;
+    printEmpty: string;
     removedFrom: string;
     programList: string;
     /** Share sheet. */
@@ -162,9 +173,8 @@ export interface Dictionary {
     /** Label above the YouTube / Spotify / SoundCloud choice. */
     playerLabel: string;
     songYoutube: string;
-    songSuggest: string;
-    songSuggestSoon: string;
-    songSuggestBack: string;
+    /** In the Listen card: open this song on the Music page. */
+    songOnMusic: string;
     /** Label of the reading-language menu ("Read in" [English ▾]). */
     readIn: string;
     /** Which part of the shown text a song sings (in the song list). */
@@ -228,6 +238,8 @@ export interface Dictionary {
     /** The short name in the top bar (tight at 320px). */
     nav: string;
     tagline: string;
+    /** The note the tagline's (i) opens: how to use the section. */
+    info: string;
     /** Browser titles, and the description of the World page. */
     metaTitle: string;
     metaDescription: string;
@@ -399,6 +411,8 @@ export interface Dictionary {
 
   gallery: {
     tagline: string;
+    /** The note the tagline's (i) opens: how to use the section. */
+    info: string;
     footer: string;
     /** aria-label of the deck grid. */
     gridAria: string;
@@ -547,6 +561,10 @@ export interface Dictionary {
     /** The home page's door: a two-line description. */
     door: string;
     tagline: string;
+    /** The note the tagline's (i) opens: how to use the section. */
+    info: string;
+    /** After the tagline: how many songs the page lists ({n}). */
+    listed: string;
     /** Search box and its label. */
     search: string;
     /** Sort control: label and the three orders. */
@@ -601,8 +619,6 @@ export interface Dictionary {
     long: string;
     /** "{n} of {total} songs". */
     count: string;
-    /** At the foot of the Filters list: where the sound details come from. */
-    basisNote: string;
     /** Tooltips of a chip: stated by a page, inferred from one, or measured
         from the recording's audio. */
     stated: string;
@@ -611,6 +627,13 @@ export interface Dictionary {
     /** Empty results. */
     empty: string;
     emptyHint: string;
+    /** Under the empty message: the most heard songs sit as songbirds on a branch.
+        Their heading, and each one's name for screen readers ({title},
+        {artist}: as the song's page writes them). */
+    balloonsTitle: string;
+    balloonLabel: string;
+    /** Names the songbirds while nothing is chosen (for screen readers). */
+    balloonsTop: string;
     /** On a song: how often heard, the text it sings, Daily, listen. */
     heard: string;
     sings: string;
@@ -627,8 +650,6 @@ export interface Dictionary {
     srcRead: string;
     srcUnread: string;
     srcUnknown: string;
-    /** Foot of the page. */
-    foot: string;
   };
 
   notFound: {

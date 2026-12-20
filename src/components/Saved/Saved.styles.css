@@ -63,6 +63,27 @@
   outline-offset: 2px;
 }
 
+/* Print as a devotional: one chip under the list's tools */
+.saved-print {
+  display: flex;
+  justify-content: center;
+  margin: -6px 0 22px;
+}
+.saved-print .daily-chip {
+  text-decoration: none;
+}
+.saved-print svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* up / down on a card: the end of the list can go no further */
+.daily-tool.saved-move:disabled {
+  opacity: 0.35;
+  cursor: default;
+  background: transparent;
+}
+
 /* a list's name, new or renamed */
 .saved-name {
   display: flex;
@@ -115,4 +136,9 @@
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: none;
+}
+
+/* a saved song: its card from Music, spaced like the passages */
+.saved-song {
+  margin: 0 0 22px;
 }

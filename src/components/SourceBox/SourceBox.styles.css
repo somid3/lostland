@@ -1,0 +1,77 @@
+/* SourceBox — Music's sources box, shared by every card. Prefix: source-box */
+.source-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--paper-100);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-500);
+  text-align: start;
+  animation: source-box-fade 200ms var(--ease-out) both;
+}
+/* the title, and the tiny flag at the end of its line */
+.source-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block: -6px -2px;
+  margin-inline-end: -8px;
+}
+.source-box-title {
+  margin: 0;
+  font: 600 10.5px var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+/* a box with no flag keeps the same line height */
+.source-box-head:not(:has(> :nth-child(2))) {
+  min-block-size: 28px;
+}
+.source-box ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.source-box li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+}
+.source-box-use {
+  font-weight: 600;
+  color: var(--ink-700);
+}
+/* the source links only (li a): the tiny flag in the head keeps its own red */
+.source-box li a {
+  color: var(--ink-700);
+  overflow-wrap: anywhere;
+}
+.source-box li a:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+.source-box-note {
+  color: var(--ink-400);
+}
+
+@keyframes source-box-fade {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .source-box {
+    animation: none;
+  }
+}
+@media print {
+  .source-box .flag-btn {
+    display: none;
+  }
+}

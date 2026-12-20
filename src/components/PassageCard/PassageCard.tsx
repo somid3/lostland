@@ -18,6 +18,7 @@
 import { FlagButton } from '@/components/FlagButton';
 import { FreeInitial } from '@/components/FreeInitial';
 import { SaveLists } from '@/components/SaveLists';
+import { SourceBox } from '@/components/SourceBox';
 import { INITIAL_STYLE, freeLetterOf, initialOf, initialSrc, splitFree, splitInitial, tintFor } from '@/lib/initials';
 import { usePassageCardLogic } from './PassageCard.logic';
 import type { PassageCardProps } from './PassageCard.types';
@@ -130,18 +131,19 @@ export const PassageCard = (props: PassageCardProps) => {
             <span className="daily-author" lang={lang} dir={dir}>
               {props.author}
             </span>
-            {/* shown under the author once the (i) is tapped, with the tiny
-                flag: something about this passage is wrong */}
-            {logic.sourceOpen && (
-              <>
-                <span className="daily-source" id={`${id}-source`} role="status">
-                  {props.source}
-                </span>
-                <FlagButton locale={props.locale} target={logic.flagTarget} anchor={id} className="passage-flag" />
-              </>
-            )}
           </p>
         </div>
+        {props.panel}
+        {/* shown once the (i) is tapped, as Music shows a song's, with the
+            tiny flag: something about this passage is wrong */}
+        {logic.sourceOpen && (
+          <SourceBox
+            id={`${id}-source`}
+            title={logic.sourceLabel}
+            rows={props.sources}
+            flag={<FlagButton locale={props.locale} target={logic.flagTarget} anchor={id} className="passage-flag" />}
+          />
+        )}
       </section>
       {/* the corner that turns over when the passage is saved: its front is
           the card's own corner (paper, edge and gilt), its back the back of

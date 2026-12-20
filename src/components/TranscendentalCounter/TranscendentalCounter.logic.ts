@@ -95,7 +95,6 @@ export function useTranscendentalCounterLogic(
   const [micOn, setMicOn] = useState(false);
   const [micErr, setMicErr] = useState(false);
   const [micInfoOpen, setMicInfoOpen] = useState(false);
-  const [practiceInfoOpen, setPracticeInfoOpen] = useState(false);
   const [journalText, setJournalText] = useState('');
   const [journalClipUrl, setJournalClipUrl] = useState<string | null>(null);
   const [journalRecording, setJournalRecording] = useState(false);
@@ -826,10 +825,6 @@ export function useTranscendentalCounterLogic(
   /** The (i) privacy note beside the mic button (plain UI disclosure). */
   const toggleMicInfo = useCallback(() => setMicInfoOpen((v) => !v), []);
 
-  /** The (i) at the end of the tagline: what the practice is (same kind of
-      plain disclosure as the mic's note). */
-  const togglePracticeInfo = useCallback(() => setPracticeInfoOpen((v) => !v), []);
-
   /* release the microphone if the user leaves the screen */
   useEffect(() => {
     return () => {
@@ -1015,8 +1010,6 @@ export function useTranscendentalCounterLogic(
     toggleMic,
     micInfoOpen,
     toggleMicInfo,
-    practiceInfoOpen,
-    togglePracticeInfo,
     setMicSensitivity,
     journalText,
     journalClipUrl,

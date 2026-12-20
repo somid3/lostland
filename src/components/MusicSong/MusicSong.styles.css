@@ -1,8 +1,40 @@
 /* ============================================================
    MusicSong — one recording in the Music list. Prefix: msong-
    A quiet paper card; inferred chips are paler and dashed, with
-   what the page says in their tooltip.
+   what the page says in their tooltip. Its top right corner is
+   Save, drawn by Daily's styles (daily-leaf, daily-save,
+   daily-fold, one daily-gilt): only that corner is gilt. The
+   corner is top right in every reading direction, so the rules
+   that keep words clear of it use physical sides.
    ============================================================ */
+
+.msong-leaf {
+  /* Daily's fold is drawn on its card's rounder corner */
+  --radius-panel: var(--radius-card);
+  margin: 0;
+}
+/* cut along the fold line while saved, as Daily's card is */
+.daily-leaf > .msong {
+  position: relative;
+  clip-path: polygon(
+    -24px -24px,
+    calc(100% - var(--cut) - 24px) -24px,
+    calc(100% + 24px) calc(var(--cut) + 24px),
+    calc(100% + 24px) calc(100% + 24px),
+    -24px calc(100% + 24px)
+  );
+}
+.daily-leaf.is-turning > .msong {
+  transition: clip-path 0s linear var(--t-flip);
+}
+.daily-leaf.is-turning.is-folded > .msong {
+  transition-delay: 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .daily-leaf.is-turning > .msong {
+    transition: none;
+  }
+}
 
 .msong {
   padding: 18px 20px 16px;
@@ -16,6 +48,8 @@
   display: flex;
   align-items: flex-start;
   gap: 12px;
+  /* clear of the corner's Save, which is always on the right */
+  padding-right: calc(var(--fold) * 0.68 + 10px);
 }
 .msong-titles {
   flex: 1;
@@ -39,10 +73,11 @@
   text-align: start;
 }
 
-/* the (i): Daily's round tool button */
+/* the (i): Daily's round tool button, at the end of the listen row */
 .msong-info {
   appearance: none;
   flex: none;
+  margin-inline-start: auto;
   display: grid;
   place-items: center;
   width: 34px;
@@ -148,6 +183,7 @@ html[data-theme='dark'] .msong-daily {
 .msong-listen {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
   margin-top: 14px;
 }
@@ -179,75 +215,15 @@ html[data-theme='dark'] .msong-daily {
 .msong-info:focus-visible,
 .msong-play:focus-visible,
 .msong-text:focus-visible,
-.msong-daily:focus-visible,
-.msong-sources a:focus-visible {
+.msong-daily:focus-visible {
   outline: 2px solid var(--ink-900);
   outline-offset: 2px;
-}
-
-/* the (i) list: every page each fact came from */
-.msong-sources {
-  margin-top: 14px;
-  padding: 12px 14px;
-  border-radius: 10px;
-  background: var(--paper-100);
-  font-size: 12.5px;
-  line-height: 1.5;
-  color: var(--ink-500);
-  animation: msong-fade 200ms var(--ease-out) both;
-}
-/* the title, and the tiny flag at the end of its line */
-.msong-sources-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-block: -6px -2px;
-  margin-inline-end: -8px;
-}
-.msong-sources-head .msong-sources-title {
-  margin-block-end: 0;
-}
-.msong-sources-title {
-  margin: 0 0 6px;
-  font: 600 10.5px var(--font-sans);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-400);
-}
-.msong-sources ul {
-  display: grid;
-  gap: 5px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.msong-sources li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 8px;
-}
-.msong-src-use {
-  font-weight: 600;
-  color: var(--ink-700);
-}
-.msong-sources a {
-  color: var(--ink-700);
-  overflow-wrap: anywhere;
-}
-.msong-src-note {
-  color: var(--ink-400);
 }
 
 @keyframes msong-fade {
   from {
     opacity: 0;
     transform: translateY(-3px);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .msong-sources {
-    animation: none;
   }
 }
 
@@ -257,5 +233,26 @@ html[data-theme='dark'] .msong-daily {
   }
   .msong-title {
     font-size: 18px;
+  }
+}
+
+/* a songbird was pressed, or Daily linked here: this card is that song */
+.msong:focus {
+  outline: 0;
+}
+.msong.is-picked {
+  animation: msong-picked 2200ms var(--ease-out);
+}
+@keyframes msong-picked {
+  0%,
+  45% {
+    border-color: var(--ink-900);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink-900) 14%, transparent), var(--shadow-2);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .msong.is-picked {
+    animation: none;
+    border-color: var(--ink-900);
   }
 }

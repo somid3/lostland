@@ -29,6 +29,7 @@ import { getDictionary } from '@/i18n/get-dictionary';
 import { isBelowFold } from './GalleryView.logic';
 import type { GalleryViewProps } from './GalleryView.types';
 import './GalleryView.styles.css';
+import { SectionInfo } from '@/components/SectionInfo';
 
 export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps) => {
   const dict = getDictionary(locale);
@@ -42,7 +43,7 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
       <header className="site-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.hub.ffTitle}</h1>
-        <p className="tagline">{dict.gallery.tagline}</p>
+        <SectionInfo className="tagline" tagline={dict.gallery.tagline} label={dict.hub.infoLabel} note={dict.gallery.info} />
       </header>
 
       {/* FR-35: the date-aware hero — current + next Feast, computed live

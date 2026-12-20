@@ -3,23 +3,25 @@
 /**
  * Saved logic — the visitor's saved passages (lib/bookmarks, kept on this
  * device), gathered in lists: which list is shown, making, renaming and
- * deleting lists, taking a passage out of the list shown, and the share
+ * deleting lists, moving a passage up or down, and the share
  * sheet for any one passage.
  *
  * The folded corner unsaves a passage from the list shown, but the passage
  * stays on the page, its corner unfolded, so a mistaken tap can be undone
- * with another tap. It leaves the page only with the next visit (or the
- * trash button, which takes it away at once). A World program kept from before becomes a
- * list of its own the first time Saved opens (lib/program-to-list).
+ * with another tap. It leaves the page only with the next visit. A World
+ * program kept from before becomes a list of its own the first time Saved opens (lib/program-to-list).
  */
 import { useCallback, useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { dirOf } from '@/data/daily-languages';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { DEFAULT_LIST, listsOf, useBookmarks } from '@/lib/bookmarks';
+import { DEFAULT_LIST, inListOrder, listsOf, useBookmarks } from '@/lib/bookmarks';
 import type { Bookmark } from '@/lib/bookmarks';
+import { SONGS } from '@/data/music';
+import type { Song } from '@/data/music';
 import { tintFor } from '@/lib/initials';
 import { moveProgramToList } from '@/lib/program-to-list';
+import { savedPrintHref } from '@/lib/routes';
 import type { ShareContent } from '@/lib/share-card';
 import type { SavedProps } from './Saved.types';
 
@@ -50,15 +52,20 @@ export interface SavedLogic {
   current: SavedListTab;
   isDefault: boolean;
   show: (id: string) => void;
-  /** The passages in the list shown, newest first, with any just unsaved. */
+  /** The passages in the list shown, in the visitor's order (newest first
+   *  until they move one), with any just unsaved. */
   items: SavedItem[];
+  /** Moves the passage at this place up (-1) or down (+1) in the list shown. */
+  move: (index: number, delta: -1 | 1) => void;
+  /** The printable devotional of the list shown (quotes, prayers, stories). */
+  printHref: string;
+  /** True if the list shown has anything to print (songs are not printed). */
+  canPrint: boolean;
   /** The list shown, which the cards' corners save to and unsave from. */
   currentId: string;
   /** A card's corner took the passage out of the list shown: it stays on
    *  the page, unfolded, until the next visit. */
   keep: (item: Bookmark) => void;
-  /** The trash button: takes the passage off the page at once. */
-  removeFromList: (entry: SavedItem) => void;
   nameForm: NameForm | null;
   startNew: () => void;
   startRename: () => void;
@@ -72,6 +79,8 @@ export interface SavedLogic {
   sharing: ShareContent | null;
   share: (item: Bookmark) => void;
   closeShare: () => void;
+  /** A saved song's card, from the catalog (none if it has left it). */
+  songOf: (item: Bookmark) => Song | null;
 }
 
 /** The notice of passages saved before it was kept with them (all English). */
@@ -125,13 +134,14 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
 
   const inList = bookmarks.items.filter((b) => listsOf(b).includes(currentId));
   const savedKeys = new Set(inList.map(keyOf));
-  const items: SavedItem[] = [
-    ...inList.map((item) => ({ item, saved: true })),
-    ...unsaved.filter((u) => u.list === currentId && !savedKeys.has(keyOf(u.item))).map((u) => ({ item: u.item, saved: false })),
-  ]
-    .sort((a, b) => b.item.savedAt - a.item.savedAt)
-    .map((e) => ({ ...e, key: keyOf(e.item) }));
-  const forget = (key: string) => setUnsaved((list) => list.filter((u) => !(u.list === currentId && keyOf(u.item) === key)));
+  const order = bookmarks.order[currentId];
+  const items: SavedItem[] = inListOrder(
+    [
+      ...inList.map((item) => ({ item, saved: true })),
+      ...unsaved.filter((u) => u.list === currentId && !savedKeys.has(keyOf(u.item))).map((u) => ({ item: u.item, saved: false })),
+    ].map((e) => ({ ...e, id: e.item.id, savedAt: e.item.savedAt })),
+    order,
+  ).map(({ item, saved }) => ({ item, saved, key: keyOf(item) }));
 
   return {
     tabs,
@@ -143,12 +153,17 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       setDeleteArmed(false);
     },
     items,
+    move: (index, delta) => {
+      const to = index + delta;
+      if (to < 0 || to >= items.length) return;
+      const ids = items.map((e) => e.item.id);
+      [ids[index], ids[to]] = [ids[to], ids[index]];
+      bookmarks.setOrder(currentId, ids);
+    },
+    printHref: savedPrintHref(locale, currentId),
+    canPrint: items.some((e) => e.saved && e.item.kind !== 'song'),
     currentId,
     keep: (item) => setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === keyOf(item))), { item, list: currentId }]),
-    removeFromList: ({ item, key, saved }) => {
-      if (saved) bookmarks.removeFromList(item.id, currentId);
-      forget(key);
-    },
     nameForm,
     startNew: () => setNameForm({ mode: 'new', value: '' }),
     startRename: () => setNameForm({ mode: 'rename', value: current.name }),
@@ -184,5 +199,6 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
         ...savedLang(item),
       }),
     closeShare: useCallback(() => setSharing(null), []),
+    songOf: (item) => SONGS.find((s) => s.id === item.songId) ?? null,
   };
 }

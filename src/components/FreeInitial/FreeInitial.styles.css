@@ -163,6 +163,20 @@ html[data-theme='dark'] .free-initial--blue {
   }
 }
 
+/* still (print): the letter already written, as with reduced motion */
+.free-initial--still .free-initial-ink path,
+.free-initial--still .free-initial-gilt path,
+.free-initial--still .free-initial-sprig,
+.free-initial--still .free-initial-stems path,
+.free-initial--still .free-initial-leaf,
+.free-initial--still .free-initial-flower,
+.free-initial--still .free-initial-rule,
+.free-initial--still .free-initial-ornament,
+.free-initial--still .free-initial-sweep,
+.free-initial--still .free-initial-glyph-gilt {
+  animation: none;
+}
+
 /* a letter set in the visitor's own font (Arabic, Persian, Hindi, Thai,
    Amharic, Chinese, Japanese): fonts already on the device, nothing
    downloaded; Arabic script stands at the right of its text */

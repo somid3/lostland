@@ -45,10 +45,10 @@ export function savedHref(locale: Locale): string {
   return `/${locale}/saved`;
 }
 
-/** "Suggest a song" — where visitors will propose a sung version of a text
- *  (a placeholder page until the intake form is designed). */
-export function suggestSongHref(locale: Locale): string {
-  return `/${locale}/suggest-song`;
+/** A saved list printed as a devotional: one passage a page, numbered in
+ *  the list's order, on white. The list is read after mount (?list=). */
+export function savedPrintHref(locale: Locale, listId: string): string {
+  return `/${locale}/saved/print?list=${encodeURIComponent(listId)}`;
 }
 
 /** Themes (the section once called World) — passages from the Bahá’í
@@ -73,6 +73,12 @@ export function sourceHref(locale: Locale): string {
  *  catalog, with filters kept in the address (?genre=folk&lang=es …). */
 export function musicHref(locale: Locale): string {
   return `/${locale}/music`;
+}
+
+/** Music, searched for one song and opened on its card (?song= marks it;
+ *  the page drops it from the address once the card is shown). */
+export function musicSongHref(locale: Locale, title: string, id: string): string {
+  return `/${locale}/music?${new URLSearchParams({ q: title, song: id })}`;
 }
 
 /** About — a short letter of love from the family behind Lostland.

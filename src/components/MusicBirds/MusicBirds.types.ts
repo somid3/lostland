@@ -1,0 +1,49 @@
+/**
+ * MusicBirds types — the most heard songs as songbirds on a branch, in
+ * place of the list while nothing is chosen, and in the empty list when
+ * nothing matches; pressing one flies it off and shows that song.
+ */
+import type { CSSProperties } from 'react';
+import type { Locale } from '@/i18n/config';
+
+export interface MusicBirdsProps {
+  locale: Locale;
+  /** The line above them: "Most heard", or "Or start with one of the most heard:" when nothing matched. */
+  title: string;
+  /** Name them for screen readers only (with nothing chosen yet). */
+  hideTitle?: boolean;
+  /** Show this song: every filter goes, and its title is searched. */
+  onShow: (title: string) => void;
+}
+
+export interface Bird {
+  id: string;
+  title: string;
+  artist: string;
+  /** How often it was heard, short: "1.2M" (shown after a play mark). */
+  heard: string;
+  /** "Show UNITE by Ali Youssefi" */
+  label: string;
+  /** Its size, colour and rhythm, as CSS custom properties. */
+  style: CSSProperties;
+  /** Its stretch of the branch (an SVG path). */
+  branch: string;
+  /** It looks back against the reading direction (toward the middle). */
+  facesBack: boolean;
+}
+
+/** The monkey's stretch of branch, past the birds; where it hangs; the
+ *  song on the card it holds (the sixth most heard), if there is one. */
+export interface Monkey {
+  branch: string;
+  style: CSSProperties;
+  song: Pick<Bird, 'id' | 'title' | 'artist' | 'heard' | 'label'> | null;
+}
+
+export interface MusicBirdsLogic {
+  birds: Bird[];
+  monkey: Monkey | null;
+  /** The bird flying off, after a press. */
+  flying: string | null;
+  pick: (id: string) => void;
+}

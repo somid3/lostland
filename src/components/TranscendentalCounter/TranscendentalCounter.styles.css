@@ -65,47 +65,6 @@
   font-size: 15px;
   color: var(--ink-500);
 }
-/* the (i) at the end of the tagline: what this practice is, for visitors
-   new to the Faith. The same quiet circle as the microphone's (i), which
-   sits far below it under the dial. The negative block margin keeps the
-   24px target from making the tagline's line taller. */
-.practice-info-btn {
-  appearance: none;
-  cursor: pointer;
-  width: 24px;
-  height: 24px;
-  margin-block: -4px;
-  margin-inline-start: 8px;
-  vertical-align: middle;
-  border-radius: 50%;
-  border: 1px solid var(--line-300);
-  background: transparent;
-  color: var(--ink-500);
-  font: italic 600 12px var(--font-serif);
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition:
-    border-color var(--t-fast),
-    color var(--t-fast);
-}
-.practice-info-btn:hover,
-.practice-info-btn.is-open {
-  border-color: var(--ink-900);
-  color: var(--ink-900);
-}
-/* the note it opens (no display rule here, so [hidden] keeps it closed).
-   The font family is inherited, so Persian and Arabic keep their own stack. */
-.practice-info {
-  margin: 12px auto 0;
-  max-width: 400px;
-  font-size: 14px;
-  line-height: 1.65;
-  color: var(--ink-700);
-  text-wrap: pretty;
-}
-
 /* the "table": the dial rests on the play screen's recessed panel */
 .counter-table {
   width: 100%;

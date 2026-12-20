@@ -33,6 +33,7 @@ import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
    settings + reduced-motion (split for the 500-line master limit) */
 import './TranscendentalCounter.styles.css';
 import './TranscendentalCounter.cues.css';
+import { SectionInfo } from '@/components/SectionInfo';
 
 /** Pastel petals, cycling round the ring (the deck-cover palette). */
 const PETALS = ['#f39fbd', '#f8b296', '#f2c94c', '#7fcfb1', '#7fb6ee', '#b3a2f0'];
@@ -85,24 +86,9 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       <header className="counter-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.hub.trTitle}</h1>
-        <p className="counter-tagline">
-          {dict.hub.trDesc}
-          {/* (i) — what this practice is, for visitors new to the Bahá’í
-              Faith; far from the microphone's privacy (i) under the dial */}
-          <button
-            type="button"
-            className={`practice-info-btn${logic.practiceInfoOpen ? ' is-open' : ''}`}
-            aria-expanded={logic.practiceInfoOpen}
-            aria-controls="tc-practice-info"
-            aria-label={dict.counter.practiceInfoLabel}
-            onClick={logic.togglePracticeInfo}
-          >
-            i
-          </button>
-        </p>
-        <p id="tc-practice-info" className="practice-info" hidden={!logic.practiceInfoOpen}>
-          {dict.counter.practiceInfo}
-        </p>
+        {/* (i) — what this practice is, for visitors new to the Bahá’í
+            Faith; far from the microphone's privacy (i) under the dial */}
+        <SectionInfo className="counter-tagline" tagline={dict.hub.trDesc} label={dict.counter.practiceInfoLabel} note={dict.counter.practiceInfo} />
       </header>
 
       {/* the "table": the dial and its actions rest on the same recessed

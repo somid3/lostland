@@ -129,7 +129,7 @@ const timing = (l: { inkAt: number; frameAt: number; ornamentAt: number }, more:
  * font: a broad pen sweeps across it in the script's writing direction and
  * leaves the ink behind; then a gold edge shows just inside its outline.
  */
-const GlyphInitial = ({ glyph, tint }: { glyph: GlyphLetter; tint: FreeInitialProps['tint'] }) => {
+const GlyphInitial = ({ glyph, tint, still }: { glyph: GlyphLetter; tint: FreeInitialProps['tint']; still?: boolean }) => {
   const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
   useFitGlyph(ref, glyph.text);
   const id = useId().replace(/:/g, '');
@@ -145,7 +145,7 @@ const GlyphInitial = ({ glyph, tint }: { glyph: GlyphLetter; tint: FreeInitialPr
   return (
     <svg
       ref={ref}
-      className={`free-initial free-initial--${tint} free-initial--glyph free-initial--${glyph.script}${glyph.rtl ? ' free-initial--rtl' : ''}${seen ? ' is-writing' : ''}`}
+      className={`free-initial free-initial--${tint} free-initial--glyph free-initial--${glyph.script}${glyph.rtl ? ' free-initial--rtl' : ''}${seen ? ' is-writing' : ''}${still ? ' free-initial--still' : ''}`}
       viewBox={`0 0 ${SQUARE} ${SQUARE}`}
       style={timing(glyph, { '--sweep-time': `${glyph.sweepTime}s`, '--gilt-at': `${glyph.giltAt}s` })}
       aria-hidden="true"
@@ -178,12 +178,12 @@ const GlyphInitial = ({ glyph, tint }: { glyph: GlyphLetter; tint: FreeInitialPr
 
 const penData = (letter: string) => penLetter(letter) ?? penLetter(letter.normalize('NFD')[0]);
 
-export const FreeInitial = ({ letter, tint }: FreeInitialProps) => {
+export const FreeInitial = ({ letter, tint, still }: FreeInitialProps) => {
   const glyph = penData(letter) ? null : glyphLetter(letter);
-  return glyph ? <GlyphInitial key={letter} glyph={glyph} tint={tint} /> : <PenInitial letter={letter} tint={tint} />;
+  return glyph ? <GlyphInitial key={letter} glyph={glyph} tint={tint} still={still} /> : <PenInitial letter={letter} tint={tint} still={still} />;
 };
 
-const PenInitial = ({ letter, tint }: FreeInitialProps) => {
+const PenInitial = ({ letter, tint, still }: FreeInitialProps) => {
   const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
   const id = useId().replace(/:/g, '');
   const gold = `free-initial-gold${id}`;
@@ -195,7 +195,7 @@ const PenInitial = ({ letter, tint }: FreeInitialProps) => {
   return (
     <svg
       ref={ref}
-      className={`free-initial free-initial--${tint}${seen ? ' is-writing' : ''}`}
+      className={`free-initial free-initial--${tint}${seen ? ' is-writing' : ''}${still ? ' free-initial--still' : ''}`}
       viewBox={`0 0 ${SQUARE} ${SQUARE}`}
       style={timing(pen, { '--sprig-at': `${pen.sprig.at}s` })}
       aria-hidden="true"

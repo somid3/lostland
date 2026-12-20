@@ -1,7 +1,8 @@
 /* ============================================================
    SourceFooter — one quiet line at the very bottom of every
-   page, under the install panel: "About" and "Download
-   source code". They wrap onto two lines on narrow screens.
+   page, under the install panel, starting at the inline start:
+   the "Lostland" wordmark, "About" and "Download code". They
+   wrap onto two lines on narrow screens.
    Small and grey, like the panel's own notes; it darkens and
    underlines on hover. The page theme recolors it through the
    tokens, and it mirrors itself in right-to-left languages.
@@ -9,12 +10,30 @@
 .source-footer {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  align-items: center;
+  justify-content: flex-start;
   gap: 0 4px;
-  padding: 4px 16px calc(28px + env(safe-area-inset-bottom, 0px));
-  text-align: center;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 4px 24px calc(28px + env(safe-area-inset-bottom, 0px));
   font-size: 12.5px;
   line-height: 1.5;
+}
+/* the wordmark, set like the top bar's (.snav-mark), one size smaller */
+.sf-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-inline-end: 8px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  letter-spacing: -0.01em;
+  color: var(--ink-900);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.sf-brand:hover {
+  color: var(--ink-1000);
 }
 .sf-link {
   display: inline-flex;

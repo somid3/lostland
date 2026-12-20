@@ -150,6 +150,14 @@
   font-size: 11.5px;
   font-variant-numeric: tabular-nums;
 }
+.msearch-btn-n {
+  animation: msearch-pop 260ms var(--ease-out);
+}
+@keyframes msearch-pop {
+  from {
+    transform: scale(1.45);
+  }
+}
 .msearch-btn.is-on .msearch-btn-n {
   background: var(--on-ink);
   color: var(--ink-900);
@@ -458,17 +466,46 @@
 .msearch-done:focus-visible {
   outline-offset: 2px;
 }
-.msearch-basis {
-  grid-column: 1 / -1;
-  margin: 0;
-  padding: 0 16px 12px;
-  color: var(--ink-500);
-  font-size: 12px;
-  line-height: 1.5;
+
+/* wide screens: pointing at another filter, its choices fade in */
+@media (min-width: 640px) {
+  .msearch-options {
+    animation: msearch-fade 160ms var(--ease-out);
+  }
+}
+@keyframes msearch-fade {
+  from {
+    opacity: 0.25;
+  }
+}
+/* narrow screens: a level slides in from the side it lies on */
+@keyframes msearch-forward {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+@keyframes msearch-backward {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
 }
 
 /* ---------- narrow screens: one level at a time ---------- */
 @media (max-width: 639px) {
+  .msearch-panel.is-drilled .msearch-options {
+    animation: msearch-forward 240ms var(--ease-out);
+  }
+  .msearch-panel.is-returned .msearch-fields {
+    animation: msearch-backward 240ms var(--ease-out);
+  }
+  [dir='rtl'] .msearch-panel.is-drilled .msearch-options {
+    animation-name: msearch-backward;
+  }
+  [dir='rtl'] .msearch-panel.is-returned .msearch-fields {
+    animation-name: msearch-forward;
+  }
   .msearch {
     margin-top: 18px;
   }
@@ -508,12 +545,6 @@
   /* one level at a time: no filter is "the open one" in the first */
   .msearch-field.is-active {
     background: transparent;
-  }
-  .msearch-panel:not(.is-drilled) .msearch-basis {
-    display: none;
-  }
-  .msearch-panel:not(.is-drilled) .msearch-foot {
-    padding-bottom: 12px;
   }
   .msearch-field-sum {
     font-size: 12.5px;
@@ -573,8 +604,11 @@
 
 @media (prefers-reduced-motion: reduce) {
   .msearch-sug,
-  .msearch-panel {
-    animation: none;
+  .msearch-panel,
+  .msearch-options,
+  .msearch-fields,
+  .msearch-btn-n {
+    animation: none !important;
   }
   .msearch-box,
   .msearch-btn {

@@ -302,10 +302,6 @@ export const InstallHint = ({ locale }: { locale: Locale }) => {
         </div>
       )}
 
-      {/* Lostland wordmark — transparent PNG; black by default, inverts to
-          white in dark mode (one image works on both themes) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="ih-wordmark" src="/lostland-wordmark.png" alt="Lostland" width={100} height={22} />
     </footer>
   );
 };
