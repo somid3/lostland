@@ -176,14 +176,15 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
       textProps={{ className: lit ? 'is-lit' : undefined, 'data-daily-text': kind }}
       tools={
         <>
-          <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
-            <Icon d={ICON.share} />
-          </button>
+          {/* the song leads the row, filled gold so the eye finds it */}
           {song && (
-            <button type="button" className={`daily-tool${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
+            <button type="button" className={`daily-tool daily-tool--song${logic.songOpen === kind ? ' is-on' : ''}`} aria-haspopup="dialog" aria-label={dict.listen} title={dict.listen} onClick={() => logic.openSong(kind)}>
               <Icon d={ICON.song} />
             </button>
           )}
+          <button type="button" className="daily-tool" aria-label={dict.share} title={dict.share} onClick={() => logic.share(kind)}>
+            <Icon d={ICON.share} />
+          </button>
         </>
       }
       author={text.author}

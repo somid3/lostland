@@ -510,7 +510,7 @@
   align-items: flex-start;
 }
 
-/* card tools: share · song · source (Save is the folding corner, below) */
+/* card tools: song · share · source (Save is the folding corner, below) */
 .daily-tools {
   display: flex;
   gap: 6px;
@@ -541,6 +541,35 @@
   color: var(--on-ink);
   background: var(--ink-900);
   border-color: var(--ink-900);
+}
+/* a song for this text: first in the row, in the gold that marks songs */
+.daily-tool--song {
+  color: var(--gold-700);
+  background: color-mix(in srgb, var(--gold-300) 55%, transparent);
+  border-color: var(--gold-400);
+}
+.daily-tool--song:hover {
+  color: var(--ink-900);
+  background: var(--gold-300);
+}
+.daily-tool--song.is-on {
+  color: var(--paper-50);
+  background: var(--gold-700);
+  border-color: var(--gold-700);
+}
+html[data-theme='dark'] .daily-tool--song {
+  color: var(--gold-300);
+  background: color-mix(in srgb, var(--gold-500) 30%, transparent);
+  border-color: var(--gold-500);
+}
+html[data-theme='dark'] .daily-tool--song:hover {
+  color: var(--paper-50);
+  background: var(--gold-400);
+}
+html[data-theme='dark'] .daily-tool--song.is-on {
+  color: var(--paper-50);
+  background: var(--gold-300);
+  border-color: var(--gold-300);
 }
 
 /* tool row under the hero */
