@@ -43,7 +43,7 @@ export const Saved = ({ locale }: SavedProps) => {
       </header>
 
 
-      {/* the lists: one chip each, the shown one pressed, then a new list */}
+      {/* the lists: one chip each from the start, the shown one pressed; New list at the far end */}
       <div className="saved-lists" role="group" aria-label={dict.listsAria}>
         {logic.tabs.map((tab) => (
           <button
@@ -57,7 +57,7 @@ export const Saved = ({ locale }: SavedProps) => {
             {tab.count > 0 && <span className="daily-count">{tab.count}</span>}
           </button>
         ))}
-        <button type="button" className="daily-chip" onClick={logic.startNew}>
+        <button type="button" className="daily-chip saved-new" onClick={logic.startNew}>
           <Icon d={WORLD_ICON.add} />
           {dict.newList}
         </button>
@@ -86,7 +86,14 @@ export const Saved = ({ locale }: SavedProps) => {
           </button>
         </form>
       ) : (
+        // one row: Print as a devotional, then Rename, then Delete
         <div className="saved-manage">
+          {logic.canPrint && (
+            <Link className="daily-chip saved-print" href={logic.printHref}>
+              <Icon d={PRINTER} />
+              {dict.printDevotional}
+            </Link>
+          )}
           <button type="button" className="saved-link" onClick={logic.startRename}>
             {dict.renameList}
           </button>
@@ -102,15 +109,6 @@ export const Saved = ({ locale }: SavedProps) => {
               {logic.deleteArmed ? dict.confirmDelete : dict.deleteList}
             </button>
           )}
-        </div>
-      )}
-
-      {logic.canPrint && !logic.nameForm && (
-        <div className="saved-print">
-          <Link className="daily-chip" href={logic.printHref}>
-            <Icon d={PRINTER} />
-            {dict.printDevotional}
-          </Link>
         </div>
       )}
 
