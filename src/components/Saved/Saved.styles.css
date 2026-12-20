@@ -1,13 +1,16 @@
 /* Saved — the bookmarks page. Prefix: saved-  (cards reuse daily-*) */
 
 
-/* the lists: chips that wrap, the shown one pressed */
+/* the lists: chips that wrap from the start, the shown one pressed;
+   New list stands apart at the end (the right, or the left in fa and ar) */
 .saved-lists {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 8px;
-  margin: 26px 0 10px;
+  margin: 26px 0 14px;
+}
+.saved-lists .saved-new {
+  margin-inline-start: auto;
 }
 .saved-lists .daily-chip.is-on {
   border-color: var(--ink-900);
@@ -28,9 +31,14 @@
 /* rename / delete the shown list: quiet text buttons under the chips */
 .saved-manage {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 18px;
+  gap: 8px 18px;
   margin: 0 0 18px;
+  /* a hairline across the full width sets the tools apart from the list chips above */
+  padding-top: 14px;
+  border-top: 1px solid var(--line-200);
 }
 .saved-link {
   appearance: none;
@@ -63,13 +71,8 @@
   outline-offset: 2px;
 }
 
-/* Print as a devotional: one chip under the list's tools */
+/* Print as a devotional: a chip, first in the list's row of tools */
 .saved-print {
-  display: flex;
-  justify-content: center;
-  margin: -6px 0 22px;
-}
-.saved-print .daily-chip {
   text-decoration: none;
 }
 .saved-print svg {
