@@ -53,6 +53,22 @@ All state is in plain files, and two fetchers would duplicate work and conflict.
    original venv path in their first line: fetch_meta.py, ytflat.py and beat_batch.py. Fix
    those lines if the venv is somewhere else.
 
+## Where to start
+
+Nothing needs to be worked out by hand. Every job skips what is already done, so starting
+the jobs below picks up exactly where the snapshot stopped:
+
+| Job | Reads its to-do from | Skips what is already in |
+|---|---|---|
+| Metadata fetch | `queue.txt` (highest priority first) | `meta.jsonl`, `meta_errors.tsv` |
+| Channel and playlist listing | the newest `raw/tolist-playlists-*.tsv` and `raw/tolist-channels-*.tsv` | `listed.tsv` |
+| Related videos | `raw/rel-2.txt` | `raw/related.done` |
+| Judging | `judge/in/batch-*.jsonl` | batches that already have `judge/out/batch-*.jsonl` |
+
+First run `scripts/promote.py` once, so that `queue.txt` and the newest `tolist` files are
+current. Then start the fetch, one lister at a time and the related trace, and judge the
+batches waiting in `judge/in/`.
+
 ## The loop
 
 Run everything from the working folder.
@@ -63,8 +79,10 @@ Run everything from the working folder.
    `meta_errors.tsv`, and waits when the queue is empty. Expect about 130 videos a minute.
 2. **List the remaining channels and playlists**, one at a time, in the background:
    `scripts/ytflat.py raw/<file>.tsv 2 > raw/<file>.log 2>&1`
-   The files waiting are the `raw/tolist-*.tsv` files not yet listed (see `listed.tsv`), and
-   `raw/ch-lo-2.tsv`, which was deferred.
+   Each promote.py run writes the complete pending list to a new, time-stamped pair of files.
+   Only the newest `raw/tolist-playlists-*.tsv` and the newest `raw/tolist-channels-*.tsv`
+   are needed; older ones are subsets. URLs already in `listed.tsv` are skipped, so running
+   a file again costs nothing.
 3. **Follow related videos**: `scripts/related.py raw/rel-2.txt 2.5`. It skips ids already in
    `raw/related.done`.
 4. **Promote and triage**, about once an hour:
