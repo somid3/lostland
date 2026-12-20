@@ -1,6 +1,7 @@
 /* ============================================================
    SourceFooter — one quiet line at the very bottom of every
-   page, under the install panel, starting at the inline start:
+   page, under the install panel, centred like the rest of the
+   footer:
    the "Lostland" wordmark, "About" and "Download code". They
    wrap onto two lines on narrow screens.
    Small and grey, like the panel's own notes; it darkens and
@@ -11,7 +12,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 0 4px;
   max-width: 1180px;
   margin: 0 auto;

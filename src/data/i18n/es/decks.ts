@@ -96,7 +96,7 @@ export const esDecks: Record<string, DeckTranslation> = {
   },
   'around-the-world': {
     name: 'Alrededor del Mundo',
-    description: 'Explora juntos la comunidad bahá’í mundial',
+    description: 'Explora juntos la comunidad Bahá’í mundial',
     scoreNoun: 'Aventura',
   },
   'huququllah': {

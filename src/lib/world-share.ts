@@ -1,7 +1,7 @@
 /**
  * The small print under a shared passage (lib/share-card): the copyright
- * notice its source's terms of use ask for, the site the words come from,
- * and Lostland. Pure. World saves it with a passage (bookmark.notice), so
+ * notice its source's terms of use ask for, and the site the words come
+ * from. Pure. World saves it with a passage (bookmark.notice), so
  * Saved shares the passage with the same small print.
  */
 const COPYRIGHT = '© Bahá’í International Community';
@@ -22,5 +22,5 @@ export function shareNotice(url?: string): string {
       /* not a web address: name the library */
     }
   }
-  return `${COPYRIGHT} · ${site} · lostland.com`;
+  return `${COPYRIGHT} · ${site}`;
 }

@@ -96,7 +96,7 @@ export const ptDecks: Record<string, DeckTranslation> = {
   },
   'around-the-world': {
     name: 'Volta ao Mundo',
-    description: 'Explorem juntos a comunidade bahá’í mundial',
+    description: 'Explorem juntos a comunidade Bahá’í mundial',
     scoreNoun: 'Aventura',
   },
   'huququllah': {

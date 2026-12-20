@@ -208,7 +208,7 @@ The site lists a passage's songs most-heard first, so every recording carries on
 
 ## Evidence
 
-Every verified or text-only record names the page that shows the words (`evidence`): `chart` (lyrics under chords), `lyrics`, `quoted-text`, `artist-site`, `listened` (by ear), or `no-lyrics` (a page was read and has none), with a sentence on what it shows and the date it was read. Sources used so far: the descriptions of Bahá'í Blog's Studio Sessions (YouTube and SoundCloud; lyrics with chords, repeats written out), bahá'í song project (lyrics and chords, `||:` repeat marks), artists' own descriptions.
+Every verified or text-only record names the page that shows the words (`evidence`): `chart` (lyrics under chords), `lyrics`, `quoted-text`, `artist-site`, `listened` (by ear), or `no-lyrics` (a page was read and has none), with a sentence on what it shows and the date it was read. Sources used so far: the descriptions of Bahá'í Blog's Studio Sessions (YouTube and SoundCloud; lyrics with chords, repeats written out), Bahá'í song project (lyrics and chords, `||:` repeat marks), artists' own descriptions.
 
 ## What the check proves
 

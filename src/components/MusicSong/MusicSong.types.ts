@@ -1,6 +1,7 @@
 /**
  * MusicSong types — one recording in the Music list.
  */
+import type { ReactNode } from 'react';
 import type { Locale } from '@/i18n/config';
 import type { Song } from '@/data/music';
 import type { SaveCorner } from '@/lib/save-corner';
@@ -13,6 +14,8 @@ export interface MusicSongProps {
   scope?: string;
   /** The song was taken out of a list (Saved keeps it on the page). */
   onUnsaved?: (listId: string) => void;
+  /** Buttons at the start of the bottom row, before share (Saved's up and down). */
+  tools?: ReactNode;
 }
 
 /** A genre / voice / instrument / mood chip. */
@@ -28,6 +31,8 @@ export interface SongChip {
 /** A link to hear the song on its own site. */
 export interface ListenLink {
   url: string;
+  /** The site's own key ('youtube', 'spotify', …). */
+  key: string;
   platform: string;
   label: string;
 }
@@ -58,8 +63,16 @@ export interface MusicSongView {
   heardExact: string | null;
   chips: SongChip[];
   texts: SungTextView[];
+  /** The main way to hear it (YouTube when there is one), beside the title. */
+  primary: ListenLink | null;
+  /** Any other sites it is on, in the row under the card. */
   listen: ListenLink[];
   sources: SourceRow[];
   sourcesOpen: boolean;
   toggleSources: () => void;
+  /** Shares the song's main link (YouTube when it has one, else its first
+   *  site) with the device's share sheet, or copies it where there is none. */
+  share: () => void;
+  /** The link was just copied (for a moment). */
+  copied: boolean;
 }

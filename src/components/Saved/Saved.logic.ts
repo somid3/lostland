@@ -3,7 +3,7 @@
 /**
  * Saved logic — the visitor's saved passages (lib/bookmarks, kept on this
  * device), gathered in lists: which list is shown, making, renaming and
- * deleting lists, moving a passage up or down, and the share
+ * deleting lists, moving a passage or song up or down, and the share
  * sheet for any one passage.
  *
  * The folded corner unsaves a passage from the list shown, but the passage
@@ -57,9 +57,9 @@ export interface SavedLogic {
   items: SavedItem[];
   /** Moves the passage at this place up (-1) or down (+1) in the list shown. */
   move: (index: number, delta: -1 | 1) => void;
-  /** The printable devotional of the list shown (quotes, prayers, stories). */
+  /** The printable devotional of the list shown (passages and songs). */
   printHref: string;
-  /** True if the list shown has anything to print (songs are not printed). */
+  /** True if the list shown has anything to print. */
   canPrint: boolean;
   /** The list shown, which the cards' corners save to and unsave from. */
   currentId: string;
@@ -84,7 +84,7 @@ export interface SavedLogic {
 }
 
 /** The notice of passages saved before it was kept with them (all English). */
-const NOTICE = '© Bahá’í International Community · bahai.org/library · lostland.com';
+const NOTICE = '© Bahá’í International Community · bahai.org/library';
 
 /** A saved passage's language and writing direction (English before languages were kept). */
 export const savedLang = (item: Bookmark) => {
@@ -161,7 +161,7 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
       bookmarks.setOrder(currentId, ids);
     },
     printHref: savedPrintHref(locale, currentId),
-    canPrint: items.some((e) => e.saved && e.item.kind !== 'song'),
+    canPrint: items.some((e) => e.saved),
     currentId,
     keep: (item) => setUnsaved((list) => [...list.filter((u) => !(u.list === currentId && keyOf(u.item) === keyOf(item))), { item, list: currentId }]),
     nameForm,

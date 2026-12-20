@@ -5,7 +5,7 @@
  * plays; its sound chips (inferred ones marked); the text it sings; where
  * to hear it; and, behind the (i), every page each fact came from.
  */
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { MUSIC_TEXTS } from '@/data/music';
 import type { Song, SoundField } from '@/data/music';
 import { soundName } from '@/data/music/names';
@@ -123,8 +123,19 @@ function sourcesOf(song: Song, locale: Locale): SourceRow[] {
   return rows;
 }
 
+/** The song's main link, as its main button: YouTube when it is there. */
+export const mainLinkOf = (song: Song): string | null =>
+  (song.links.find((l) => l.platform === 'youtube') ?? song.links[0])?.url ?? null;
+
 export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, onUnsaved?: (listId: string) => void): MusicSongView {
   const [sourcesOpen, setSourcesOpen] = useState(false);
+  // the link was just copied: the share button says so for a moment
+  const [copied, setCopied] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const t = window.setTimeout(() => setCopied(false), 2000);
+    return () => window.clearTimeout(t);
+  }, [copied]);
   const entry = useMemo(() => songBookmark(song), [song]);
   const save = useSaveCorner(entry, { locale, scope, onUnsaved });
   const view = useMemo(() => {
@@ -143,16 +154,20 @@ export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, on
       label: MUSIC_TEXTS[t.own ?? t.key]?.label ?? t.key,
       url: t.url,
     }));
-    const listen: ListenLink[] = song.links.map((l) => {
+    const links: ListenLink[] = song.links.map((l) => {
       const platform = PLATFORM_NAMES[l.platform] ?? new URL(l.url).hostname.replace(/^www\./, '');
-      return { url: l.url, platform, label: dict.listenOn.replace('{platform}', platform) };
+      return { url: l.url, key: l.platform, platform, label: dict.listenOn.replace('{platform}', platform) };
     });
+    /* the main button: YouTube when the song is there, else its first site */
+    const primary = links.find((l) => l.key === 'youtube') ?? links[0] ?? null;
+    const listen = links.filter((l) => l !== primary);
     return {
       meta,
       heard: song.popularity != null ? dict.heard.replace('{n}', compact(locale, song.popularity)) : null,
       heardExact: song.popularity != null ? dict.heard.replace('{n}', exact(locale, song.popularity)) : null,
       chips: chipsOf(song, locale),
       texts,
+      primary,
       listen,
       sources: sourcesOf(song, locale),
     };
@@ -163,5 +178,19 @@ export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, on
     save,
     sourcesOpen,
     toggleSources: useCallback(() => setSourcesOpen((o) => !o), []),
+    copied,
+    share: () => {
+      const url = mainLinkOf(song);
+      if (!url) return;
+      if (typeof navigator.share === 'function') {
+        // closing the sheet without sharing rejects: nothing to do then
+        navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {});
+        return;
+      }
+      navigator.clipboard?.writeText(url).then(
+        () => setCopied(true),
+        () => {},
+      );
+    },
   };
 }

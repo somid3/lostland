@@ -48,12 +48,12 @@
   {
     "id": "bahai-song-project-morning-prayer",
     "title": "Morning Prayer",
-    "artist": "bahá'í song project",
+    "artist": "Bahá'í song project",
     "year": 2023,
     "yearBasis": "first upload on YouTube",
     "lang": "en",
     "links": [
-      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "by": "bahá'í song project", "count": {"metric": "views", "n": 3071, "read": "2026-12-12"}}
+      {"platform": "youtube", "url": "https://www.youtube.com/watch?v=TraNZgVIFxA", "by": "Bahá'í song project", "count": {"metric": "views", "n": 3071, "read": "2026-12-12"}}
     ],
     "popularity": 3071,
     "texts": [

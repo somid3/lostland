@@ -27,6 +27,11 @@
  *
  * Backspace in the empty box removes the last chip. A press outside closes
  * whatever is open.
+ *
+ * While nothing is chosen or typed, a row of a few filters to try hangs
+ * under the box: the commonest choice of each of a few filters (the
+ * visitor's own language first, when songs are sung in it). Pressing one
+ * adds it, flying in like a ticked choice.
  */
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ChangeEvent, KeyboardEvent, PointerEvent, RefObject } from 'react';
@@ -35,13 +40,15 @@ import type { FilterField, FilterOption, FilterSection, MusicLogic } from '@/com
 import type { Locale } from '@/i18n/config';
 import { readingLanguage } from '@/lib/daily-reading';
 import { useRecentLanguages } from '@/lib/recent-languages';
-import type { MusicSearchLogic } from './MusicSearch.types';
+import type { MusicSearchLogic, TryChoice } from './MusicSearch.types';
 
 const SECTIONS: FilterSection[] = ['sound', 'words', 'recording'];
 /** Filters found by typing only, never listed with checkboxes. */
 const TYPED_ONLY: FilterField[] = ['text'];
 /** A list longer than this gets a field to narrow it. */
 const NARROW_FROM = 10;
+/** The filters the "Try" row offers one choice of, in its order. */
+const TRY_FIELDS: FilterField[] = ['author', 'text', 'lang', 'voices', 'artist'];
 /** From this width the Filters list shows both sides at once (as the CSS does). */
 const WIDE = '(min-width: 640px)';
 
@@ -160,6 +167,26 @@ export function useMusicSearchLogic(music: MusicLogic, locale: Locale): MusicSea
     () => [locale, ...(reading ? [reading] : []), ...recentUi, ...recentReading].map((c) => c.toLowerCase()),
     [locale, reading, recentUi, recentReading],
   );
+  /* the "Try" row: the commonest real choice of each of a few filters */
+  const tries = useMemo<TryChoice[]>(() => {
+    const out: TryChoice[] = [];
+    for (const f of TRY_FIELDS) {
+      const group = music.groups.find((g) => g.field === f);
+      const usable = (group?.options ?? []).filter((o) => !o.unknown && !o.disabled && o.count > 0);
+      const best =
+        /* language: the first of the visitor's own that songs are sung in */
+        (f === 'lang'
+          ? mine
+              .map((c) => usable.find((o) => o.value.toLowerCase() === c || o.value.toLowerCase().split('-')[0] === c.split('-')[0]))
+              .find(Boolean)
+          : undefined) ??
+        [...usable].sort((a, b) => b.count - a.count)[0];
+      if (group && best) out.push({ field: f, value: best.value, label: best.label, fieldLabel: group.label });
+    }
+    return out;
+  }, [music.groups, mine]);
+  const showTries = tries.length > 0 && music.chips.length === 0 && !music.searchText && !open;
+
   const canNarrow = active.options.length > NARROW_FROM;
   const options = useMemo(() => {
     const words = fold(narrow).split(/\s+/).filter(Boolean);
@@ -443,5 +470,6 @@ export function useMusicSearchLogic(music: MusicLogic, locale: Locale): MusicSea
     setHighlighted,
     removeChip,
     tickOption,
+    tries: showTries ? tries : [],
   };
 }

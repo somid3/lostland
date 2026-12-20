@@ -68,7 +68,7 @@ By language sung: English 109, Arabic 5, Persian 6, Spanish 8, French 6, zu 2, x
 | 56 | [هل من مفرج غير الله (Remover of difficulties)](#r56) — Bahaiism | Arabic | text-only | high | 40,545 | pending |
 | 57 | [The Light Of Unity (English)](#r57) — Luke Slott | English | text-only | medium | 33,658 | pending |
 | 58 | [La Plume du Très-Haut (The Pen of the Most High)](#r58) — Gus, Emma & Edelo | French | not-verified | high (text-not-held) | 33,579 | pending |
-| 59 | [Kuna Mtu](#r59) — bahá'í song project | Swahili | not-verified | high (text-not-held) | 32,449 | pending |
+| 59 | [Kuna Mtu](#r59) — Bahá'í song project | Swahili | not-verified | high (text-not-held) | 32,449 | pending |
 | 60 | [Prayer for the Departed](#r60) — Naseem Bahraini | English | text-only | high | 31,609 | pending |
 | 61 | [O fils de l'Esprit](#r61) — Nicolas & Louis | French | not-verified | high (text-not-held) | 30,087 | pending |
 | 62 | [Turn Thy Face](#r62) — Luke Slott | English | text-only | high | 29,790 | pending |
@@ -154,7 +154,7 @@ By language sung: English 109, Arabic 5, Persian 6, Spanish 8, French 6, zu 2, x
 | 142 | [The Hidden Words of Bahá’u’lláh: Arabic 64](#r142) — Dan Haug | English | text-only | high | 434 | pending |
 | 143 | [The Hidden Words of Bahá’u’lláh: Arabic 55](#r143) — Dan Haug | English | text-only | high | 406 | pending |
 | 144 | [My First Counsel](#r144) — Cynthia Norris | English | verified | high | 3,500 | pending |
-| 145 | [Morning Prayer](#r145) — bahá'í song project | English | verified | medium (repeat-marks) | 3,071 | pending |
+| 145 | [Morning Prayer](#r145) — Bahá'í song project | English | verified | medium (repeat-marks) | 3,071 | pending |
 | 146 | [Ordain for Me](#r146) — Ali Youssefi | English | verified | high | 37,272 | pending |
 | 147 | [The Hidden Words of Bahá’u’lláh: Arabic 15](#r147) — Dan Haug | English | text-only | high | 237 | pending |
 | 148 | [Make Mention of Me / Love Me that I May Love Thee](#r148) — Goleta, Kingsley, Sonya, Mesbah & Danika | English | verified | medium (repeat-marks) | 3,004 | pending |
@@ -1469,11 +1469,11 @@ Sources: [youtube.com](https://www.youtube.com/playlist?list=PLeKEuVXQmYcR0xvBLz
 _No sung words recorded: nothing to show._
 
 <a id="r59"></a>
-## 59. Kuna Mtu — bahá'í song project
+## 59. Kuna Mtu — Bahá'í song project
 
 Swahili, 2017 — first upload on YouTube · **not-verified** · confidence high · review: pending
 
-Listen: [YouTube](https://www.youtube.com/watch?v=xtnS-cye3YM) (bahá'í song project)
+Listen: [YouTube](https://www.youtube.com/watch?v=xtnS-cye3YM) (Bahá'í song project)
 
 Heard: YouTube 32,449 views (read 2026-12-12)
 
@@ -3297,11 +3297,11 @@ Sources: Daily's song list: src/data/daily-songs.ts (branch claude/daily-multili
 6. O Son of Spirit! ×3
 
 <a id="r145"></a>
-## 145. Morning Prayer — bahá'í song project
+## 145. Morning Prayer — Bahá'í song project
 
 English, 2023 — first upload on YouTube · **verified** · confidence medium · review: pending · live in Daily
 
-Listen: [YouTube](https://www.youtube.com/watch?v=TraNZgVIFxA) (bahá'í song project)
+Listen: [YouTube](https://www.youtube.com/watch?v=TraNZgVIFxA) (Bahá'í song project)
 
 Heard: YouTube 3,071 views (read 2026-12-12)
 

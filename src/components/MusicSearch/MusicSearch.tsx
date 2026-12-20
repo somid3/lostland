@@ -143,6 +143,28 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
         )}
       </div>
 
+      {logic.tries.length > 0 && (
+        <div className="msearch-try" role="group" aria-label={dict.tryLabel}>
+          <span className="msearch-try-word" aria-hidden="true">
+            {dict.tryWord}
+          </span>
+          {logic.tries.map((t) => (
+            <button
+              key={`${t.field}:${t.value}`}
+              type="button"
+              className="msearch-try-chip"
+              title={`${t.fieldLabel}: ${t.label}`}
+              aria-label={`${t.fieldLabel}: ${t.label}`}
+              onClick={(e) => logic.tickOption(e.currentTarget, t.field, t.value, true)}
+            >
+              <span className="msearch-try-name" dir="auto">
+                {t.label}
+              </span>
+            </button>
+          ))}
+        </div>
+      )}
+
       {logic.open && (
         <div
           id={logic.panelId}

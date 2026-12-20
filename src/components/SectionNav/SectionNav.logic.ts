@@ -54,11 +54,11 @@ export function sectionLinks(
       href: musicHref(locale),
       isActive: active === 'music',
     },
+    {
+      id: 'saved',
+      label: dict.daily.saved,
+      href: savedHref(locale),
+      isActive: active === 'saved',
+    },
   ];
-}
-
-/** Saved — the visitor's own passages, a section of its own that sits at
- *  the bar's end beside the light/dark button and the language menu. */
-export function savedLink(locale: Locale, active: SectionId, dict: Dictionary): SectionLink {
-  return { id: 'saved', label: dict.daily.saved, href: savedHref(locale), isActive: active === 'saved' };
 }

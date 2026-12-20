@@ -8,6 +8,7 @@
  * holds one more on a card. A hummingbird hovers above, only for the eye.
  * Rendering only (logic in MusicBirds.logic.ts).
  */
+import { Fragment } from 'react';
 import { useMusicBirdsLogic } from './MusicBirds.logic';
 import type { MusicBirdsProps } from './MusicBirds.types';
 import './MusicBirds.styles.css';
@@ -99,6 +100,35 @@ export const MusicBirds = ({ locale, title, hideTitle, onShow }: MusicBirdsProps
   const logic = useMusicBirdsLogic(locale, onShow);
   if (!logic.birds.length) return null;
   const monkey = logic.monkey;
+  // a monkey hanging from the branch by its tail, holding one more song on a card
+  const monkeyEl = monkey && (
+    <li
+      className={`mbird-end${monkey.song && logic.flying === monkey.song.id ? ' is-flying' : ''}`}
+      style={monkey.style}
+      aria-hidden={monkey.song ? undefined : true}
+    >
+      <svg className="mbird-branch" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
+        <path d={monkey.branch} />
+      </svg>
+      <span className="mbird-monkey">
+        <MonkeyHook />
+        <span className="mbird-monkey-reach" aria-hidden="true" />
+        {monkey.song ? (
+          <button
+            type="button"
+            className="mbird-monkey-btn"
+            aria-label={monkey.song.label}
+            onClick={() => monkey.song && logic.pick(monkey.song.id)}
+          >
+            <MonkeyArt />
+            <Tag title={monkey.song.title} artist={monkey.song.artist} heard={monkey.song.heard} held />
+          </button>
+        ) : (
+          <MonkeyArt />
+        )}
+      </span>
+    </li>
+  );
 
   return (
     <section className="mbirds" aria-label={title}>
@@ -113,61 +143,36 @@ export const MusicBirds = ({ locale, title, hideTitle, onShow }: MusicBirdsProps
           </span>
         </span>
         <ul className="mbirds-branch">
-          {logic.birds.map((b) => (
-            <li
-              key={b.id}
-              className={`mbird${b.facesBack ? ' faces-back' : ''}${logic.flying === b.id ? ' is-flying' : ''}`}
-              style={b.style}
-            >
-              <svg className="mbird-branch" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
-                <path d={b.branch} />
-              </svg>
-              <button type="button" className="mbird-btn" aria-label={b.label} onClick={() => logic.pick(b.id)}>
-                <span className="mbird-perch">
-                  {/* it sings while pointed at or focused */}
-                  <span className="mbird-notes" aria-hidden="true">
-                    <span>♪</span>
-                    <span>♫</span>
-                    <span>♪</span>
+          {/* three birds, the monkey, then two birds */}
+          {logic.birds.map((b, i) => (
+            <Fragment key={b.id}>
+              {monkey && i === monkey.at && monkeyEl}
+              <li
+                className={`mbird${b.facesBack ? ' faces-back' : ''}${logic.flying === b.id ? ' is-flying' : ''}`}
+                style={b.style}
+              >
+                <svg className="mbird-branch" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
+                  <path d={b.branch} />
+                </svg>
+                <button type="button" className="mbird-btn" aria-label={b.label} onClick={() => logic.pick(b.id)}>
+                  <span className="mbird-perch">
+                    {/* it sings while pointed at or focused */}
+                    <span className="mbird-notes" aria-hidden="true">
+                      <span>♪</span>
+                      <span>♫</span>
+                      <span>♪</span>
+                    </span>
+                    <span className="mbird-bob">
+                      <BirdArt />
+                    </span>
                   </span>
-                  <span className="mbird-bob">
-                    <BirdArt />
-                  </span>
-                </span>
-                <Tag title={b.title} artist={b.artist} heard={b.heard} />
-              </button>
-            </li>
+                  <Tag title={b.title} artist={b.artist} heard={b.heard} />
+                </button>
+              </li>
+            </Fragment>
           ))}
-          {/* the branch's far end, and a monkey hanging from it by its tail,
-              holding one more song on a card */}
-          {monkey && (
-            <li
-              className={`mbird-end${monkey.song && logic.flying === monkey.song.id ? ' is-flying' : ''}`}
-              style={monkey.style}
-              aria-hidden={monkey.song ? undefined : true}
-            >
-              <svg className="mbird-branch" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
-                <path d={monkey.branch} />
-              </svg>
-              <span className="mbird-monkey">
-                <MonkeyHook />
-                <span className="mbird-monkey-reach" aria-hidden="true" />
-                {monkey.song ? (
-                  <button
-                    type="button"
-                    className="mbird-monkey-btn"
-                    aria-label={monkey.song.label}
-                    onClick={() => monkey.song && logic.pick(monkey.song.id)}
-                  >
-                    <MonkeyArt />
-                    <Tag title={monkey.song.title} artist={monkey.song.artist} heard={monkey.song.heard} held />
-                  </button>
-                ) : (
-                  <MonkeyArt />
-                )}
-              </span>
-            </li>
-          )}
+          {/* fewer birds than its place: it hangs after them all */}
+          {monkey && monkey.at >= logic.birds.length && monkeyEl}
         </ul>
       </div>
     </section>

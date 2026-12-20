@@ -97,7 +97,7 @@ export const srDecks: Record<string, DeckTranslation> = {
   },
   'around-the-world': {
     name: 'Oko sveta',
-    description: 'Zajedno istražite svetsku bahai zajednicu',
+    description: 'Zajedno istražite svetsku Bahai zajednicu',
     scoreNoun: 'Putovanje',
   },
   'huququllah': {

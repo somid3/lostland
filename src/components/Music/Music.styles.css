@@ -155,6 +155,8 @@
 
 .music-list {
   display: grid;
+  /* the column's width, never a long title's: it ends in … instead */
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   margin: 0;
   padding: 0;

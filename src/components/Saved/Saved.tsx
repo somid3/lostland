@@ -134,12 +134,19 @@ export const Saved = ({ locale }: SavedProps) => {
               </button>
             </>
           );
-          // a song: its card from Music, whose corner saves the same way
+          // a song: its card from Music, whose corner saves the same way,
+          // with the same up and down (its card brings share and the (i))
           if (entry.item.kind === 'song') {
             const song = logic.songOf(entry.item);
             return song ? (
               <div key={entry.key} className="saved-song">
-                <MusicSong song={song} locale={locale} scope={logic.currentId} onUnsaved={() => logic.keep(entry.item)} />
+                <MusicSong
+                  song={song}
+                  locale={locale}
+                  scope={logic.currentId}
+                  onUnsaved={() => logic.keep(entry.item)}
+                  tools={moves}
+                />
               </div>
             ) : null;
           }
