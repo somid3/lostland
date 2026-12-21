@@ -102,6 +102,23 @@ for name in out:
         elif PREVIEW.search(r.get('title') or ''): why['dropped: preview']+=1
         else: keep.append(r)
     out[name]=keep
+# the owner, 2026-12-21: a video stays only if it has an audience: 50+ likes, or 10+ comments, or over 1,000
+# views (numbers as captured in meta.jsonl). Videos the owner added by hand are exempt.
+pop={}
+for l in open(ROOT+'/meta.jsonl',encoding='utf8'):
+    try: d=json.loads(l)
+    except Exception: continue
+    pop[d.get('id')]=((d.get('like_count') or 0),len(d.get('comments') or []),(d.get('view_count') or 0))
+hand=set()
+if os.path.exists(inc_path):
+    hand={r['video_id'] for r in csv.DictReader(open(inc_path,encoding='utf8'),delimiter='\t')}
+for name in out:
+    keep=[]
+    for r in out[name]:
+        li,co,vi=pop.get(r['video_id'],(0,0,0))
+        if r['video_id'] in hand or li>=50 or co>=10 or vi>1000: keep.append(r)
+        else: why['dropped: small audience']+=1
+    out[name]=keep
 os.makedirs(ROOT+'/site',exist_ok=True)
 for name,L in (('songs.tsv',out['songs']),('meditation-allahuabha.tsv',out['meditation'])):
     with open(ROOT+'/site/'+name+'.tmp','w',encoding='utf8',newline='') as f:
