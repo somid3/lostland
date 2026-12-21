@@ -1,20 +1,26 @@
 /**
- * Painted month scenes: the 19 Bahá'í months and Ayyám-i-Há.
- *
- * Each scene is a landscape for its month's name and season, drawn with the
- * kit in feast-painted-kit.mjs. A scene gives day colours only; the kit
- * makes the night. Daily's banner shows the middle of the tall picture
- * (about y 170 to 310 on a desktop), so the life of each scene sits there.
+ * Month scenes: the 19 Bahá'í months and Ayyám-i-Há.
  *
  *   paintFeast('feast-baha', false)  → the day SVG
  *   paintFeast('feast-baha', true)   → the night SVG
+ *
+ * The scenes the site shows are drawn elsewhere, in the style the owner chose
+ * on 2026-12-21 (the land leads, the month's virtue is worked into it, no
+ * animals): Masá'il and Sharaf in feast-between.mjs, every other month in
+ * feast-virtues.mjs. `paintFeast` hands each month to the file that draws it.
+ *
+ * FEAST_SCENES below still lists every month, and its `draw` functions are the
+ * earlier painted landscapes (with birds and butterflies), drawn with the kit
+ * in feast-painted-kit.mjs. They are kept for reference and are not used.
  */
 import { makeKit } from './feast-painted-kit.mjs';
+import { makeCute } from './feast-painted-cute.mjs';
+import { paintBetween } from './feast-between.mjs';
+import { VIRTUE_IDS, paintVirtue } from './feast-virtues.mjs';
 
 const SPRING = ['#cfe8c0', '#b5dd9c', '#9bd183', '#84c56f', '#6fb45f'];
 const SUMMER = ['#c4e6a8', '#a3d87f', '#86c968', '#6fb957', '#5aa84c'];
 const AUTUMN = ['#e8e4a4', '#d6d47e', '#c0c766', '#a7b856', '#90a74b'];
-const SNOW = ['#fff8f2', '#f6f1f6', '#e9eef8', '#dbe6f4', '#cfdcf0'];
 const BLOOM = ['#f9b4c8', '#fdd0dc', '#f590ae'];
 const FALL1 = ['#f29a4a', '#f8c15c', '#e8763f'];
 const FALL2 = ['#e9b949', '#f6dc7a', '#e59a3c'];
@@ -339,48 +345,70 @@ export const FEAST_SCENES = {
     },
   },
 
-  /* 15 Masá'il, Questions: a path winding on through the first snow, under a rosy dawn. */
+  /* 15 Masá'il, Questions: a still lake between snowy hills; where a snowflake touches the
+   * water a ring widens and fades. The scene is version 4 in feast-between.mjs (`paint`).
+   * `draw` is the earlier valley with the bunny and the owl, kept but not used. */
   'feast-masail': {
     title: "Masá'il · Questions",
+    paint: (night) => paintBetween('masail', 4, night, 'feast-masail'),
     sky: ['#cfe4f6', '#f6e6ee', '#ffd9cf', '#ffc7b0'],
     draw: (k) => {
-      const holly = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="-5" rx="13" ry="8" fill="${k.c('#4f9f62')}"/><ellipse cx="-4" cy="-8" rx="7" ry="4" fill="${k.c('#ffffff')}" opacity=".8"/>${[[-6, -3], [2, -1], [7, -6], [-1, -9]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="2.2" fill="${k.c('#e0485e')}"/>`).join('')}</g>`;
-      return `${k.stars()}${k.sun(84, 226, { r: 26, rays: 18, halo: 110, nightAt: [84, 200] })}
-      ${k.cloud(210, 170, 0.9, 5, '#fff1ee')}${k.cloud(268, 214, 0.6, 14, '#fff1ee')}
-      ${H(k, SNOW, 0, 258, 9, 1.3)}
-      ${k.birds([[150, 196, 0.8, '#d8404f', 50], [226, 220, 0.65, '#d8404f', 58], [40, 180, 0.6, '#d8404f', 64]])}
-      ${[[20, 282, 0.9], [44, 286, 0.7], [250, 282, 0.95], [276, 286, 0.75], [212, 284, 0.6]].map(([x, y, s], i) => k.pine(x, y, s, i % 2 ? '#4f9f62' : '#3f8f58', true, i)).join('')}
-      ${H(k, SPRING, 1, 280, 7, 3.2)}
-      ${k.hill(296, 6, 5.4, '#fdfaf6', '#e9eef8')}
-      <path d="M150 292 C128 304 190 314 168 332 C140 356 232 372 196 404 C170 430 120 452 136 480 L214 480 C196 452 262 428 250 400 C238 372 186 352 198 332 C208 314 164 304 158 292Z" fill="${k.grad(k.c('#f6dcc0'), k.c('#e9c49c'))}"/>
-      ${k.pine(70, 330, 1.3, '#3f8f58', true, 1)}${k.pine(104, 322, 0.9, '#4f9f62', true, 2)}${k.pine(244, 328, 1.4, '#4f9f62', true, 0)}
-      ${holly(124, 356, 1)}${holly(232, 378, 1.1)}${holly(46, 398, 1.3)}${holly(278, 440, 1.4)}${holly(96, 454, 1.5)}
-      ${[[30, 356], [270, 350], [150, 420], [60, 446]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="22" ry="5" fill="${k.c('#9bd183')}" opacity=".7"/>`).join('')}
-      ${k.meadow(26, 340, 476, ['#ffffff', '#f47f9a'], (x, y) => Math.abs(x - 180) < 50)}
-      ${k.fall(10, 'snow', ['#ffffff'], 170, 330)}${k.fireflies(12)}`;
+      const q = makeCute(k), N = k.N;
+      const onPath = (x) => Math.abs(x - 184) < 52;
+      const tracks = Array.from({ length: 8 }, (_, i) => [104 - i * 11, 250 + i * 6.4]).map(([x, y], i) => `<ellipse cx="${k.f(x)}" cy="${k.f(y - 1.4)}" rx="${k.f(1.5 + i * 0.12)}" ry="${k.f(1 + i * 0.08)}" fill="${N ? '#5562b0' : '#c3cdee'}"/><ellipse cx="${k.f(x + 3.6)}" cy="${k.f(y + 1.2)}" rx="${k.f(1.5 + i * 0.12)}" ry="${k.f(1 + i * 0.08)}" fill="${N ? '#5562b0' : '#c3cdee'}"/>`).join('');
+      return `${k.stars()}${k.sun(80, 224, { r: 26, halo: 110, nightAt: [80, 198] })}
+      ${k.cloud(196, 172, 0.9, 5, '#fff1ee')}${k.cloud(150, 136, 0.7, 14, '#fff1ee')}${k.cloud(36, 160, 0.6, 9, '#fff1ee')}
+      ${q.flock([[150, 204, 0.85, '#ee5a63', 50], [44, 190, 0.7, '#ee5a63', 60], [196, 222, 0.6, '#f08a4b', 66, '#fff0c4']])}
+      ${q.land('M-10 250 Q40 230 100 246 Q150 258 204 240 Q262 224 310 242 V480 H-10Z', N ? '#8f9ad6' : '#fdeff0', N ? '#7480c4' : '#f0e2f0')}
+      ${[[72, 242, 0.5], [6, 251, 0.55], [186, 247, 0.5], [206, 242, 0.6]].map(([x, y, s], i) => q.puffPine(x, y, s, i % 2 ? '#5fb383' : '#4fa377', i)).join('')}
+      ${q.land('M-10 266 C30 262 70 246 122 241 C170 237 210 262 250 262 C275 262 295 256 310 252 V480 H-10Z', q.sn(0), q.sn(2))}
+      <path d="M314 222 Q270 238 218 230" stroke="${k.c('#8a5a3c')}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M276 233 q-8 12 -22 13" stroke="${k.c('#8a5a3c')}" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M312 220 Q270 235.4 224 228" stroke="${q.sn(0)}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      ${[[252, 248], [257, 250.4], [249, 252.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" fill="${k.c('#ee5a70')}"/><circle cx="${x - 0.7}" cy="${y - 0.7}" r=".7" fill="#fff" opacity=".7"/>`).join('')}
+      ${q.owl(256, 231, 1, { asleep: !N })}${q.tweet(232, 229.4, 0.9, '#ee5a63', { flip: true, asleep: N, d: 1.4 })}
+      ${q.puffPine(24, 274, 0.95, '#4fa377', 1)}${q.puffPine(50, 282, 1.25, '#5fb383', 2)}${q.puffPine(288, 298, 1.15, '#5fb383', 0)}
+      ${tracks}${q.bunny(122, 243, 0.88, { asleep: N })}
+      <path d="M160 242 C146 256 196 276 176 304 C150 334 236 356 204 392 C180 422 126 448 140 480 L222 480 C202 452 264 428 252 398 C240 368 190 344 202 318 C214 294 180 268 171 243Z" fill="${k.grad(N ? '#b3a0c6' : '#f8e0c6', N ? '#8d79ac' : '#ecc9a2')}"/>
+      ${q.puffPine(84, 336, 1.5, '#4fa377', 1)}${q.puffPine(256, 346, 1.7, '#5fb383', 0)}${q.puffPine(36, 352, 1.1, '#5fb383', 3)}
+      ${q.berryBush(128, 356, 1)}${q.berryBush(240, 384, 1.1)}${q.berryBush(282, 446, 1.4)}${q.berryBush(40, 420, 1.3)}
+      ${q.bunny(98, 462, 0.9, { flip: true, asleep: N, fur: '#f3dcc4', d: 3 })}
+      ${q.shade(98, 476, 56, 6)}${q.land('M46 476 Q56 451 98 449 Q140 451 150 476 Q98 484 46 476Z', q.sn(0), q.sn(1), { crest: false })}
+      ${k.meadow(22, 330, 476, ['#ffffff', '#f8a3b6'], onPath)}
+      ${[[60, 300, 0.7, 0], [150, 420, 0.8, 1.2], [268, 320, 0.6, 2.2], [30, 380, 0.7, 3], [226, 436, 0.8, 0.6]].map(([x, y, s, d]) => q.sparkle(x, y, s, d)).join('')}
+      ${k.fall(12, 'snow', ['#ffffff'], 170, 330)}${k.fireflies(8)}`;
     },
   },
 
-  /* 16 Sharaf, Honour: a golden sunset on snow; at night the northern lights. */
+  /* 16 Sharaf, Honour: a row of tall trees on a ridge against the last light, the tallest at
+   * the centre, each with a column of light going on above it; at night, the moon behind the
+   * tallest. The scene is version 4 in feast-between.mjs (`paint`).
+   * `draw` is the earlier valley with the fawn and the fox cub, kept but not used. */
   'feast-sharaf': {
     title: 'Sharaf · Honour',
+    paint: (night) => paintBetween('sharaf', 4, night, 'feast-sharaf'),
     sky: ['#bcd8f2', '#f3e3ea', '#ffd6b0', '#ffbf7a'],
     nightSky: ['#10204a', '#1d3a6a', '#2c5a84', '#4a7a94'],
-    draw: (k) => `${k.night(`<g class="shim">${[['#7df0c0', 150, 0], ['#a0f0a0', 176, 2], ['#f09ad8', 204, 4]].map(([col, y, d]) => `<path style="animation-delay:-${d}s" d="M-10 ${y} Q60 ${y - 40} 130 ${y - 8} T310 ${y - 30} V${y + 16} Q230 ${y + 6} 150 ${y + 26} T-10 ${y + 34}Z" fill="${col}" opacity=".2"/>`).join('')}</g>`)}
-      ${k.stars(60, 240)}${k.sun(150, 250, { r: 30, rays: 22, halo: 124, moon: 'crescent', nightAt: [226, 206] })}
-      ${k.cloud(50, 190, 0.9, 5, '#ffe9d6')}${k.cloud(254, 176, 0.8, 14, '#ffe9d6')}
-      ${k.peak(46, 290, 150, 64, '#c9c2e6')}${k.peak(260, 290, 160, 70, '#c2bce4')}
-      ${k.birds([[60, 214, 0.75, '#e2647a', 54], [226, 226, 0.6, '#7d6fd0', 60], [150, 186, 0.55, '#f0a03c', 66]])}
-      ${k.hill(272, 7, 0.8, '#fff3ea', '#ffe6d6')}
-      ${[[22, 290, 0.9], [48, 294, 0.7], [254, 292, 0.95], [280, 296, 0.7]].map(([x, y, s], i) => k.pine(x, y, s, i % 2 ? '#4f9f62' : '#3f8f58', true, i)).join('')}
-      ${k.hill(290, 6, 2.9, '#fff6ee', '#f3e2dc')}
-      ${k.water('M86 318 C86 304 214 304 214 318 C214 334 86 334 86 318Z', '#ffe2b8', '#f6c4a0', 'M110 316 q12 4 24 0 M160 324 q14 4 28 0')}
-      ${H(k, SPRING, 2, 338, 6, 4.4)}
-      ${k.hill(366, 6, 1.5, '#fffaf4', '#e9eaf6')}
-      ${k.pine(36, 392, 1.6, '#3f8f58', true, 1)}${k.pine(84, 380, 1.1, '#4f9f62', true, 2)}${k.pine(264, 394, 1.7, '#4f9f62', true, 0)}${k.pine(216, 382, 1, '#3f8f58', true, 3)}
-      ${[[130, 420], [176, 446], [110, 462], [220, 430]].map(([x, y], i) => `<path class="tw" style="animation-delay:-${i}s" transform="translate(${x} ${y}) scale(.7)" d="M0 -6 L1.4 -1.4 6 0 1.4 1.4 0 6 -1.4 1.4 -6 0 -1.4 -1.4Z" fill="${k.N ? '#fff6d8' : '#ffd98a'}"/>`).join('')}
-      ${k.meadow(20, 340, 362, ['#f47f9a', '#ffffff', '#ffc24d'])}
-      ${k.fall(8, 'snow', ['#ffffff'], 170, 320)}${k.fireflies(10)}`,
+    draw: (k) => {
+      const q = makeCute(k), N = k.N;
+      const warm = (d, n) => (N ? n : d);
+      return `${k.night(`<g class="shim">${[['#7df0c0', 150, 0], ['#a0f0a0', 176, 2], ['#f09ad8', 204, 4]].map(([col, y, d]) => `<path style="animation-delay:-${d}s" d="M-10 ${y} Q60 ${y - 40} 130 ${y - 8} T310 ${y - 30} V${y + 16} Q230 ${y + 6} 150 ${y + 26} T-10 ${y + 34}Z" fill="${col}" opacity=".2"/>`).join('')}</g>`)}
+      ${k.stars(60, 240)}${k.sun(150, 236, { r: 30, halo: 124, moon: 'crescent', nightAt: [226, 200] })}
+      ${k.cloud(50, 188, 0.9, 5, '#ffe9d6')}${k.cloud(250, 172, 0.8, 14, '#ffe9d6')}
+      ${q.softPeak(40, 290, 150, 74, '#c9c2e6', '#ecd0dc')}${q.softPeak(264, 290, 160, 82, '#c2bce4', '#ecd0dc')}
+      ${q.flock([[70, 206, 0.8, '#f08a4b', 54, '#fff0c4'], [214, 192, 0.65, '#8f7fd8', 62, '#ece6fb']])}
+      ${q.land('M-10 270 C30 266 80 250 138 245 C186 241 214 266 256 266 C280 266 296 260 310 256 V480 H-10Z', warm('#fff8f1', '#ccd3f7'), warm('#fbe2d4', '#8c98d8'))}
+      ${q.puffPine(20, 280, 1, '#4fa377', 1)}${q.puffPine(44, 290, 0.75, '#5fb383', 2)}${q.puffPine(284, 282, 1.05, '#5fb383', 0)}
+      ${q.fawn(138, 247, 0.95, { rider: q.tweet(-5, -24.4, 0.8, '#6fa8e8', { belly: '#e6f1fd', asleep: N, d: 1.6 }) })}${q.fox(238, 267, 0.85, { asleep: N, d: 2 })}${q.tweet(64, 263, 0.85, '#f08a4b', { belly: '#fff0c4', asleep: N, d: 0.8 })}
+      ${q.land('M-10 300 Q80 288 160 296 Q240 304 310 290 V480 H-10Z', warm('#fffaf5', '#c3cbf4'), warm('#f6e6e2', '#8c98d8'))}
+      <path d="M86 326 C86 311 214 311 214 326 C214 343 86 343 86 326Z" fill="${k.grad(warm('#ffe2b8', '#a4dcd8'), warm('#f6c4a0', '#74a8d6'))}"/><path class="shim" d="M108 322 q12 4 24 0 M166 332 q14 4 28 0" stroke="#fff" stroke-width="1.4" fill="none" opacity="${N ? 0.4 : 0.7}" stroke-linecap="round"/>
+      <g class="q-slide">${q.tweet(118, 326, 0.9, '#8f7fd8', { belly: '#ece6fb', d: 2 })}</g>${q.tweet(184, 330, 0.9, '#ee5a63', { flip: true, d: 0.4 })}
+      ${q.land('M-10 356 Q70 344 150 352 Q230 360 310 346 V480 H-10Z', warm('#fffdf9', '#ccd3f7'), warm('#ece9f6', '#8793d4'))}
+      ${q.puffPine(36, 396, 1.6, '#4fa377', 1)}${q.puffPine(84, 380, 1.1, '#5fb383', 2)}${q.puffPine(264, 398, 1.7, '#5fb383', 0)}${q.puffPine(216, 384, 1, '#4fa377', 3)}
+      ${q.berryBush(150, 408, 1.2)}${q.berryBush(118, 452, 1.4)}${q.berryBush(196, 446, 1.1)}
+      ${k.meadow(20, 364, 476, ['#f8a3b6', '#ffffff', '#c9a8f2'])}
+      ${[[130, 420, 0.7, 0], [176, 470, 0.8, 1], [60, 440, 0.7, 2], [240, 432, 0.7, 3], [150, 304, 0.6, 1.6], [40, 312, 0.6, 2.6], [268, 316, 0.6, 0.4]].map(([x, y, s, d]) => q.sparkle(x, y, s, d, N ? '#fff6d8' : '#ffd98a')).join('')}
+      ${k.fall(8, 'snow', ['#ffffff'], 170, 320)}${k.fireflies(8)}`;
+    },
   },
 
   /* 17 Sulṭán, Sovereignty: one peak over all, crowned by the sun. */
@@ -472,9 +500,11 @@ export const FEAST_SCENES = {
   },
 };
 
-/** One scene as a whole SVG file. */
+/** One scene as a whole SVG file, from whichever file draws that month now; the painted kit is the fallback. */
 export function paintFeast(id, night) {
+  if (VIRTUE_IDS.includes(id)) return paintVirtue(id, night);
   const scene = FEAST_SCENES[id];
+  if (scene.paint) return scene.paint(night);
   const k = makeKit(night, 7);
   const body = scene.draw(k);
   return k.svg(id, scene.title, scene.sky, scene.nightSky, body);

@@ -4,14 +4,14 @@
  * The month scenes are animated SVGs, but an SVG drawn onto a canvas is a
  * still picture, so a shared VIDEO showed almost no movement. This module
  * draws a second, livelier layer on a canvas — one effect per month,
- * matched to its scene (petals for Jamál, rain for Raḥmat, fireflies for
- * Núr …) — and the SAME code runs over the hero on Daily and inside the
+ * matched to its scene (petals for Jamál, rain for Raḥmat, snow for
+ * Masá'il …) — and the SAME code runs over the hero on Daily and inside the
  * share card, so what people see is what they send.
  *
  * Every effect is a pure function of a phase p in [0, 1) and loops
  * seamlessly (p = 0 and p = 1 draw the same frame), so the recorded video
- * repeats without a jump. Abstract light, weather and nature only — no
- * figures, symbols or text, like the scenes themselves.
+ * repeats without a jump. Light, weather and things the air carries only — no
+ * animals, figures, symbols or text, like the scenes themselves.
  *
  * Each month also has a night layer (lib/scene-motion-night.ts) for the
  * night scene shown in dark mode: a night scene path (…/night/feast-*.svg)
@@ -20,7 +20,7 @@
  */
 import { NIGHT_EFFECTS } from './scene-motion-night';
 import { isNightArt, nightArt } from './scene-mode';
-import { GOLD, PASTELS, TAU, WHITE, bird, dot, drifting, edge, falling, fr, glow, heart, petal, rising, rnd, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
+import { GOLD, PASTELS, TAU, WHITE, dot, drifting, edge, falling, fr, glow, heart, petal, rising, rnd, shower, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
 
 
 /** The gentle default (game decks, unknown art): twinkles and rising hearts. */
@@ -41,60 +41,36 @@ const adrift = (n: number, rgbs: string[], a0 = 0.85): Effect => (c, w, h, p, u)
 const snow = (n: number): Effect => (c, w, h, p, u) =>
   falling(c, w, h, p, u, n, (x, y, i, a) => dot(c, x, y, (2.5 + 3.5 * rnd(i, 3)) * u, WHITE, (0.5 + 0.45 * rnd(i, 4)) * a));
 
-/** One bird sweeping across the sky and back. */
-const flyer = (rgb: string, y = 0.28): Effect => (c, w, h, p, u) =>
-  bird(c, w * (0.5 + 0.34 * wave(p)), h * (y + 0.1 * wave(p * 2 + 0.2)), 24 * u, wave(p * 6), rgb, 0.8);
-
 const both = (...fx: Effect[]): Effect => (c, w, h, p, u) => fx.forEach((f) => f(c, w, h, p, u));
 
-const ROSE = '214,96,110';
-const BLUE = '110,150,220';
 const LEAVES = ['242,154,74', '233,185,73', '224,96,79'];
 
 /**
  * One effect per month, in calendar order (index 0 = Bahá), then Ayyám-i-Há.
- * The painted scenes already move by themselves (sun, birds, butterflies),
- * so this layer stays light: it is what gives a shared video its life.
+ * The scenes already move by themselves (light, water, leaves), so this
+ * layer stays light: it is what gives a shared video its life.
  */
 const EFFECTS: Effect[] = [
-  /* 1 Bahá — Splendour: golden motes lift in the first spring light. */
-  both(motes(14), flyer(ROSE)),
-  /* 2 Jalál — Glory: light pours down; motes drift over the tulip fields. */
+  /* 1 Bahá — Splendour: golden motes lift in the rays of the first spring morning. */
+  motes(16),
+  /* 2 Jalál — Glory: motes drift in the light of the haloed sun, over the tulip fields. */
   motes(18, '255,240,190'),
   /* 3 Jamál — Beauty: blossom petals tumbling down. */
   adrift(24, ['255,203,220', '255,203,220', WHITE], 0.9),
-  /* 4 'Aẓamat — Grandeur: a belt of cloud slides past the peaks; a bird soars. */
-  both((c, w, h, p, u) => drifting(c, w, h, p, u, 6, 0.25, 0.7, 2.6, 0.5), flyer('125,111,208')),
-  /* 5 Núr — Light: motes of light rising off the sunflowers. */
+  /* 4 'Aẓamat — Grandeur: a belt of cloud slides past the great peaks. */
+  (c, w, h, p, u) => drifting(c, w, h, p, u, 6, 0.25, 0.7, 2.6, 0.5),
+  /* 5 Núr — Light: motes of light rising through the shafts of sun. */
   motes(20, '255,232,150'),
-  /* 6 Raḥmat — Mercy: a light, sunlit shower. */
-  (c, w, h, p, u) => {
-    c.lineCap = 'round';
-    c.lineWidth = 2.2 * u;
-    for (let i = 0; i < 20; i++) {
-      const t = fr(p * (2 + (i % 2)) + rnd(i));
-      const x = rnd(i, 2) * w * 1.1 - t * 36 * u;
-      const y = -40 * u + t * (h + 80 * u);
-      c.strokeStyle = `rgba(${WHITE},${0.3 + 0.35 * rnd(i, 3)})`;
-      c.beginPath();
-      c.moveTo(x, y);
-      c.lineTo(x - 6 * u, y + 24 * u);
-      c.stroke();
-    }
-  },
-  /* 7 Kalimát — Words: light dancing off the lake; a bird over the water. */
-  both(motes(12, WHITE), flyer(BLUE, 0.24)),
+  /* 6 Raḥmat — Mercy: rain under the one cloud, where the land is green. */
+  shower(44, 146, 198, 262, '111,168,224', 0.45),
+  /* 7 Kalimát — Words: light dancing off the lake. */
+  motes(12, WHITE),
   /* 8 Kamál — Perfection: the orchard's golden air. */
-  both(motes(14), flyer(ROSE, 0.22)),
+  motes(14),
   /* 9 Asmá' — Names: the first stars prick the dusk over the lavender. */
   both((c, w, h, p, u) => twinkles(c, w, h, p, u, 12, () => WHITE, 0.4), motes(10, '214,196,250')),
-  /* 10 'Izzat — Might: birds wheel round the old oak; leaves let go. */
-  both((c, w, h, p, u) => {
-    for (let i = 0; i < 4; i++) {
-      const ang = TAU * (i / 4 + p / 2);
-      bird(c, w / 2 + Math.cos(ang) * w * 0.34, h * 0.3 + Math.sin(ang) * h * 0.16, (16 + 8 * (0.5 + 0.5 * Math.sin(ang))) * u, wave(p * 8 + i / 4), BLUE, 0.75);
-    }
-  }, adrift(12, LEAVES)),
+  /* 10 'Izzat — Might: the wind takes the great oak's leaves. */
+  adrift(14, LEAVES),
   /* 11 Mashíyyat — Will: the breeze sweeps through, carrying seeds. */
   (c, w, h, p, u) => {
     c.lineCap = 'round';
@@ -120,7 +96,7 @@ const EFFECTS: Effect[] = [
     }
   },
   /* 12 'Ilm — Knowledge: leaves drifting down to the still water. */
-  both(adrift(16, LEAVES), flyer('125,111,208', 0.2)),
+  adrift(16, LEAVES),
   /* 13 Qudrat — Power: swell after swell rolling in, spray leaping. */
   (c, w, h, p, u) => {
     for (let j = 0; j < 3; j++) {
@@ -139,9 +115,8 @@ const EFFECTS: Effect[] = [
       const t = fr(p * 2 + rnd(i));
       dot(c, rnd(i, 2) * w + t * 34 * u, h * 0.68 - Math.sin(Math.PI * t) * h * 0.2 * (0.4 + rnd(i, 3)), (3 + 3 * rnd(i, 4)) * u, WHITE, 0.9 * (1 - t));
     }
-    bird(c, w * (0.5 + 0.36 * wave(p)), h * (0.2 + 0.07 * wave(p * 2)), 20 * u, wave(p * 6), '95,127,168', 0.8);
   },
-  /* 14 Qawl — Speech: the birds' song floats up, note by note. */
+  /* 14 Qawl — Speech: the call across the valley floats up, note by note. */
   (c, w, h, p, u) =>
     rising(c, w, h, p, u, 14, (x, y, i, a) => {
       const s = (9 + 6 * rnd(i)) * u;
@@ -164,13 +139,13 @@ const EFFECTS: Effect[] = [
       c.stroke();
       c.restore();
     }),
-  /* 15 Masá'il — Questions: the first quiet snow; a red bird on its way. */
-  both(snow(22), flyer('216,64,79', 0.24)),
+  /* 15 Masá'il — Questions: the first quiet snow over the lake. */
+  snow(22),
   /* 16 Sharaf — Honour: snow glittering in the last gold of the day. */
   both(snow(16), (c, w, h, p, u) => twinkles(c, w, h, p, u, 10, () => GOLD, 0.9)),
   /* 17 Sulṭán — Sovereignty: snow blowing lightly off the great peak. */
-  both(snow(18), flyer('240,160,60', 0.5)),
-  /* 18 Mulk — Dominion: seeds on the wind and a flock crossing the land. */
+  snow(18),
+  /* 18 Mulk — Dominion: seeds on the wind, crossing field after field. */
   (c, w, h, p, u) => {
     for (let i = 0; i < 16; i++) {
       const o = rnd(i);
@@ -188,15 +163,10 @@ const EFFECTS: Effect[] = [
       }
       dot(c, x, y + 2 * u, 2 * u, WHITE, a);
     }
-    for (let i = 0; i < 5; i++) {
-      const side = i === 0 ? 0 : (i % 2 ? 1 : -1) * Math.ceil(i / 2);
-      const x = -160 * u + p * (w + 320 * u) - Math.abs(side) * 34 * u;
-      bird(c, x, h * (0.22 - 0.04 * wave(p)) + side * 20 * u, 15 * u, wave(p * 7 + i * 0.13), '226,128,70', 0.75 * edge(p, 0.08));
-    }
   },
-  /* 19 'Alá' — Loftiness: the sea of cloud moves slowly; birds ride above it. */
-  both((c, w, h, p, u) => drifting(c, w, h, p, u, 8, 0.6, 0.98, 3.6, 0.55), flyer(ROSE, 0.2)),
-  /* Ayyám-i-Há — days of giving: bright petals drift down like gentle confetti; the garlands twinkle. */
+  /* 19 'Alá' — Loftiness: the sea of cloud moves slowly. */
+  (c, w, h, p, u) => drifting(c, w, h, p, u, 8, 0.6, 0.98, 3.6, 0.55),
+  /* Ayyám-i-Há — days of giving: bright petals drift down like gentle confetti among the rising lights. */
   both((c, w, h, p, u) => twinkles(c, w, h, p, u, 10, (i) => PASTELS[i % PASTELS.length], 0.6), adrift(24, PASTELS)),
 ];
 

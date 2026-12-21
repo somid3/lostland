@@ -153,6 +153,8 @@ export function makeKit(N, seed0 = 7) {
   /* ---------- life ---------- */
   let birdId = 0;
   const css = [];
+  /** Extra CSS for one scene (its own keyframes), added to the file's stylesheet. */
+  const style = (rules) => { css.push(rules); return ''; };
   /** Day only: small birds gliding across. Each rests at its own x under reduced motion. */
   const birds = (list) => day(list.map(([x, y, s, col, dur = 50], i) => {
     const id = `b${birdId++}`;
@@ -214,5 +216,5 @@ ${body}
 </svg>
 `.replace(/\n\s*\n/g, '\n');
 
-  return { N, c, f, rnd, grad, day, night, sun, stars, cloud, rainbow, hill, peak, water, blossom, round, pine, meadow, tulips, grass, birds, butterflies, fireflies, fall, swayAt, svg };
+  return { N, c, f, rnd, grad, day, night, sun, stars, cloud, rainbow, hill, peak, water, blossom, round, pine, meadow, tulips, grass, birds, butterflies, fireflies, fall, swayAt, style, svg };
 }
