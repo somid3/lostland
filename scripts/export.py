@@ -18,7 +18,7 @@ os.makedirs(T, exist_ok=True)
 
 PLAIN = ['README.md', 'HANDOFF.md', 'progress.md', 'queue.txt', 'meta_errors.tsv', 'listed.tsv',
          'channels.tsv', 'playlists.tsv', 'artists_leads.tsv', 'channels_confirmed.tsv',
-         'site_youtube_refs.tsv', 'judge/models.tsv', 'judge/batched.tsv', 'owner_include.tsv']
+         'site_youtube_refs.tsv', 'judge/models.tsv', 'judge/batched.tsv', 'owner_include.tsv', 'owner_exclude.tsv']
 GZ = ['meta.jsonl', 'listings.jsonl', 'catalog.tsv', 'catalog.jsonl', 'rejected.tsv', 'candidates.tsv',
       'playlist_leads.jsonl', 'channel_leads.jsonl', 'unreviewed_leads.tsv', 'judge/rule_decisions.jsonl',
       'site/songs.tsv', 'site/meditation-allahuabha.tsv', 'site/music.jsonl']

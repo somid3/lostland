@@ -81,6 +81,14 @@ if need:
            'kind':'recited_with_music' if x.get('music')=='yes' else 'recitation','bahai_text':x.get('text') or '',
            'list_reason':'reading: '+(x.get('why') or '')}
         out['meditation' if gn=='allahuabha' else 'songs'].append(r); why['reading']+=1
+# videos the owner took off the site by hand (owner_exclude.tsv: video_id, reason); they stay out whatever the
+# judges or the lists above say
+exc_path=ROOT+'/owner_exclude.tsv'
+if os.path.exists(exc_path):
+    gone={r['video_id'] for r in csv.DictReader(open(exc_path,encoding='utf8'),delimiter='\t')}
+    for name in out:
+        before=len(out[name]); out[name]=[r for r in out[name] if r['video_id'] not in gone]
+        why['dropped: owner']+=before-len(out[name])
 # the owner, 2026-12-20: no clips under 20 seconds, no previews or teasers (a length nobody read stays)
 import re
 def too_short(r):
