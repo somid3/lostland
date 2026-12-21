@@ -242,6 +242,11 @@ html[data-theme='dark'] .msong-watch--youtube {
 .msong-text:hover {
   text-decoration-color: var(--ink-900);
 }
+/* a text named in words only (no page to open): not underlined */
+.msong-text--plain,
+.msong-text--plain:hover {
+  text-decoration: none;
+}
 .msong-daily {
   padding: 1px 9px;
   border: 1px solid var(--gold-400);

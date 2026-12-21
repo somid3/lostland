@@ -163,6 +163,25 @@
   list-style: none;
 }
 
+/* the last answer, while the next is on its way */
+.music-list.is-loading {
+  opacity: 0.55;
+  transition: opacity 0.2s ease 0.15s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .music-list.is-loading {
+    transition: none;
+  }
+}
+
+/* after the list: the next 50 load as it comes near */
+.music-more {
+  margin: 22px 0 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-400);
+}
+
 .music-empty {
   margin: 40px auto;
   max-width: 420px;

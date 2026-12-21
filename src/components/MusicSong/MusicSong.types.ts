@@ -3,11 +3,12 @@
  */
 import type { ReactNode } from 'react';
 import type { Locale } from '@/i18n/config';
-import type { Song } from '@/data/music';
+import type { CardSong } from '@/data/music/types';
 import type { SaveCorner } from '@/lib/save-corner';
 
 export interface MusicSongProps {
-  song: Song;
+  /** The song as /api/music sends it (no catalog needed to show it). */
+  song: CardSong;
   locale: Locale;
   /** On Saved: the list shown. The corner is folded while the song is in
    *  it, and unsaving takes it out of that list. */
@@ -37,11 +38,12 @@ export interface ListenLink {
   label: string;
 }
 
-/** A text the song sings: its name and official page. */
+/** A text the song sings: its name, and its official page when one is
+ *  known (a YouTube song's text is named in words only, with no link). */
 export interface SungTextView {
   key: string;
   label: string;
-  url: string;
+  url?: string;
 }
 
 /** One line of the (i) source list. */
@@ -58,6 +60,8 @@ export interface SourceRow {
 export interface MusicSongView {
   /** The top right corner: Save, as on Daily's passages. */
   save: SaveCorner;
+  /** Who: the artist, and the channel the video is on when it differs. */
+  byline: string;
   meta: string[];
   heard: string | null;
   heardExact: string | null;

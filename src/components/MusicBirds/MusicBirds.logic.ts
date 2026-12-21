@@ -13,17 +13,20 @@
  * birds), who holds the sixth most heard on a card.
  * Nothing is random, so every visit and the server render agree.
  *
+ * The songs come from the server (the page's `top`, made when it is
+ * built), so the catalog is never carried to the browser.
+ *
  * Pressing a bird sends it flying off; then the filters empty, its title
- * is searched, and its card is brought into view and marked. With reduced
- * motion the song is shown at once.
+ * is searched with the song itself asked for first, and its card is
+ * brought into view and marked (Music's logic does that once it arrives).
+ * With reduced motion the song is shown at once.
  */
 import { useCallback, useMemo, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { SONGS } from '@/data/music';
 import { compact } from '@/components/MusicSong/MusicSong.logic';
+import type { TopSong } from '@/components/Music/Music.types';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
-import { markSongCard } from '@/lib/song-card-mark';
 import type { Bird, Monkey, MusicBirdsLogic } from './MusicBirds.types';
 
 /** Five birds, and the monkey's card. */
@@ -84,14 +87,16 @@ function stretch(k: number, n: number, seed: number, start: boolean, end: boolea
   return { d, top: r1(edge(xm, -1)) };
 }
 
-export function useMusicBirdsLogic(locale: Locale, onShow: (title: string) => void): MusicBirdsLogic {
+export function useMusicBirdsLogic(
+  locale: Locale,
+  songs: TopSong[],
+  onShow: (title: string, id: string) => void,
+): MusicBirdsLogic {
   const dict = getDictionary(locale).music;
   const [flying, setFlying] = useState<string | null>(null);
 
   const scene = useMemo<{ birds: Bird[]; monkey: Monkey | null }>(() => {
-    const top = SONGS.filter((s) => s.popularity != null)
-      .sort((a, b) => (b.popularity ?? 0) - (a.popularity ?? 0))
-      .slice(0, COUNT);
+    const top = [...songs].sort((a, b) => b.popularity - a.popularity).slice(0, COUNT);
     if (!top.length) return { birds: [], monkey: null };
     const most = Math.sqrt(top[0].popularity ?? 1);
     /* sizes run over the birds only (the monkey's song is not a bird) */
@@ -154,22 +159,19 @@ export function useMusicBirdsLogic(locale: Locale, onShow: (title: string) => vo
       };
     });
     return { birds, monkey };
-  }, [locale, dict]);
+  }, [locale, dict, songs]);
 
   const pick = useCallback(
     (id: string) => {
-      const song = SONGS.find((s) => s.id === id);
+      const song = songs.find((s) => s.id === id);
       if (!song) return;
-      const show = () => {
-        onShow(song.title);
-        markSongCard(id);
-      };
+      const show = () => onShow(song.title, id);
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return show();
       setFlying(id);
       /* the birds leave once the list shows; this plain timer outlives them */
       window.setTimeout(show, FLIGHT_MS);
     },
-    [onShow],
+    [onShow, songs],
   );
 
   return { birds: scene.birds, monkey: scene.monkey, flying, pick };

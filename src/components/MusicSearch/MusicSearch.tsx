@@ -239,10 +239,11 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
               {logic.options.map(option)}
             </ul>
             {logic.options.length + logic.pinned.length === 0 && <p className="msearch-none">{dict.noMatch}</p>}
+            {active.more > 0 && <p className="msearch-none">{dict.moreChoices.replace('{n}', n(active.more))}</p>}
           </div>
 
           <div className="msearch-foot">
-            <p aria-live="polite">{dict.count.replace('{n}', n(music.songs.length)).replace('{total}', n(music.total))}</p>
+            <p aria-live="polite">{dict.count.replace('{n}', n(music.matched)).replace('{total}', n(music.total))}</p>
             <button type="button" className="msearch-done" onClick={logic.closePanel}>
               {dict.done}
             </button>

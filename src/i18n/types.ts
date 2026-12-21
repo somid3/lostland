@@ -585,14 +585,21 @@ export interface Dictionary {
     done: string;
     clear: string;
     /** Filter group names. */
-    genre: string;
-    voices: string;
-    instruments: string;
-    tempo: string;
-    mood: string;
     language: string;
     length: string;
     text: string;
+    /** The Type filter: what a recording is (from the YouTube catalog's
+        `kind`), and the name of each choice. */
+    kind: string;
+    kindSungPrayer: string;
+    kindSungQuote: string;
+    kindHiddenWord: string;
+    kindRecitation: string;
+    kindRecitedWithMusic: string;
+    kindSong: string;
+    kindPerformance: string;
+    kindCompilation: string;
+    kindOther: string;
     /** The one search box: its placeholder, the Filters button, the way
         back from one filter's choices (narrow screens), and the three
         headings of the Filters list. */
@@ -615,12 +622,15 @@ export interface Dictionary {
     platform: string;
     platformOther: string;
     /** Above a long list of choices; above the typed words' matching
-        filters; a chip's remove button ({name} is "Genre: Folk"); and a
+        filters; a chip's remove button ({name} is "Type: Song"); and a
         narrowed list with nothing left. */
     narrow: string;
     addFilter: string;
     removeFilter: string;
     noMatch: string;
+    /** Under a long list that shows only its commonest choices ({n}: how
+        many more there are). */
+    moreChoices: string;
     /** Choice for songs whose value nothing written states. */
     unknown: string;
     /** Length buckets. */
@@ -637,6 +647,12 @@ export interface Dictionary {
     /** Empty results. */
     empty: string;
     emptyHint: string;
+    /** The songs could not be fetched (offline, or the server did not
+        answer), its button, and what screen readers hear while the next
+        songs load on scrolling. */
+    loadFailed: string;
+    retry: string;
+    loadingMore: string;
     /** Under the empty message: the most heard songs sit as songbirds on a branch.
         Their heading, and each one's name for screen readers ({title},
         {artist}: as the song's page writes them). */

@@ -4,7 +4,11 @@
  * Music — the whole song catalog, under its one search box (MusicSearch). Rendering only (logic in
  * Music.logic.ts). The filters live in the address, read with
  * useSearchParams inside a Suspense boundary so the page itself stays
- * prerendered: the fallback is the same list, unfiltered.
+ * prerendered: the fallback is the same page, unfiltered.
+ *
+ * The songs come from /api/music 50 at a time: an element after the list
+ * (.music-more) asks for the next 50 as it comes near, and says quietly
+ * that more are loading.
  */
 import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -21,10 +25,10 @@ import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 /** `search`: the address's query string (empty before it can be read). */
 type View = MusicProps & { search: string };
 
-const MusicView = ({ locale, search }: View) => {
+const MusicView = ({ locale, search, total, top }: View) => {
   const full = getDictionary(locale);
   const dict = full.music;
-  const logic = useMusicLogic(locale, search);
+  const logic = useMusicLogic(locale, search, total);
   const n = (v: number) => formatNumber(locale, v);
 
   return (
@@ -53,12 +57,12 @@ const MusicView = ({ locale, search }: View) => {
 
       {/* nothing chosen yet: the most heard float in place of the list */}
       {logic.activeCount === 0 ? (
-        <MusicBirds locale={locale} title={dict.balloonsTop} hideTitle onShow={logic.searchOnly} />
+        <MusicBirds locale={locale} title={dict.balloonsTop} hideTitle top={top} onShow={logic.searchOnly} />
       ) : (
         <>
           <div className="music-status">
-            <p aria-live="polite">
-              {dict.count.replace('{n}', n(logic.songs.length)).replace('{total}', n(logic.total))}
+            <p aria-live="polite" aria-busy={logic.loading}>
+              {logic.ready ? dict.count.replace('{n}', n(logic.matched)).replace('{total}', n(logic.total)) : ''}
             </p>
             <button type="button" className="music-clear" onClick={logic.clear}>
               {dict.clear}
@@ -78,7 +82,14 @@ const MusicView = ({ locale, search }: View) => {
             </label>
           </div>
 
-          {logic.songs.length === 0 ? (
+          {logic.failed ? (
+            <div className="music-empty" role="alert">
+              <p className="music-empty-title">{dict.loadFailed}</p>
+              <button type="button" className="music-clear music-clear--big" onClick={logic.retry}>
+                {dict.retry}
+              </button>
+            </div>
+          ) : logic.ready && logic.songs.length === 0 ? (
             <>
               <div className="music-empty">
                 <p className="music-empty-title">{dict.empty}</p>
@@ -87,16 +98,24 @@ const MusicView = ({ locale, search }: View) => {
                   {dict.clear}
                 </button>
               </div>
-              <MusicBirds locale={locale} title={dict.balloonsTitle} onShow={logic.searchOnly} />
+              <MusicBirds locale={locale} title={dict.balloonsTitle} top={top} onShow={logic.searchOnly} />
             </>
           ) : (
-            <ol className="music-list">
-              {logic.songs.map((s) => (
-                <li key={s.id}>
-                  <MusicSong song={s} locale={locale} />
-                </li>
-              ))}
-            </ol>
+            <>
+              {/* the last answer stays, dimmed, while the next is on its way */}
+              <ol className={`music-list${logic.loading ? ' is-loading' : ''}`}>
+                {logic.songs.map((s) => (
+                  <li key={s.id}>
+                    <MusicSong song={s} locale={locale} />
+                  </li>
+                ))}
+              </ol>
+              {logic.hasMore && (
+                <p className="music-more" ref={logic.moreRef} role="status">
+                  {dict.loadingMore}
+                </p>
+              )}
+            </>
           )}
         </>
       )}
@@ -104,13 +123,13 @@ const MusicView = ({ locale, search }: View) => {
   );
 };
 
-const MusicLive = ({ locale }: MusicProps) => {
+const MusicLive = (props: MusicProps) => {
   const params = useSearchParams();
-  return <MusicView locale={locale} search={params.toString()} />;
+  return <MusicView {...props} search={params.toString()} />;
 };
 
-export const Music = ({ locale }: MusicProps) => (
-  <Suspense fallback={<MusicView locale={locale} search="" />}>
-    <MusicLive locale={locale} />
+export const Music = (props: MusicProps) => (
+  <Suspense fallback={<MusicView {...props} search="" />}>
+    <MusicLive {...props} />
   </Suspense>
 );

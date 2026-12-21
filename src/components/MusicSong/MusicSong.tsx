@@ -125,9 +125,11 @@ export const MusicSong = ({ song, locale, scope, onUnsaved, tools }: MusicSongPr
                 </a>
               )}
             </div>
-            <p className="msong-artist" dir="auto">
-              {song.artist}
-            </p>
+            {view.byline && (
+              <p className="msong-artist" dir="auto">
+                {view.byline}
+              </p>
+            )}
           </div>
         </div>
 
@@ -148,19 +150,27 @@ export const MusicSong = ({ song, locale, scope, onUnsaved, tools }: MusicSongPr
           </ul>
         )}
 
+        {(view.texts.length > 0 || song.inDaily) && (
         <div className="msong-sings">
           <span className="msong-sings-label">{dict.sings}</span>
-          {view.texts.map((t) => (
-            <a key={t.key} className="msong-text" href={t.url} target="_blank" rel="noopener noreferrer" dir="auto">
-              {t.label}
-            </a>
-          ))}
+          {view.texts.map((t) =>
+            t.url ? (
+              <a key={t.key} className="msong-text" href={t.url} target="_blank" rel="noopener noreferrer" dir="auto">
+                {t.label}
+              </a>
+            ) : (
+              <span key={t.key} className="msong-text msong-text--plain" dir="auto">
+                {t.label}
+              </span>
+            ),
+          )}
           {song.inDaily && (
             <Link className="msong-daily" href={dailyHref(locale)}>
               {dict.inDaily}
             </Link>
           )}
         </div>
+        )}
 
         <div className="msong-listen">
           {/* the page's own buttons first, as on a passage card */}
@@ -188,7 +198,7 @@ export const MusicSong = ({ song, locale, scope, onUnsaved, tools }: MusicSongPr
               /* the tiny flag, with the sources: this song should not be here, or is wrong */
               <FlagButton
                 locale={locale}
-                target={{ type: 'song', title: song.title, by: song.artist, ref: song.id, lang: song.lang }}
+                target={{ type: 'song', title: song.title, by: view.byline, ref: song.id, lang: song.langs[0] }}
                 anchor={`msong-${song.id}`}
                 className="msong-flag"
               />

@@ -4,12 +4,17 @@
  * MusicSong logic — what one song card shows: its length, language and
  * plays; its sound chips (inferred ones marked); the text it sings; where
  * to hear it; and, behind the (i), every page each fact came from.
+ *
+ * The song arrives as a CardSong (from /api/music), with its texts already
+ * named, so no catalog is carried to the browser. A song found on YouTube
+ * names the Writing it sings in words only (no page), shows its channel
+ * beside the artist, and its one source is the video's own page, read on
+ * the day the catalog captured it.
  */
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { MUSIC_TEXTS } from '@/data/music';
-import type { Song, SoundField } from '@/data/music';
+import type { CardSong, SoundField } from '@/data/music/types';
 import { soundName } from '@/data/music/names';
-import { languageName } from '@/components/Music/Music.logic';
+import { fold, kindName, languageName } from '@/lib/music-query';
 import type { Locale } from '@/i18n/config';
 import { formatNumber, intlLocale } from '@/i18n/format';
 import { PLATFORM_NAMES } from '@/data/music/people';
@@ -63,16 +68,16 @@ function cleanRef(ref: string): string {
     .trim();
 }
 
-function chipsOf(song: Song, locale: Locale): SongChip[] {
+function chipsOf(song: CardSong, locale: Locale): SongChip[] {
   const dict = getDictionary(locale).music;
-  const fields: [string, SoundField][] = [
+  const fields: [string, SoundField | undefined][] = [
     ['genres', song.genres],
     ['voices', song.voices],
     ['instruments', song.instruments],
     ['mood', song.mood],
   ];
   return fields.flatMap(([name, f]) =>
-    f.basis === 'unknown'
+    !f || f.basis === 'unknown'
       ? []
       : f.values.map((v) => ({
           key: `${name}-${v}`,
@@ -87,7 +92,7 @@ function chipsOf(song: Song, locale: Locale): SongChip[] {
   );
 }
 
-function sourcesOf(song: Song, locale: Locale): SourceRow[] {
+function sourcesOf(song: CardSong, locale: Locale): SourceRow[] {
   const dict = getDictionary(locale).music;
   const useName: Record<string, string> = {
     'found-in': dict.srcFoundIn,
@@ -108,9 +113,9 @@ function sourcesOf(song: Song, locale: Locale): SourceRow[] {
       .filter(Boolean)
       .join(' · '),
   }));
-  song.texts.forEach((t, i) =>
-    rows.push({ key: `t${i}`, uses: dict.srcText, url: t.url, shown: shorten(t.url), note: '' }),
-  );
+  song.texts.forEach((t, i) => {
+    if (t.url) rows.push({ key: `t${i}`, uses: dict.srcText, url: t.url, shown: shorten(t.url), note: '' });
+  });
   if (song.secondsFrom) {
     rows.push({
       key: 'len',
@@ -124,10 +129,19 @@ function sourcesOf(song: Song, locale: Locale): SourceRow[] {
 }
 
 /** The song's main link, as its main button: YouTube when it is there. */
-export const mainLinkOf = (song: Song): string | null =>
+export const mainLinkOf = (song: Pick<CardSong, 'links'>): string | null =>
   (song.links.find((l) => l.platform === 'youtube') ?? song.links[0])?.url ?? null;
 
-export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, onUnsaved?: (listId: string) => void): MusicSongView {
+/** Who sings it: the artist, and the channel when it is another name
+ *  (the channel alone when the page names no artist). */
+export function bylineOf(song: Pick<CardSong, 'artist' | 'channel'>): string {
+  const { artist, channel } = song;
+  if (!artist) return channel ?? '';
+  if (!channel || fold(channel) === fold(artist)) return artist;
+  return `${artist} · ${channel}`;
+}
+
+export function useMusicSongLogic(song: CardSong, locale: Locale, scope?: string, onUnsaved?: (listId: string) => void): MusicSongView {
   const [sourcesOpen, setSourcesOpen] = useState(false);
   // the link was just copied: the share button says so for a moment
   const [copied, setCopied] = useState(false);
@@ -141,19 +155,13 @@ export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, on
   const view = useMemo(() => {
     const dict = getDictionary(locale).music;
     const meta = [
+      song.kind ? kindName(locale, song.kind) : '',
       song.seconds != null ? formatLength(locale, song.seconds) : '',
-      languageName(locale, song.lang),
+      song.langs.map((l) => languageName(locale, l)).join(', '),
       song.year ? formatNumber(locale, song.year) : '',
     ].filter(Boolean);
-    /* the words in the language sung, and the official page they were
-       compared with (the filter groups them under the English text) */
-    // A passage can appear twice (the sung language's page and bahai.org's),
-    // so the URL is part of the key.
-    const texts: SungTextView[] = song.texts.map((t) => ({
-      key: `${t.own ?? t.key}|${t.url}`,
-      label: MUSIC_TEXTS[t.own ?? t.key]?.label ?? t.key,
-      url: t.url,
-    }));
+    /* the server has named each text already (keys are unique per song) */
+    const texts: SungTextView[] = song.texts.map((t) => ({ key: t.key, label: t.label, ...(t.url ? { url: t.url } : {}) }));
     const links: ListenLink[] = song.links.map((l) => {
       const platform = PLATFORM_NAMES[l.platform] ?? new URL(l.url).hostname.replace(/^www\./, '');
       return { url: l.url, key: l.platform, platform, label: dict.listenOn.replace('{platform}', platform) };
@@ -162,6 +170,7 @@ export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, on
     const primary = links.find((l) => l.key === 'youtube') ?? links[0] ?? null;
     const listen = links.filter((l) => l !== primary);
     return {
+      byline: bylineOf(song),
       meta,
       heard: song.popularity != null ? dict.heard.replace('{n}', compact(locale, song.popularity)) : null,
       heardExact: song.popularity != null ? dict.heard.replace('{n}', exact(locale, song.popularity)) : null,
@@ -184,7 +193,7 @@ export function useMusicSongLogic(song: Song, locale: Locale, scope?: string, on
       if (!url) return;
       if (typeof navigator.share === 'function') {
         // closing the sheet without sharing rejects: nothing to do then
-        navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {});
+        navigator.share({ title: bylineOf(song) ? `${song.title} — ${bylineOf(song)}` : song.title, url }).catch(() => {});
         return;
       }
       navigator.clipboard?.writeText(url).then(

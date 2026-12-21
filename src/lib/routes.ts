@@ -70,12 +70,12 @@ export function sourceHref(locale: Locale): string {
 }
 
 /** Music — every recording of the writings set to music in the song
- *  catalog, with filters kept in the address (?genre=folk&lang=es …). */
+ *  catalog, with filters kept in the address (?kind=sung_prayer&lang=es …). */
 export function musicHref(locale: Locale): string {
   return `/${locale}/music`;
 }
 
-/** Music, searched for one song and opened on its card (?song= marks it;
+/** Music, searched for one song and opened on its card (?song= puts it first and marks it;
  *  the page drops it from the address once the card is shown). */
 export function musicSongHref(locale: Locale, title: string, id: string): string {
   return `/${locale}/music?${new URLSearchParams({ q: title, song: id })}`;
