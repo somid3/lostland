@@ -7,7 +7,7 @@
  * MusicSearch.logic.ts; what is chosen lives in the page's own logic).
  */
 import type { FilterOption } from '@/components/Music/Music.types';
-import { formatNumber } from '@/i18n/format';
+import { formatCount } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicSearchLogic } from './MusicSearch.logic';
 import type { MusicSearchProps } from './MusicSearch.types';
@@ -29,7 +29,7 @@ const Icon = ({ d, className }: { d: string; className?: string }) => (
 export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
   const dict = getDictionary(locale).music;
   const logic = useMusicSearchLogic(music, locale);
-  const n = (value: number) => formatNumber(locale, value);
+  const n = (value: number) => formatCount(locale, value);
   const sectionName = { sound: dict.groupSound, words: dict.groupWords, recording: dict.groupRecording };
   const { active } = logic;
 

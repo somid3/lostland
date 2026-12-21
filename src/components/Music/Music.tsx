@@ -15,7 +15,7 @@ import { useSearchParams } from 'next/navigation';
 import { MusicBirds } from '@/components/MusicBirds';
 import { MusicSearch } from '@/components/MusicSearch';
 import { MusicSong } from '@/components/MusicSong';
-import { formatNumber } from '@/i18n/format';
+import { formatCount } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicLogic } from './Music.logic';
 import type { MusicProps, SortKey } from './Music.types';
@@ -29,7 +29,7 @@ const MusicView = ({ locale, search, total, top }: View) => {
   const full = getDictionary(locale);
   const dict = full.music;
   const logic = useMusicLogic(locale, search, total);
-  const n = (v: number) => formatNumber(locale, v);
+  const n = (v: number) => formatCount(locale, v);
 
   return (
     <main className="music-body">

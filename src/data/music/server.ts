@@ -132,7 +132,7 @@ function handEntry(s: Song): Entry {
     channel: channels.length ? channels : [UNKNOWN],
     platform: [...new Set(s.links.map((l) => l.platform))],
   };
-  const hay = fold(
+  const hay = searchable(
     [
       s.title,
       s.artist,
@@ -177,6 +177,16 @@ const AUTHOR_WORDS: [string, RegExp][] = [
 /** Words that may stand beside a name in brackets: "(prayer of 'Abdu'l-Bahá)". */
 const BESIDE = new Set(['a', 'the', 'prayer', 'prayers', 'of', 'by', 'tablet', 'gleanings', 'writings', 'quote', 'quotation', 'paris', 'talks']);
 const NAMED = /\b(?:prayers?|tablets?|words|writings|quotations?|quotes?|passages?|verses?)\s+(?:of|by|from)\s+(the bab|bahaullah|abdulbaha)\b/g;
+
+/** What search looks in: the folded words, then the same with every space
+ *  and mark taken out, so "allahuabha", "Allah-u-Abha" and "Alláh'u'Abhá"
+ *  all find each other (see `searchWords`). */
+const searchable = (s: string) => {
+  const f = fold(s);
+  return `${f} ${f.replace(/[^\p{L}\p{N}]+/gu, '')}`;
+};
+/** The typed words, each without marks ("ya bahaul-abha" → ya, bahaulabha). */
+const searchWords = (q: string) => wordsOf(q).map((w) => w.replace(/[^\p{L}\p{N}]+/gu, '')).filter(Boolean);
 
 const plain = (s: string) =>
   fold(s)
@@ -270,7 +280,7 @@ function youtubeEntries(file: YouTubeFile): Entry[] {
       pop: views,
       seconds,
       values: FIELDS.map((f) => values[f]),
-      hay: fold([title, artist, channel, text].join(' ')),
+      hay: searchable([title, artist, channel, text].join(' ')),
       card: () => (card ??= make()),
     };
   });
@@ -371,7 +381,7 @@ function universe(locale: Locale): Choice[][] {
 export function musicAnswer(params: URLSearchParams, locale: Locale): MusicAnswer {
   const { entries } = build();
   const query = parseQuery(params);
-  const words = wordsOf(query.q);
+  const words = searchWords(query.q);
   const offset = Math.max(0, Math.min(Number.parseInt(params.get('offset') ?? '0', 10) || 0, entries.length));
   const chosen = FIELDS.map((f) => (query.filters[f].length ? new Set(query.filters[f]) : null));
 
