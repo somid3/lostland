@@ -100,11 +100,11 @@
     box-shadow var(--t-fast),
     translate var(--t-fast);
 }
-/* YouTube in its own red, so the eye goes straight to it */
+/* YouTube in plain black (the owner's choice), not its brand red */
 .msong-watch--youtube {
-  background: #e3242b;
+  background: #111;
   color: #fff;
-  box-shadow: 0 3px 10px rgba(227, 36, 43, 0.3);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
 }
 .msong-watch-play {
   display: inline-grid;
@@ -126,16 +126,17 @@
   box-shadow: 0 5px 14px color-mix(in srgb, var(--ink-900) 26%, transparent);
 }
 .msong-watch--youtube:hover {
-  background: #c81c22;
-  box-shadow: 0 5px 14px rgba(227, 36, 43, 0.38);
+  background: #000;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.36);
 }
 .msong-watch:focus-visible {
   outline: 2px solid var(--ink-900);
   outline-offset: 2px;
 }
+/* on a dark card, black still reads as a button with a faint edge */
 html[data-theme='dark'] .msong-watch--youtube {
-  background: #d8262c;
-  box-shadow: none;
+  background: #000;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
 }
 
 .msong-artist {
