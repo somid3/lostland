@@ -24,8 +24,8 @@ export const SCENE_FOLLOWS_SUN = false;
 /** Shared with ThemeToggle (its THEME_STORAGE_KEY): set once the visitor picks a mode. */
 const THEME_STORAGE_KEY = 'lostland:theme';
 
-/** A deck cover or month scene (or a month scene's slowed copy). */
-const MONTH_SCENE = /(\/decks\/(?:slow\/)?)([a-z-]+\.svg)$/;
+/** A deck cover or month scene (or a month scene's slowed copy, or its abstract version: lib/scene-variant.ts). */
+const MONTH_SCENE = /(\/decks\/(?:slow\/|abstract\/)?)([a-z-]+\.svg)$/;
 
 /** The night version of a deck cover or month scene (also its slowed copy);
  *  other art is returned as it is. Every SVG cover has one. */

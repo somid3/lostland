@@ -33,6 +33,7 @@ import { INITIAL_STYLE, initialStyleFrom, tintFor } from '@/lib/initials';
 import type { InitialStyle } from '@/lib/initials';
 import { playSceneMotion } from '@/lib/scene-motion';
 import { currentSceneMode, sceneArt, useSceneMode, type SceneMode } from '@/lib/scene-mode';
+import { SCENE_VARIANT, abstractArt, sceneVariantFrom } from '@/lib/scene-variant';
 import type { ShareContent } from '@/lib/share-card';
 import type { BahaiDay, DailyDay, DailyFile, DailyPair, DailyProps, DailyText, PrayerLength } from './Daily.types';
 
@@ -217,6 +218,9 @@ function writeDay(when: Date): void {
 const noSubscribe = () => () => {};
 const styleInAddress = () => initialStyleFrom(window.location.search);
 const defaultStyle = () => INITIAL_STYLE;
+/* likewise the scene: ?scene=abstract shows the month's abstract scene (lib/scene-variant.ts) */
+const variantInAddress = () => sceneVariantFrom(window.location.search);
+const defaultVariant = () => SCENE_VARIANT;
 
 export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const [state, setState] = useState<DailyState>({ kind: 'loading' });
@@ -380,8 +384,11 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     const later = window.requestIdleCallback ?? ((fn: () => void) => window.setTimeout(fn, 1500));
     later(() => setBothModes(true));
   }, []);
-  // the half-speed copy of the scene (scripts/build-slow-scenes.mjs)
-  const slowArt = art ? art.replace('/decks/', '/decks/slow/') : null;
+  // the half-speed copy of the scene (scripts/build-slow-scenes.mjs),
+  // or the month's abstract scene when the address asks for it and one is drawn
+  const variant = useSyncExternalStore(noSubscribe, variantInAddress, defaultVariant);
+  const abstract = variant === 'abstract' && art ? abstractArt(art) : null;
+  const slowArt = abstract ?? (art ? art.replace('/decks/', '/decks/slow/') : null);
   const scenes = slowArt
     ? (['day', 'night'] as const)
         .filter((mode) => mode === sceneMode || bothModes)
@@ -394,10 +401,13 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   /* ---- the month's moving layer over the scene (lib/scene-motion.ts) ---- */
   const motionRef = useRef<HTMLCanvasElement | null>(null);
   useEffect(() => {
-    if (!art || !motionRef.current) return;
+    const canvas = motionRef.current;
+    if (!art || !canvas) return;
+    // an abstract scene moves by itself: the landscape's snow and birds would fight it
+    if (abstract) return canvas.getContext('2d')?.clearRect(0, 0, canvas.width, canvas.height);
     // the day and night layers cross-fade with the pictures when the mode flips
-    return playSceneMotion(motionRef.current, art, undefined, () => currentSceneMode() === 'night');
-  }, [art]);
+    return playSceneMotion(canvas, art, undefined, () => currentSceneMode() === 'night');
+  }, [art, abstract]);
 
   /* ---- text size (remembered on this device) ---- */
   useEffect(() => {
