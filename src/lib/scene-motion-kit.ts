@@ -1,7 +1,7 @@
 /**
  * Scene motion kit — the small drawing pieces the month scenes' moving
  * layers are made of (lib/scene-motion.ts by day, lib/scene-motion-night.ts
- * by night): particles, glows, rays, clouds, birds. Each draws at one loop
+ * by night): particles, glows, rays, clouds, rain. Each draws at one loop
  * phase, so every effect stays a pure function of p in [0, 1).
  */
 
@@ -16,6 +16,15 @@ export const rnd = (i: number, salt = 0) => fr(Math.sin(i * 127.1 + salt * 311.7
 /** Fade in and out at the two ends of a particle's life t in [0,1). */
 export const edge = (t: number, k = 0.15) => Math.max(0, Math.min(1, t / k, (1 - t) / k));
 export const wave = (x: number) => Math.sin(x * TAU);
+
+/**
+ * Where a point of the 300 × 480 scene lands on the canvas, and the scale there:
+ * the scene fills the canvas as the hero's picture does (centred, sliced to cover).
+ */
+export function scenePoint(w: number, h: number, sx: number, sy: number): [number, number, number] {
+  const k = Math.max(w / 300, h / 480);
+  return [(w - 300 * k) / 2 + sx * k, (h - 480 * k) / 2 + sy * k, k];
+}
 
 export const WHITE = '255,255,255';
 export const GOLD = '255,224,138';
@@ -65,19 +74,6 @@ export function spark(c: Ctx, x: number, y: number, r: number, rgb: string, a: n
   c.quadraticCurveTo(x - r * 0.16, y + r * 0.16, x - r, y);
   c.quadraticCurveTo(x - r * 0.16, y - r * 0.16, x, y - r);
   c.fill();
-}
-
-/** A small bird seen from afar: two wing strokes; flap in [-1, 1]. */
-export function bird(c: Ctx, x: number, y: number, s: number, flap: number, rgb: string, a: number) {
-  c.strokeStyle = `rgba(${rgb},${a})`;
-  c.lineWidth = Math.max(1, s * 0.16);
-  c.lineCap = 'round';
-  const tip = -s * (0.15 + 0.4 * flap);
-  c.beginPath();
-  c.moveTo(x - s, y + tip);
-  c.quadraticCurveTo(x - s * 0.45, y - s * 0.45, x, y);
-  c.quadraticCurveTo(x + s * 0.45, y - s * 0.45, x + s, y + tip);
-  c.stroke();
 }
 
 export function cloud(c: Ctx, x: number, y: number, s: number, a: number, rgb = WHITE) {
@@ -143,6 +139,27 @@ export function shootingStar(c: Ctx, w: number, h: number, p: number, u: number,
   c.stroke();
   glow(c, x, y, 16 * u, WHITE, a * edge(t, 0.2));
 }
+
+/**
+ * Rain under one cloud. (x0…x1, y0…y1) is the box it falls through, in the
+ * 300 × 480 scene, so it stays under the cloud the scene paints.
+ */
+export const shower = (x0: number, x1: number, y0: number, y1: number, rgb: string, a0: number): Effect => (c, w, h, p) => {
+  const [left, top, k] = scenePoint(w, h, x0, y0);
+  const [right, bottom] = scenePoint(w, h, x1, y1);
+  c.lineCap = 'round';
+  c.lineWidth = 1.3 * k;
+  for (let i = 0; i < 22; i++) {
+    const t = fr(p * (6 + (i % 3)) + rnd(i));
+    const x = left + rnd(i, 2) * (right - left) - t * 5 * k;
+    const y = top + t * (bottom - top);
+    c.strokeStyle = `rgba(${rgb},${(a0 + 0.3 * rnd(i, 3)) * edge(t, 0.2)})`;
+    c.beginPath();
+    c.moveTo(x, y);
+    c.lineTo(x - 2.2 * k, y + 8.5 * k);
+    c.stroke();
+  }
+};
 
 /** Clouds or mist sliding across. */
 export function drifting(c: Ctx, w: number, h: number, p: number, u: number, n: number, y0: number, y1: number, size: number, a: number, rgb = WHITE) {

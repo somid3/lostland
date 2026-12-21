@@ -5,11 +5,14 @@
  * Every day effect in lib/scene-motion.ts has a night counterpart here, at
  * the same calm pace: the moon glows softly where the sun stood, stars
  * twinkle slowly, drifting clouds become a slow drift of stars or a rare
- * shooting star, birds give way to fireflies, and snow, rain and petals
- * keep falling in moonlit colours. Same rules as by day: a pure function
+ * shooting star, small warm lights wander over the land, and snow, rain and
+ * petals keep falling in moonlit colours. Same rules as by day: a pure function
  * of the loop phase p, seamless at p = 0 / 1, no figures, symbols or text.
+ *
+ * The moon's place in each effect is where that month's night scene paints it
+ * (scripts/feast-virtues.mjs and feast-between.mjs): keep the two in step.
  */
-import { PASTELS, TAU, dot, drifting, edge, falling, fr, glow, petal, rising, rnd, shootingStar, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
+import { PASTELS, TAU, dot, drifting, edge, falling, fr, glow, petal, rising, rnd, scenePoint, shootingStar, shower, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
 
 const MOON = '226,228,255';
 const STAR = '250,248,234';
@@ -17,18 +20,9 @@ const FIRE = '255,232,150';
 const FIRE_CORE = '255,250,220';
 const SILVER = '200,210,240';
 
-/**
- * Where a point of the 300 × 480 scene lands on the canvas: the scene fills
- * it as the hero's picture does (centred, sliced to cover).
- */
-function at(w: number, h: number, sx: number, sy: number): [number, number, number] {
-  const k = Math.max(w / 300, h / 480);
-  return [(w - 300 * k) / 2 + sx * k, (h - 480 * k) / 2 + sy * k, k];
-}
-
 /** The moon's soft glow, breathing slowly; (sx, sy, sr) are its place and size in the scene. */
 function moonGlow(c: Ctx, w: number, h: number, p: number, sx: number, sy: number, sr: number) {
-  const [x, y, k] = at(w, h, sx, sy);
+  const [x, y, k] = scenePoint(w, h, sx, sy);
   glow(c, x, y, sr * k * 3.4, MOON, 0.16 + 0.07 * wave(p * 3));
 }
 
@@ -40,13 +34,13 @@ const stars = (c: Ctx, w: number, h: number, p: number, u: number, n = 9, top = 
 const meteor = (c: Ctx, w: number, h: number, p: number, u: number, when: number, x0: number, y0: number) =>
   shootingStar(c, w, h, p, u * 0.7, when, x0, y0, 0.07, 0.65);
 
-/** A firefly: a warm point in its glow, pulsing. */
+/** A small warm light in its glow, pulsing. */
 function firefly(c: Ctx, x: number, y: number, u: number, pulse: number, a = 1) {
   glow(c, x, y, 16 * u, FIRE, 0.8 * a * pulse);
   dot(c, x, y, 2.2 * u, FIRE_CORE, a * pulse);
 }
 
-/** Fireflies wandering about where they are, over a band of the scene. */
+/** Small lights wandering about where they are, over a band of the scene. */
 function wander(c: Ctx, w: number, h: number, p: number, u: number, n: number, y0: number, y1: number, salt = 0) {
   for (let i = 0; i < n; i++) {
     const x = w * (rnd(i, 30 + salt) + 0.06 * wave(p + rnd(i, 31 + salt)));
@@ -89,43 +83,32 @@ const PALE_LEAVES = ['170,128,110', '176,150,104', '160,110,112'];
 
 /** One night effect per month, in calendar order (index 0 = Bahá), then Ayyám-i-Há. */
 export const NIGHT_EFFECTS: Effect[] = [
-  /* 1 Bahá — the full moon over the spring meadow; fireflies. */
-  night(196, 212, flies(10)),
-  /* 2 Jalál — a high moon; fireflies drift over the tulip fields. */
-  night(150, 214, flies(12, 0.5)),
+  /* 1 Bahá — the full moon and its rays over the spring hills; small lights. */
+  night(150, 198, flies(10)),
+  /* 2 Jalál — the moon in its ring; small lights drift over the tulip fields. */
+  night(150, 213, flies(12, 0.5)),
   /* 3 Jamál — petals still tumbling, pale in the moonlight. */
-  night(150, 196, adrift(20, ['214,182,214', '214,182,214', '222,224,246'])),
+  night(214, 190, adrift(20, ['214,182,214', '214,182,214', '222,224,246'])),
   /* 4 'Aẓamat — a faint belt of cloud past the peaks; now and then a star falls. */
-  night(238, 186, (c, w, h, p, u) => drifting(c, w, h, p, u, 6, 0.25, 0.7, 2.6, 0.09, SILVER), falls(0.55, 0.15, 0.04)),
-  /* 5 Núr — fireflies rising over the sleeping sunflowers. */
-  night(212, 196, (c, w, h, p, u) =>
+  night(242, 188, (c, w, h, p, u) => drifting(c, w, h, p, u, 6, 0.25, 0.7, 2.6, 0.09, SILVER), falls(0.55, 0.15, 0.04)),
+  /* 5 Núr — the moon behind the cloud; small lights rising through its beams. */
+  night(196, 180, (c, w, h, p, u) =>
     rising(c, w, h, p, u, 20, (x, y, i, a) => firefly(c, x, y, u * (0.75 + 0.6 * rnd(i)), 0.35 + 0.65 * (0.5 + 0.5 * wave(p * 4 + rnd(i, 6))), a))),
-  /* 6 Raḥmat — a light rain, silver under the moon. */
-  night(236, 200, (c, w, h, p, u) => {
-    c.lineCap = 'round';
-    c.lineWidth = 2 * u;
-    for (let i = 0; i < 18; i++) {
-      const t = fr(p * (2 + (i % 2)) + rnd(i));
-      c.strokeStyle = `rgba(${SILVER},${0.18 + 0.25 * rnd(i, 3)})`;
-      c.beginPath();
-      c.moveTo(rnd(i, 2) * w * 1.1 - t * 36 * u, -40 * u + t * (h + 80 * u));
-      c.lineTo(rnd(i, 2) * w * 1.1 - t * 36 * u - 6 * u, -40 * u + t * (h + 80 * u) + 24 * u);
-      c.stroke();
-    }
-  }),
+  /* 6 Raḥmat — rain under the one cloud, silver under the moon. */
+  night(244, 192, shower(44, 146, 198, 262, SILVER, 0.3)),
   /* 7 Kalimát — the moon's path glinting on the lake. */
-  night(84, 204, (c, w, h, p, u) => glints(c, w, h, p, u, 10, 0.28, 0.6, 0.95), flies(8, 0.5)),
-  /* 8 Kamál — fireflies among the fruit trees. */
-  night(150, 200, flies(12, 0.45)),
+  night(150, 188, (c, w, h, p, u) => glints(c, w, h, p, u, 10, 0.5, 0.6, 0.95), flies(8, 0.5)),
+  /* 8 Kamál — small lights among the fruit trees, under the full moon behind the round tree. */
+  night(150, 211, flies(12, 0.45)),
   /* 9 Asmá' — many-coloured stars twinkling; one falls. */
   (c, w, h, p, u) => {
-    moonGlow(c, w, h, p, 70, 226, 24);
+    moonGlow(c, w, h, p, 150, 202, 24);
     twinkles(c, w, h, p, u, 24, (i) => (i % 2 ? PASTELS[i % PASTELS.length] : STAR), 0.6);
     shootingStar(c, w, h, p, u, 0.1, 0.1, 0.06);
     shootingStar(c, w, h, p, u, 0.62, 0.4, 0.02);
   },
-  /* 10 'Izzat — fireflies circle the old oak; a few leaves let go. */
-  night(236, 206, (c, w, h, p, u) => {
+  /* 10 'Izzat — small lights circle the old oak; a few leaves let go. */
+  night(242, 198, (c, w, h, p, u) => {
     for (let i = 0; i < 5; i++) {
       const ang = TAU * (i / 5 + p);
       firefly(c, w / 2 + Math.cos(ang) * w * 0.3, h * 0.4 + Math.sin(ang) * h * 0.14, u, 0.35 + 0.65 * (0.5 + 0.5 * wave(p * 5 + i / 5)));
@@ -133,7 +116,7 @@ export const NIGHT_EFFECTS: Effect[] = [
   }, adrift(9, PALE_LEAVES)),
   /* 11 Mashíyyat — the night breeze sweeps through, faint, carrying seeds. */
   (c, w, h, p, u) => {
-    moonGlow(c, w, h, p, 70, 204, 24);
+    moonGlow(c, w, h, p, 248, 198, 24);
     stars(c, w, h, p, u, 8, 0.4);
     c.lineCap = 'round';
     for (let i = 0; i < 7; i++) {
@@ -158,10 +141,10 @@ export const NIGHT_EFFECTS: Effect[] = [
     }
   },
   /* 12 'Ilm — leaves drifting to the moonlit water. */
-  night(150, 200, adrift(12, PALE_LEAVES), (c, w, h, p, u) => glints(c, w, h, p, u, 8, 0.5, 0.62, 0.9)),
+  night(150, 192, adrift(12, PALE_LEAVES), (c, w, h, p, u) => glints(c, w, h, p, u, 8, 0.5, 0.62, 0.9)),
   /* 13 Qudrat — dark swells rolling in under the moon, its path glinting. */
   (c, w, h, p, u) => {
-    moonGlow(c, w, h, p, 150, 204, 24);
+    moonGlow(c, w, h, p, 150, 192, 24);
     stars(c, w, h, p, u, 7, 0.3);
     for (let j = 0; j < 3; j++) {
       const base = h * (0.66 + 0.1 * j);
@@ -181,9 +164,9 @@ export const NIGHT_EFFECTS: Effect[] = [
       dot(c, rnd(i, 2) * w + t * 34 * u, h * 0.68 - Math.sin(Math.PI * t) * h * 0.2 * (0.4 + rnd(i, 3)), (3 + 3 * rnd(i, 4)) * u, SILVER, 0.55 * (1 - t));
     }
   },
-  /* 14 Qawl — the night bird's song floats up, note by note, in moonlit colours. */
+  /* 14 Qawl — the call across the valley floats up, note by note, in moonlit colours. */
   (c, w, h, p, u) => {
-    moonGlow(c, w, h, p, 226, 206, 24);
+    moonGlow(c, w, h, p, 150, 190, 24);
     stars(c, w, h, p, u, 7, 0.35);
     rising(c, w, h, p, u, 11, (x, y, i, a) => {
       const s = (9 + 6 * rnd(i)) * u;
@@ -206,16 +189,16 @@ export const NIGHT_EFFECTS: Effect[] = [
       c.restore();
     });
   },
-  /* 15 Masá'il — quiet snow on the path; a few fireflies keep watch. */
-  night(84, 200, snow(20), flies(6, 0.5)),
-  /* 16 Sharaf — the northern lights above; snow and bright stars. */
-  night(226, 206, snow(14), (c, w, h, p, u) => twinkles(c, w, h, p, u, 14, () => STAR, 0.5)),
+  /* 15 Masá'il — quiet snow over the lake; a few small lights keep watch. */
+  night(150, 194, snow(20), flies(6, 0.5)),
+  /* 16 Sharaf — the moon behind the tallest tree; snow and bright stars. */
+  night(150, 197, snow(14), (c, w, h, p, u) => twinkles(c, w, h, p, u, 14, () => STAR, 0.5)),
   /* 17 Sulṭán — snow off the great peak under the moon; a star falls. */
-  night(150, 196, snow(16), falls(0.3, 0.2, 0.04)),
-  /* 18 Mulk — fireflies over the sleeping fields. */
-  night(226, 204, flies(12, 0.5, 0.95, 7)),
+  night(150, 191, snow(16), falls(0.3, 0.2, 0.04)),
+  /* 18 Mulk — small lights over the sleeping fields. */
+  night(230, 186, flies(12, 0.5, 0.95, 7)),
   /* 19 'Alá' — the moonlit sea of cloud drifts; a star falls. */
-  night(150, 190, (c, w, h, p, u) => drifting(c, w, h, p, u, 7, 0.6, 0.98, 3.6, 0.13, SILVER), falls(0.3, 0.2, 0.04)),
-  /* Ayyám-i-Há — the garland lights glow on; fireflies join them over the garden. */
-  night(226, 204, flies(12, 0.45, 0.95, 11)),
+  night(150, 196, (c, w, h, p, u) => drifting(c, w, h, p, u, 7, 0.6, 0.98, 3.6, 0.13, SILVER), falls(0.3, 0.2, 0.04)),
+  /* Ayyám-i-Há — the rising lights glow on; small warm lights join them over the hills. */
+  night(234, 196, flies(12, 0.45, 0.95, 11)),
 ];
