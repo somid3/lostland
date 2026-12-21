@@ -42,9 +42,13 @@ const KINDS = [
   'song',
   'performance',
   'compilation',
+  'meditation',
   'other',
 ];
 
+/* the Alláh-u-Abhá videos (list "meditation") are one type, Meditation, under one text name, whatever
+   words the judge used ("Alláh-u-Abhá 95 times", "… (the Greatest Name)"), so one link finds them all */
+const GREATEST_NAME = 'Alláh-u-Abhá';
 const videoId = (url) => url.match(/(?:[?&]v=|youtu\.be\/|\/shorts\/)([\w-]{11})/)?.[1] ?? null;
 
 /* the videos the hand-made songs already hold */
@@ -89,6 +93,11 @@ for (const line of readFileSync(input, 'utf8').split('\n')) {
   }
   if (seen.has(r.id)) continue;
   seen.add(r.id);
+  const meditation = r.list === 'meditation';
+  if (meditation) {
+    r.kind = 'meditation';
+    if (!/y[aá]\s*bah[aá]/i.test(r.text ?? '')) r.text = GREATEST_NAME;
+  }
   const kind = KINDS.indexOf(r.kind);
   const year = /^\d{4}/.test(r.upload_date ?? '') ? Number(r.upload_date.slice(0, 4)) : 0;
   rows.push([

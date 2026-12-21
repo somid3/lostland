@@ -599,7 +599,10 @@ export interface Dictionary {
     kindSong: string;
     kindPerformance: string;
     kindCompilation: string;
+    kindMeditation: string;
     kindOther: string;
+    /** Meditation page: the link to Music's Alláh-u-Abhá recordings */
+    meditationRecordings: string;
     /** The one search box: its placeholder, the Filters button, the way
         back from one filter's choices (narrow screens), and the three
         headings of the Filters list. */

@@ -96,6 +96,7 @@ export type SongKind =
   | 'song'
   | 'performance'
   | 'compilation'
+  | 'meditation'
   | 'other';
 
 /** A text a card names: its name, and its official page when one is known

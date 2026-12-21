@@ -77,6 +77,12 @@ export function musicHref(locale: Locale): string {
 
 /** Music, searched for one song and opened on its card (?song= puts it first and marks it;
  *  the page drops it from the address once the card is shown). */
+/** Music's Alláh-u-Abhá recordings (the Meditation type), linked from the
+ *  Meditation page. */
+export function musicMeditationHref(locale: Locale): string {
+  return `/${locale}/music?kind=meditation`;
+}
+
 export function musicSongHref(locale: Locale, title: string, id: string): string {
   return `/${locale}/music?${new URLSearchParams({ q: title, song: id })}`;
 }

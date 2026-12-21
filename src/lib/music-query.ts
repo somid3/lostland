@@ -50,6 +50,7 @@ export const KINDS: SongKind[] = [
   'song',
   'performance',
   'compilation',
+  'meditation',
   'other',
 ];
 
@@ -127,6 +128,7 @@ const KIND_KEYS: Record<SongKind, keyof MusicWords> = {
   song: 'kindSong',
   performance: 'kindPerformance',
   compilation: 'kindCompilation',
+  meditation: 'kindMeditation',
   other: 'kindOther',
 };
 

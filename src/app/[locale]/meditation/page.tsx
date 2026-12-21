@@ -16,6 +16,7 @@
  * composes the shell — a deliberate, commented seam.
  */
 import type { Metadata } from 'next';
+import { MeditationRecordings } from '@/components/MeditationRecordings';
 import { PracticeHistory } from '@/components/PracticeHistory';
 import { SectionNav } from '@/components/SectionNav';
 import { TranscendentalCounter } from '@/components/TranscendentalCounter';
@@ -45,6 +46,8 @@ export default async function TranscendentalPage({ params }: TranscendentalPageP
       <TranscendentalCounter locale={locale} />
       {/* daily practice history — compact calendar under the circle */}
       <PracticeHistory locale={locale} />
+      {/* Music's Alláh-u-Abhá recordings, all in one list */}
+      <MeditationRecordings locale={locale} />
     </div>
   );
 }
