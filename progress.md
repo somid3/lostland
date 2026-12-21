@@ -1,233 +1,233 @@
-# YouTube catalog — progress (auto-written 2026-12-19 19:07 PST)
+# YouTube catalog — progress (auto-written 2026-12-20 17:14 PST)
 
 | item | count |
 |---|---|
-| candidate video IDs (all traces) | 180884 |
-| leads not promoted (weak search hits, kept unjudged) | 75713 |
-| metadata fetched | 54082 |
+| candidate video IDs (all traces) | 856581 |
+| leads not promoted (weak search hits, kept unjudged) | 145548 |
+| metadata fetched | 199081 |
 | metadata unavailable (private/removed) | 26 |
-| still in fetch queue | 114760 (fetcher skips done ones) |
-| listings done (searches, playlists, channel tabs) | 17193 |
+| still in fetch queue | 623389 (fetcher skips done ones) |
+| listings done (searches, playlists, channel tabs) | 43580 |
 | site pages crawled (Bahá'í Blog / BahaiTeachings) | 4386 / 10351 |
-| judge batches in / out | 214 / 216 |
+| judge batches in / out | 366 / 582 |
 
 Stats from the last assemble:
 
 ```json
 {
- "meta_fetched": 54082,
- "model_judged": 34370,
- "rule_judged": 16818,
- "accepted": 18672,
- "rejected": 32516,
+ "meta_fetched": 199071,
+ "model_judged": 107570,
+ "rule_judged": 91071,
+ "accepted": 31674,
+ "rejected": 166967,
  "accepted_by_kind": [
   [
    "sung_prayer",
-   5573
+   8775
   ],
   [
    "song",
-   5171
+   7668
   ],
   [
    "sung_quote",
-   2769
+   4070
   ],
   [
    "hidden_word",
-   1527
-  ],
-  [
-   "other",
-   814
+   2777
   ],
   [
    "recitation",
-   812
+   2407
   ],
   [
-   "performance",
-   710
+   "other",
+   2165
   ],
   [
    "recited_with_music",
-   672
+   1650
+  ],
+  [
+   "performance",
+   1226
   ],
   [
    "compilation",
-   394
+   559
   ],
   [
    "instrumental",
-   230
+   377
   ]
  ],
  "accepted_by_lang": [
   [
    "en",
-   10793
+   16359
   ],
   [
    "fa",
-   2231
+   3699
   ],
   [
    "ar",
-   1455
+   2882
   ],
   [
    "es",
-   1104
+   2079
   ],
   [
    "unknown",
-   620
+   1197
   ],
   [
    "fr",
-   387
+   1001
   ],
   [
    "lb",
-   281
-  ],
-  [
-   "hi",
-   275
-  ],
-  [
-   "zxx",
-   216
+   599
   ],
   [
    "pt",
-   201
+   568
+  ],
+  [
+   "hi",
+   527
   ],
   [
    "zh",
-   191
+   452
   ],
   [
    "bn",
-   177
+   401
+  ],
+  [
+   "zxx",
+   363
   ],
   [
    "de",
-   157
+   312
   ],
   [
    "it",
-   102
-  ],
-  [
-   "sw",
-   99
-  ],
-  [
-   "tl",
-   81
+   212
   ],
   [
    "ru",
-   73
+   204
   ],
   [
-   "ne",
-   55
+   "sw",
+   170
   ],
   [
    "id",
-   53
-  ],
-  [
-   "ta",
-   52
-  ],
-  [
-   "pl",
-   49
-  ],
-  [
-   "kn",
-   47
-  ],
-  [
-   "ur",
-   38
-  ],
-  [
-   "az",
-   38
+   154
   ],
   [
    "tr",
-   38
+   125
   ],
   [
-   "ms",
-   31
+   "ta",
+   99
   ],
   [
-   "hy",
-   31
+   "is",
+   91
   ],
   [
-   "sv",
-   30
+   "tl",
+   85
   ],
   [
-   "mn",
-   30
+   "ur",
+   84
+  ],
+  [
+   "ne",
+   80
   ],
   [
    "th",
-   28
+   80
   ],
   [
-   "zu",
-   25
+   "pl",
+   70
   ],
   [
-   "hu",
-   25
+   "az",
+   66
   ],
   [
-   "am",
-   25
+   "ms",
+   59
   ],
   [
-   "mi",
-   24
+   "kn",
+   58
   ],
   [
-   "ko",
-   23
+   "mn",
+   42
   ],
   [
-   "lo",
-   18
+   "hy",
+   35
   ],
   [
    "ja",
-   15
+   34
   ],
   [
-   "sm",
-   14
+   "sv",
+   33
   ],
   [
-   "hr",
-   13
+   "ko",
+   32
   ],
   [
-   "fi",
-   13
+   "am",
+   31
+  ],
+  [
+   "zu",
+   30
+  ],
+  [
+   "hu",
+   30
+  ],
+  [
+   "lo",
+   29
+  ],
+  [
+   "or",
+   29
+  ],
+  [
+   "kk",
+   27
+  ],
+  [
+   "mi",
+   26
   ]
  ],
- "accepted_music_unsure": 3381,
- "channels_with_accepted": 2950,
- "accepted_without_bahai_word_in_title_or_channel": 7035,
- "accepted_without_bahai_word_anywhere": 2459
+ "accepted_music_unsure": 8399,
+ "channels_with_accepted": 3779,
+ "accepted_without_bahai_word_in_title_or_channel": 11663,
+ "accepted_without_bahai_word_anywhere": 4145
 }
 ```
 

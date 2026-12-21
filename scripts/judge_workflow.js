@@ -1,7 +1,7 @@
 export const meta = {
   name: 'bahai-youtube-judge',
   description: 'Judge compact batches of YouTube metadata (Bahá’í? music? kind, language, text) and write one JSONL per batch',
-  phases: [{ title: 'Judge', detail: 'one agent per batch file of ~120 videos' }],
+  phases: [{ title: 'Judge', detail: 'one agent per batch file of ~200 videos' }],
 }
 const ROOT = args.root + '/judge'   // pass args: {root: '<absolute path of the youtube-catalog folder>', batches: [...]}
 const ids = args.batches

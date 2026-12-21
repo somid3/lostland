@@ -26,7 +26,7 @@ history with `main`. Never merge it into `main`. Commenter handles were removed 
 copy, so comments carry text without authors.
 
     git clone --single-branch --branch data/youtube-catalog https://github.com/somid3/lostland.git yt-catalog-snapshot
-    python3 yt-catalog-snapshot/scripts/import.py ~/youtube-catalog
+    python3 yt-catalog-snapshot/scripts/import.py ~/Claude/lostland/music/youtube-catalog
 
 To publish a newer snapshot, check the branch out in a separate worktree (for example
 `git worktree add /tmp/ytc data/youtube-catalog`), run `scripts/export.py /tmp/ytc --no-commenters`
@@ -47,7 +47,7 @@ All state is in plain files, and two fetchers would duplicate work and conflict.
    owner before installing any of them. The original machine used
    `~/Lostland/analyzer-venv` with yt-dlp 2026.12.12 and yt-dlp-ejs 0.9.0.
 2. Unpack the snapshot into a working folder outside the repo:
-   `python3 <export>/scripts/import.py ~/youtube-catalog`
+   `python3 <export>/scripts/import.py ~/Claude/lostland/music/youtube-catalog`
 3. Run the scripts with that venv's Python, for example
    `~/Lostland/analyzer-venv/bin/python scripts/fetch_meta.py 5`. Three scripts carry the
    original venv path in their first line: fetch_meta.py, ytflat.py and beat_batch.py. Fix
@@ -103,9 +103,7 @@ Verdicts are keyed by video id, so judging a batch again only replaces its rows.
 
 ## Where it stood at export
 
-All jobs on the original machine were stopped on 2026-12-19 around 19:10 PST, before this
-snapshot was taken, so it is the latest state and no other machine is working on it. See
-progress.md for the numbers. Still open:
+See progress.md for the numbers. Still open:
 - About 114,000 queued videos had no metadata yet. Two-thirds of them are priority-4 weak leads.
 - Thousands of playlists and channel tabs were not yet listed, and the related trace was part way.
 - 161 accepted rows tagged `lb` (Luxembourgish) look wrong and need a check.
@@ -113,3 +111,14 @@ progress.md for the numbers. Still open:
 - README.md still needs its final totals, coverage gaps and resume notes once the leads run dry
   (two rounds in a row adding almost nothing).
 - Beat analysis (`scripts/beat_batch.py`) waits for the owner to allow downloads.
+
+## State on 2026-12-20 (stopped by the owner)
+
+- All jobs stopped (`STOP` file). 201,684 videos with metadata; 31,674 accepted by the judges.
+- The site lists follow the owner's rule: only songs that set a Bahá'í prayer or Writing, Yá Bahá'u'l-Abhá, or
+  Alláh-u-Abhá (kept apart for Meditation). `scripts/site_lists.py` writes `site/songs.tsv`,
+  `site/meditation-allahuabha.tsv` and `site/music.jsonl`, the file the site's `scripts/build-music-youtube.mjs` reads.
+  It also takes in the second check (`judge2/`), the spoken-reading check (`judge3/`, from
+  `make_reading_batches.py` and `reading_check_workflow.js`) and the owner's hand-picked `owner_include.tsv`,
+  and drops clips under 20 seconds and previews or teasers.
+- Files over 50 MB compressed are stored in 45 MB parts (`data/X.gz.00`, `.01` …); `import.py` joins them.
