@@ -17,7 +17,9 @@
  *
  * The text a song sings is not in the list: there are too many to tick, so
  * it is found by typing (the words search it, and a matching text is
- * offered as a filter). The Language list starts with the visitor's own
+ * offered as a filter). Other long lists (artist, channel …) show only
+ * their commonest choices, as /api/music sends them, and say how many more
+ * the search box can find. The Language list starts with the visitor's own
  * languages: the site's, Daily's reading language, and any picked before.
  *
  * Motion says where a choice went. A ticked choice's chip flies from its
@@ -48,7 +50,7 @@ const TYPED_ONLY: FilterField[] = ['text'];
 /** A list longer than this gets a field to narrow it. */
 const NARROW_FROM = 10;
 /** The filters the "Try" row offers one choice of, in its order. */
-const TRY_FIELDS: FilterField[] = ['author', 'text', 'lang', 'voices', 'artist'];
+const TRY_FIELDS: FilterField[] = ['kind', 'author', 'text', 'lang', 'artist'];
 /** From this width the Filters list shows both sides at once (as the CSS does). */
 const WIDE = '(min-width: 640px)';
 
@@ -137,7 +139,7 @@ export function useMusicSearchLogic(music: MusicLogic, locale: Locale): MusicSea
 
   const [open, setOpen] = useState(false);
   const [drilled, setDrilled] = useState(false);
-  const [field, setField] = useState<FilterField>('genre');
+  const [field, setField] = useState<FilterField>('kind');
   const [narrow, setNarrowText] = useState('');
   const [focused, setFocused] = useState(false);
   const [dismissed, setDismissed] = useState(false);

@@ -6,7 +6,9 @@
  * numbered from 1. A song's page names it (title, artist, length, language,
  * year, the texts it sings) and, at its foot like a passage's source, the
  * artist and where to hear it, each address written out as paper has no
- * links (the main one first, as on its card). Its words are not printed. The list comes from ?list= after mount
+ * links (the main one first, as on its card). Its words are not printed.
+ * Songs are fetched by id from /api/music (lib/kept-songs), so the page
+ * waits for them before it is ready. The list comes from ?list= after mount
  * (static-export safe); a list that is gone falls back to the default.
  *
  * Each page: its number, the text with its first letter illuminated (still,
@@ -17,11 +19,11 @@
  * white whatever the theme, and the site's footers stay out of the way.
  */
 import { useEffect, useState } from 'react';
-import { MUSIC_TEXTS, SONGS } from '@/data/music';
-import type { Song } from '@/data/music';
+import type { CardSong } from '@/data/music/types';
 import { PLATFORM_NAMES } from '@/data/music/people';
-import { languageName } from '@/components/Music/Music.logic';
-import { formatLength } from '@/components/MusicSong/MusicSong.logic';
+import { kindName, languageName } from '@/lib/music-query';
+import { bylineOf, formatLength } from '@/components/MusicSong/MusicSong.logic';
+import { useKeptSongs } from '@/lib/kept-songs';
 import type { Locale } from '@/i18n/config';
 import { formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
@@ -109,27 +111,28 @@ const toPage = (b: Bookmark, n: string): PrintPage => ({
 const addressOf = (url: string) => url.replace(/^https?:\/\//, '').replace(/^www\./, '');
 
 /** A saved song's page, or null if the song has left the catalog. */
-function songPage(b: Bookmark, n: string, locale: Locale): PrintPage | null {
-  const song: Song | undefined = SONGS.find((s) => s.id === b.songId);
+function songPage(b: Bookmark, n: string, locale: Locale, song: CardSong | null | undefined): PrintPage | null {
   if (!song) return null;
-  const sings = [...new Set(song.texts.map((t) => MUSIC_TEXTS[t.own ?? t.key]?.label ?? t.key))];
+  const sings = [...new Set(song.texts.map((t) => t.label))];
+  const artist = bylineOf(song);
   return {
     key: b.id,
     number: n,
     paras: [],
     initial: null,
-    author: song.artist,
+    author: artist,
     source: '',
     partial: false,
     notice: '',
-    lang: song.lang,
+    lang: song.langs[0] ?? 'en',
     dir: 'ltr',
     song: {
       title: song.title,
-      artist: song.artist,
+      artist,
       meta: [
+        song.kind ? kindName(locale, song.kind) : '',
         song.seconds != null ? formatLength(locale, song.seconds) : '',
-        languageName(locale, song.lang),
+        song.langs.map((l) => languageName(locale, l)).join(', '),
         song.year ? formatNumber(locale, song.year) : '',
       ].filter(Boolean),
       sings,
@@ -161,16 +164,18 @@ export function useSavedPrintLogic({ locale }: SavedPrintProps): SavedPrintLogic
     bookmarks.items.filter((b) => listsOf(b).includes(list.id)),
     bookmarks.order[list.id],
   );
+  /* the songs, fetched by id (the catalog stays on the server) */
+  const songs = useKeptSongs(saved.flatMap((b) => (b.kind === 'song' && b.songId ? [b.songId] : [])));
   // numbered after songs no longer in the catalog are left out
   const pages: PrintPage[] = [];
   for (const b of saved) {
     const n = digits.format(pages.length + 1);
-    const page = b.kind === 'song' ? songPage(b, n, locale) : toPage(b, n);
+    const page = b.kind === 'song' ? songPage(b, n, locale, b.songId ? songs?.get(b.songId) : null) : toPage(b, n);
     if (page) pages.push(page);
   }
 
   return {
-    ready: listId !== null,
+    ready: listId !== null && songs !== null,
     listName: list.name ?? dict.saved,
     pages,
     backHref: savedHref(locale),

@@ -5,6 +5,7 @@
  */
 import type { CSSProperties } from 'react';
 import type { Locale } from '@/i18n/config';
+import type { TopSong } from '@/components/Music/Music.types';
 
 export interface MusicBirdsProps {
   locale: Locale;
@@ -12,8 +13,10 @@ export interface MusicBirdsProps {
   title: string;
   /** Name them for screen readers only (with nothing chosen yet). */
   hideTitle?: boolean;
+  /** The most heard songs (made on the server). */
+  top: TopSong[];
   /** Show this song: every filter goes, and its title is searched. */
-  onShow: (title: string) => void;
+  onShow: (title: string, id: string) => void;
 }
 
 export interface Bird {

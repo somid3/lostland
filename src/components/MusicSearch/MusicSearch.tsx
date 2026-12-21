@@ -7,7 +7,7 @@
  * MusicSearch.logic.ts; what is chosen lives in the page's own logic).
  */
 import type { FilterOption } from '@/components/Music/Music.types';
-import { formatNumber } from '@/i18n/format';
+import { formatCount } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { useMusicSearchLogic } from './MusicSearch.logic';
 import type { MusicSearchProps } from './MusicSearch.types';
@@ -29,7 +29,7 @@ const Icon = ({ d, className }: { d: string; className?: string }) => (
 export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
   const dict = getDictionary(locale).music;
   const logic = useMusicSearchLogic(music, locale);
-  const n = (value: number) => formatNumber(locale, value);
+  const n = (value: number) => formatCount(locale, value);
   const sectionName = { sound: dict.groupSound, words: dict.groupWords, recording: dict.groupRecording };
   const { active } = logic;
 
@@ -239,10 +239,11 @@ export const MusicSearch = ({ locale, music }: MusicSearchProps) => {
               {logic.options.map(option)}
             </ul>
             {logic.options.length + logic.pinned.length === 0 && <p className="msearch-none">{dict.noMatch}</p>}
+            {active.more > 0 && <p className="msearch-none">{dict.moreChoices.replace('{n}', n(active.more))}</p>}
           </div>
 
           <div className="msearch-foot">
-            <p aria-live="polite">{dict.count.replace('{n}', n(music.songs.length)).replace('{total}', n(music.total))}</p>
+            <p aria-live="polite">{dict.count.replace('{n}', n(music.matched)).replace('{total}', n(music.total))}</p>
             <button type="button" className="msearch-done" onClick={logic.closePanel}>
               {dict.done}
             </button>

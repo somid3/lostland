@@ -44,6 +44,16 @@ export function formatNumber(locale: Locale, value: number): string {
   return nf.format(value);
 }
 
+const countFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
+
+/** A count that can run to thousands (Music's 19,997 songs), grouped the
+ *  locale's way, in the same digits as formatNumber: "19,997" / "19.997" /
+ *  "۱۹٬۹۹۷". Years and the counter's 1–317 stay with formatNumber. */
+export function formatCount(locale: Locale, value: number): string {
+  const nf = (countFormats[locale] ??= new Intl.NumberFormat(numberTag(locale)));
+  return nf.format(value);
+}
+
 const tenthsFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
 
 /**

@@ -1,138 +1,52 @@
 'use client';
 
 /**
- * Music logic — filters, counts, search and order for the song catalog.
+ * Music logic — the address, and the songs and filter counts that
+ * /api/music answers for it.
  *
  * The address is the state: every choice is written to it with
  * history.replaceState (Next keeps useSearchParams in step), so a filtered
  * view can be shared or reloaded. Writers read window.location at the
  * moment of the click, never a value captured at render, so quick clicks
- * never undo each other.
+ * never undo each other. What the address means is in lib/music-query.
  *
- * The address also keeps the order in which the groups were first given a
- * value (the order of its parameters), so the row shows those groups first
- * in that order, for whoever opens the link.
+ * The catalog stays on the server. Each change of the address asks the
+ * API for the first 50 matching songs and every filter's choices counted
+ * for it, a moment after the last keystroke; a request that a newer one
+ * replaces is cancelled, so a slow answer never overwrites a newer one.
+ * While the next answer is on its way the last one stays on screen. More
+ * songs are asked for when the end of the list comes near (an
+ * IntersectionObserver on the element after it), so only what has been
+ * scrolled to is in the page.
  *
- * A value that holds a comma (an artist's name) is written with %2C in
- * its place, so the comma between two values stays readable in a link.
- *
- * Unknown is a real choice: a song whose field nothing written states
- * (basis "unknown", or no length) matches the value `unknown`, so it is
- * never silently dropped by a filter.
+ * Unknown is a real choice: a song with no length, or no language known,
+ * matches the value `unknown`, so it is never silently dropped by a filter.
  */
-import { useCallback, useMemo, useState, useEffect } from 'react';
-import { MUSIC_TEXTS, SONGS, VOCABULARY } from '@/data/music';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { markSongCard } from '@/lib/song-card-mark';
-import type { Song } from '@/data/music';
-import { soundName } from '@/data/music/names';
-import { PLATFORM_NAMES, authorId, authorName } from '@/data/music/people';
 import type { Locale } from '@/i18n/config';
-import { intlLocale } from '@/i18n/format';
-import languageNamesTable from '@/data/music/language-names.json';
-import { getDictionary } from '@/i18n/get-dictionary';
-import type {
-  FilterChip,
-  FilterField,
-  FilterGroup,
-  FilterOption,
-  FilterSection,
-  FilterSuggestion,
-  MusicLogic,
-  MusicQuery,
-  SortKey,
-} from './Music.types';
+import {
+  FIELDS,
+  SECTION,
+  choiceLabel,
+  emptyFilters,
+  fieldLabel,
+  fold,
+  parseQuery,
+  queryString,
+  wordsOf,
+} from '@/lib/music-query';
+import type { FilterChip, FilterField, FilterGroup, MusicAnswer, MusicLogic, MusicQuery, SortKey } from './Music.types';
 
-export const UNKNOWN = 'unknown';
-const FIELDS: FilterField[] = [
-  'genre', 'voices', 'instruments', 'tempo', 'mood', 'length',
-  'lang', 'text', 'author',
-  'artist', 'channel', 'platform',
-];
-/** The three groups the Filters list shows them in. */
-const SECTION: Record<FilterField, FilterSection> = {
-  genre: 'sound', voices: 'sound', instruments: 'sound', tempo: 'sound', mood: 'sound', length: 'sound',
-  lang: 'words', text: 'words', author: 'words',
-  artist: 'recording', channel: 'recording', platform: 'recording',
-};
-/** Lists ordered by how many songs each choice has, most first (the rest
- *  keep the vocabulary's order, or the alphabet). */
-const BY_COUNT: FilterField[] = ['author', 'artist', 'channel', 'platform'];
-/** How many suggestions the box offers for what is typed. */
-const MAX_SUGGESTIONS = 6;
-const SORTS: SortKey[] = ['popular', 'title', 'length'];
-const LENGTHS = ['short', 'medium', 'long'] as const;
-/** Groups whose zero-count choices stay visible (greyed): short fixed lists. */
-const SMALL: FilterField[] = ['tempo', 'mood', 'length'];
+/* the helpers other components (MusicSearch, MusicSong, SavedPrint) use */
+export { fold, languageName } from '@/lib/music-query';
 
-const SOUND: Partial<Record<FilterField, keyof Pick<Song, 'genres' | 'voices' | 'instruments' | 'tempo' | 'mood'>>> = {
-  genre: 'genres',
-  voices: 'voices',
-  instruments: 'instruments',
-  tempo: 'tempo',
-  mood: 'mood',
-};
-
-/** Length bucket: under 3 minutes, 3 to 5, over 5. */
-export function lengthBucket(seconds: number | null): string {
-  if (seconds == null) return UNKNOWN;
-  return seconds < 180 ? 'short' : seconds <= 300 ? 'medium' : 'long';
-}
-
-/** The values a song has in one group (`unknown` when nothing says). */
-export function valuesOf(song: Song, field: FilterField): string[] {
-  const sound = SOUND[field];
-  if (sound) {
-    const f = song[sound];
-    return f.basis === 'unknown' || f.values.length === 0 ? [UNKNOWN] : f.values;
-  }
-  if (field === 'length') return [lengthBucket(song.seconds)];
-  if (field === 'lang') return [song.lang];
-  if (field === 'text') return song.texts.map((t) => t.key);
-  if (field === 'artist') return [song.artist];
-  if (field === 'platform') return [...new Set(song.links.map((l) => l.platform))];
-  if (field === 'channel') {
-    const by = [...new Set(song.links.flatMap((l) => (l.by ? [l.by] : [])))];
-    return by.length ? by : [UNKNOWN];
-  }
-  /* author: who wrote the words sung */
-  const authors = [...new Set(song.texts.flatMap((t) => (MUSIC_TEXTS[t.key]?.author ? [authorId(MUSIC_TEXTS[t.key].author as string)] : [])))];
-  return authors.length ? authors : [UNKNOWN];
-}
+/** Typing settles for this long before the API is asked. */
+const SETTLE_MS = 150;
+/** More songs are asked for when the end of the list is this near. */
+const AHEAD = '1200px 0px';
 
 /* ---------- the address ---------- */
-
-const EMPTY_FILTERS = (): Record<FilterField, string[]> =>
-  Object.fromEntries(FIELDS.map((f) => [f, []])) as unknown as Record<FilterField, string[]>;
-
-const escapeValue = (v: string) => v.replace(/%/g, '%25').replace(/,/g, '%2C');
-const unescapeValue = (v: string) => v.replace(/%2C/gi, ',').replace(/%25/g, '%');
-
-const isField = (k: string): k is FilterField => (FIELDS as string[]).includes(k);
-
-export function parseQuery(params: URLSearchParams | null): MusicQuery {
-  const filters = EMPTY_FILTERS();
-  if (!params) return { filters, order: [], q: '', sort: 'popular' };
-  const order: FilterField[] = [];
-  for (const [key, raw] of params) {
-    if (!isField(key) || order.includes(key)) continue;
-    const values = [...new Set(raw.split(',').map((v) => unescapeValue(v.trim())).filter(Boolean))];
-    if (!values.length) continue;
-    filters[key] = values;
-    order.push(key);
-  }
-  const sort = params.get('sort') as SortKey | null;
-  return { filters, order, q: params.get('q') ?? '', sort: sort && SORTS.includes(sort) ? sort : 'popular' };
-}
-
-export function queryString(query: MusicQuery): string {
-  const out = new URLSearchParams();
-  for (const f of query.order) if (query.filters[f].length) out.set(f, query.filters[f].map(escapeValue).join(','));
-  if (query.q.trim()) out.set('q', query.q);
-  if (query.sort !== 'popular') out.set('sort', query.sort);
-  /* keep the commas between values readable in a shared link (a comma
-     inside a value is %252C here, and stays so) */
-  return out.toString().replace(/%2C/g, ',');
-}
 
 /** A group joins the order when it gets its first value, and leaves it when
  *  it has none. */
@@ -147,168 +61,183 @@ function current(): MusicQuery {
   return parseQuery(new URLSearchParams(window.location.search));
 }
 
-function write(query: MusicQuery): void {
-  const s = queryString(query);
+function write(query: MusicQuery, song?: string): void {
+  const s = queryString(query) + (song ? `${queryString(query) ? '&' : ''}song=${encodeURIComponent(song)}` : '');
   window.history.replaceState(null, '', s ? `?${s}` : window.location.pathname);
 }
 
-/* ---------- matching ---------- */
+/** The API's address for a query (its canonical string), from `offset`,
+ *  with one song asked for first when the page was opened for it. */
+const apiUrl = (key: string, locale: Locale, offset: number, pin: string | null) =>
+  `/api/music?${key ? `${key}&` : ''}locale=${locale}${offset ? `&offset=${offset}` : ''}${
+    pin ? `&song=${encodeURIComponent(pin)}` : ''
+  }`;
 
-export const fold = (s: string) =>
-  s
-    .normalize('NFD')
-    .replace(/\p{M}/gu, '')
-    .toLowerCase();
-
-/** Each song's searchable words: title, artist, channel, the text it sings. */
-const HAYSTACK = new Map(
-  SONGS.map((s) => [
-    s.id,
-    fold(
-      [
-        s.title,
-        s.artist,
-        ...s.links.map((l) => l.by ?? ''),
-        ...s.texts
-          .flatMap((t) => (t.own ? [t.key, t.own] : [t.key]))
-          .flatMap((k) => [MUSIC_TEXTS[k]?.label ?? '', MUSIC_TEXTS[k]?.opening ?? '', MUSIC_TEXTS[k]?.source ?? '']),
-      ].join(' '),
-    ),
-  ]),
-);
-
-function matchesSearch(song: Song, words: string[]): boolean {
-  const hay = HAYSTACK.get(song.id) ?? '';
-  return words.every((w) => hay.includes(w));
+/** Drop ?song= from the address, keeping everything else. */
+function dropSong(): void {
+  const params = new URLSearchParams(window.location.search);
+  if (!params.has('song')) return;
+  params.delete('song');
+  const rest = params.toString().replace(/%2C/g, ',');
+  window.history.replaceState(null, '', rest ? `?${rest}` : window.location.pathname);
 }
 
-/** Does the song pass every group (but `skip`) and the search? */
-function passes(song: Song, query: MusicQuery, words: string[], skip?: FilterField): boolean {
-  for (const f of FIELDS) {
-    if (f === skip) continue;
-    const chosen = query.filters[f];
-    if (chosen.length && !valuesOf(song, f).some((v) => chosen.includes(v))) return false;
-  }
-  return matchesSearch(song, words);
-}
-
-/* ---------- names ---------- */
-
-/**
- * A sung language's name in the site's language, from a table built once by
- * scripts/build-language-names.mjs. Never Intl.DisplayNames at render time:
- * Node and browsers name some languages differently ("Swati" / "siSwati"),
- * which broke hydration. A code missing from the table shows as itself.
- */
-const LANGUAGE_NAMES = languageNamesTable as Record<string, Record<string, string>>;
-export function languageName(locale: Locale, code: string): string {
-  return LANGUAGE_NAMES[locale]?.[code] ?? LANGUAGE_NAMES.en?.[code] ?? code;
-}
-
-function optionLabel(locale: Locale, field: FilterField, value: string): string {
-  const dict = getDictionary(locale).music;
-  if (value === UNKNOWN) return dict.unknown;
-  if (field === 'length') return dict[value as (typeof LENGTHS)[number]];
-  if (field === 'lang') return languageName(locale, value);
-  if (field === 'text') return MUSIC_TEXTS[value]?.label ?? value;
-  if (field === 'author') return authorName(locale, value);
-  if (field === 'artist' || field === 'channel') return value;
-  if (field === 'platform') return PLATFORM_NAMES[value] ?? dict.platformOther;
-  return soundName(locale, value);
-}
-
-/** Every value a group can offer, in its fixed order (vocabulary first). */
-function universe(field: FilterField, locale: Locale): string[] {
-  const sound = SOUND[field];
-  if (sound) return [...VOCABULARY[sound], UNKNOWN];
-  if (field === 'length') return [...LENGTHS, UNKNOWN];
-  const seen = new Map<string, number>();
-  for (const s of SONGS) for (const v of valuesOf(s, field)) seen.set(v, (seen.get(v) ?? 0) + 1);
-  const coll = new Intl.Collator(intlLocale(locale));
-  const byName = (a: string, b: string) => coll.compare(optionLabel(locale, field, a), optionLabel(locale, field, b));
-  const values = [...seen.keys()].filter((v) => v !== UNKNOWN);
-  values.sort(BY_COUNT.includes(field) ? (a, b) => (seen.get(b) ?? 0) - (seen.get(a) ?? 0) || byName(a, b) : byName);
-  /* Unknown goes last, as in the fixed lists */
-  return seen.has(UNKNOWN) ? [...values, UNKNOWN] : values;
-}
-
-/** The dictionary's name of a group. */
-function fieldLabel(locale: Locale, field: FilterField): string {
-  return getDictionary(locale).music[field === 'lang' ? 'language' : field];
-}
-
-/* ---------- order ---------- */
-
-function sorter(sort: SortKey, locale: Locale): (a: Song, b: Song) => number {
-  const byPop = (a: Song, b: Song) => (b.popularity ?? -1) - (a.popularity ?? -1) || a.id.localeCompare(b.id);
-  if (sort === 'title') {
-    const coll = new Intl.Collator(intlLocale(locale), { sensitivity: 'base' });
-    return (a, b) => coll.compare(a.title, b.title) || byPop(a, b);
-  }
-  if (sort === 'length') {
-    return (a, b) => (a.seconds ?? Infinity) - (b.seconds ?? Infinity) || byPop(a, b);
-  }
-  return byPop;
-}
+/** The answer shown, and the address it answers. */
+type Shown = MusicAnswer & { key: string };
 
 /* ---------- the hook ---------- */
 
-export function useMusicLogic(locale: Locale, search: string): MusicLogic {
-  /* opened for one song (Daily's Listen card): show its card, then drop
-     ?song= so a reload or later search does not mark it again */
+export function useMusicLogic(locale: Locale, search: string, initialTotal: number): MusicLogic {
+  /* opened for one song (?song=: Daily's Listen card, or a songbird): the
+     API is asked to put it first, and once it has arrived its card is
+     shown and ?song= dropped, so a reload or later search does not mark
+     it again. The song stays first for every later page of the same
+     query, so no song is shown twice or skipped. */
+  const asked = useMemo(() => new URLSearchParams(search).get('song'), [search]);
+  const askedRef = useRef(asked);
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const id = params.get('song');
-    if (!id) return;
-    params.delete('song');
-    const rest = params.toString();
-    window.history.replaceState(null, '', rest ? `?${rest}` : window.location.pathname);
-    markSongCard(id);
-  }, []);
+    askedRef.current = asked;
+  }, [asked]);
+  const pinRef = useRef<{ key: string; id: string } | null>(null);
   const query = useMemo(() => parseQuery(new URLSearchParams(search)), [search]);
+  /* the canonical address: two ways of writing the same query ask once */
+  const key = useMemo(() => queryString(query), [query]);
   const [searchText, setSearchText] = useState(query.q);
 
-  const words = useMemo(() => fold(query.q).split(/\s+/).filter(Boolean), [query.q]);
+  const [shown, setShown] = useState<Shown | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [failed, setFailed] = useState(false);
+  /* bumped by "Try again", to ask once more */
+  const [attempt, setAttempt] = useState(0);
 
-  const songs = useMemo(
-    () => SONGS.filter((s) => passes(s, query, words)).sort(sorter(query.sort, locale)),
-    [query, words, locale],
-  );
+  /* the first page of each new query */
+  useEffect(() => {
+    const ctrl = new AbortController();
+    setLoading(true);
+    setFailed(false);
+    const pin = askedRef.current ?? (pinRef.current?.key === key ? pinRef.current.id : null);
+    pinRef.current = pin ? { key, id: pin } : null;
+    const timer = window.setTimeout(() => {
+      fetch(apiUrl(key, locale, 0, pin), { signal: ctrl.signal })
+        .then((res) => {
+          if (!res.ok) throw new Error(`music ${res.status}`);
+          return res.json() as Promise<MusicAnswer>;
+        })
+        .then((answer) => {
+          setShown({ ...answer, key });
+          setLoading(false);
+        })
+        .catch(() => {
+          if (ctrl.signal.aborted) return;
+          setLoading(false);
+          setFailed(true);
+        });
+    }, SETTLE_MS);
+    return () => {
+      window.clearTimeout(timer);
+      ctrl.abort();
+    };
+  }, [key, locale, attempt]);
 
-  const groups = useMemo<FilterGroup[]>(
-    () =>
-      FIELDS.map((field) => {
-        /* counts of a group ignore its own choice, so the other choices
-           say how many songs they would add */
-        const pool = SONGS.filter((s) => passes(s, query, words, field));
-        const options: FilterOption[] = universe(field, locale)
-          .map((value) => {
-            const count = pool.filter((s) => valuesOf(s, field).includes(value)).length;
-            const selected = query.filters[field].includes(value);
-            return {
-              value,
-              label: optionLabel(locale, field, value),
-              count,
-              selected,
-              disabled: count === 0 && !selected,
-              unknown: value === UNKNOWN,
-            };
-          })
-          /* big groups hide empty choices; small ones grey them, except an
-             Unknown nothing has */
-          .filter((o) => !o.disabled || (SMALL.includes(field) && !o.unknown));
-        const chosen = query.filters[field].map((v) => optionLabel(locale, field, v));
-        return {
-          field,
-          section: SECTION[field],
-          label: fieldLabel(locale, field),
-          options,
-          /* Persian and Arabic separate with the Arabic comma */
-          summary: chosen.join(locale === 'fa' || locale === 'ar' ? '، ' : ', '),
-        };
-      }),
-    [query, words, locale],
+  /* the next pages, while the end of the list comes into reach */
+  const more = useRef<{ key: string; offset: number; ctrl: AbortController } | null>(null);
+  useEffect(
+    () => () => {
+      more.current?.ctrl.abort();
+      more.current = null;
+    },
+    [key, locale],
   );
+  const ready = shown?.key === key;
+  /* the answer for the song asked for has arrived: show its card */
+  useEffect(() => {
+    if (!asked || !shown || shown.key !== key) return;
+    dropSong();
+    if (shown.songs.some((s) => s.id === asked)) markSongCard(asked);
+  }, [asked, shown, key]);
+  const hasMore = ready && !!shown && shown.songs.length < shown.matched;
+  const loadMore = useCallback(() => {
+    if (!shown || shown.key !== key || shown.songs.length >= shown.matched) return;
+    const offset = shown.songs.length;
+    if (more.current && more.current.key === key && more.current.offset === offset) return;
+    more.current?.ctrl.abort();
+    const ctrl = new AbortController();
+    more.current = { key, offset, ctrl };
+    const pin = pinRef.current?.key === key ? pinRef.current.id : null;
+    fetch(apiUrl(key, locale, offset, pin), { signal: ctrl.signal })
+      .then((res) => {
+        if (!res.ok) throw new Error(`music ${res.status}`);
+        return res.json() as Promise<MusicAnswer>;
+      })
+      .then((page) => {
+        setShown((was) =>
+          was && was.key === key && was.songs.length === offset ? { ...was, songs: [...was.songs, ...page.songs] } : was,
+        );
+      })
+      .catch(() => {})
+      .finally(() => {
+        /* let the same page be asked again if this one failed */
+        if (more.current?.ctrl === ctrl) more.current = null;
+      });
+  }, [shown, key, locale]);
+
+  /* the observer is made once; it always calls the newest loadMore */
+  const loadMoreRef = useRef(loadMore);
+  useEffect(() => {
+    loadMoreRef.current = loadMore;
+  }, [loadMore]);
+  const observer = useRef<IntersectionObserver | null>(null);
+  const moreRef = useCallback((el: HTMLElement | null) => {
+    observer.current?.disconnect();
+    observer.current = null;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    observer.current = new IntersectionObserver(
+      (seen) => {
+        if (seen.some((s) => s.isIntersecting)) loadMoreRef.current();
+      },
+      { rootMargin: AHEAD },
+    );
+    observer.current.observe(el);
+  }, []);
+  /* a page that arrived while the end was already in view: ask again */
+  useEffect(() => {
+    if (!hasMore || !observer.current) return;
+    const el = document.querySelector('.music-more');
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight + 1200) loadMore();
+  }, [hasMore, loadMore, shown?.songs.length]);
+
+  /* the names of every value seen, so a chip keeps its name between answers */
+  const names = useRef(new Map<string, string>());
+  const nameOf = useCallback(
+    (field: FilterField, value: string) => names.current.get(`${field}:${value}`) ?? choiceLabel(locale, field, value),
+    [locale],
+  );
+  useEffect(() => {
+    names.current = new Map();
+  }, [locale]);
+  if (shown) for (const g of shown.groups) for (const o of g.options) names.current.set(`${g.field}:${o.value}`, o.label);
+
+  const groups = useMemo<FilterGroup[]>(() => {
+    const byField = new Map(shown?.groups.map((g) => [g.field, g]) ?? []);
+    return FIELDS.map((field) => {
+      const got = byField.get(field);
+      /* the choices answer the query they were counted for: tick marks
+         follow the address as it is now */
+      const options = (got?.options ?? []).map((o) => ({ ...o, selected: query.filters[field].includes(o.value) }));
+      const chosen = query.filters[field].map((v) => nameOf(field, v));
+      return {
+        field,
+        section: SECTION[field],
+        label: fieldLabel(locale, field),
+        options,
+        more: got?.more ?? 0,
+        /* Persian and Arabic separate with the Arabic comma */
+        summary: chosen.join(locale === 'fa' || locale === 'ar' ? '، ' : ', '),
+      };
+    });
+  }, [shown, query, locale, nameOf]);
 
   /* every chosen value, in the order its group was first used */
   const chips = useMemo<FilterChip[]>(
@@ -318,37 +247,22 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
           field,
           value,
           fieldLabel: fieldLabel(locale, field),
-          label: optionLabel(locale, field, value),
+          label: nameOf(field, value),
         })),
       ),
-    [query, locale],
+    [query, locale, nameOf],
   );
 
-  /* what is typed, offered as filters: any choice whose name holds every
-     typed word. Counted without the typed words themselves (they narrow
-     the list as a plain search until one of these is picked). */
-  const suggestions = useMemo<FilterSuggestion[]>(() => {
-    const typed = fold(searchText).split(/\s+/).filter(Boolean);
-    if (typed.join('').length < 2) return [];
-    const bare = { ...query, q: '' };
-    const found: (FilterSuggestion & { rank: number })[] = [];
-    for (const field of FIELDS) {
-      const pool = SONGS.filter((s) => passes(s, bare, [], field));
-      for (const value of universe(field, locale)) {
-        if (value === UNKNOWN || query.filters[field].includes(value)) continue;
-        const label = optionLabel(locale, field, value);
-        const name = fold(label);
-        if (!typed.every((w) => name.includes(w))) continue;
-        const count = pool.filter((s) => valuesOf(s, field).includes(value)).length;
-        if (!count) continue;
-        found.push({ field, value, fieldLabel: fieldLabel(locale, field), label, count, rank: name.startsWith(typed[0]) ? 0 : 1 });
-      }
-    }
-    return found
-      .sort((a, b) => a.rank - b.rank || b.count - a.count)
-      .slice(0, MAX_SUGGESTIONS)
-      .map(({ field, value, fieldLabel: name, label, count }) => ({ field, value, fieldLabel: name, label, count }));
-  }, [searchText, query, locale]);
+  /* what is typed, offered as filters (the API finds them for `q`). An
+     answer for fewer letters stays while the next is on its way, kept to
+     the choices that still hold every typed word. */
+  const suggestions = useMemo(() => {
+    const typed = wordsOf(searchText);
+    if (typed.join('').length < 2 || !shown) return [];
+    return shown.suggestions.filter(
+      (s) => !query.filters[s.field].includes(s.value) && typed.every((w) => fold(s.label).includes(w)),
+    );
+  }, [searchText, shown, query]);
 
   const activeCount = chips.length + (query.q.trim() ? 1 : 0);
 
@@ -387,22 +301,30 @@ export function useMusicLogic(locale: Locale, search: string): MusicLogic {
     write(q);
   }, []);
 
-  /* a songbird pressed: every filter goes, and its title is searched */
-  const searchOnly = useCallback((text: string) => {
+  /* a songbird pressed: every filter goes, its title is searched, and the
+     song itself is asked for first */
+  const searchOnly = useCallback((text: string, song?: string) => {
     setSearchText(text);
     const q = current();
-    write({ filters: EMPTY_FILTERS(), order: [], q: text, sort: q.sort });
+    write({ filters: emptyFilters(), order: [], q: text, sort: q.sort }, song);
   }, []);
 
   const clear = useCallback(() => {
     setSearchText('');
     const q = current();
-    write({ filters: EMPTY_FILTERS(), order: [], q: '', sort: q.sort });
+    write({ filters: emptyFilters(), order: [], q: '', sort: q.sort });
   }, []);
 
   return {
-    songs,
-    total: SONGS.length,
+    songs: shown?.songs ?? [],
+    matched: shown?.matched ?? 0,
+    total: shown?.total ?? initialTotal,
+    ready,
+    loading,
+    failed,
+    hasMore,
+    moreRef,
+    retry: useCallback(() => setAttempt((n) => n + 1), []),
     groups,
     chips,
     suggestions,

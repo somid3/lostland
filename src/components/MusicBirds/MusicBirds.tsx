@@ -96,8 +96,8 @@ const Tag = ({ title, artist, heard, held }: { title: string; artist: string; he
   </span>
 );
 
-export const MusicBirds = ({ locale, title, hideTitle, onShow }: MusicBirdsProps) => {
-  const logic = useMusicBirdsLogic(locale, onShow);
+export const MusicBirds = ({ locale, title, hideTitle, top, onShow }: MusicBirdsProps) => {
+  const logic = useMusicBirdsLogic(locale, top, onShow);
   if (!logic.birds.length) return null;
   const monkey = logic.monkey;
   // a monkey hanging from the branch by its tail, holding one more song on a card

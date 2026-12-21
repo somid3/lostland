@@ -2,12 +2,27 @@
 
 What the Music page (`/[locale]/music`) shows. Nothing here is edited by hand.
 
+The catalog never goes to the browser whole. The page asks `/api/music` (`src/app/api/music/route.ts`) for 50 songs at a time, with the same parameters as its own address (each filter, `q`, `sort`) plus `offset`, `locale` and, when it was opened for one song, `song` (that song comes first). Saved asks `/api/music?ids=…` for the songs a visitor kept. Answers are cached (an hour by a shared cache, five minutes by the browser).
+
 | File | What it is |
 |---|---|
-| `catalog.json` | every recording of the song catalog, trimmed to what the page needs, and the texts they sing |
-| `vocabulary.json` | the catalog's fixed words for genres, voices, instruments, tempo and mood; the filters are built from it |
-| `index.ts` | the typed data (`SONGS`, `MUSIC_TEXTS`, `VOCABULARY`) |
+| `catalog.json` | the hand-made catalog: every recording of the song catalog, trimmed to what the page needs, and the texts they sing |
+| `youtube.json` | the songs found on YouTube (about 20,000), built by `scripts/build-music-youtube.mjs`; server only |
+| `server.ts` | joins the two and answers `/api/music` (`musicAnswer`, `songsByIds`, `topSongs`, `catalogTotal`); server only |
+| `types.ts` | the shapes (`Song`, `CardSong` — a song as its card shows it —, `SongKind` …); any page may import them |
+| `vocabulary.json` | the hand-made catalog's fixed words for genres, voices, instruments, tempo and mood (shown as chips on its cards; no longer filters) |
+| `index.ts` | the hand-made catalog, typed (`SONGS`, `MUSIC_TEXTS`); Daily's Listen card loads it lazily to find a recording's song |
 | `names.ts` | the vocabulary words in the 7 site languages |
+
+The filters are those every song can have a value for: type (`kind`), length, language, text sung, author, artist, channel and site. Genre, voices, instruments, tempo and mood were removed: almost no song has a value for them.
+
+## The songs found on YouTube
+
+From the YouTube catalog's site export (`music.jsonl`, by default in `~/Claude/lostland/music/youtube-catalog/site/`), including the Alláh-u-Abhá and Yá Bahá'u'l-Abhá videos. A video one of the hand-made songs already links to is left out (the hand-made record wins). Each row keeps the video id, title, artist, channel, languages, length, views, type, the text sung (the YouTube catalog's own words; no official page), the upload year and the day the page was read.
+
+```
+node scripts/build-music-youtube.mjs [--in <path to music.jsonl>]
+```
 
 ## Where it comes from
 
