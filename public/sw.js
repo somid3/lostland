@@ -61,6 +61,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // the Music catalog's answers (/api/music): the network first; offline,
+  // only the answer to the very same question (another query's songs
+  // would be wrong), so Saved still shows the songs it showed before
+  if (url.pathname.startsWith('/api/')) {
+    event.respondWith(
+      fetch(request)
+        .then((res) => put(PAGES, request, res))
+        .catch(() => caches.match(request).then((hit) => hit || Response.error())),
+    );
+    return;
+  }
+
   // artwork and icons: fast from cache, refreshed quietly
   if (url.pathname.startsWith('/images/') || /\.(png|svg|webmanifest)$/.test(url.pathname)) {
     event.respondWith(

@@ -17,8 +17,8 @@ import { dirOf } from '@/data/daily-languages';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { DEFAULT_LIST, inListOrder, listsOf, useBookmarks } from '@/lib/bookmarks';
 import type { Bookmark } from '@/lib/bookmarks';
-import { SONGS } from '@/data/music';
-import type { Song } from '@/data/music';
+import type { CardSong } from '@/data/music/types';
+import { useKeptSongs } from '@/lib/kept-songs';
 import { tintFor } from '@/lib/initials';
 import { moveProgramToList } from '@/lib/program-to-list';
 import { savedPrintHref } from '@/lib/routes';
@@ -79,8 +79,9 @@ export interface SavedLogic {
   sharing: ShareContent | null;
   share: (item: Bookmark) => void;
   closeShare: () => void;
-  /** A saved song's card, from the catalog (none if it has left it). */
-  songOf: (item: Bookmark) => Song | null;
+  /** A saved song's card, from /api/music (none while it loads, or if it
+   *  has left the catalog). */
+  songOf: (item: Bookmark) => CardSong | null;
 }
 
 /** The notice of passages saved before it was kept with them (all English). */
@@ -142,6 +143,9 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
     ].map((e) => ({ ...e, id: e.item.id, savedAt: e.item.savedAt })),
     order,
   ).map(({ item, saved }) => ({ item, saved, key: keyOf(item) }));
+  /* the songs on the page, fetched by id (the catalog stays on the server) */
+  const songIds = items.flatMap((e) => (e.item.kind === 'song' && e.item.songId ? [e.item.songId] : []));
+  const songs = useKeptSongs(songIds);
 
   return {
     tabs,
@@ -199,6 +203,6 @@ export function useSavedLogic({ locale }: SavedProps): SavedLogic {
         ...savedLang(item),
       }),
     closeShare: useCallback(() => setSharing(null), []),
-    songOf: (item) => SONGS.find((s) => s.id === item.songId) ?? null,
+    songOf: (item) => (item.songId && songs?.get(item.songId)) || null,
   };
 }
