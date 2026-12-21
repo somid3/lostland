@@ -327,9 +327,13 @@ function order(sort: SortKey, locale: Locale): number[] {
   if (!o) {
     const coll = new Intl.Collator(intlLocale(locale), { sensitivity: 'base' });
     const rank = new Map(b.popular.map((i, at) => [i, at]));
+    /* a title is sorted from its first letter or digit: invisible marks,
+       spaces, emoji and punctuation in front ("🔸 …", "‍ ‍ هوالابهی") no
+       longer put it ahead of every other title */
+    const key = b.entries.map((e) => e.title.replace(/^[^\p{L}\p{N}]+/u, '') || e.title);
     o = b.entries
       .map((_, i) => i)
-      .sort((x, y) => coll.compare(b.entries[x].title, b.entries[y].title) || (rank.get(x) ?? 0) - (rank.get(y) ?? 0));
+      .sort((x, y) => coll.compare(key[x], key[y]) || (rank.get(x) ?? 0) - (rank.get(y) ?? 0));
     titleOrders.set(locale, o);
   }
   return o;
