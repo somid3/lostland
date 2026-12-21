@@ -8,15 +8,17 @@
  * name computed on the server and again in the browser can differ and break
  * hydration. One table, read by both, always agrees.
  *
- * Run after `node scripts/build-music-data.mjs` changes the catalog:
+ * It names the languages of the hand-made songs (catalog.json) and of the
+ * songs found on YouTube (youtube.json). Run after either changes:
  *   node scripts/build-language-names.mjs
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const CATALOG = path.join(ROOT, 'src', 'data', 'music', 'catalog.json');
+const YOUTUBE = path.join(ROOT, 'src', 'data', 'music', 'youtube.json');
 const OUT = path.join(ROOT, 'src', 'data', 'music', 'language-names.json');
 
 /** The site's languages, as Intl tags (keep in step with src/i18n/config.ts). */
@@ -28,7 +30,11 @@ const AUTONYMS = {
 };
 
 const { songs } = JSON.parse(readFileSync(CATALOG, 'utf8'));
-const codes = [...new Set(songs.map((s) => s.lang).filter(Boolean))].sort();
+const youtube = existsSync(YOUTUBE) ? JSON.parse(readFileSync(YOUTUBE, 'utf8')) : { rows: [] };
+/* a YouTube row keeps its languages as one string, "fa+ar" */
+const codes = [
+  ...new Set([...songs.map((s) => s.lang), ...youtube.rows.flatMap((r) => r[4].split('+'))].filter(Boolean)),
+].sort();
 
 const table = {};
 for (const [locale, tag] of Object.entries(LOCALES)) {
