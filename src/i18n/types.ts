@@ -202,21 +202,45 @@ export interface Dictionary {
     feastOf: string;
     openCards: string;
     notesPlaceholder: string;
-    assemblyLabel: string;
-    /** The secretary's phone (for WhatsApp and text), and the line under
-        it: write it with the country code. */
+    /** The (i) above the notepad and the note it opens: ideas can be things
+        the visitor starts, not only requests to others. */
+    startLabel: string;
+    startNote: string;
+    /** "Send to": the saved contact, seen as a card or being edited. */
+    sendTo: string;
+    contactName: string;
+    noEmail: string;
+    noPhone: string;
+    /** The card's button: "Add" while it is empty, else "Edit". */
+    addContact: string;
+    editContact: string;
+    doneContact: string;
+    emailLabel: string;
+    emailHint: string;
     phoneLabel: string;
     phoneHint: string;
-    /** "Send your ideas by:" and the three ways (each opens a draft in
-        the visitor's own app). */
+    /** "I read my own email in", its four choices, and the short names the
+        Email row uses for them. */
+    mailLabel: string;
+    mailOptions: Record<'gmail' | 'yahoo' | 'outlook' | 'device', string>;
+    mailNames: Record<'gmail' | 'yahoo' | 'outlook' | 'device', string>;
+    /** "Send your ideas" and the three ways (each opens a draft in the
+        visitor's own app). */
     sendLabel: string;
     viaEmail: string;
     viaWhatsApp: string;
     viaText: string;
+    /** Under each way, where it goes: {app} = a mailNames entry, {address}
+        and {number} = the saved contact. The "Open" ones: nobody saved yet. */
+    emailTo: string;
+    emailOpen: string;
+    numberTo: string;
+    whatsappOpen: string;
+    textOpen: string;
     requestHost: string;
     /** Under the send buttons while they wait: notes, or someone to send to. */
     needNotes: string;
-    /** Says the notes stay on this device and the buttons open a draft. */
+    /** Says the notes and contact stay on this device and the buttons open a draft. */
     privateNote: string;
     /** Email drafts; {name} = month name, {date} = its first day. */
     ideasSubject: string;

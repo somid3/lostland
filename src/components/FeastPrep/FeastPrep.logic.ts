@@ -5,23 +5,28 @@
  * a private notepad for ideas and consultation topics, and when the gold
  * ornament above the panel may be drawn.
  *
- * Nothing here leaves the device: the notes and the Assembly's email and
- * its secretary's phone live in localStorage, and the buttons only open a
- * draft in the visitor's OWN app — mail (mailto:), WhatsApp (wa.me) or
- * messages (sms:). The site never sends anything.
+ * The site never sends anything: the notes and the contact (the Local
+ * institution's email and mobile number) live in localStorage, and the
+ * buttons only open a draft in the visitor's OWN app — mail (mailto:, or
+ * the compose page of the webmail they chose), WhatsApp (wa.me) or
+ * messages (sms:).
  *
  * STATIC-EXPORT SAFETY: "today" is resolved after mount, like Daily.
  */
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
 import { FEAST_DECKS } from '@/data/feast-decks';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { fillTemplate, intlLocale } from '@/i18n/format';
 import { feastForDate } from '@/lib/bahai-calendar.mjs';
-import type { FeastPrepProps, UpcomingFeast } from './FeastPrep.types';
+import type { FeastPrepProps, MailApp, UpcomingFeast } from './FeastPrep.types';
 
 export const NOTES_KEY = 'lostland:feast-notes';
 export const ASSEMBLY_KEY = 'lostland:assembly-email';
 export const PHONE_KEY = 'lostland:assembly-phone';
+export const MAIL_APP_KEY = 'lostland:mail-app';
+
+/** The choices of "I read my own email in", in the order they are listed. */
+export const MAIL_APPS: readonly MailApp[] = ['gmail', 'yahoo', 'outlook', 'device'];
 
 /* the gold ornament above the panel is drawn once it is on screen, by the
    same watcher that holds the Daily initial's pen: false until most of it
@@ -35,9 +40,30 @@ export interface FeastPrepLogic {
   setNotes: (value: string) => void;
   assemblyEmail: string;
   setAssemblyEmail: (value: string) => void;
-  /** The secretary's phone, for WhatsApp and text messages. */
+  /** The contact's mobile number, for WhatsApp and text messages. */
   phone: string;
   setPhone: (value: string) => void;
+  /** The note saying that ideas can be things the visitor starts. */
+  noteOpen: boolean;
+  toggleNote: () => void;
+  /** The contact card: being edited, or shown. Focus follows the switch. */
+  editing: boolean;
+  editContact: () => void;
+  doneContact: () => void;
+  emailRef: RefObject<HTMLInputElement | null>;
+  editRef: RefObject<HTMLButtonElement | null>;
+  /** Where the visitor reads their own email. */
+  mailApp: MailApp;
+  setMailApp: (value: string) => void;
+  /** Webmail opens in a new tab; the device's mail app does not need one. */
+  mailInTab: boolean;
+  /** Whether there is a usable address / number, and the line under each way
+   *  to send, saying where it goes. */
+  hasEmail: boolean;
+  hasPhone: boolean;
+  emailSub: string;
+  whatsappSub: string;
+  textSub: string;
   /** Drafts of the ideas, by email, WhatsApp and text. Each is ready (not
    *  null) once there are notes or someone to send it to: the email once
    *  there is an address, the other two once there is a phone. */
@@ -93,11 +119,31 @@ function remember(key: string, value: string) {
   }
 }
 
-/** A mail draft in the visitor's own mail app. An empty address is fine. */
-function mailto(address: string, subject: string, body: string): string {
-  const to = address.includes('@') ? encodeURIComponent(address.trim()).replace(/%40/g, '@') : '';
-  return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+const isMailApp = (value: string | null): value is MailApp => MAIL_APPS.some((app) => app === value);
+
+/** The webmail compose pages, and what each calls the subject. None is
+ *  officially documented; they are the ones mailto tools use. */
+const WEBMAIL: Record<Exclude<MailApp, 'device'>, { compose: string; subject: string }> = {
+  gmail: { compose: 'https://mail.google.com/mail/?view=cm&fs=1&', subject: 'su' },
+  yahoo: { compose: 'https://compose.mail.yahoo.com/?', subject: 'subject' },
+  outlook: { compose: 'https://outlook.live.com/mail/0/deeplink/compose?', subject: 'subject' },
+};
+
+/** A mail draft where the visitor reads their email. An empty address is fine.
+ *  Encoded by hand: URLSearchParams would write spaces as "+", which mail
+ *  apps show as they are. */
+function mailDraft(app: MailApp, address: string, subject: string, body: string): string {
+  const to = address.includes('@') ? encodeURIComponent(address.trim()) : '';
+  const su = encodeURIComponent(subject);
+  const text = encodeURIComponent(body);
+  if (app === 'device') return `mailto:${to.replace(/%40/g, '@')}?subject=${su}&body=${text}`;
+  const web = WEBMAIL[app];
+  return `${web.compose}to=${to}&${web.subject}=${su}&body=${text}`;
 }
+
+/** An address or number inside a sentence, kept left-to-right (Persian and
+ *  Arabic would otherwise reorder "+1 555 …"). */
+const ltr = (value: string) => `\u2066${value.trim()}\u2069`;
 
 /** The phone as typed, kept to + and digits ("+1 (555) 010-2030" → "+15550102030"). */
 const dialable = (phone: string) => phone.trim().replace(/(?!^\+)[^\d]/g, '');
@@ -120,6 +166,13 @@ export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
   const [notes, setNotesState] = useState('');
   const [assemblyEmail, setAssemblyState] = useState('');
   const [phone, setPhoneState] = useState('');
+  const [mailApp, setMailAppState] = useState<MailApp>('device');
+  const [noteOpen, setNoteOpen] = useState(false);
+  const [editing, setEditing] = useState(false);
+  const emailRef = useRef<HTMLInputElement>(null);
+  const editRef = useRef<HTMLButtonElement>(null);
+  /* set by the Edit and Done buttons, so focus never moves on page load */
+  const focusNext = useRef(false);
 
   useEffect(() => {
     setFeast(resolve(locale, new Date()));
@@ -127,10 +180,19 @@ export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
       setNotesState(window.localStorage.getItem(NOTES_KEY) ?? '');
       setAssemblyState(window.localStorage.getItem(ASSEMBLY_KEY) ?? '');
       setPhoneState(window.localStorage.getItem(PHONE_KEY) ?? '');
+      const app = window.localStorage.getItem(MAIL_APP_KEY);
+      if (isMailApp(app)) setMailAppState(app);
     } catch {
       /* storage unavailable — start empty */
     }
   }, [locale]);
+
+  // the pressed button is gone after the switch: hand focus to its successor
+  useEffect(() => {
+    if (!focusNext.current) return;
+    focusNext.current = false;
+    (editing ? emailRef.current : editRef.current)?.focus();
+  }, [editing]);
 
   const setNotes = useCallback((value: string) => {
     setNotesState(value);
@@ -144,6 +206,20 @@ export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
     setPhoneState(value);
     remember(PHONE_KEY, value.trim());
   }, []);
+  const setMailApp = useCallback((value: string) => {
+    if (!isMailApp(value)) return;
+    setMailAppState(value);
+    remember(MAIL_APP_KEY, value);
+  }, []);
+  const toggleNote = useCallback(() => setNoteOpen((open) => !open), []);
+  const editContact = useCallback(() => {
+    focusNext.current = true;
+    setEditing(true);
+  }, []);
+  const doneContact = useCallback(() => {
+    focusNext.current = true;
+    setEditing(false);
+  }, []);
 
   const vars = feast ? { name: feast.name, date: feast.dateLabel } : null;
   const written = notes.trim();
@@ -152,12 +228,54 @@ export function useFeastPrepLogic({ locale }: FeastPrepProps): FeastPrepLogic {
   // the ideas: the greeting, then the notes (if any yet)
   const ideas = vars ? `${fillTemplate(locale, dict.ideasIntro, vars)}${written ? `\n\n${written}` : ''}\n` : '';
   const emailHref =
-    vars && (written || hasEmail) ? mailto(assemblyEmail, fillTemplate(locale, dict.ideasSubject, vars), ideas) : null;
-  const whatsappHref = vars && (written || hasPhone) ? whatsapp(phone, ideas) : null;
-  const textHref = vars && (written || hasPhone) ? textMessage(phone, ideas) : null;
+    vars && (written || hasEmail)
+      ? mailDraft(mailApp, assemblyEmail, fillTemplate(locale, dict.ideasSubject, vars), ideas)
+      : null;
+  // a number too short to use is left out, as the line under the row says
+  const number = hasPhone ? phone : '';
+  const whatsappHref = vars && (written || hasPhone) ? whatsapp(number, ideas) : null;
+  const textHref = vars && (written || hasPhone) ? textMessage(number, ideas) : null;
   const hostHref = vars
-    ? mailto(assemblyEmail, fillTemplate(locale, dict.hostSubject, vars), `${fillTemplate(locale, dict.hostBody, vars)}\n`)
+    ? mailDraft(
+        mailApp,
+        assemblyEmail,
+        fillTemplate(locale, dict.hostSubject, vars),
+        `${fillTemplate(locale, dict.hostBody, vars)}\n`,
+      )
     : null;
 
-  return { feast, notes, setNotes, assemblyEmail, setAssemblyEmail, phone, setPhone, emailHref, whatsappHref, textHref, hostHref };
+  const app = dict.mailNames[mailApp];
+  const emailSub = hasEmail
+    ? fillTemplate(locale, dict.emailTo, { app, address: ltr(assemblyEmail) })
+    : fillTemplate(locale, dict.emailOpen, { app });
+  const toNumber = hasPhone ? fillTemplate(locale, dict.numberTo, { number: ltr(phone) }) : null;
+
+  return {
+    feast,
+    notes,
+    setNotes,
+    assemblyEmail,
+    setAssemblyEmail,
+    phone,
+    setPhone,
+    noteOpen,
+    toggleNote,
+    editing,
+    editContact,
+    doneContact,
+    emailRef,
+    editRef,
+    mailApp,
+    setMailApp,
+    mailInTab: mailApp !== 'device',
+    hasEmail,
+    hasPhone,
+    emailSub,
+    whatsappSub: toNumber ?? dict.whatsappOpen,
+    textSub: toNumber ?? dict.textOpen,
+    emailHref,
+    whatsappHref,
+    textHref,
+    hostHref,
+  };
 }

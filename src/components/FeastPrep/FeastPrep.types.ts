@@ -7,6 +7,9 @@ export interface FeastPrepProps {
   locale: Locale;
 }
 
+/** Where the visitor reads their own email: a webmail, or the device's app. */
+export type MailApp = 'gmail' | 'yahoo' | 'outlook' | 'device';
+
 /** The Feast being prepared for, resolved from the visitor's local date. */
 export interface UpcomingFeast {
   /** Month name with diacritics, e.g. "Masá’il" — never translated. */
