@@ -537,6 +537,7 @@ export const hi: Dictionary = {
   /* The (i) dialog at the end of each section's description (SectionInfo). */
   sectionInfo: {
     close: "बंद करें",
+    hide: "यह पंक्ति छिपाएँ",
     dailyIntro: "बहाई वर्ष के हर दिन का बहाई लेखों से अपना एक उद्धरण और एक प्रार्थना है, जिन्हें आप कई भाषाओं में पढ़ सकते हैं।",
     meditationTitle: "“ध्यान” का उपयोग कैसे करें",
     meditationHold: "एक गिनने के लिए वृत्त को दबाकर रखें, फिर छोड़ दें।",

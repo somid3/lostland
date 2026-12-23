@@ -73,6 +73,8 @@ export const WorldIndex = ({ locale }: WorldIndexProps) => {
             { icon: INFO_ICON.info, text: full.sectionInfo.themesSource },
           ]}
           closeLabel={full.sectionInfo.close}
+          hideId="themes"
+          hideLabel={full.sectionInfo.hide}
         />
       </header>
 

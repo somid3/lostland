@@ -22,6 +22,7 @@ import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { OfflineSupport } from '@/components/OfflineSupport';
 import { SiteFooter } from '@/components/SiteFooter';
+import { HIDDEN_TAGLINES_INIT } from '@/lib/hidden-taglines';
 import '../globals.css';
 
 interface LocaleLayoutProps {
@@ -65,10 +66,13 @@ const THEME_INIT = `(function(){try{var t=localStorage.getItem('lostland:theme')
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { code, dir } = getLocaleInfo((await params).locale);
   return (
-    /* suppressHydrationWarning: data-theme is written by THEME_INIT */
+    /* suppressHydrationWarning: data-theme is written by THEME_INIT, and
+       data-hidden-taglines by HIDDEN_TAGLINES_INIT */
     <html lang={code} dir={dir} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
+        {/* the section descriptions this visitor closed stay closed, with no flash */}
+        <script dangerouslySetInnerHTML={{ __html: HIDDEN_TAGLINES_INIT }} />
       </head>
       <body>
         {children}

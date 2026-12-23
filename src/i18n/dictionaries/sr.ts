@@ -537,6 +537,7 @@ export const sr: Dictionary = {
   /* The (i) dialog at the end of each section's description (SectionInfo). */
   sectionInfo: {
     close: "Zatvori",
+    hide: "Sakrij ovaj red",
     dailyIntro: "Svaki dan Bahá’í godine ima svoj citat i svoju molitvu iz Bahá’í spisa, koje možete čitati na mnogo jezika.",
     meditationTitle: "Kako se koristi „Meditacija“",
     meditationHold: "Pritisnite i držite krug, pa ga pustite da odbrojite jedan.",

@@ -50,6 +50,8 @@ const MusicView = ({ locale, search, total, top }: View) => {
             { icon: INFO_ICON.star, text: full.sectionInfo.musicStart },
           ]}
           closeLabel={full.sectionInfo.close}
+          hideId="music"
+          hideLabel={full.sectionInfo.hide}
         />
       </header>
 

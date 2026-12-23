@@ -811,6 +811,8 @@ export interface Dictionary {
    *  reuses Daily's share and song tips. */
   sectionInfo: {
     close: string;
+    /** The X that closes a section's description for good. */
+    hide: string;
     dailyIntro: string;
     meditationTitle: string;
     meditationHold: string;

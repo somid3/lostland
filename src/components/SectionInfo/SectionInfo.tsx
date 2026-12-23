@@ -5,6 +5,9 @@
  * The (i) opens a floating card: a heading, a short description of the
  * section, then what it can do, one line each with a small glyph. A tap
  * outside the card, Close or Escape closes it.
+ *
+ * With `hideId` the description sits in a thin rounded frame with an X after
+ * the (i); the X closes the description, (i) and all, for good on this device.
  */
 import { createPortal } from 'react-dom';
 import { useSectionInfoLogic } from './SectionInfo.logic';
@@ -33,25 +36,48 @@ export const SectionInfo = ({
   intro,
   tips,
   closeLabel,
+  hideId,
+  hideLabel,
 }: SectionInfoProps) => {
-  const logic = useSectionInfoLogic();
+  const logic = useSectionInfoLogic(hideId);
+  const infoButton = (
+    <button
+      ref={logic.buttonRef}
+      type="button"
+      className={`section-info-btn${logic.isOpen ? ' is-open' : ''}`}
+      aria-expanded={logic.isOpen}
+      aria-haspopup="dialog"
+      aria-label={label}
+      title={label}
+      onClick={logic.toggle}
+    >
+      i
+    </button>
+  );
   return (
     <>
-      <p className={className}>
-        {tagline}
-        <button
-          ref={logic.buttonRef}
-          type="button"
-          className={`section-info-btn${logic.isOpen ? ' is-open' : ''}`}
-          aria-expanded={logic.isOpen}
-          aria-haspopup="dialog"
-          aria-label={label}
-          title={label}
-          onClick={logic.toggle}
-        >
-          i
-        </button>
-      </p>
+      {hideId ? (
+        <p className={className} data-tagline={hideId}>
+          <span className="section-info-pill">
+            <span className="section-info-text">{tagline}</span>
+            {infoButton}
+            <button
+              type="button"
+              className="section-info-hide"
+              aria-label={hideLabel}
+              title={hideLabel}
+              onClick={logic.hide}
+            >
+              <Glyph d="M4 4l8 8M12 4l-8 8" />
+            </button>
+          </span>
+        </p>
+      ) : (
+        <p className={className}>
+          {tagline}
+          {infoButton}
+        </p>
+      )}
       {/* drawn into <body>, so no section's own layers (Music's birds) cover it */}
       {logic.isOpen &&
         createPortal(

@@ -57,6 +57,8 @@ export const GalleryView = ({ gameItems, feastItems, locale }: GalleryViewProps)
             { icon: INFO_ICON.resume, text: dict.sectionInfo.feastResume },
           ]}
           closeLabel={dict.sectionInfo.close}
+          hideId="feast"
+          hideLabel={dict.sectionInfo.hide}
         />
       </header>
 

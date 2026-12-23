@@ -63,7 +63,8 @@ All pages live under `src/app/[locale]/`, and paths are built in `src/lib/routes
   ones with stale prefixes: `ff-locale`, `ff-transcendental-settings`,
   `ff-transcendental-count`, `feast-fury:practice-history`, `feast-fury:enlarge-seen`,
   `lostland:theme`, `lostland:bookmarks`, `lostland:daily-lang`,
-  `lostland:world-program`, and the IndexedDB database `lostland-journal`. To change a
+  `lostland:world-program`, `lostland:hidden-taglines`, and the IndexedDB database
+  `lostland-journal`. To change a
   key's format, migrate from the old key, as `world-program.ts` does.
 - **Old names**: the Meditation counter's component is still `TranscendentalCounter`,
   and the package is still named `feast-fury`.

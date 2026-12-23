@@ -306,6 +306,8 @@ export const Daily = (props: DailyProps) => {
             { icon: INFO_ICON.next, text: dict.tipBrowse },
           ]}
           closeLabel={full.sectionInfo.close}
+          hideId="daily"
+          hideLabel={full.sectionInfo.hide}
         />
       </header>
 

@@ -536,6 +536,7 @@ export const en: Dictionary = {
   /* The (i) dialog at the end of each section's description (SectionInfo). */
   sectionInfo: {
     close: "Close",
+    hide: "Hide this line",
     dailyIntro: "Each day of the Bahá’í year has its own quote and prayer from the Bahá’í writings, which you can read in many languages.",
     meditationTitle: "How to use “Meditation”",
     meditationHold: "Press and hold the circle, then let go, to count one.",
