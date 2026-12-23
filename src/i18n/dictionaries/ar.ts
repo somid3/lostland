@@ -541,6 +541,7 @@ export const ar: Dictionary = {
   /* The (i) dialog at the end of each section's description (SectionInfo). */
   sectionInfo: {
     close: "إغلاق",
+    hide: "إخفاء هذا السطر",
     dailyIntro: "لكل يوم من أيام السنة البهائية نصٌّ ومناجاة من الآثار البهائية، يمكنك قراءتهما بلغات كثيرة.",
     meditationTitle: "كيفية استخدام «التأمّل»",
     meditationHold: "اضغط على الدائرة مطوّلاً ثم ارفع إصبعك لتعدّ مرة واحدة.",

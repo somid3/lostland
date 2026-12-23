@@ -539,6 +539,7 @@ export const fa: Dictionary = {
   /* The (i) dialog at the end of each section's description (SectionInfo). */
   sectionInfo: {
     close: "بستن",
+    hide: "پنهان کردن این سطر",
     dailyIntro: "هر روز سال بهائی نقل‌قول و مناجات خود را از آثار بهائی دارد که می‌توانید آن را به زبان‌های بسیاری بخوانید.",
     meditationTitle: "راهنمای استفاده از «مراقبه»",
     meditationHold: "دایره را فشار دهید و نگه دارید، سپس رها کنید تا یک بار شمرده شود.",

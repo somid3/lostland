@@ -33,6 +33,71 @@
   outline: 2px solid var(--ink-900);
   outline-offset: 2px;
 }
+/* A section's own description (hideId): a thin rounded frame around the
+   line, its (i), then an X twice as far from the (i) as the (i) is from the
+   words. One line is a full pill; a line that wraps keeps the same corners. */
+.section-info-pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding-block: 7px;
+  padding-inline: 16px 8px;
+  border: 1px solid var(--line-200);
+  border-radius: 20px;
+  text-wrap: balance;
+}
+.section-info-text {
+  min-width: 0;
+}
+.section-info-pill .section-info-btn {
+  flex: none;
+  margin-block: 0;
+}
+.section-info-hide {
+  appearance: none;
+  cursor: pointer;
+  position: relative;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-inline-start: 16px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--t-fast), border-color var(--t-fast);
+}
+/* a finger gets more room than the 24px circle shows */
+.section-info-hide::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+}
+.section-info-hide svg {
+  width: 12px;
+  height: 12px;
+}
+.section-info-hide:hover {
+  border-color: var(--ink-900);
+  color: var(--ink-900);
+}
+.section-info-hide:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+}
+/* closed by the visitor: <html data-hidden-taglines> lists the sections
+   (lib/hidden-taglines, written before first paint). One line per TaglineId. */
+[data-hidden-taglines~='daily'] [data-tagline='daily'],
+[data-hidden-taglines~='meditation'] [data-tagline='meditation'],
+[data-hidden-taglines~='themes'] [data-tagline='themes'],
+[data-hidden-taglines~='feast'] [data-tagline='feast'],
+[data-hidden-taglines~='music'] [data-tagline='music'] {
+  display: none;
+}
 /* the floating card the (i) opens, over a soft scrim; a tap outside closes it */
 .section-info-scrim {
   position: fixed;

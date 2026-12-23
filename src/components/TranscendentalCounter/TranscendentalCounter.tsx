@@ -102,6 +102,8 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
             { icon: INFO_ICON.calendar, text: dict.sectionInfo.meditationPast },
           ]}
           closeLabel={dict.sectionInfo.close}
+          hideId="meditation"
+          hideLabel={dict.sectionInfo.hide}
         />
       </header>
 
