@@ -1,7 +1,7 @@
 'use client';
 /**
  * SectionInfo — a section's description with a quiet (i) at its end, the
- * same on every section (Daily, Meditation, Themes, Feast Cards, Music).
+ * same on every section (Daily, Meditation, Themes, Feast Cards, Music, Saved).
  * The (i) opens a floating card: a heading, a short description of the
  * section, then what it can do, one line each with a small glyph. A tap
  * outside the card, Close or Escape closes it.

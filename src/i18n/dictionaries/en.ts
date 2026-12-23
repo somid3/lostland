@@ -563,5 +563,12 @@ export const en: Dictionary = {
     musicListen: "Open a song to listen to it where it was published.",
     musicSources: "Each song’s (i) shows where its recording and words come from.",
     musicStart: "Not sure where to begin? Tap one of the most heard.",
+    savedTagline: "Keep your favorite passages, or put together a devotional.",
+    savedTitle: "How to use “Saved”",
+    savedIntro: "Everything you save in Daily, Themes and Music is kept here. It is a good place for your favorite passages, and for putting a devotional together.",
+    savedLists: "Tap “New list” to make a list for each devotional or subject.",
+    savedOrder: "Use the arrows to put a list in the order you will read it.",
+    savedPrint: "Tap “Print as a devotional” to print a list as a program.",
+    savedDevice: "Your lists stay on this device. There is no account.",
   },
 };

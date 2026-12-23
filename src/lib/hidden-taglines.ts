@@ -14,7 +14,7 @@ const STORAGE_KEY = 'lostland:hidden-taglines';
 
 /** The sections whose description can be closed. A new one also needs its
  *  line in SectionInfo.styles.css. */
-export type TaglineId = 'daily' | 'meditation' | 'themes' | 'feast' | 'music';
+export type TaglineId = 'daily' | 'meditation' | 'themes' | 'feast' | 'music' | 'saved';
 
 /** Runs in <head>, before first paint. Only plain lowercase ids are copied
  *  to the attribute, whatever the stored value holds. */

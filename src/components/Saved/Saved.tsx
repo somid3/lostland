@@ -11,6 +11,7 @@ import Link from 'next/link';
 import { ICON } from '@/components/Daily/Daily';
 import { MusicSong } from '@/components/MusicSong';
 import { PassageCard } from '@/components/PassageCard';
+import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 import { ShareSheet } from '@/components/ShareSheet';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { LIST_NAME_MAX } from '@/lib/bookmarks';
@@ -22,7 +23,7 @@ import './Saved.styles.css';
 
 /** Up, and the printer of "Print as a devotional". */
 const UP = 'M4 9.5l4-4 4 4';
-const PRINTER = 'M4.5 6V2.5h7V6M4.5 11.5h-2v-5h11v5h-2M4.5 9.5h7v4h-7z';
+const PRINTER = INFO_ICON.print;
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -40,8 +41,24 @@ export const Saved = ({ locale }: SavedProps) => {
       <header className="daily-header">
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{dict.saved}</h1>
+        <SectionInfo
+          className="daily-tagline"
+          tagline={full.sectionInfo.savedTagline}
+          label={full.hub.infoLabel}
+          title={full.sectionInfo.savedTitle}
+          intro={full.sectionInfo.savedIntro}
+          tips={[
+            { icon: INFO_ICON.list, text: full.sectionInfo.savedLists },
+            { icon: INFO_ICON.order, text: full.sectionInfo.savedOrder },
+            { icon: INFO_ICON.print, text: full.sectionInfo.savedPrint },
+            { icon: INFO_ICON.share, text: dict.tipShare },
+            { icon: INFO_ICON.info, text: full.sectionInfo.savedDevice },
+          ]}
+          closeLabel={full.sectionInfo.close}
+          hideId="saved"
+          hideLabel={full.sectionInfo.hide}
+        />
       </header>
-
 
       {/* the lists: one chip each from the start, the shown one pressed; New list at the far end */}
       <div className="saved-lists" role="group" aria-label={dict.listsAria}>

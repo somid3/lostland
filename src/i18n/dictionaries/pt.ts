@@ -564,5 +564,12 @@ export const pt: Dictionary = {
     musicListen: "Abra uma música para a ouvir onde foi publicada.",
     musicSources: "O (i) de cada música mostra de onde vêm a gravação e a letra.",
     musicStart: "Não sabe por onde começar? Toque numa das mais ouvidas.",
+    savedTagline: "Guarde as suas passagens favoritas ou prepare um devocional.",
+    savedTitle: "Como usar os “Guardados”",
+    savedIntro: "Tudo o que guarda no Diário, nos Temas e na Música fica aqui. É um bom lugar para as suas passagens favoritas e para preparar um devocional.",
+    savedLists: "Toque em “Nova lista” para criar uma lista para cada devocional ou tema.",
+    savedOrder: "Use as setas para pôr uma lista na ordem em que a vai ler.",
+    savedPrint: "Toque em “Imprimir como devocional” para imprimir uma lista como programa.",
+    savedDevice: "As suas listas ficam neste dispositivo. Não há conta.",
   },
 };

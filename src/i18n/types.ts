@@ -839,5 +839,13 @@ export interface Dictionary {
     musicListen: string;
     musicSources: string;
     musicStart: string;
+    /** Saved: its one-line description, then its (i) card. */
+    savedTagline: string;
+    savedTitle: string;
+    savedIntro: string;
+    savedLists: string;
+    savedOrder: string;
+    savedPrint: string;
+    savedDevice: string;
   };
 }

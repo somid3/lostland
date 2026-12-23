@@ -564,5 +564,12 @@ export const sr: Dictionary = {
     musicListen: "Otvorite pesmu da je slušate tamo gde je objavljena.",
     musicSources: "(i) svake pesme pokazuje odakle potiču njen snimak i reči.",
     musicStart: "Ne znate odakle da počnete? Dodirnite jednu od najslušanijih.",
+    savedTagline: "Sačuvajte omiljene odlomke ili pripremite molitveni skup.",
+    savedTitle: "Kako se koristi „Sačuvano“",
+    savedIntro: "Sve što sačuvate u odeljcima „Dnevno“, „Teme“ i „Muzika“ ostaje ovde. Ovo je dobro mesto za omiljene odlomke i za pripremu molitvenog skupa.",
+    savedLists: "Dodirnite „Nova lista“ da napravite listu za svaki molitveni skup ili temu.",
+    savedOrder: "Strelicama poređajte listu onim redom kojim ćete je čitati.",
+    savedPrint: "Dodirnite „Odštampaj za molitveni skup“ da odštampate listu kao program.",
+    savedDevice: "Vaše liste ostaju na ovom uređaju. Nema naloga.",
   },
 };
