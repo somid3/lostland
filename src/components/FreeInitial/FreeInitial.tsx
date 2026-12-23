@@ -8,13 +8,15 @@
  * thin gold line is laid down each stroke, vines with leaves and small
  * flowers grow round the letter, a very light gold frame with a small
  * ornament is traced round the square and a gold sprig opens beside the
- * letter, all after the cards' gilt corners. It is a picture only
- * (aria-hidden): the real letter stays in the text beside it for reading
- * aloud, copying and sharing. Remount it (a new key) to write it again.
- * Reduced motion shows it finished.
+ * letter, all after the cards' gilt corners. Where a paragraph break
+ * beside the letter would leave a gap under the square, the frame runs on
+ * down to the next line of text, with a small ornament at its foot. It is
+ * a picture only (aria-hidden): the real letter stays in the text beside
+ * it for reading aloud, copying and sharing. Remount it (a new key) to
+ * write it again. Reduced motion shows it finished.
  */
 import { useId } from 'react';
-import { BAND, glyphLetter, penLetter, SQUARE, useFitGlyph, useWriteWhenSeen } from './FreeInitial.logic';
+import { BAND, glyphLetter, penLetter, SQUARE, useFitGlyph, useFoot, useWriteWhenSeen } from './FreeInitial.logic';
 import type { Vines } from '@/lib/initial-vines';
 import type { FrameStyle, FreeInitialProps, GlyphLetter } from './FreeInitial.types';
 import './FreeInitial.styles.css';
@@ -36,41 +38,70 @@ const PETALS = [0, 72, 144, 216, 288].map((a) => {
   return [+(Math.cos(r) * 0.55).toFixed(3), +(Math.sin(r) * 0.55).toFixed(3)];
 });
 
-/* each frame's ornament, drawn for the top left corner (and the top edge)
-   of the 160 square; the page turns it to the other three */
-const ORNAMENT: Record<FrameStyle, React.ReactNode> = {
+/* each frame's ornament: `corner` drawn for the top left corner of the
+   160 square and `edge` for its top edge; the page turns them to the
+   other three (studs' finer rule goes round whole, in Scrollwork) */
+const ORNAMENT: Record<FrameStyle, { corner: React.ReactNode; edge?: React.ReactNode }> = {
   // a second, finer rule inside, with a gold stud between the two
-  studs: (
-    <>
-      <path className="free-initial-fine" d="M9 9H151" />
-      <circle cx="6.5" cy="6.5" r="1.4" />
-    </>
-  ),
+  studs: { corner: <circle cx="6.5" cy="6.5" r="1.4" /> },
   // the corners' inner curve, ending in a curl, with a dot
-  curls: (
-    <>
-      <path className="free-initial-fine" d="M4 26V18A14 14 0 0 1 18 4H26c2 0 3.3 1.2 3.3 2.8 0 1.2-.9 2-2 2-.9 0-1.5-.7-1.5-1.4" />
-      <circle cx="12" cy="12" r="1.3" />
-    </>
-  ),
+  curls: {
+    corner: (
+      <>
+        <path className="free-initial-fine" d="M4 26V18A14 14 0 0 1 18 4H26c2 0 3.3 1.2 3.3 2.8 0 1.2-.9 2-2 2-.9 0-1.5-.7-1.5-1.4" />
+        <circle cx="12" cy="12" r="1.3" />
+      </>
+    ),
+  },
   // a small lozenge at the middle of each side, and a dot in each corner
-  diamonds: (
-    <>
-      <path d="M80 0.5L83.5 4 80 7.5 76.5 4Z" />
-      <circle cx="9" cy="9" r="1.2" />
-    </>
-  ),
+  diamonds: { corner: <circle cx="9" cy="9" r="1.2" />, edge: <path d="M80 0.5L83.5 4 80 7.5 76.5 4Z" /> },
   // the leaf in each corner, pointing out
-  leaves: (
-    <g transform="translate(13 13) rotate(-45) scale(1.9)">
-      <Leaf />
-    </g>
-  ),
+  leaves: {
+    corner: (
+      <g transform="translate(13 13) rotate(-45) scale(1.9)">
+        <Leaf />
+      </g>
+    ),
+  },
 };
 
+const TURNS = [0, 90, 180, 270];
+/* an ornament turned to its corner or side, and moved down with the foot */
+const turned = (turn: number, drop: number) =>
+  [drop ? `translate(0 ${drop})` : '', turn ? `rotate(${turn} ${SQUARE / 2} ${SQUARE / 2})` : ''].filter(Boolean).join(' ') || undefined;
+
+/* a foot at least this tall (square units) has room for its ornament */
+const FOOT_ORNAMENT = 16;
+
+/* the foot of a frame that runs on down to the text: a fine rule where
+   the square ends, and under it two leaves back to back between two
+   short rules, each ending in a dot */
+const Foot = ({ foot }: { foot: number }) => {
+  const y = +(SQUARE - 4 + foot / 2).toFixed(1);
+  const size = +Math.min(3.1, (foot - 8) / 6.8).toFixed(2);
+  return (
+    <>
+      <path className="free-initial-fine" d={`M4 ${SQUARE - 4}H${SQUARE - 4}`} />
+      <path className="free-initial-fine" d={`M30 ${y}H61M99 ${y}H130`} />
+      <circle cx="25.5" cy={y} r="1.5" />
+      <circle cx="134.5" cy={y} r="1.5" />
+      <g transform={`translate(79 ${y}) rotate(-90) scale(${size})`}>
+        <Leaf />
+      </g>
+      <g transform={`translate(81 ${y}) rotate(90) scale(${size})`}>
+        <Leaf />
+      </g>
+    </>
+  );
+};
+
+/* the square with its foot: the picture's height, and how tall the page sets it */
+const tall = (foot: number): Record<string, string> => (foot ? { height: `calc(var(--free-side) * ${((SQUARE + foot) / SQUARE).toFixed(4)})` } : {});
+
 /* behind the letter: vines, leaves and flowers (kept clear of the letter
-   by the mask `clear`), then the square's very light gold frame */
-const Scrollwork = ({ vines, frame, gold, clear }: { vines: Vines; frame: FrameStyle; gold: string; clear: string }) => (
+   by the mask `clear`), then the square's very light gold frame, which
+   runs on down by `foot` when the text under it starts lower */
+const Scrollwork = ({ vines, frame, gold, clear, foot }: { vines: Vines; frame: FrameStyle; gold: string; clear: string; foot: number }) => (
   <>
       {/* vines, leaves and flowers behind the letter */}
       <g className="free-initial-vines" mask={`url(#${clear})`}>
@@ -95,15 +126,24 @@ const Scrollwork = ({ vines, frame, gold, clear }: { vines: Vines; frame: FrameS
           </g>
         ))}
       </g>
-    {/* the square's very light gold frame and its ornament */}
+    {/* the square's very light gold frame and its ornament; the lower
+        corners and the lower edge go down with the foot */}
       <g className="free-initial-frame" stroke={`url(#${gold})`} fill={`url(#${gold})`}>
-        <path className="free-initial-rule" d={`M4 4H${SQUARE - 4}V${SQUARE - 4}H4Z`} pathLength={1} />
+        <path className="free-initial-rule" d={`M4 4H${SQUARE - 4}V${SQUARE - 4 + foot}H4Z`} pathLength={1} />
         <g className="free-initial-ornament">
-          {[0, 90, 180, 270].map((turn) => (
-            <g key={turn} transform={turn ? `rotate(${turn} ${SQUARE / 2} ${SQUARE / 2})` : undefined}>
-              {ORNAMENT[frame]}
+          {frame === 'studs' && <path className="free-initial-fine" d={`M9 9H${SQUARE - 9}V${SQUARE - 9 + foot}H9Z`} />}
+          {TURNS.map((turn) => (
+            <g key={`corner${turn}`} transform={turned(turn, turn >= 180 ? foot : 0)}>
+              {ORNAMENT[frame].corner}
             </g>
           ))}
+          {ORNAMENT[frame].edge &&
+            TURNS.map((turn) => (
+              <g key={`edge${turn}`} transform={turned(turn, turn === 180 ? foot : 0)}>
+                {ORNAMENT[frame].edge}
+              </g>
+            ))}
+          {foot >= FOOT_ORNAMENT && <Foot foot={foot} />}
         </g>
       </g>
   </>
@@ -131,6 +171,7 @@ const timing = (l: { inkAt: number; frameAt: number; ornamentAt: number }, more:
  */
 const GlyphInitial = ({ glyph, tint, still }: { glyph: GlyphLetter; tint: FreeInitialProps['tint']; still?: boolean }) => {
   const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
+  const foot = useFoot(ref);
   useFitGlyph(ref, glyph.text);
   const id = useId().replace(/:/g, '');
   const frameGold = `free-initial-frame${id}`;
@@ -146,13 +187,13 @@ const GlyphInitial = ({ glyph, tint, still }: { glyph: GlyphLetter; tint: FreeIn
     <svg
       ref={ref}
       className={`free-initial free-initial--${tint} free-initial--glyph free-initial--${glyph.script}${glyph.rtl ? ' free-initial--rtl' : ''}${seen ? ' is-writing' : ''}${still ? ' free-initial--still' : ''}`}
-      viewBox={`0 0 ${SQUARE} ${SQUARE}`}
-      style={timing(glyph, { '--sweep-time': `${glyph.sweepTime}s`, '--gilt-at': `${glyph.giltAt}s` })}
+      viewBox={`0 0 ${SQUARE} ${SQUARE + foot}`}
+      style={timing(glyph, { '--sweep-time': `${glyph.sweepTime}s`, '--gilt-at': `${glyph.giltAt}s`, ...tall(foot) })}
       aria-hidden="true"
       focusable="false"
     >
       <defs>
-        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE]} />
+        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE + foot]} />
         <mask id={clear} maskUnits="userSpaceOnUse" x="0" y="0" width={SQUARE} height={SQUARE}>
           <rect width={SQUARE} height={SQUARE} fill="#fff" />
           <g data-fit="">{text({ className: 'free-initial-glyph-halo' })}</g>
@@ -165,7 +206,7 @@ const GlyphInitial = ({ glyph, tint, still }: { glyph: GlyphLetter; tint: FreeIn
           <g data-fit="">{text({})}</g>
         </clipPath>
       </defs>
-      <Scrollwork vines={glyph.vines} frame={glyph.frame} gold={frameGold} clear={clear} />
+      <Scrollwork vines={glyph.vines} frame={glyph.frame} gold={frameGold} clear={clear} foot={foot} />
       <g className="free-initial-glyph" mask={`url(#${reveal})`}>
         <g data-fit="">{text({ className: 'free-initial-glyph-text free-initial-glyph-ink', 'data-measure': '' } as React.SVGProps<SVGTextElement>)}</g>
       </g>
@@ -185,6 +226,7 @@ export const FreeInitial = ({ letter, tint, still }: FreeInitialProps) => {
 
 const PenInitial = ({ letter, tint, still }: FreeInitialProps) => {
   const { ref, seen } = useWriteWhenSeen<SVGSVGElement>();
+  const foot = useFoot(ref);
   const id = useId().replace(/:/g, '');
   const gold = `free-initial-gold${id}`;
   const frameGold = `free-initial-frame${id}`;
@@ -196,14 +238,14 @@ const PenInitial = ({ letter, tint, still }: FreeInitialProps) => {
     <svg
       ref={ref}
       className={`free-initial free-initial--${tint}${seen ? ' is-writing' : ''}${still ? ' free-initial--still' : ''}`}
-      viewBox={`0 0 ${SQUARE} ${SQUARE}`}
-      style={timing(pen, { '--sprig-at': `${pen.sprig.at}s` })}
+      viewBox={`0 0 ${SQUARE} ${SQUARE + foot}`}
+      style={timing(pen, { '--sprig-at': `${pen.sprig.at}s`, ...tall(foot) })}
       aria-hidden="true"
       focusable="false"
     >
       <defs>
         <Gold id={gold} box={[x, y, x + w, y + h]} />
-        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE]} />
+        <Gold id={frameGold} box={[0, 0, SQUARE, SQUARE + foot]} />
         {/* the vines keep clear of the letter: masked out round its strokes */}
         <mask id={clear} maskUnits="userSpaceOnUse" x="0" y="0" width={SQUARE} height={SQUARE}>
           <rect width={SQUARE} height={SQUARE} fill="#fff" />
@@ -215,7 +257,7 @@ const PenInitial = ({ letter, tint, still }: FreeInitialProps) => {
           </g>
         </mask>
       </defs>
-      <Scrollwork vines={pen.vines} frame={pen.frame} gold={frameGold} clear={clear} />
+      <Scrollwork vines={pen.vines} frame={pen.frame} gold={frameGold} clear={clear} foot={foot} />
       <g transform={pen.place}>
         {pen.strokes.map((stroke, i) => (
           <g key={i} className="free-initial-ink" transform={stroke.dx || stroke.dy ? `translate(${stroke.dx} ${stroke.dy})` : undefined} style={{ '--t': `${stroke.delay}s`, '--d': `${stroke.duration}s` } as React.CSSProperties}>

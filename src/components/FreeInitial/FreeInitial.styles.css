@@ -2,7 +2,10 @@
    stands in the same square, exactly three lines of text tall (the text
    is set at line-height 1.65), framed by a very light gold rule; its
    capital is 100 of the square's 160 units, about 3x the tile's letter.
-   Written by a broad pen in the quote's rose or the prayer's blue. */
+   Written by a broad pen in the quote's rose or the prayer's blue.
+   Where a paragraph break beside the letter pushes the line under it
+   down, the frame grows a foot to meet that line (the picture is then
+   taller than the square: its height is set on the element itself). */
 .free-initial {
   /* a hair under three lines, so rounding never pushes a fourth line aside */
   --free-side: calc(3 * 1.65em - 0.5px);
