@@ -55,7 +55,7 @@ const MusicView = ({ locale, search, total, top }: View) => {
 
       <MusicSearch locale={locale} music={logic} />
 
-      {/* nothing chosen yet: the most heard float in place of the list */}
+      {/* nothing chosen yet: birds with popular songs in place of the list */}
       {logic.activeCount === 0 ? (
         <MusicBirds locale={locale} title={dict.balloonsTop} hideTitle top={top} onShow={logic.searchOnly} />
       ) : (

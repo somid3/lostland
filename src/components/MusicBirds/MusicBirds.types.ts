@@ -1,5 +1,5 @@
 /**
- * MusicBirds types — the most heard songs as songbirds on a branch, in
+ * MusicBirds types — popular songs as songbirds on a branch, in
  * place of the list while nothing is chosen, and in the empty list when
  * nothing matches; pressing one flies it off and shows that song.
  */
@@ -13,7 +13,7 @@ export interface MusicBirdsProps {
   title: string;
   /** Name them for screen readers only (with nothing chosen yet). */
   hideTitle?: boolean;
-  /** The most heard songs (made on the server). */
+  /** The most popular songs, to pick from (made on the server). */
   top: TopSong[];
   /** Show this song: every filter goes, and its title is searched. */
   onShow: (title: string, id: string) => void;
@@ -36,7 +36,7 @@ export interface Bird {
 }
 
 /** The monkey's stretch of branch, among the birds; where it hangs; the
- *  song on the card it holds (the sixth most heard), if there is one. */
+ *  song on the card it holds (the least heard of the six), if there is one. */
 export interface Monkey {
   /** How many birds come before it along the branch (3: after the third). */
   at: number;
@@ -48,6 +48,8 @@ export interface Monkey {
 export interface MusicBirdsLogic {
   birds: Bird[];
   monkey: Monkey | null;
+  /** The songs are not picked yet (before the page wakes): only the branch shows. */
+  waiting: boolean;
   /** The bird flying off, after a press. */
   flying: string | null;
   pick: (id: string) => void;

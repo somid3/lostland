@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * MusicBirds — the most heard songs as songbirds on a branch: in place of
+ * MusicBirds — popular songs as songbirds on a branch: in place of
  * the list while nothing is chosen, and in the empty list when nothing
  * matches. Each bird has a paper tag hanging under the branch with its
  * title, artist and plays; a monkey hanging from the branch's far end
@@ -131,7 +131,7 @@ export const MusicBirds = ({ locale, title, hideTitle, top, onShow }: MusicBirds
   );
 
   return (
-    <section className="mbirds" aria-label={title}>
+    <section className={`mbirds${logic.waiting ? ' is-waiting' : ''}`} aria-label={title}>
       {/* the line shows only when nothing matched; with nothing chosen yet the
           birds speak for themselves, and the line names them for screen readers */}
       {!hideTitle && <p className="mbirds-title">{title}</p>}

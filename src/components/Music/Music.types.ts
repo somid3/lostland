@@ -7,7 +7,7 @@ import type { RefCallback } from 'react';
 import type { Locale } from '@/i18n/config';
 import type { CardSong } from '@/data/music/types';
 
-/** One of the most heard songs, for the songbirds (made on the server). */
+/** One of the most popular songs, for the songbirds (made on the server). */
 export interface TopSong {
   id: string;
   title: string;
@@ -19,7 +19,7 @@ export interface MusicProps {
   locale: Locale;
   /** How many songs the catalog holds (made on the server, for the first paint). */
   total: number;
-  /** The most heard songs, for the songbirds (made on the server). */
+  /** The 300 most popular songs, which the songbirds pick from (made on the server). */
   top: TopSong[];
 }
 

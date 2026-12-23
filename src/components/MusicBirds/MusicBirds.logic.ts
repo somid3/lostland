@@ -3,25 +3,28 @@
 /**
  * MusicBirds logic — which songs sit on the branch, and what a press does.
  *
- * The five most heard songs of the whole catalog, each a round songbird
- * whose size follows how often it was heard, in the colours of Daily's
- * month scenes. The most heard sits in the middle, the others out from it
- * by turns, the birds on each side facing it. Every 5 seconds one of them
- * flutters its wings, each in turn. Two friends keep them company, neither
- * a bird: a hummingbird hovering above, and a monkey hanging by its tail
- * from the branch after the third bird (three birds, the monkey, two
- * birds), who holds the sixth most heard on a card.
- * Nothing is random, so every visit and the server render agree.
+ * Six songs picked at random from the 300 with the most views, likes and
+ * comments (the page's `top`), new ones each time the branch comes up.
+ * Five are round songbirds whose size follows how often each was heard,
+ * in the colours of Daily's month scenes. The most heard sits in the
+ * middle, the others out from it by turns, the birds on each side facing
+ * it. Every 5 seconds one of them flutters its wings, each in turn. Two
+ * friends keep them company, neither a bird: a hummingbird hovering above,
+ * and a monkey hanging by its tail from the branch after the third bird
+ * (three birds, the monkey, two birds), who holds the least heard of the
+ * six on a card.
  *
- * The songs come from the server (the page's `top`, made when it is
- * built), so the catalog is never carried to the browser.
+ * The page is prerendered, so the songs are picked after it wakes in the
+ * browser; until then the first six keep the room and only the branch
+ * shows, so no song is seen changing into another. The 300 come with the
+ * page, made on the server when it is built; the catalog never does.
  *
  * Pressing a bird sends it flying off; then the filters empty, its title
  * is searched with the song itself asked for first, and its card is
  * brought into view and marked (Music's logic does that once it arrives).
  * With reduced motion the song is shown at once.
  */
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { compact } from '@/components/MusicSong/MusicSong.logic';
 import type { TopSong } from '@/components/Music/Music.types';
@@ -34,7 +37,7 @@ const COUNT = 6;
 const BIRDS = 5;
 /** The monkey's place along the branch: after the third bird. */
 const MONKEY_AT = 3;
-/** A bird's width in pixels: the least heard of the seven, and the most. */
+/** A bird's width in pixels: the least heard of the five, and the most. */
 const SMALLEST = 60;
 const LARGEST = 90;
 /** How long the flight shows before the song does. */
@@ -87,6 +90,14 @@ function stretch(k: number, n: number, seed: number, start: boolean, end: boolea
   return { d, top: r1(edge(xm, -1)) };
 }
 
+/** `n` of the songs, each as likely as any other, none twice. */
+function pickAny(songs: TopSong[], n: number): TopSong[] {
+  const left = [...songs];
+  const picked: TopSong[] = [];
+  while (picked.length < n && left.length) picked.push(...left.splice(Math.floor(Math.random() * left.length), 1));
+  return picked;
+}
+
 export function useMusicBirdsLogic(
   locale: Locale,
   songs: TopSong[],
@@ -94,9 +105,11 @@ export function useMusicBirdsLogic(
 ): MusicBirdsLogic {
   const dict = getDictionary(locale).music;
   const [flying, setFlying] = useState<string | null>(null);
+  const [picked, setPicked] = useState<TopSong[] | null>(null);
+  useEffect(() => setPicked(pickAny(songs, COUNT)), [songs]);
 
   const scene = useMemo<{ birds: Bird[]; monkey: Monkey | null }>(() => {
-    const top = [...songs].sort((a, b) => b.popularity - a.popularity).slice(0, COUNT);
+    const top = [...(picked ?? songs.slice(0, COUNT))].sort((a, b) => b.popularity - a.popularity);
     if (!top.length) return { birds: [], monkey: null };
     const most = Math.sqrt(top[0].popularity ?? 1);
     /* sizes run over the birds only (the monkey's song is not a bird) */
@@ -159,7 +172,7 @@ export function useMusicBirdsLogic(
       };
     });
     return { birds, monkey };
-  }, [locale, dict, songs]);
+  }, [locale, dict, songs, picked]);
 
   const pick = useCallback(
     (id: string) => {
@@ -174,5 +187,5 @@ export function useMusicBirdsLogic(
     [onShow, songs],
   );
 
-  return { birds: scene.birds, monkey: scene.monkey, flying, pick };
+  return { birds: scene.birds, monkey: scene.monkey, waiting: !picked, flying, pick };
 }

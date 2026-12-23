@@ -8,7 +8,8 @@ The catalog never goes to the browser whole. The page asks `/api/music` (`src/ap
 |---|---|
 | `catalog.json` | the hand-made catalog: every recording of the song catalog, trimmed to what the page needs, and the texts they sing |
 | `youtube.json` | the songs found on YouTube (about 20,000), built by `scripts/build-music-youtube.mjs`; server only |
-| `server.ts` | joins the two and answers `/api/music` (`musicAnswer`, `songsByIds`, `topSongs`, `catalogTotal`); server only |
+| `popular.json` | the 300 songs with the most views, likes and comments, which the songbirds and monkey pick from at random; built by `scripts/build-music-popular.mjs`; server only |
+| `server.ts` | joins the two and answers `/api/music` (`musicAnswer`, `songsByIds`, `popularSongs`, `catalogTotal`); server only |
 | `types.ts` | the shapes (`Song`, `CardSong` — a song as its card shows it —, `SongKind` …); any page may import them |
 | `vocabulary.json` | the hand-made catalog's fixed words for genres, voices, instruments, tempo and mood (shown as chips on its cards; no longer filters) |
 | `index.ts` | the hand-made catalog, typed (`SONGS`, `MUSIC_TEXTS`); Daily's Listen card loads it lazily to find a recording's song |
@@ -22,6 +23,14 @@ From the YouTube catalog's site export (`music.jsonl`, by default in `~/Claude/l
 
 ```
 node scripts/build-music-youtube.mjs [--in <path to music.jsonl>]
+```
+
+## The songs on the birds and the monkey
+
+With nothing chosen, the page shows six songs picked at random from `popular.json`. Every song is ranked by views, by likes and by comments, and its place is the average of the three. A count its page does not show is left out of the average, not taken as zero. Views are the catalogs' own; likes and comments come from the YouTube catalog's `meta.jsonl` (each row keeps its counts and the day they were read). Run it again after either catalog is rebuilt:
+
+```
+node scripts/build-music-popular.mjs [--counts <path to meta.jsonl or .jsonl.gz>]…
 ```
 
 ## Where it comes from
