@@ -22,8 +22,13 @@
  * pattern for each letter, kept a little clear of the letter's strokes.
  *
  * The pen waits until the letter has scrolled into view (useWriteWhenSeen).
+ *
+ * When the text does not start a line right under the square (a short
+ * opening line and then a paragraph break beside the letter), the frame
+ * grows a foot down to that line (useFoot), so no gap is left under it.
  */
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { FREE_INITIALS } from '@/data/free-initials';
 import { vinesFor } from '@/lib/initial-vines';
 import type { FrameStyle, GlyphLetter, GlyphScript, PenLetter, PenStroke } from './FreeInitial.types';
@@ -207,6 +212,87 @@ export function useWriteWhenSeen<T extends Element>() {
     return () => watch.disconnect();
   }, []);
   return { ref, seen };
+}
+
+/* ---------- the frame's foot ---------- */
+
+/** The square stops this far (px) short of three lines (--free-side in the styles). */
+const HAIR = 0.5;
+/** A gap under the square smaller than this (px) is left as it is. */
+const LEAST_FOOT = 1;
+
+/**
+ * How far the square stops short of the foot of the line of text it ends
+ * beside, in the square's own units (0 when the two end together).
+ *
+ * The square is three lines tall, so text that runs on beside it ends its
+ * third line where the square ends, and the fourth starts right under it.
+ * A paragraph break beside the letter (a short opening line, "O Son of
+ * Man!", then the passage) pushes the lines after it down by the break:
+ * the square then ends part of the way down a line, and the line under
+ * it starts lower, leaving a gap. That gap is what is measured here, from
+ * where the square itself ends, whatever foot the frame has now, so
+ * growing the frame never changes the answer.
+ *
+ * Where the square ends between two paragraphs, or the text beside it is
+ * shorter than it, there is no such line and nothing to close. Scripts
+ * set with taller lines than the square was made for are left alone.
+ */
+function gapUnder(el: Element, text: Element): number {
+  const square = el.getBoundingClientRect();
+  const side = square.width;
+  const own = el.parentElement;
+  if (!side || !own) return 0;
+  const line = parseFloat(getComputedStyle(own).lineHeight);
+  if (!(line > 0) || Math.abs(3 * line - side) > 1.5) return 0;
+  const end = square.top + side;
+  for (const para of Array.from(text.children)) {
+    const box = para.getBoundingClientRect();
+    if (box.top >= end) break; // from here on the text starts under the square
+    if (box.bottom <= end) continue; // ends beside the square, above its foot
+    // the line of this paragraph the square ends beside
+    const row = Math.floor((end - 0.25 - box.top) / line);
+    const gap = Math.min(box.top + (row + 1) * line, box.bottom) - end - HAIR;
+    return gap < LEAST_FOOT ? 0 : +((gap / side) * SQUARE).toFixed(1);
+  }
+  return 0;
+}
+
+/**
+ * The foot the frame needs to reach the text under it (square units, 0
+ * for none): measured when the letter is put in the page, and again each
+ * time its text is laid out anew (a narrower window, a larger text size,
+ * the page's font arriving, the page going to a printer).
+ * The letter's parent is its paragraph, and that one's parent the text.
+ */
+export function useFoot(svg: React.RefObject<SVGSVGElement | null>): number {
+  const [foot, setFoot] = useState(0);
+  useLayoutEffect(() => {
+    const el = svg.current;
+    const text = el?.parentElement?.parentElement;
+    if (!el || !text) return;
+    let gone = false;
+    const measure = () => {
+      if (!gone) setFoot(gapUnder(el, text));
+    };
+    measure();
+    document.fonts?.ready.then(measure);
+    const watch = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    watch?.observe(text);
+    // on its way to a printer the page is laid out at the paper's width,
+    // and printed as it stands when this returns: so measured at once
+    const paper = typeof matchMedia === 'undefined' ? null : matchMedia('print');
+    const onPaper = () => {
+      if (!gone) flushSync(() => setFoot(gapUnder(el, text)));
+    };
+    paper?.addEventListener?.('change', onPaper);
+    return () => {
+      gone = true;
+      watch?.disconnect();
+      paper?.removeEventListener?.('change', onPaper);
+    };
+  }, [svg]);
+  return foot;
 }
 
 /* ---------- letters set in the visitor's own font ---------- */
