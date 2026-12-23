@@ -3,17 +3,18 @@
 /**
  * FeastPrep — rendering only (dates, storage and drafts in FeastPrep.logic.ts).
  * A card on Daily: how many days until the next Nineteen-Day Feast, a
- * notepad for ideas and consultation topics, the Local institution's email
- * and its secretary's phone, and buttons that open the ideas, ready-written,
- * as an email, a WhatsApp message or a text message in the visitor's own
- * app (and an email offering to host the Feast). A small gold ornament sits in the gap above it.
+ * note that ideas can be things the visitor starts, a notepad for them, the
+ * Local institution as a saved contact, where the visitor reads their own
+ * email, and rows that open the ideas, ready-written, as an email, a WhatsApp
+ * message or a text message in the visitor's own app (and an email offering
+ * to host the Feast). A small gold ornament sits in the gap above it.
  */
 import { Caveat } from 'next/font/google';
 import Link from 'next/link';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { fillTemplate } from '@/i18n/format';
 import { deckHref } from '@/lib/routes';
-import { useDrawWhenSeen, useFeastPrepLogic } from './FeastPrep.logic';
+import { MAIL_APPS, useDrawWhenSeen, useFeastPrepLogic } from './FeastPrep.logic';
 import type { FeastPrepProps } from './FeastPrep.types';
 import './FeastPrep.styles.css';
 
@@ -62,11 +63,43 @@ const Ornament = () => {
   );
 };
 
+/* line icons on a 24px grid, sized and coloured by the stylesheet */
+const ICON = {
+  people:
+    'M12.2 8.5a3.2 3.2 0 1 1-6.4 0a3.2 3.2 0 1 1 6.4 0ZM3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5M19.5 9.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0ZM16.5 14.6c2.3.2 4 1.7 4.5 4.4',
+  mail: 'M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM3.5 7.5 12 13l8.5-5.5',
+  phone:
+    'M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z',
+  whatsapp: 'M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z',
+  text: 'M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4.5 3.5v-3.5H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z',
+  chevron: 'm9 5 7 7-7 7',
+};
+
+const Icon = ({ d, className }: { d: string; className?: string }) => (
+  <svg
+    className={className}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <path d={d} />
+  </svg>
+);
+
+const NEW_TAB = { target: '_blank', rel: 'noopener noreferrer' };
+
 export const FeastPrep = (props: FeastPrepProps) => {
   const dict = getDictionary(props.locale).feastPrep;
   const logic = useFeastPrepLogic(props);
   const { feast } = logic;
   if (!feast) return null;
+  const email = logic.assemblyEmail.trim();
+  const phone = logic.phone.trim();
 
   return (
     <>
@@ -98,7 +131,24 @@ export const FeastPrep = (props: FeastPrepProps) => {
           <Link href={deckHref(props.locale, feast.deckId)}>{dict.openCards}</Link>
         </p>
 
-        <div className="fprep-field">
+        {/* ideas can be the visitor's own to start, not only requests */}
+        <button
+          type="button"
+          className="fprep-info"
+          aria-expanded={logic.noteOpen}
+          aria-controls="fprep-info-note"
+          onClick={logic.toggleNote}
+        >
+          <span className="fprep-info-i" aria-hidden="true">
+            i
+          </span>
+          {dict.startLabel}
+        </button>
+        <p className="fprep-info-note" id="fprep-info-note" hidden={!logic.noteOpen}>
+          {dict.startNote}
+        </p>
+
+        <div className="fprep-pad">
           <textarea
             className={`fprep-notes ${penFont.variable}`}
             aria-labelledby="fprep-title"
@@ -110,81 +160,144 @@ export const FeastPrep = (props: FeastPrepProps) => {
           />
         </div>
 
-        <label className="fprep-field">
-          <span className="fprep-field-label">{dict.assemblyLabel}</span>
-          <input
-            className="fprep-email"
-            type="email"
-            dir="ltr"
-            inputMode="email"
-            autoComplete="off"
-            value={logic.assemblyEmail}
-            placeholder="lsa@example.org"
-            onChange={(e) => logic.setAssemblyEmail(e.target.value)}
-          />
-        </label>
-
-        <label className="fprep-field">
-          <span className="fprep-field-label">{dict.phoneLabel}</span>
-          <input
-            className="fprep-email"
-            type="tel"
-            dir="ltr"
-            inputMode="tel"
-            autoComplete="off"
-            value={logic.phone}
-            placeholder="+1 555 010 2030"
-            aria-describedby="fprep-phone-hint"
-            onChange={(e) => logic.setPhone(e.target.value)}
-          />
-          <span className="fprep-hint" id="fprep-phone-hint">
-            {dict.phoneHint}
-          </span>
-        </label>
-
-        {/* the ideas, three ways: each turns solid once it can be sent */}
-        <div className="fprep-send" role="group" aria-labelledby="fprep-send-label">
-          <p className="fprep-send-label" id="fprep-send-label">
-            {dict.sendLabel}
-          </p>
-          <div className="fprep-actions fprep-actions--send">
-            {(
-              [
-                [logic.emailHref, dict.viaEmail, false],
-                [logic.whatsappHref, dict.viaWhatsApp, true],
-                [logic.textHref, dict.viaText, false],
-              ] as const
-            ).map(([href, label, external]) =>
-              href ? (
-                <a
-                  key={label}
-                  className="fprep-btn fprep-btn--primary"
-                  href={href}
-                  {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                >
-                  {label}
-                </a>
-              ) : (
-                <button key={label} type="button" className="fprep-btn fprep-btn--primary" disabled aria-describedby="fprep-need">
-                  {label}
-                </button>
-              ),
-            )}
+        <h3 className="fprep-title" id="fprep-to">
+          {dict.sendTo}
+        </h3>
+        {logic.editing ? (
+          <div className="fprep-edit" role="group" aria-labelledby="fprep-to">
+            <label className="fprep-field-label" htmlFor="fprep-email">
+              {dict.emailLabel}
+            </label>
+            <input
+              ref={logic.emailRef}
+              id="fprep-email"
+              className="fprep-input"
+              type="email"
+              dir="ltr"
+              inputMode="email"
+              autoComplete="off"
+              value={logic.assemblyEmail}
+              placeholder="name@gmail.com"
+              aria-describedby="fprep-email-hint"
+              onChange={(e) => logic.setAssemblyEmail(e.target.value)}
+            />
+            <p className="fprep-hint" id="fprep-email-hint">
+              {dict.emailHint}
+            </p>
+            <label className="fprep-field-label" htmlFor="fprep-phone">
+              {dict.phoneLabel}
+            </label>
+            <input
+              id="fprep-phone"
+              className="fprep-input"
+              type="tel"
+              dir="ltr"
+              inputMode="tel"
+              autoComplete="off"
+              value={logic.phone}
+              placeholder="+1 555 010 2030"
+              aria-describedby="fprep-phone-hint"
+              onChange={(e) => logic.setPhone(e.target.value)}
+            />
+            <p className="fprep-hint" id="fprep-phone-hint">
+              {dict.phoneHint}
+            </p>
+            <button type="button" className="fprep-btn fprep-btn--primary" onClick={logic.doneContact}>
+              {dict.doneContact}
+            </button>
           </div>
+        ) : (
+          <div className="fprep-contact" role="group" aria-labelledby="fprep-to">
+            <span className="fprep-contact-icon">
+              <Icon d={ICON.people} />
+            </span>
+            <div className="fprep-contact-text">
+              <p className="fprep-contact-name">{dict.contactName}</p>
+              <p className="fprep-contact-line">
+                <Icon d={ICON.mail} />
+                {email ? (
+                  <span className="fprep-clip" dir="ltr">
+                    {email}
+                  </span>
+                ) : (
+                  <span>{dict.noEmail}</span>
+                )}
+              </p>
+              <p className="fprep-contact-line">
+                <Icon d={ICON.phone} />
+                {phone ? (
+                  <span className="fprep-clip" dir="ltr">
+                    {phone}
+                  </span>
+                ) : (
+                  <span>{dict.noPhone}</span>
+                )}
+              </p>
+            </div>
+            <button ref={logic.editRef} type="button" className="fprep-contact-edit" onClick={logic.editContact}>
+              {email || phone ? dict.editContact : dict.addContact}
+            </button>
+          </div>
+        )}
+
+        <div className="fprep-mail">
+          <label htmlFor="fprep-mail-app">{dict.mailLabel}</label>
+          <select id="fprep-mail-app" value={logic.mailApp} onChange={(e) => logic.setMailApp(e.target.value)}>
+            {MAIL_APPS.map((app) => (
+              <option key={app} value={app}>
+                {dict.mailOptions[app]}
+              </option>
+            ))}
+          </select>
         </div>
-        {/* why the buttons wait: they need notes, or someone to send to */}
-        {!logic.emailHref && !logic.whatsappHref && (
+
+        {/* the ideas, three ways: each row is a link once it can be sent */}
+        <h3 className="fprep-title" id="fprep-send-label">
+          {dict.sendLabel}
+        </h3>
+        <div className="fprep-rows" role="group" aria-labelledby="fprep-send-label">
+          {(
+            [
+              ['mail', logic.emailHref, dict.viaEmail, logic.emailSub, logic.hasEmail, logic.mailInTab],
+              ['whatsapp', logic.whatsappHref, dict.viaWhatsApp, logic.whatsappSub, logic.hasPhone, true],
+              ['text', logic.textHref, dict.viaText, logic.textSub, logic.hasPhone, false],
+            ] as const
+          ).map(([way, href, label, sub, addressed, newTab]) => {
+            const inside = (
+              <>
+                <span className={`fprep-row-icon fprep-row-icon--${way}`}>
+                  <Icon d={ICON[way]} />
+                </span>
+                <span className="fprep-row-text">
+                  <span className="fprep-row-title">{label}</span>{' '}
+                  {/* a long address is cut short; plain words wrap */}
+                  <span className={`fprep-row-sub${addressed ? ' fprep-clip' : ''}`}>{sub}</span>
+                </span>
+                <Icon className="fprep-row-chev" d={ICON.chevron} />
+              </>
+            );
+            return href ? (
+              <a key={way} className="fprep-row" href={href} {...(newTab ? NEW_TAB : {})}>
+                {inside}
+              </a>
+            ) : (
+              <button key={way} type="button" className="fprep-row" disabled aria-describedby="fprep-need">
+                {inside}
+              </button>
+            );
+          })}
+        </div>
+        {/* why a row waits: it needs notes, or someone to send to */}
+        {(!logic.emailHref || !logic.whatsappHref) && (
           <p className="fprep-need" id="fprep-need">
             {dict.needNotes}
           </p>
         )}
 
         {logic.hostHref && (
-          <div className="fprep-actions">
-            <a className="fprep-btn" href={logic.hostHref}>
-              {dict.requestHost}
-            </a>
-          </div>
+          <a className="fprep-btn fprep-btn--host" href={logic.hostHref} {...(logic.mailInTab ? NEW_TAB : {})}>
+            {dict.requestHost}
+          </a>
         )}
         <p className="fprep-private">{dict.privateNote}</p>
       </section>
