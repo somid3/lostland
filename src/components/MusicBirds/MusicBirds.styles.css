@@ -1,5 +1,5 @@
 /* ============================================================
-   MusicBirds — the most heard songs as songbirds on a branch.
+   MusicBirds — popular songs as songbirds on a branch.
    Prefix: mbird-
    Five round birds in the colours of Daily's month scenes sit
    along one uneven branch, the most heard in the middle; a paper
@@ -28,6 +28,14 @@ html[data-theme='dark'] .mbirds {
   --mbird-leaf: #4f8a62;
   --mbird-fur: #7a573a;
   --mbird-skin: #b89c7e;
+}
+/* the songs are not picked yet: the bare branch, with their room kept;
+   they hop in once they are */
+.mbirds.is-waiting :is(.mbird-btn, .mbird-monkey) {
+  visibility: hidden;
+}
+.mbirds.is-waiting :is(.mbird-bob, .mbird-tag, .mbird-monkey) {
+  animation: none;
 }
 .mbirds-title {
   margin: 0 0 6px;

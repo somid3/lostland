@@ -6,7 +6,8 @@
  * 20,000, built by scripts/build-music-youtube.mjs). Neither is ever sent
  * to the browser whole: /api/music asks musicAnswer() for one page of the
  * songs that match the address, and for every filter's choices counted for
- * it; the Music page asks topSongs() for its songbirds when it is built;
+ * it; the Music page asks popularSongs() for the songs its songbirds pick
+ * from when it is built (popular.json, by scripts/build-music-popular.mjs);
  * Saved asks songsByIds() for the songs a visitor kept.
  *
  * Everything is worked out once per server instance, on first use: each
@@ -21,9 +22,10 @@
 import 'server-only';
 import { MUSIC_TEXTS, SONGS } from './index';
 import youtube from './youtube.json';
+import popular from './popular.json';
 import { authorId } from './people';
 import type { CardSong, Song, SongKind, SoundField } from './types';
-import type { AnswerGroup, FilterField, FilterOption, FilterSuggestion, MusicAnswer, SortKey } from '@/components/Music/Music.types';
+import type { AnswerGroup, FilterField, FilterOption, FilterSuggestion, MusicAnswer, SortKey, TopSong } from '@/components/Music/Music.types';
 import type { Locale } from '@/i18n/config';
 import { intlLocale } from '@/i18n/format';
 import {
@@ -502,12 +504,13 @@ export function songsByIds(ids: string[]): CardSong[] {
   });
 }
 
-/** The most heard songs, for the songbirds. */
-export function topSongs(n: number): { id: string; title: string; artist: string; popularity: number }[] {
-  const { entries, popular } = build();
-  return popular.slice(0, n).flatMap((i) => {
-    const c = entries[i].card();
-    return c.popularity == null ? [] : [{ id: c.id, title: c.title, artist: c.artist || c.links[0]?.by || '', popularity: c.popularity }];
+/** The songs with the most views, likes and comments, for the songbirds to
+ *  pick from (one no longer in the catalog is left out). */
+export function popularSongs(): TopSong[] {
+  const { byId } = build();
+  return popular.songs.flatMap(([id]) => {
+    const c = byId.get(String(id))?.card();
+    return c?.popularity == null ? [] : [{ id: c.id, title: c.title, artist: c.artist || c.links[0]?.by || '', popularity: c.popularity }];
   });
 }
 
