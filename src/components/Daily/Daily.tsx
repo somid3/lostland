@@ -293,7 +293,7 @@ export const Daily = (props: DailyProps) => {
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
         <SectionInfo
-          className="daily-tagline"
+          className="daily-tagline is-above-scene"
           tagline={full.hub.dyDesc}
           label={dict.tips}
           title={dict.tipsTitle}

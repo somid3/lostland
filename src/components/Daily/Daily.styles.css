@@ -46,6 +46,12 @@
   font-size: 15px;
   color: var(--ink-500);
 }
+/* Daily's own: room between the description's frame and the top of the
+   scene, which reaches up into the margin above it. Gone with the
+   description when a visitor closes it. */
+.daily-tagline.is-above-scene {
+  margin-bottom: 16px;
+}
 
 /* the hero: the month's scene with no frame. Its upper sky is clear (the
    scene files are drawn that way, scripts/build-slow-scenes.mjs), so the
@@ -529,6 +535,9 @@ html[data-theme='dark'] .daily-tool--song.is-on {
   }
   .daily-card {
     padding: 24px 22px 20px;
+  }
+  .daily-tagline.is-above-scene {
+    margin-bottom: 12px;
   }
   .daily-hero {
     --scene-height: 240px;

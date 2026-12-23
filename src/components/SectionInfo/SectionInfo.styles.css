@@ -95,7 +95,8 @@
 [data-hidden-taglines~='meditation'] [data-tagline='meditation'],
 [data-hidden-taglines~='themes'] [data-tagline='themes'],
 [data-hidden-taglines~='feast'] [data-tagline='feast'],
-[data-hidden-taglines~='music'] [data-tagline='music'] {
+[data-hidden-taglines~='music'] [data-tagline='music'],
+[data-hidden-taglines~='saved'] [data-tagline='saved'] {
   display: none;
 }
 /* the floating card the (i) opens, over a soft scrim; a tap outside closes it */
