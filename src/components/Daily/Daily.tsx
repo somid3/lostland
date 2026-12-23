@@ -310,24 +310,27 @@ export const Daily = (props: DailyProps) => {
       </header>
 
       {/* the hero: this Bahá'í month's animated scene (the same art as its
-          Feast Cards deck — no figures, symbols or text), with the date
-          resting on it and a day-browsing arrow on either side. */}
-      <div className={`daily-hero${logic.art ? ' is-ready' : ''}`}>
-        {/* the day scene in light mode, the night scene in dark mode; when the
-            mode flips the other one fades in over it (Daily.styles.css) */}
-        {logic.scenes.map((scene) => (
-          // eslint-disable-next-line @next/next/no-img-element -- animated SVG
-          <img
-            key={scene.src}
-            className={`daily-hero-art${scene.on ? ' is-on' : ''}${scene.loaded ? ' is-loaded' : ''}`}
-            src={scene.src}
-            alt=""
-            aria-hidden="true"
-            data-mode={scene.mode}
-            onLoad={() => logic.sceneLoaded(scene.src)}
-          />
-        ))}
-        <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
+          Feast Cards deck — no figures, symbols or text), with no frame: it
+          melts into the page, the date stands beneath it and a day-browsing
+          arrow on either side. */}
+      <div className="daily-hero">
+        <div className="daily-hero-scene">
+          {/* the day scene in light mode, the night scene in dark mode; when the
+              mode flips the other one fades in over it (Daily.styles.css) */}
+          {logic.scenes.map((scene) => (
+            // eslint-disable-next-line @next/next/no-img-element -- animated SVG
+            <img
+              key={scene.src}
+              className={`daily-hero-art${scene.on ? ' is-on' : ''}${scene.loaded ? ' is-loaded' : ''}`}
+              src={scene.src}
+              alt=""
+              aria-hidden="true"
+              data-mode={scene.mode}
+              onLoad={() => logic.sceneLoaded(scene.src)}
+            />
+          ))}
+          <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
+        </div>
         {/* on a Holy Day, its name across the top of the scene */}
         {logic.fastDay ? (
           // during the Fast: which day of it, with Naw-Rúz's countdown beneath
