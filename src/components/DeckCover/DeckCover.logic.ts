@@ -20,6 +20,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { GENERATED_COVERS } from '@/data/cover-manifest';
 import { releasePlay, requestPlay } from '@/lib/video-orchestra';
+import { hasSceneMotion, playSceneMotion } from '@/lib/scene-motion';
+import { currentSceneMode } from '@/lib/scene-mode';
 import type { DeckCoverProps } from './DeckCover.types';
 
 export interface DeckCoverLogic {
@@ -33,6 +35,10 @@ export interface DeckCoverLogic {
   kbPaused: boolean;
   /** Attach to the <video>; drives observer + orchestration. */
   videoRef: (el: HTMLVideoElement | null) => void;
+  /** True when the cover carries the month's moving layer (props.motion, on a month scene). */
+  showMotion: boolean;
+  /** Attach to the moving layer's <canvas>; it plays while the cover is on screen. */
+  motionRef: (el: HTMLCanvasElement | null) => void;
   /** Desktop hover / keyboard-focus: start playback (touch uses the observer). */
   onEnter: () => void;
   /** Pointer leave / blur: pause and fade back to the poster. */
@@ -120,6 +126,35 @@ export function useDeckCoverLogic(props: DeckCoverProps): DeckCoverLogic {
     [videoSrc, tryPlay, fallBack],
   );
 
+  /* ---- the month's moving layer (lib/scene-motion.ts), as on Daily: it
+     plays while the cover is on screen and rests when it scrolls away; the
+     day and night layers follow light / dark mode with the pictures ---- */
+  const art = props.deck.coverImage;
+  const motionStopRef = useRef<(() => void) | null>(null);
+  const motionObserverRef = useRef<IntersectionObserver | null>(null);
+  const motionRef = useCallback(
+    (el: HTMLCanvasElement | null) => {
+      motionObserverRef.current?.disconnect();
+      motionObserverRef.current = null;
+      motionStopRef.current?.();
+      motionStopRef.current = null;
+      if (!el) return;
+      const observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting && !motionStopRef.current) {
+            motionStopRef.current = playSceneMotion(el, art, undefined, () => currentSceneMode() === 'night');
+          } else if (!entry.isIntersecting && motionStopRef.current) {
+            motionStopRef.current();
+            motionStopRef.current = null;
+          }
+        }
+      });
+      observer.observe(el);
+      motionObserverRef.current = observer;
+    },
+    [art],
+  );
+
   /** Desktop hover / keyboard-focus starts playback; touch uses the observer. */
   const onEnter = useCallback(() => {
     const el = elementRef.current;
@@ -145,6 +180,8 @@ export function useDeckCoverLogic(props: DeckCoverProps): DeckCoverLogic {
       observerRef.current?.disconnect();
       if (elementRef.current) releasePlay(elementRef.current);
       if (kbTimerRef.current) clearTimeout(kbTimerRef.current);
+      motionObserverRef.current?.disconnect();
+      motionStopRef.current?.();
     };
   }, []);
 
@@ -154,6 +191,8 @@ export function useDeckCoverLogic(props: DeckCoverProps): DeckCoverLogic {
     videoLive,
     kbPaused,
     videoRef,
+    showMotion: !!props.motion && hasAsset && !posterFailed && hasSceneMotion(art),
+    motionRef,
     onEnter,
     onLeave,
   };

@@ -72,56 +72,40 @@
   padding: 26px 20px 26px;
   position: relative;
   overflow: hidden;
-  /* a pastel morning sky (dark mode: a soft dusk — see the end of the file) */
-  background: linear-gradient(180deg, #e6f1ff 0%, #f3ecff 52%, #ffeede 100%);
+  /* the scene's own sky and water, until its picture has loaded (dark mode: see the end of the file) */
+  background: linear-gradient(180deg, #e2e8fb 0%, #fbe5e6 46%, #ffe6d6 64%, #e6e8fa 100%);
   border: 1px solid var(--line-200);
   border-radius: var(--radius-panel);
 }
-/* everything on the table sits above the sky */
-.counter-table > :not(.counter-sky) {
+/* everything on the table sits above the scene */
+.counter-table > :not(.counter-scene) {
   position: relative;
 }
-.counter-sky {
+/* the scene behind the dial: the picture fills the panel (its middle is kept,
+   the top and bottom are sliced), and the moving layer lies over it */
+.counter-scene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.counter-scene-art,
+.counter-scene-fx {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  pointer-events: none;
+  display: block;
 }
-.sky-cloud {
-  fill: #ffffff;
-  opacity: 0.9;
-  animation: sky-drift 26s ease-in-out infinite alternate;
+.counter-scene-art {
+  object-fit: cover;
 }
-.sky-cloud--b {
-  opacity: 0.75;
-  animation-duration: 34s;
-  animation-direction: alternate-reverse;
+/* the day scene in light mode, the night scene in dark mode */
+.counter-scene-art--night,
+html[data-theme='dark'] .counter-scene-art--day {
+  display: none;
 }
-.sky-spark {
-  fill: #ffffff;
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: sky-twinkle 3.6s ease-in-out infinite;
-}
-@keyframes sky-drift {
-  from {
-    transform: translateX(-14px);
-  }
-  to {
-    transform: translateX(22px);
-  }
-}
-@keyframes sky-twinkle {
-  0%,
-  100% {
-    opacity: 0.2;
-    scale: 0.5;
-  }
-  50% {
-    opacity: 1;
-    scale: 1;
-  }
+html[data-theme='dark'] .counter-scene-art--night {
+  display: block;
 }
 
 /* THE GARDEN — 19 flowers round the dial, one petal per count */
@@ -498,16 +482,13 @@
   color: var(--ink-500);
 }
 
-/* dusk: the same sky in dark mode */
+/* the night scene's colours in dark mode */
 html[data-theme='dark'] .counter-table {
-  background: linear-gradient(180deg, #1b2142 0%, #2a2350 55%, #3b2747 100%);
+  background: linear-gradient(180deg, #1a2054 0%, #302e76 46%, #554e96 64%, #23286a 100%);
 }
-html[data-theme='dark'] .sky-cloud {
-  fill: #8f9bd0;
-  opacity: 0.28;
-}
-html[data-theme='dark'] .sky-cloud--b {
-  opacity: 0.2;
+/* the instruction stands on the night water: a step lighter, so it reads */
+html[data-theme='dark'] .counter-table .instr {
+  color: var(--ink-700);
 }
 html[data-theme='dark'] .dr-track {
   stroke: #454a78;
@@ -526,8 +507,6 @@ html[data-theme='dark'] .cg-heart.is-on {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sky-cloud,
-  .sky-spark,
   .cg-flower {
     animation: none !important;
   }

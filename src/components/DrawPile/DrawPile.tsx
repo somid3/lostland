@@ -33,8 +33,9 @@ export const DrawPile = (props: DrawPileProps) => {
             {logic.ghostEdges >= 3 && <span className="ghost p3 card-blank" aria-hidden="true" />}
             {logic.ghostEdges >= 2 && <span className="ghost p2 card-blank" aria-hidden="true" />}
             {logic.ghostEdges >= 1 && <span className="ghost p1 card-blank" aria-hidden="true" />}
-            {/* table imagery stays static — no Ken Burns, no video (FR-11.5) */}
-            <DeckCover deck={deck} kenBurns="off" alt={coverAlt} />
+            {/* table imagery stays put — no Ken Burns, no video (FR-11.5); a
+                month scene keeps its own quiet moving layer, as on Daily */}
+            <DeckCover deck={deck} kenBurns="off" alt={coverAlt} motion />
             {/* count badge (FR-12.5 device #2) — decorative twin of the label */}
             <span className="pile-badge" aria-hidden="true">
               {logic.badgeText}

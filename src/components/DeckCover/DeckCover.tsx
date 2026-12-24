@@ -7,7 +7,8 @@
  *   1. gradient fallback (inline style)          — always painted
  *   2. poster <img> (Ken Burns idle when armed)  — when art exists
  *   3. <video> (fades in when playing)           — gallery video decks only
- *   4. ::after printed inner frame               — CSS, always on top
+ *   4. <canvas> the month's moving layer         — month scenes, when asked
+ *   5. ::after printed inner frame               — CSS, always on top
  * The box is ALWAYS var(--card-w) × var(--card-h) (5:8); media use
  * object-fit: cover, so legacy 1:2 art and 9:16 clips crop safely (FR-12.7).
  */
@@ -99,6 +100,10 @@ export const DeckCover = (props: DeckCoverProps) => {
           </span>
         </>
       )}
+
+      {/* The month's moving layer over a month scene (snow, motes, petals),
+          the same one Daily's hero carries. Decorative. */}
+      {logic.showMotion && <canvas ref={logic.motionRef} className="cover-fx" aria-hidden="true" />}
 
       {/* Looping clip (FR-11.3): muted, in-viewport-only, preload="none",
           decorative (aria-hidden — the poster carries the alt). Fades in

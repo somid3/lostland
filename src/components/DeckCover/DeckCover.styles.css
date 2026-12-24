@@ -45,6 +45,17 @@ html[data-theme='dark'] .ff-cover .cover-art--night {
   display: block;
 }
 
+/* the month's moving layer (lib/scene-motion.ts): over the picture, under
+   the printed frame */
+.ff-cover .cover-fx {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
 /* Ken Burns idle (FR-11.4): scale 1 → 1.08 slow pan, 28s, alternate.
    Four origin variants cycle by sortOrder so neighbors never sync. */
 .kb {

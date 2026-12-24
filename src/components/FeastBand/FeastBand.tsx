@@ -40,7 +40,7 @@ export const FeastBand = (props: FeastBandProps) => {
               {/* compact cover — no ghost stack in the band (it is a
                   feature, not the browsing deck; keeps the hero calm) */}
               <span className="feat-cover">
-                <DeckCover deck={feature.item.deck} kenBurns="off" />
+                <DeckCover deck={feature.item.deck} kenBurns="off" motion />
               </span>
               <span className="feat-text">
                 <span className="feat-name">{feature.item.deck.name}</span>

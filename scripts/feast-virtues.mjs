@@ -30,8 +30,8 @@ const mix = (a, b, t) => hex(rgb(a).map((n, i) => n + (rgb(b)[i] - n) * t));
 /** A sky: four colours from the top of the picture down to the horizon, by day and by night. */
 const sky = (day, night) => ({ day: day.map((c, i) => [[0, 0.3, 0.5, 0.62][i], c]), night: night.map((c, i) => [[0, 0.3, 0.5, 0.62][i], c]) });
 
-/* ---------- pieces the scenes share ---------- */
-function tools(k) {
+/* ---------- pieces the scenes share (the game-deck covers in game-painted.mjs use them too) ---------- */
+export function tools(k) {
   const { of, rnd, radial, linear, loop, at } = k;
   let ids = 0;
 

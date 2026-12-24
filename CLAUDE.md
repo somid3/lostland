@@ -69,8 +69,10 @@ All pages live under `src/app/[locale]/`, and paths are built in `src/lib/routes
 - **Old names**: the Meditation counter's component is still `TranscendentalCounter`,
   and the package is still named `feast-fury`.
 - **Generated art**: deck covers and month scenes come from `npm run covers:svg`, then
-  `node scripts/build-slow-scenes.mjs`. `welcome-circle.svg` is hand-drawn. Don't run
-  `npm run icon`: it overwrites the current icon.
+  `node scripts/build-slow-scenes.mjs`. The game decks' covers are painted in
+  `scripts/game-painted.mjs` and the months in `scripts/feast-painted.mjs`, with one kit.
+  The scene behind Meditation's dial comes from `npm run scene:meditation` and uses the
+  same kit. Don't run `npm run icon`: it overwrites the current icon.
 - **`tasks/`** holds background jobs (song catalog, music analyzer). They never ship;
   tsc, ESLint and the build all skip them. They have their own README files.
   `analyzer.py fetch` downloads audio and runs only when the owner asks.
