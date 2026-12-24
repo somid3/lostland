@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
 import { SavedPrint } from '@/components/SavedPrint';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface SavedPrintPageProps {
   params: Promise<{ locale: string }>;

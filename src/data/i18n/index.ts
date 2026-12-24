@@ -27,6 +27,46 @@ import { arDecks } from './ar/decks';
 import { arCards } from './ar/cards';
 import { srDecks } from './sr/decks';
 import { srCards } from './sr/cards';
+import { zhDecks } from './zh/decks';
+import { zhCards } from './zh/cards';
+import { frDecks } from './fr/decks';
+import { frCards } from './fr/cards';
+import { urDecks } from './ur/decks';
+import { urCards } from './ur/cards';
+import { ruDecks } from './ru/decks';
+import { ruCards } from './ru/cards';
+import { bnDecks } from './bn/decks';
+import { bnCards } from './bn/cards';
+import { idDecks } from './id/decks';
+import { idCards } from './id/cards';
+import { deDecks } from './de/decks';
+import { deCards } from './de/cards';
+import { jaDecks } from './ja/decks';
+import { jaCards } from './ja/cards';
+import { mrDecks } from './mr/decks';
+import { mrCards } from './mr/cards';
+import { trDecks } from './tr/decks';
+import { trCards } from './tr/cards';
+import { teDecks } from './te/decks';
+import { teCards } from './te/cards';
+import { taDecks } from './ta/decks';
+import { taCards } from './ta/cards';
+import { viDecks } from './vi/decks';
+import { viCards } from './vi/cards';
+import { filDecks } from './fil/decks';
+import { filCards } from './fil/cards';
+import { koDecks } from './ko/decks';
+import { koCards } from './ko/cards';
+import { haDecks } from './ha/decks';
+import { haCards } from './ha/cards';
+import { swDecks } from './sw/decks';
+import { swCards } from './sw/cards';
+import { itDecks } from './it/decks';
+import { itCards } from './it/cards';
+import { guDecks } from './gu/decks';
+import { guCards } from './gu/cards';
+import { paDecks } from './pa/decks';
+import { paCards } from './pa/cards';
 
 /** Non-English locale → its content overlay. */
 export const TRANSLATION_PACKS: Partial<Record<Locale, TranslationPack>> = {
@@ -36,4 +76,24 @@ export const TRANSLATION_PACKS: Partial<Record<Locale, TranslationPack>> = {
   hi: { decks: hiDecks, cards: hiCards },
   ar: { decks: arDecks, cards: arCards },
   sr: { decks: srDecks, cards: srCards },
+  zh: { decks: zhDecks, cards: zhCards },
+  fr: { decks: frDecks, cards: frCards },
+  ur: { decks: urDecks, cards: urCards },
+  ru: { decks: ruDecks, cards: ruCards },
+  bn: { decks: bnDecks, cards: bnCards },
+  id: { decks: idDecks, cards: idCards },
+  de: { decks: deDecks, cards: deCards },
+  ja: { decks: jaDecks, cards: jaCards },
+  mr: { decks: mrDecks, cards: mrCards },
+  tr: { decks: trDecks, cards: trCards },
+  te: { decks: teDecks, cards: teCards },
+  ta: { decks: taDecks, cards: taCards },
+  vi: { decks: viDecks, cards: viCards },
+  fil: { decks: filDecks, cards: filCards },
+  ko: { decks: koDecks, cards: koCards },
+  ha: { decks: haDecks, cards: haCards },
+  sw: { decks: swDecks, cards: swCards },
+  it: { decks: itDecks, cards: itCards },
+  gu: { decks: guDecks, cards: guCards },
+  pa: { decks: paDecks, cards: paCards },
 };

@@ -95,7 +95,10 @@ function chooseLocale(request: NextRequest, country: string | null): Locale {
   if (isLocale(picked)) return picked;
 
   const accepted = acceptedLanguages(request.headers.get('accept-language'));
-  const main = country ? countryLanguage(country) : undefined;
+  const language = country ? countryLanguage(country) : undefined;
+  // the site's Chinese is in simplified characters: the main script of
+  // mainland China (zh-hans), not of Taiwan, Hong Kong or Macao (zh-hant)
+  const main = language === 'zh-hans' ? 'zh' : language;
   if (country && isLocale(main)) {
     // Where many also read another of the site's languages (Spanish in the
     // US, say), the browser's order picks between them.

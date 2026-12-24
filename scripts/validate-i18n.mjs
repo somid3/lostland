@@ -43,7 +43,7 @@ const FEAST_MIN_CARDS = 12; // FR-33.2 firm minimum per feast deck
  * card files may be pending. Ship-state for v3: all six locales pending
  * (the per-card English fallback renders them safely — FR-17.4/FR-36.2).
  */
-const FEAST_CARDS_EN_FIRST = ['es', 'fa', 'pt', 'hi', 'ar', 'sr'];
+const FEAST_CARDS_EN_FIRST = ['es', 'fa', 'pt', 'hi', 'ar', 'sr', 'zh', 'fr', 'ur', 'ru', 'bn', 'id', 'de', 'ja', 'mr', 'tr', 'te', 'ta', 'vi', 'fil', 'ko', 'ha', 'sw', 'it', 'gu', 'pa'];
 
 /** FR-23: the six labels every dictionary must carry (all + 5 categories). */
 const CATEGORY_KEYS = [

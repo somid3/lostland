@@ -115,7 +115,17 @@
 /* no faked italic for Arabic or Devanagari script (as on the face) */
 html[lang='fa'] .ff-back-number,
 html[lang='ar'] .ff-back-number,
-html[lang='hi'] .ff-back-number {
+html[lang='hi'] .ff-back-number,
+html[lang='ur'] .ff-back-number,
+html[lang='bn'] .ff-back-number,
+html[lang='mr'] .ff-back-number,
+html[lang='te'] .ff-back-number,
+html[lang='ta'] .ff-back-number,
+html[lang='pa'] .ff-back-number,
+html[lang='gu'] .ff-back-number,
+html:lang(zh) .ff-back-number,
+html[lang='ja'] .ff-back-number,
+html[lang='ko'] .ff-back-number {
   font-style: normal;
 }
 

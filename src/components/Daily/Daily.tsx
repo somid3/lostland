@@ -360,7 +360,8 @@ export const Daily = (props: DailyProps) => {
                 <span className="daily-date-bahai" lang="en" dir="ltr">
                   {logic.bahaiLabel}
                 </span>
-                <span className="daily-date-greg">{state.gregorian}</span>
+                <span className="daily-date-greg daily-date-greg--full">{state.gregorian}</span>
+                <span className="daily-date-greg daily-date-greg--short">{state.gregorianShort}</span>
               </>
             ) : (
               <span className="daily-date-greg">{state.kind === 'loading' ? dict.loading : dict.unavailable}</span>

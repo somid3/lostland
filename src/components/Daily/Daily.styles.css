@@ -259,6 +259,10 @@
   letter-spacing: 0.04em;
   color: var(--ink-500);
 }
+/* the date without its year, shown only on narrow screens */
+.daily-date-greg--short {
+  display: none;
+}
 
 /* an oversized opening quotation mark above the quote */
 .daily-mark {
@@ -559,6 +563,14 @@ html[data-theme='dark'] .daily-tool--song.is-on {
   .daily-date-greg {
     font-size: 12px;
     letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  /* no year here, so the date always fits on one line */
+  .daily-date-greg--full {
+    display: none;
+  }
+  .daily-date-greg--short {
+    display: inline;
   }
   .daily-nav {
     width: 34px;

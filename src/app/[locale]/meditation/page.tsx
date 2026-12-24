@@ -22,7 +22,7 @@ import { SectionNav } from '@/components/SectionNav';
 import { TranscendentalCounter } from '@/components/TranscendentalCounter';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface TranscendentalPageProps {
   params: Promise<{ locale: string }>;

@@ -22,7 +22,9 @@ import type { Locale } from './config';
 
 /** Main language → the countries whose main language it is. */
 const COUNTRIES_BY_LANGUAGE: Record<string, string> = {
-  // The site's own languages: visitors from these countries see the site in it.
+  // The site's first seven languages. A visitor from a country whose main
+  // language is any site language (these, or one further down such as fr,
+  // de or ja: see LOCALE_CODES) sees the site in it.
   en: `AG AI AQ AU BB BM BS BW BZ CA CK CX DM FJ FK FM GB GD GG GI GM GS GU GY
        HM IE IM IO JE JM KI KN KY LC LR MH MP MS MW NF NG NR NU NZ PN SB SG SH
        SL SS SX SZ TC TT UG UM US VC VG VI ZA ZM`,
@@ -33,8 +35,9 @@ const COUNTRIES_BY_LANGUAGE: Record<string, string> = {
   ar: 'AE BH DZ EG EH IQ JO KW LB LY MA MR OM PS QA SA SD SY TN YE',
   sr: 'ME RS',
 
-  // Other languages: Daily may read in them; the site's menu falls back to
-  // the browser's languages, then English.
+  // Every other language. Where one is not a site language, Daily may still
+  // read in it; the site itself falls back to the browser's languages, then
+  // English.
   af: 'NA',
   ak: 'GH',
   am: 'ET',
@@ -132,8 +135,20 @@ const ALSO_READ: Record<string, readonly Locale[]> = {
   GI: ['es'],
   // India: the browser picks Hindi or English, Hindi when it names neither
   // (the owner's decision, December 2026; most Indian phones ask for English).
-  IN: ['en'],
+  // The same goes for India's other languages the site has: a phone set to
+  // Tamil gets Tamil.
+  IN: ['en', 'bn', 'mr', 'te', 'ta', 'pa', 'gu', 'ur'],
   FJ: ['hi'],
+  // Where English (or French) is the language of school and the web beside
+  // the main one, the browser picks between them.
+  PK: ['en'],
+  PH: ['en'],
+  KE: ['en'],
+  TZ: ['en'],
+  NE: ['fr'],
+  CA: ['fr'],
+  CH: ['fr', 'it'],
+  SG: ['zh', 'ta'],
   SS: ['ar'],
   // Gulf states, where most residents come from abroad, and Lebanon.
   AE: ['en'],

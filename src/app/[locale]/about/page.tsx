@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
 import { AboutLetter } from '@/components/AboutLetter';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface AboutPageProps {
   params: Promise<{ locale: string }>;

@@ -11,7 +11,7 @@ import { SectionNav } from '@/components/SectionNav';
 import { findTopic, localTitle, topicSlugs } from '@/data/world';
 import { LOCALES, isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface WorldTopicPageProps {
   params: Promise<{ locale: string; slug: string }>;

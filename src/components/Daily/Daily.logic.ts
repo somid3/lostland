@@ -38,7 +38,7 @@ import type { BahaiDay, DailyDay, DailyFile, DailyPair, DailyProps, DailyText, P
 
 type DailyState =
   | { kind: 'loading' }
-  | { kind: 'ready'; date: BahaiDay; day: DailyDay; gregorian: string; lang: string }
+  | { kind: 'ready'; date: BahaiDay; day: DailyDay; gregorian: string; gregorianShort: string; lang: string }
   | { kind: 'unavailable' };
 
 type Kind = 'quote' | 'prayer';
@@ -282,6 +282,12 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
       month: 'long',
       day: 'numeric',
     }).format(when);
+    // narrow screens drop the year so the date stays on one line
+    const gregorianShort = new Intl.DateTimeFormat(intlLocale(locale), {
+      weekday: 'long',
+      month: 'long',
+      day: 'numeric',
+    }).format(when);
 
     fetch(url)
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
@@ -289,7 +295,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
         if (cancelled) return;
         // a 4-day Ayyám-i-Há simply never reaches the file's fifth entry
         const day = data.days[index];
-        setState(day ? { kind: 'ready', date, day, gregorian, lang: data.lang ?? readLang } : { kind: 'unavailable' });
+        setState(day ? { kind: 'ready', date, day, gregorian, gregorianShort, lang: data.lang ?? readLang } : { kind: 'unavailable' });
       })
       .catch(() => {
         if (!cancelled) setState({ kind: 'unavailable' });

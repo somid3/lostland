@@ -46,7 +46,7 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.wtopic-force:is(:lang(fa), :lang(ar), :lang(hi)) {
+.wtopic-force:is(:lang(fa), :lang(ar), :lang(hi), :lang(ur), :lang(bn), :lang(mr), :lang(te), :lang(ta), :lang(pa), :lang(gu), :lang(zh), :lang(ja), :lang(ko)) {
   letter-spacing: normal;
   font-size: 13.5px;
 }
@@ -127,10 +127,10 @@
   color: var(--ink-500);
   white-space: nowrap;
 }
-/* spaced capitals suit Latin script only; Arabic script and Devanagari
-   letters must stay joined */
-.wtopic-heading:is(:lang(fa), :lang(ar), :lang(hi)),
-.wtopic-theme:is(:lang(fa), :lang(ar), :lang(hi)) {
+/* spaced capitals suit Latin script only; Arabic script and the Indic
+   scripts must stay joined, and Chinese, Japanese and Korean have no capitals */
+.wtopic-heading:is(:lang(fa), :lang(ar), :lang(hi), :lang(ur), :lang(bn), :lang(mr), :lang(te), :lang(ta), :lang(pa), :lang(gu), :lang(zh), :lang(ja), :lang(ko)),
+.wtopic-theme:is(:lang(fa), :lang(ar), :lang(hi), :lang(ur), :lang(bn), :lang(mr), :lang(te), :lang(ta), :lang(pa), :lang(gu), :lang(zh), :lang(ja), :lang(ko)) {
   letter-spacing: normal;
   font-size: 13.5px;
 }

@@ -22,7 +22,7 @@ const YOUTUBE = path.join(ROOT, 'src', 'data', 'music', 'youtube.json');
 const OUT = path.join(ROOT, 'src', 'data', 'music', 'language-names.json');
 
 /** The site's languages, as Intl tags (keep in step with src/i18n/config.ts). */
-const LOCALES = { en: 'en', es: 'es', fa: 'fa', pt: 'pt', hi: 'hi', ar: 'ar', sr: 'sr-Latn' };
+const LOCALES = { en: 'en', es: 'es', fa: 'fa', pt: 'pt', hi: 'hi', ar: 'ar', sr: 'sr-Latn', zh: 'zh-Hans', fr: 'fr', ur: 'ur', ru: 'ru', bn: 'bn', id: 'id', de: 'de', ja: 'ja', mr: 'mr', tr: 'tr', te: 'te', ta: 'ta', vi: 'vi', fil: 'fil', ko: 'ko', ha: 'ha', sw: 'sw', it: 'it', gu: 'gu', pa: 'pa' };
 
 /** Each language's own name, for the few Intl does not name. */
 const AUTONYMS = {

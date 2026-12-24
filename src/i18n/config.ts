@@ -6,12 +6,20 @@
  * here, one dictionary file, content files under src/data/i18n/<code>/ —
  * and NOTHING else (the localization plan's "content-only" test).
  *
+ * December 2026: twenty more languages, the most spoken ones the site did
+ * not have yet, listed after the first seven from most speakers to fewest.
+ * Their text was machine-translated and awaits review by native readers.
+ * Chinese (zh) is in simplified characters.
+ *
  * Serbian ships in LATIN script (sr-Latn) per localization-plan-v2 §2 —
  * a documented, reversible decision; Cyrillic is a trivial content swap.
  */
 
-/** Locale codes shipped in v2. `en` is the source language and fallback. */
-export const LOCALE_CODES = ['en', 'es', 'fa', 'pt', 'hi', 'ar', 'sr'] as const;
+/** The site's languages. `en` is the source language and fallback. */
+export const LOCALE_CODES = [
+  'en', 'es', 'fa', 'pt', 'hi', 'ar', 'sr',
+  'zh', 'fr', 'bn', 'ru', 'ur', 'id', 'de', 'ja', 'mr', 'te', 'tr', 'ta', 'vi', 'fil', 'ko', 'ha', 'sw', 'it', 'pa', 'gu',
+] as const;
 
 /** A supported locale code. */
 export type Locale = (typeof LOCALE_CODES)[number];
@@ -34,6 +42,26 @@ export const LOCALES: LocaleInfo[] = [
   { code: 'hi', label: 'हिन्दी', dir: 'ltr' },
   { code: 'ar', label: 'العربية', dir: 'rtl' },
   { code: 'sr', label: 'Srpski', dir: 'ltr' },
+  { code: 'zh', label: '中文', dir: 'ltr' },
+  { code: 'fr', label: 'Français', dir: 'ltr' },
+  { code: 'bn', label: 'বাংলা', dir: 'ltr' },
+  { code: 'ru', label: 'Русский', dir: 'ltr' },
+  { code: 'ur', label: 'اردو', dir: 'rtl' },
+  { code: 'id', label: 'Bahasa Indonesia', dir: 'ltr' },
+  { code: 'de', label: 'Deutsch', dir: 'ltr' },
+  { code: 'ja', label: '日本語', dir: 'ltr' },
+  { code: 'mr', label: 'मराठी', dir: 'ltr' },
+  { code: 'te', label: 'తెలుగు', dir: 'ltr' },
+  { code: 'tr', label: 'Türkçe', dir: 'ltr' },
+  { code: 'ta', label: 'தமிழ்', dir: 'ltr' },
+  { code: 'vi', label: 'Tiếng Việt', dir: 'ltr' },
+  { code: 'fil', label: 'Filipino', dir: 'ltr' },
+  { code: 'ko', label: '한국어', dir: 'ltr' },
+  { code: 'ha', label: 'Hausa', dir: 'ltr' },
+  { code: 'sw', label: 'Kiswahili', dir: 'ltr' },
+  { code: 'it', label: 'Italiano', dir: 'ltr' },
+  { code: 'pa', label: 'ਪੰਜਾਬੀ', dir: 'ltr' },
+  { code: 'gu', label: 'ગુજરાતી', dir: 'ltr' },
 ];
 
 /** The default / fallback locale (FR-17.2, FR-17.4). */

@@ -2,7 +2,7 @@
 
 /**
  * LanguageSwitcher logic — same-page locale hrefs + persistence + popover
- * hygiene (FR-17.2/17.3), scaled to seven locales (FR-21.8).
+ * hygiene (FR-17.2/17.3), for every site language (FR-21.8).
  *
  * Switching stays on the CURRENT page (same deck) by swapping only the
  * locale segment of the path, and never resets play state — the session
@@ -10,10 +10,10 @@
  *
  * v2: the hook returns fully-derived menu ITEMS (href, lang, dir, current
  * flag, pre-bound pick handler) so the TSX is a pure map with no inline
- * arrows (cleaner R-2), and `menuScrolls` arms the `.lang-menu--7` height
- * cap once the registry reaches seven entries (designer chrome note §4).
+ * arrows (cleaner R-2). The list has a height cap; when it holds more
+ * languages than fit, `overflows` turns on the "more" bar under it.
  */
-import { useCallback, useEffect, useMemo, useRef } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   LOCALE_COOKIE,
@@ -23,9 +23,6 @@ import {
   isLocale,
 } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-
-/** At this many entries the popover scrolls instead of growing (§4). */
-const MENU_SCROLL_THRESHOLD = 7;
 
 /** One fully-derived menu entry — the TSX renders it verbatim. */
 export interface LanguageMenuItem {
@@ -45,8 +42,16 @@ export interface LanguageMenuItem {
 export interface LanguageSwitcherLogic {
   /** All locales in display order, ready to render. */
   items: LanguageMenuItem[];
-  /** True → apply the `.lang-menu--7` scroll cap (seven locales, FR-21.8). */
-  menuScrolls: boolean;
+  /** True when the list is taller than its height cap, so it scrolls. */
+  overflows: boolean;
+  /** True once the list is scrolled to its last language. */
+  atEnd: boolean;
+  /** The scrolling list of languages. */
+  listRef: React.RefObject<HTMLDivElement | null>;
+  /** Re-measure the list (on scroll, and when the menu opens). */
+  onMeasure: () => void;
+  /** The "more" bar: scroll down by most of one screenful of the list. */
+  onMore: () => void;
   /** <details> ref — closed on outside click / Escape. */
   detailsRef: React.RefObject<HTMLDetailsElement | null>;
 }
@@ -55,6 +60,36 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
   const pathname = usePathname() ?? '/';
   const router = useRouter();
   const detailsRef = useRef<HTMLDetailsElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+  const [overflows, setOverflows] = useState(false);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const onMeasure = useCallback(() => {
+    const list = listRef.current;
+    if (!list || !list.clientHeight) return;
+    setOverflows(list.scrollHeight > list.clientHeight + 1);
+    setAtEnd(list.scrollTop + list.clientHeight >= list.scrollHeight - 2);
+  }, []);
+
+  const onMore = useCallback(() => {
+    const list = listRef.current;
+    if (!list) return;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // one row short of a full screenful, so the last row seen stays in view
+    list.scrollBy({ top: list.clientHeight - 34, behavior: calm ? 'auto' : 'smooth' });
+  }, []);
+
+  // the list can only be measured while the menu is open
+  useEffect(() => {
+    const details = detailsRef.current;
+    if (!details) return;
+    details.addEventListener('toggle', onMeasure);
+    window.addEventListener('resize', onMeasure);
+    return () => {
+      details.removeEventListener('toggle', onMeasure);
+      window.removeEventListener('resize', onMeasure);
+    };
+  }, [onMeasure]);
 
   /** Current page's path with only the locale segment swapped. */
   const hrefFor = useCallback(
@@ -135,7 +170,11 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
 
   return {
     items,
-    menuScrolls: LOCALES.length >= MENU_SCROLL_THRESHOLD,
+    overflows,
+    atEnd,
+    listRef,
+    onMeasure,
+    onMore,
     detailsRef,
   };
 }
