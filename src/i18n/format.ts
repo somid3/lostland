@@ -13,11 +13,21 @@ import type { Locale } from '@/i18n/config';
 import type { Dictionary } from '@/i18n/types';
 
 /**
+ * Languages whose words Intl cannot be trusted with. Chrome ships no Hausa
+ * data at all (it would answer in the browser's own language) and only part
+ * of Punjabi's (a date comes out as "M12 23, Wed"), while the server has
+ * both in full, so the page and its pre-rendered copy would disagree. Until
+ * browsers catch up, their dates, day counts and short numbers are written
+ * the English way, the same everywhere.
+ */
+const NO_BROWSER_DATA: Partial<Record<Locale, string>> = { ha: 'en', pa: 'en' };
+
+/**
  * The tag to hand to Intl for dates and relative times. The Serbian site is
  * written in Latin script, but plain "sr" makes Intl answer in Cyrillic.
  */
 export function intlLocale(locale: Locale): string {
-  return locale === 'sr' ? 'sr-Latn' : locale;
+  return locale === 'sr' ? 'sr-Latn' : (NO_BROWSER_DATA[locale] ?? locale);
 }
 
 /** Intl instances are cheap to cache per locale (called in tight loops). */
@@ -30,7 +40,7 @@ const numberFormats: Partial<Record<Locale, Intl.NumberFormat>> = {};
  * default (Western digits — the localization plan's documented choice).
  */
 function numberTag(locale: Locale): string {
-  return locale === 'fa' ? 'fa-IR' : locale === 'ar' ? 'ar-u-nu-arab' : locale;
+  return locale === 'fa' ? 'fa-IR' : locale === 'ar' ? 'ar-u-nu-arab' : (NO_BROWSER_DATA[locale] ?? locale);
 }
 
 /** Locale-conventional digits: en/es/pt/hi/sr → "16", fa → "۱۶", ar → "١٦". */

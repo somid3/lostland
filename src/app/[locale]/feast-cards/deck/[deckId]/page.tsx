@@ -13,7 +13,7 @@ import { SectionNav } from '@/components/SectionNav';
 import { getDeck, listCards, listCardsByScore, listDecks } from '@/lib/repository';
 import { LOCALES, isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 import { fillTemplate } from '@/i18n/format';
 
 interface DeckPageProps {

@@ -10,7 +10,7 @@
  */
 import type { Metadata } from 'next';
 import { GalleryView } from '@/components/GalleryView';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 import { getCardCount, listDecksByCollection } from '@/lib/repository';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';

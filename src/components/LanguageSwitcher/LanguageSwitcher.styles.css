@@ -67,31 +67,42 @@
   margin: 5px 8px;
 }
 
-/* --- v2 (FR-21.8): SEVEN locales stay compact — past the height cap the
-   menu scrolls behind mask fades instead of pushing a 390px header
-   (designer ff-v2-shelf.css, chrome note §4). Item-level dir on the
-   links keeps every script (Latin/Persian/Arabic/Devanagari) aligned
-   natively; no webfont, no new RTL rules. --- */
-.lang-switch .lang-menu--7 {
-  max-height: 236px;
+/* The list is capped at about seven and a half rows, so the seven
+   languages of today fit whole and a longer list cuts its last row in
+   half: a row cut in half reads as "there is more", a faded one read as
+   a bug. A list that scrolls also gets a thin scrollbar and a bar under
+   it with a down arrow; the bar scrolls the list and dims at the end. */
+.lang-switch .lang-list {
+  max-height: min(264px, calc(100dvh - 130px));
   overflow-y: auto;
-  -webkit-mask-image: linear-gradient(
-    180deg,
-    transparent 0,
-    #000 10px,
-    #000 calc(100% - 12px),
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    180deg,
-    transparent 0,
-    #000 10px,
-    #000 calc(100% - 12px),
-    transparent 100%
-  );
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-300) transparent;
 }
-.lang-switch .lang-menu--7 a {
-  justify-content: space-between;
+.lang-switch .lang-more {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 26px;
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--line-300);
+  border-radius: 0 0 6px 6px;
+  background: none;
+  color: var(--ink-500);
+  cursor: pointer;
+}
+.lang-switch .lang-menu--scroll {
+  padding-bottom: 0;
+}
+.lang-switch .lang-more:hover {
+  color: var(--ink-900);
+}
+.lang-switch .lang-more:disabled {
+  color: var(--line-300);
+  cursor: default;
 }
 
 /* small screens: tuck the trigger into the corner beside the calm toggle */

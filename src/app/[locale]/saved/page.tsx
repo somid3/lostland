@@ -8,7 +8,7 @@ import { Saved } from '@/components/Saved';
 import { SectionNav } from '@/components/SectionNav';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface SavedPageProps {
   params: Promise<{ locale: string }>;

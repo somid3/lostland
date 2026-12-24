@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 import { SourceCode } from '@/components/SourceCode';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface SourcePageProps {
   params: Promise<{ locale: string }>;

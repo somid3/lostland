@@ -24,6 +24,7 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { markSongCard } from '@/lib/song-card-mark';
+import { getLocaleInfo } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
 import {
   FIELDS,
@@ -234,7 +235,7 @@ export function useMusicLogic(locale: Locale, search: string, initialTotal: numb
         options,
         more: got?.more ?? 0,
         /* Persian and Arabic separate with the Arabic comma */
-        summary: chosen.join(locale === 'fa' || locale === 'ar' ? '، ' : ', '),
+        summary: chosen.join(getLocaleInfo(locale).dir === 'rtl' ? '، ' : ', '),
       };
     });
   }, [shown, query, locale, nameOf]);

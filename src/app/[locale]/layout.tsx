@@ -19,7 +19,8 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
+import { DictionaryProvider } from '@/components/DictionaryProvider';
 import { OfflineSupport } from '@/components/OfflineSupport';
 import { SiteFooter } from '@/components/SiteFooter';
 import { HIDDEN_TAGLINES_INIT } from '@/lib/hidden-taglines';
@@ -30,7 +31,7 @@ interface LocaleLayoutProps {
   params: Promise<{ locale: string }>;
 }
 
-/** Pre-render all seven shipped locales (FR-17.1/FR-21.1). */
+/** Pre-render every site language (FR-17.1/FR-21.1). */
 export function generateStaticParams(): { locale: string }[] {
   return LOCALES.map((l) => ({ locale: l.code }));
 }
@@ -66,18 +67,23 @@ const THEME_INIT = `(function(){try{var t=localStorage.getItem('lostland:theme')
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { code, dir } = getLocaleInfo((await params).locale);
   return (
-    /* suppressHydrationWarning: data-theme is written by THEME_INIT, and
+    /* lang: the site's Chinese is in simplified characters, and saying so
+       lets the browser pick a Chinese font over a Japanese one.
+       suppressHydrationWarning: data-theme is written by THEME_INIT, and
        data-hidden-taglines by HIDDEN_TAGLINES_INIT */
-    <html lang={code} dir={dir} suppressHydrationWarning>
+    <html lang={code === ('zh' as string) ? 'zh-Hans' : code} dir={dir} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
         {/* the section descriptions this visitor closed stay closed, with no flash */}
         <script dangerouslySetInnerHTML={{ __html: HIDDEN_TAGLINES_INIT }} />
       </head>
       <body>
-        {children}
-        {/* the one footer: the six sections, install buttons, About and code */}
-        <SiteFooter locale={code} />
+        {/* this page's language, ready for every client component below */}
+        <DictionaryProvider locale={code} dictionary={getDictionary(code)}>
+          {children}
+          {/* the one footer: the six sections, install buttons, About and code */}
+          <SiteFooter locale={code} />
+        </DictionaryProvider>
         <OfflineSupport />
       </body>
     </html>

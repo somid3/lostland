@@ -7,6 +7,7 @@
  */
 import { FooterSections } from '@/components/FooterSections';
 import { InstallHint } from '@/components/InstallHint';
+import { INSTALL_COPY } from '@/i18n/install-copy';
 import { SourceFooter } from '@/components/SourceFooter';
 import { footerSections, footerSectionsLabel } from './SiteFooter.logic';
 import type { SiteFooterProps } from './SiteFooter.types';
@@ -18,7 +19,7 @@ export const SiteFooter = ({ locale }: SiteFooterProps) => {
       {/* a client island: it highlights the page's section and shows
           how many are saved */}
       <FooterSections sections={footerSections(locale)} label={footerSectionsLabel(locale)} />
-      <InstallHint locale={locale} />
+      <InstallHint locale={locale} copy={INSTALL_COPY[locale] ?? INSTALL_COPY.en} />
       {/* server-rendered, so it stays when the install panel hides
           inside the installed app */}
       <SourceFooter locale={locale} />

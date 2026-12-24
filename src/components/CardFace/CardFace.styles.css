@@ -36,7 +36,8 @@
   font-size: 17px;
 }
 /* Persian asks for roomier leading (FR-17.7) */
-html[lang='fa'] .card-face .face-prompt {
+html[lang='fa'] .card-face .face-prompt,
+html[lang='ur'] .card-face .face-prompt {
   line-height: 1.65;
 }
 
@@ -77,7 +78,17 @@ html[lang='fa'] .card-face .face-prompt {
    slant): the number stands upright in fa, ar and hi */
 html[lang='fa'] .card-face .face-number,
 html[lang='ar'] .card-face .face-number,
-html[lang='hi'] .card-face .face-number {
+html[lang='hi'] .card-face .face-number,
+html[lang='ur'] .card-face .face-number,
+html[lang='bn'] .card-face .face-number,
+html[lang='mr'] .card-face .face-number,
+html[lang='te'] .card-face .face-number,
+html[lang='ta'] .card-face .face-number,
+html[lang='pa'] .card-face .face-number,
+html[lang='gu'] .card-face .face-number,
+html:lang(zh) .card-face .face-number,
+html[lang='ja'] .card-face .face-number,
+html[lang='ko'] .card-face .face-number {
   font-style: normal;
 }
 
@@ -131,6 +142,7 @@ html[lang='hi'] .card-face .face-number {
   line-height: 1.45;
   color: var(--ink-700);
 }
-html[lang='fa'] .card-face .face-answer-text {
+html[lang='fa'] .card-face .face-answer-text,
+html[lang='ur'] .card-face .face-answer-text {
   line-height: 1.6;
 }

@@ -19,7 +19,6 @@
 import type { ReactElement } from 'react';
 import { getLocaleInfo } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { INSTALL_COPY } from '@/i18n/install-copy';
 import type { InstallCopy, InstallStep } from '@/i18n/install-copy';
 import { useInstallHintLogic } from './InstallHint.logic';
 import type { Browser, Bundle, HintMode, InstallOs, StepIcon } from './InstallHint.types';
@@ -171,7 +170,9 @@ const Chevron = () => (
   </svg>
 );
 
-export const InstallHint = ({ locale }: { locale: Locale }) => {
+/** `copy` is this language's install text, handed down by the server footer
+ *  so the browser never downloads the other languages' copies. */
+export const InstallHint = ({ locale, copy: c }: { locale: Locale; copy: InstallCopy }) => {
   const {
     mounted,
     standalone,
@@ -188,7 +189,6 @@ export const InstallHint = ({ locale }: { locale: Locale }) => {
   // Nothing to show before mount or once it's already installed.
   if (!mounted || standalone) return null;
 
-  const c = INSTALL_COPY[locale] ?? INSTALL_COPY.en;
   const start = os === 'laptop' ? startLaptopFor(c)[browser] : os === 'android' ? startAndroidFor(c) : null;
   const modeTabs: Array<{ id: HintMode; label: string }> = [
     { id: 'install', label: c.modeInstall },

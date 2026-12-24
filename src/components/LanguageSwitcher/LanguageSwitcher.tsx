@@ -2,13 +2,12 @@
 
 /**
  * LanguageSwitcher — rendering only (logic in LanguageSwitcher.logic.ts).
- * Compact <details> popover listing native locale names (FR-17.3), now all
- * seven (FR-21.8): English · Español · فارسی · Português · हिन्दी ·
- * العربية · Srpski. Grayscale, current locale bolded with a ✓. Lives at
- * the header/playbar end corner. Each item carries its own lang+dir so
- * Latin / Persian / Arabic / Devanagari all render and align natively in
- * the system stacks; at seven entries the menu scrolls behind mask fades
- * instead of outgrowing a 390px header (designer chrome note §4).
+ * Compact <details> popover listing every site language by its own name
+ * (FR-17.3). Grayscale, current locale bolded with a ✓. Lives at the
+ * header/playbar end corner. Each item carries its own lang+dir so every
+ * script (Latin, Arabic, Devanagari, Chinese…) renders and aligns natively in
+ * the system stacks. The list is capped at about seven and a half rows:
+ * a longer one scrolls, with a "more" bar under it that says so.
  */
 import Link from 'next/link';
 import { getLocaleInfo } from '@/i18n/config';
@@ -40,23 +39,34 @@ export const LanguageSwitcher = ({ locale, label, recentLabel, allLabel }: Langu
       <summary aria-label={`${label}: ${current.label}`}>
         <b>{current.label}</b> <span aria-hidden="true">⌄</span>
       </summary>
-      <div className={`lang-menu${logic.menuScrolls ? ' lang-menu--7' : ''}`}>
-        {menu.recent.length ? (
-          <>
-            <div role="group" aria-label={recentLabel}>
-              {menu.recent.map((item) => (
-                <Item key={item.code} item={item} />
-              ))}
-            </div>
-            <hr className="lang-divider" />
-            <div role="group" aria-label={allLabel}>
-              {menu.rest.map((item) => (
-                <Item key={item.code} item={item} />
-              ))}
-            </div>
-          </>
-        ) : (
-          menu.rest.map((item) => <Item key={item.code} item={item} />)
+      <div className={`lang-menu${logic.overflows ? ' lang-menu--scroll' : ''}`}>
+        <div className="lang-list" ref={logic.listRef} onScroll={logic.onMeasure}>
+          {menu.recent.length ? (
+            <>
+              <div role="group" aria-label={recentLabel}>
+                {menu.recent.map((item) => (
+                  <Item key={item.code} item={item} />
+                ))}
+              </div>
+              <hr className="lang-divider" />
+              <div role="group" aria-label={allLabel}>
+                {menu.rest.map((item) => (
+                  <Item key={item.code} item={item} />
+                ))}
+              </div>
+            </>
+          ) : (
+            menu.rest.map((item) => <Item key={item.code} item={item} />)
+          )}
+        </div>
+        {/* for the eye and the pointer only: the keyboard and screen readers
+            reach every language through the links themselves */}
+        {logic.overflows && (
+          <button type="button" className="lang-more" aria-hidden="true" tabIndex={-1} disabled={logic.atEnd} onClick={logic.onMore}>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 6l4 4 4-4" />
+            </svg>
+          </button>
         )}
       </div>
     </details>

@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
 import { FlagForm } from '@/components/FlagForm';
 import { isLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
-import { getDictionary } from '@/i18n/get-dictionary';
+import { getDictionary } from '@/i18n/server-dictionary';
 
 interface FlagPageProps {
   params: Promise<{ locale: string }>;

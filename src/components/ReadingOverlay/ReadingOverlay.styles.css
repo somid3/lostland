@@ -53,7 +53,8 @@
 .reading-card .face-prompt.is-long {
   font-size: clamp(19px, 3.8vw, 26px);
 }
-html[lang='fa'] .reading-card .face-prompt {
+html[lang='fa'] .reading-card .face-prompt,
+html[lang='ur'] .reading-card .face-prompt {
   line-height: 1.65;
 }
 .reading-card .face-deckmark {
