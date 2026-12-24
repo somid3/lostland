@@ -105,6 +105,8 @@ export interface TranscendentalCounterLogic {
   liveMessage: string;
   /** Ref to the SVG progress circle — the rAF loop paints it. */
   ringRef: React.RefObject<SVGCircleElement | null>;
+  /** The canvas over the scene behind the dial that carries its moving layer. */
+  sceneRef: React.RefObject<HTMLCanvasElement | null>;
   /** Press-hold handlers for the circle button (pointer + Space). */
   onPointerDown: (e: React.PointerEvent<HTMLButtonElement>) => void;
   onPointerUp: (e: React.PointerEvent<HTMLButtonElement>) => void;
@@ -146,3 +148,6 @@ export interface TranscendentalCounterLogic {
   /** Restart: remaining back to the chosen target (small ghost button). */
   reset: () => void;
 }
+
+/** The scene behind the dial, by day (scripts/build-meditation-scene.mjs); its night is lib/scene-mode's nightArt. */
+export const MEDITATION_SCENE = '/images/scenes/meditation.svg';

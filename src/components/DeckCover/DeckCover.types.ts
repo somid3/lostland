@@ -23,4 +23,10 @@ export interface DeckCoverProps {
    * ANY failure silently falls back to Ken Burns (FR-11.4).
    */
   videoSrc?: string;
+  /**
+   * Lay the month's moving layer over a month scene (snow, motes, petals:
+   * lib/scene-motion.ts), as Daily's hero does. It plays only while the cover
+   * is on screen. Game-deck covers have no layer of their own and get none.
+   */
+  motion?: boolean;
 }

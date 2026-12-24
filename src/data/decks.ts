@@ -16,8 +16,8 @@
 import type { Deck } from '@/lib/types';
 import { FEAST_DECKS } from '@/data/feast-decks';
 
-/** Cover asset convention: /public/images/decks/<deckId>.svg — the animated
-    light-blue set (scripts/build-svg-covers.mjs; welcome-circle is hand-drawn). */
+/** Cover asset convention: /public/images/decks/<deckId>.svg — the animated,
+    painted set (npm run covers:svg; the scenes are in scripts/game-painted.mjs). */
 const cover = (deckId: string): string => `/images/decks/${deckId}.svg`;
 
 /** The 21 game decks (collection applied in DECKS below). */

@@ -46,12 +46,15 @@ import { dayKey, loadJournalText, recordProgress, saveJournalText } from '@/lib/
 import { deleteJournalClip, loadJournalClip, saveJournalClip } from '@/lib/journal-store';
 import { hasMicrophone, startVoiceCounter, watchMicrophones } from '@/lib/voice-counter';
 import type { VoiceCounterHandle } from '@/lib/voice-counter';
+import { playSceneMotion } from '@/lib/scene-motion';
+import { currentSceneMode } from '@/lib/scene-mode';
 import { fillTemplate, formatNumber } from '@/i18n/format';
 import { getDictionary } from '@/i18n/get-dictionary';
 import type { Locale } from '@/i18n/config';
 import {
   DWELL_MAX,
   DWELL_MIN,
+  MEDITATION_SCENE,
   QUICK_TARGETS,
   TARGET_MAX,
   TARGET_MIN,
@@ -118,6 +121,15 @@ export function useTranscendentalCounterLogic(
   const rafRef = useRef<number | null>(null);
   const cueTimerRef = useRef<number | null>(null);
   const ringRef = useRef<SVGCircleElement>(null);
+
+  /* ---- the moving layer over the scene behind the dial (lib/scene-motion.ts),
+     as on Daily: its day and night layers cross-fade when the mode flips, and
+     it draws nothing under prefers-reduced-motion ---- */
+  const sceneRef = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    if (!sceneRef.current) return;
+    return playSceneMotion(sceneRef.current, MEDITATION_SCENE, undefined, () => currentSceneMode() === 'night');
+  }, []);
   // The LOCAL calendar day this in-memory session belongs to. An installed
   // home-screen app can stay alive in memory for days — when the day no
   // longer matches, the dial starts the new day fresh (yesterday's partial
@@ -1009,6 +1021,7 @@ export function useTranscendentalCounterLogic(
     reduceMotion,
     liveMessage,
     ringRef,
+    sceneRef,
     onPointerDown,
     onPointerUp,
     onPointerCancel,

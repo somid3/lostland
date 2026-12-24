@@ -23,7 +23,7 @@ import { isNightArt, nightArt } from './scene-mode';
 import { GOLD, PASTELS, TAU, WHITE, dot, drifting, edge, falling, fr, glow, heart, petal, rising, rnd, shower, twinkles, wave, type Ctx, type Effect } from './scene-motion-kit';
 
 
-/** The gentle default (game decks, unknown art): twinkles and rising hearts. */
+/** The gentle default (unknown art): twinkles and rising hearts. */
 const fallback: Effect = (c, w, h, p, u) => {
   twinkles(c, w, h, p, u, 10, () => WHITE, 0.8);
   rising(c, w, h, p, u, 6, (x, y, i, a) => heart(c, x, y, (10 + 8 * rnd(i)) * u, PASTELS[0], 0.6 * a));
@@ -170,13 +170,42 @@ const EFFECTS: Effect[] = [
   both((c, w, h, p, u) => twinkles(c, w, h, p, u, 10, (i) => PASTELS[i % PASTELS.length], 0.6), adrift(24, PASTELS)),
 ];
 
+/**
+ * Scenes that are not a month's: [by day, by night].
+ * Meditation (scripts/build-meditation-scene.mjs): motes lift through the light
+ * behind the dial; by night a few stars twinkle slowly and the motes are silver.
+ */
+const SECTION_EFFECTS: Record<string, [Effect, Effect]> = {
+  meditation: [
+    motes(14, '255,236,170'),
+    both((c, w, h, p, u) => twinkles(c, w, h, p * 0.5, u * 0.55, 8, () => '250,248,234', 0.4), motes(10, '226,228,255')),
+  ],
+};
+
+/**
+ * The game decks' painted covers (scripts/game-painted.mjs), [by day, by night]:
+ * each is a land with lights in it, so motes lift through that light and a few
+ * sparks come and go; by night the sparks are slow stars and the motes silver.
+ */
+const GAME_EFFECTS: [Effect, Effect] = [
+  both((c, w, h, p, u) => twinkles(c, w, h, p, u, 6, () => WHITE, 0.6), motes(12, '255,236,170')),
+  both((c, w, h, p, u) => twinkles(c, w, h, p * 0.5, u * 0.6, 8, () => '250,248,234', 0.5), motes(9, '226,228,255')),
+];
+const GAME_ART = /\/decks\/(?:night\/)?(?!feast-)[a-z-]+\.svg$/;
+
 const MONTH_SLUGS = ['baha', 'jalal', 'jamal', 'azamat', 'nur', 'rahmat', 'kalimat', 'kamal', 'asma', 'izzat', 'mashiyyat', 'ilm', 'qudrat', 'qawl', 'masail', 'sharaf', 'sultan', 'mulk', 'ala', 'ayyamiha'];
 
 function effectFor(art: string | null): Effect {
+  const section = SECTION_EFFECTS[art?.match(/\/scenes\/(?:night\/)?([a-z-]+)\.svg$/)?.[1] ?? ''];
+  if (section) return section[isNightArt(art) ? 1 : 0];
+  if (art && GAME_ART.test(art)) return GAME_EFFECTS[isNightArt(art) ? 1 : 0];
   const slug = art?.match(/feast-([a-z]+)\.svg/)?.[1];
   const i = slug ? MONTH_SLUGS.indexOf(slug) : -1;
   return (isNightArt(art) ? NIGHT_EFFECTS[i] : EFFECTS[i]) ?? fallback;
 }
+
+/** Whether a picture has a moving layer of its own (a month's scene, a game deck's cover, or a section's): other art gets the gentle default. */
+export const hasSceneMotion = (art: string | null): boolean => effectFor(art) !== fallback;
 
 /** Draw the moving layer for a scene image at loop phase p (0…1). */
 export function drawSceneMotion(ctx: Ctx, art: string | null, w: number, h: number, phase: number): void {

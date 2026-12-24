@@ -12,6 +12,7 @@
     "daily": "node scripts/build-daily.mjs",
     "daily:sources": "node --no-warnings scripts/daily-sources.mjs",
     "covers:svg": "node scripts/build-svg-covers.mjs",
+    "scene:meditation": "node scripts/build-meditation-scene.mjs",
     "videos": "node scripts/generate-cover-videos.mjs",
     "videos:preflight": "node scripts/generate-cover-videos.mjs --preflight",
     "icon": "node scripts/generate-icon.mjs",

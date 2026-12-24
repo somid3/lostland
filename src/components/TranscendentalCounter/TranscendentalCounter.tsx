@@ -22,6 +22,7 @@ import {
   DWELL_MAX,
   DWELL_MIN,
   DWELL_STEP,
+  MEDITATION_SCENE,
   SOUNDTRACK_NAMES,
   TARGET_MAX,
   TARGET_MIN,
@@ -34,6 +35,7 @@ import type { TranscendentalCounterProps } from './TranscendentalCounter.types';
 import './TranscendentalCounter.styles.css';
 import './TranscendentalCounter.cues.css';
 import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
+import { nightArt } from '@/lib/scene-mode';
 
 /** Pastel petals, cycling round the ring (the deck-cover palette). */
 const PETALS = ['#f39fbd', '#f8b296', '#f2c94c', '#7fcfb1', '#7fb6ee', '#b3a2f0'];
@@ -47,8 +49,6 @@ const FLOWER_RING = Array.from({ length: 19 }, (_, i) => {
     color: PETALS[i % PETALS.length],
   };
 });
-/** Sparkles in the sky panel: x, y, animation delay (s). */
-const SKY_SPARKS = [[36, 150, 0], [362, 54, -1.4], [300, 210, -2.6], [96, 250, -0.8], [368, 330, -2], [30, 380, -3.1]] as const;
 
 export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) => {
   const dict = getDictionary(locale);
@@ -112,22 +112,18 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the framing line names the counter for screen readers; seen, it
           only repeated the page's tagline, so it is no longer shown */}
       <section className="counter-table" aria-label={dict.counter.frame}>
-      {/* a soft pastel sky behind the dial: drifting clouds + sparkles */}
-      <svg className="counter-sky" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g className="sky-cloud sky-cloud--a">
-          <ellipse cx="70" cy="64" rx="44" ry="15" />
-          <ellipse cx="52" cy="54" rx="20" ry="14" />
-          <ellipse cx="82" cy="48" rx="26" ry="18" />
-        </g>
-        <g className="sky-cloud sky-cloud--b">
-          <ellipse cx="330" cy="120" rx="36" ry="12" />
-          <ellipse cx="316" cy="111" rx="16" ry="11" />
-          <ellipse cx="340" cy="107" rx="20" ry="14" />
-        </g>
-        {SKY_SPARKS.map(([x, y, delay], i) => (
-          <path key={i} className="sky-spark" style={{ animationDelay: `${delay}s` }} transform={`translate(${x} ${y})`} d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z" />
-        ))}
-      </svg>
+      {/* the scene behind the dial, in the family of Daily's month scenes: the
+          light comes from behind the dial, over still water (by day in light
+          mode, by night in dark mode; CSS shows the one for <html data-theme>,
+          and a hidden lazy image is not fetched). The canvas carries its
+          moving layer (lib/scene-motion.ts). */}
+      <div className="counter-scene" aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element -- animated SVG */}
+        <img className="counter-scene-art counter-scene-art--day" src={MEDITATION_SCENE} alt="" loading="lazy" />
+        {/* eslint-disable-next-line @next/next/no-img-element -- animated SVG */}
+        <img className="counter-scene-art counter-scene-art--night" src={nightArt(MEDITATION_SCENE)} alt="" loading="lazy" />
+        <canvas ref={logic.sceneRef} className="counter-scene-fx" />
+      </div>
       {/* THE COUNT CIRCLE — the large dial (thermostat reference). The
           number is frozen while held; only the dwell ring moves. A real
           <button>: Space holds, the focus ring proves keyboard reach (D5). */}

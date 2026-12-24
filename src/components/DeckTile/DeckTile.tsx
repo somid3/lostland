@@ -44,6 +44,7 @@ export const DeckTile = ({ deck, cardCount, locale, lazy }: DeckTileProps) => {
           alt={fillTemplate(locale, dict.card.coverAlt, { deck: deck.name })}
           kenBurns={kenBurnsVariant(deck.sortOrder)}
           videoSrc={videoSrcFor(deck.deckId)}
+          motion
         />
       </span>
 
