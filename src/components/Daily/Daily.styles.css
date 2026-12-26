@@ -833,22 +833,25 @@ html[data-theme='dark'] .daily-tool--song.is-on {
   font: 600 12.5px var(--font-sans);
   color: var(--ink-500);
 }
-.daily-readin-pick {
+/* its list is the header's language dropdown (components/LanguageMenu),
+   in the row instead of the page's corner; only the trigger is Daily's chip */
+.daily-readin .lang-switch {
   position: relative;
-  display: inline-flex;
+  top: auto;
+  inset-inline-end: auto;
+  font-size: 12.5px;
 }
-.daily-readin-pick select {
-  padding-inline-end: 30px;
+.daily-readin .lang-switch summary {
+  padding: 0 14px;
+  color: var(--ink-700);
 }
-.daily-readin-pick svg {
-  position: absolute;
-  inset-inline-end: 12px;
-  top: 50%;
+.daily-readin .lang-switch summary:hover {
+  color: var(--ink-900);
+}
+.daily-readin .lang-switch summary svg {
   width: 12px;
   height: 12px;
-  margin-top: -6px;
   color: var(--ink-500);
-  pointer-events: none;
 }
 /* Arabic script and Devanagari: system faces made for them (no webfonts,
    as everywhere on the site), with room for Arabic's vowel marks */
@@ -1232,7 +1235,7 @@ html[data-theme='dark'] .daily-songmark:focus-visible {
   }
 }
 
-.daily-readin label {
+.daily-readin-label {
   white-space: nowrap;
 }
 /* on a phone everything stays on ONE row: the "Read in" words step back
@@ -1245,11 +1248,13 @@ html[data-theme='dark'] .daily-songmark:focus-visible {
   .daily-readin {
     min-width: 0;
   }
-  .daily-readin-pick select {
-    max-width: 128px;
+  .daily-readin-name {
+    max-width: 84px;
+    overflow: hidden;
     text-overflow: ellipsis;
+    white-space: nowrap;
   }
-  .daily-readin label {
+  .daily-readin-label {
     position: absolute;
     width: 1px;
     height: 1px;

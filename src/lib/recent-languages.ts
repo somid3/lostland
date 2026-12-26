@@ -4,6 +4,8 @@
  * top. Two lists: the site's interface languages ('ui') and Daily's reading
  * languages ('reading'). A pick in one list is added to the other only when
  * that list offers the language (the caller says which code it has there).
+ * The visitor can take a language out of a list again (forgetLanguage); that
+ * leaves the other list as it is.
  * Only the visitor's own picks are kept — never a language chosen for them
  * (their country, their browser). With storage blocked, nothing is kept and
  * every list shows as it always has.
@@ -65,6 +67,18 @@ function add(list: LanguageList, code: string): void {
 export function rememberLanguage(list: LanguageList, code: string, alsoAs?: string | null): void {
   add(list, code);
   if (alsoAs) add(list === 'ui' ? 'reading' : 'ui', alsoAs);
+  window.dispatchEvent(new Event(CHANGED));
+}
+
+/** Takes a language out of `list`, at the visitor's own request. */
+export function forgetLanguage(list: LanguageList, code: string): void {
+  const next = snapshot(list).filter((c) => c !== code);
+  try {
+    if (next.length) window.localStorage.setItem(KEYS[list], JSON.stringify(next));
+    else window.localStorage.removeItem(KEYS[list]);
+  } catch {
+    /* storage blocked: nothing was kept */
+  }
   window.dispatchEvent(new Event(CHANGED));
 }
 

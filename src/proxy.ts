@@ -3,37 +3,51 @@
  * to `proxy` — same behavior, Node.js runtime).
  *
  * Every page lives under /[locale]/…; this proxy:
- *   1. Never sends a URL that already has a locale to another language:
- *      shared links and search engines get the page they asked for.
- *   2. Redirects everything else, bare "/" included (the installed app and
- *      the start page open it), to the same path in the visitor's
- *      language, chosen in this order:
+ *   1. Sends every visitor to their own language, chosen in this order:
  *        the language they picked in the menu (ff-locale cookie)
  *        → their country's language, if it is one of the site's
  *        → their browser's languages (Accept-Language)
  *        → English.
+ *      A URL without a language, bare "/" included (the installed app and
+ *      the start page open it), goes to the same path in that language.
  *      The redirect is a 307 marked `private, no-store`: it depends on the
  *      visitor's cookies and country, so no cache may keep it for others.
+ *   2. Does the same for a URL that names another language, when a person
+ *      opens it in a browser tab (the owner's decision, December 2026): a
+ *      link shared by a friend sets no language for a new visitor, who
+ *      starts in the language of their region like everyone else, and
+ *      switches in the menu if they want the link's. Only the menu changes
+ *      a visitor's language; its own links pass, since the pick is saved
+ *      before the page is asked for.
+ *      Search engines and the fetchers that draw a link's preview are not
+ *      redirected: they get the language in the URL, so every language
+ *      stays in search results and a shared link shows its own preview.
+ *      Neither are a page's own requests (prefetches, data): see isVisit.
  *   3. v4 (FR-40.3): 308-redirects OLD deck-play URLs onto the relocated
  *      tree — /[locale]/deck/[id] and /deck/[id] both land on
  *      /[locale]/feast-cards/deck/[id] — so no pre-v4 bookmark dies.
  *
  * Cookies (one year each, SameSite=Lax; names in src/i18n/config.ts):
  *   ff-locale             the visitor's pick from the language menu. Only
- *                         the menu writes it; opening a page in another
- *                         language doesn't. Cookies from before this rule,
+ *                         the menu writes it (and its × removes it); opening
+ *                         a page in another language doesn't. Cookies from before this rule,
  *                         when every visit wrote it, count as picks. Each
  *                         page load writes the same value again, so it
  *                         doesn't expire, and Safari, which keeps cookies
  *                         written by scripts for 7 days at most, keeps it
  *                         for the full year.
- *   lostland-geo-country  the country of the visitor's first visit, so a
- *                         trip abroad doesn't change their language. Set
- *                         once; not readable by page scripts.
- *   lostland-geo-lang     that country's main language. Set once; readable
- *                         by scripts. Daily no longer reads it: its texts
- *                         follow the site's language unless the visitor
- *                         picks another in "Read in".
+ *   lostland-geo-country  the country of the visitor's first visit. Every
+ *                         later guess of the site's language starts from
+ *                         it, not from where the request comes from, so a
+ *                         trip abroad doesn't change their language. Not
+ *                         readable by page scripts.
+ *   lostland-geo-lang     that country's main language; readable by
+ *                         scripts. Daily reads its texts in it when the
+ *                         site doesn't have that language and Daily does
+ *                         (src/lib/daily-reading.ts).
+ *                         Both are written on the first visit and never
+ *                         changed; each page load writes them again, same
+ *                         values, so they don't run out after a year.
  * The country comes from Vercel's `x-vercel-ip-country` header; the IP
  * address itself is never read, stored or logged.
  *
@@ -119,25 +133,66 @@ function isPageLoad(request: NextRequest): boolean {
   return (request.headers.get('accept') ?? '').includes('text/html');
 }
 
+/** A language as the geo cookie holds it: lowercase, with its script if any ("sw", "fil", "zh-hant"). */
+const LANGUAGE_TAG = /^[a-z]{2,3}(-[a-z]{4})?$/;
+
+/**
+ * Programs that read pages for others: search engines, the fetchers that
+ * draw a shared link's preview in a chat, uptime and speed checks. They ask
+ * from wherever their servers are, with no cookies, so "their own language"
+ * means nothing for them.
+ */
+const CRAWLER = /bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview|embed|lighthouse|headless|monitor|pingdom/i;
+
+/**
+ * A person opening a page in a browser tab. Stricter than isPageLoad: the
+ * browser must say so itself (Fetch Metadata: a navigation, of the tab's own
+ * document), which crawlers and link-preview fetchers don't, and the user
+ * agent must not be a known crawler's. A browser too old to say so is left
+ * on the page it asked for.
+ */
+function isVisit(request: NextRequest): boolean {
+  return (
+    request.headers.get('sec-fetch-mode') === 'navigate' &&
+    request.headers.get('sec-fetch-dest') === 'document' &&
+    !CRAWLER.test(request.headers.get('user-agent') ?? '')
+  );
+}
+
+/** A redirect chosen from this visitor's cookies and country: never cached for others. */
+function toOwnLanguage(request: NextRequest, url: URL, country: string | null): NextResponse {
+  const response = NextResponse.redirect(url, 307);
+  response.headers.set('Cache-Control', 'private, no-store');
+  response.headers.set('Vary', 'Cookie, Accept-Language');
+  rememberVisitor(request, response, country);
+  return response;
+}
+
 /** Write the cookies this visit calls for. None of them comes from the URL. */
 function rememberVisitor(request: NextRequest, response: NextResponse, country: string | null) {
   const cookie = { path: '/', maxAge: LOCALE_COOKIE_MAX_AGE, sameSite: 'lax' } as const;
+  // A page load renews what is kept: same values, a fresh year.
+  const renew = isPageLoad(request);
 
-  // Renew the visitor's pick: same value, a fresh year. Only on page loads
-  // and the menu's own request (LanguageSwitcher): a prefetch sent just
+  // The visitor's pick is also renewed by the menu's own request
+  // (LanguageSwitcher), and never by anything else: a prefetch sent just
   // before a new pick would come back with the old language and undo it.
   const picked = request.cookies.get(LOCALE_COOKIE)?.value;
-  if (isLocale(picked) && (isPageLoad(request) || request.headers.has(LOCALE_PICK_HEADER))) {
+  if (isLocale(picked) && (renew || request.headers.has(LOCALE_PICK_HEADER))) {
     response.cookies.set(LOCALE_COOKIE, picked, cookie);
   }
 
+  // The first visit's country and its language. `country` is the remembered
+  // one whenever there is one (homeCountry), so these never follow a trip.
   const language = country ? countryLanguage(country) : undefined;
   if (!country || !language) return;
-  if (request.cookies.get(GEO_COUNTRY_COOKIE)?.value !== country) {
+  if (renew || request.cookies.get(GEO_COUNTRY_COOKIE)?.value !== country) {
     response.cookies.set(GEO_COUNTRY_COOKIE, country, { ...cookie, httpOnly: true });
   }
-  if (!request.cookies.has(GEO_LANG_COOKIE)) {
-    response.cookies.set(GEO_LANG_COOKIE, language, cookie);
+  const kept = request.cookies.get(GEO_LANG_COOKIE)?.value;
+  const known = kept && LANGUAGE_TAG.test(kept) ? kept : null;
+  if (renew || !known) {
+    response.cookies.set(GEO_LANG_COOKIE, known ?? language, cookie);
   }
 }
 
@@ -170,8 +225,9 @@ export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const firstSegment = pathname.split('/')[1];
 
-  // Already locale-prefixed: remap legacy deck paths (FR-40.3), else pass
-  // through. Either way the language stays the one in the URL.
+  // Already locale-prefixed: remap legacy deck paths (FR-40.3) in the URL's
+  // own language; then a person opening it in a tab goes to the same page in
+  // their own language, and everything else passes through.
   if (isLocale(firstSegment)) {
     const rest = pathname.slice(firstSegment.length + 2); // after "/xx/"
     const remapped = remapLegacyPath(rest);
@@ -182,8 +238,15 @@ export function proxy(request: NextRequest) {
         308, // permanent — bookmarks should learn the new home
       );
     }
+    const country = homeCountry(request);
+    const own = chooseLocale(request, country);
+    if (own !== firstSegment && isVisit(request)) {
+      const url = request.nextUrl.clone(); // keeps the query string (a shared day, Music's filters)
+      url.pathname = `/${own}${rest ? `/${rest}` : ''}`;
+      return toOwnLanguage(request, url, country);
+    }
     const response = NextResponse.next();
-    rememberVisitor(request, response, homeCountry(request));
+    rememberVisitor(request, response, country);
     return response;
   }
 
@@ -196,12 +259,7 @@ export function proxy(request: NextRequest) {
   const bare = pathname === '/' ? '' : pathname;
   const remapped = remapLegacyPath(bare.replace(/^\//, ''));
   url.pathname = `/${locale}${remapped ? `/${remapped}` : bare}`;
-  const response = NextResponse.redirect(url, 307);
-  // Chosen from this visitor's cookies and country: never cache it.
-  response.headers.set('Cache-Control', 'private, no-store');
-  response.headers.set('Vary', 'Cookie, Accept-Language');
-  rememberVisitor(request, response, country);
-  return response;
+  return toOwnLanguage(request, url, country);
 }
 
 export const config = {

@@ -27,7 +27,7 @@ export const NotFoundScreen = ({ locale }: NotFoundScreenProps) => {
     <main className="nf">
       {/* switcher rides the top end corner, playbar-style (chrome §4.1) */}
       <nav className="nf-bar">
-        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
+        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} removeLabel={dict.music.removeFilter} />
       </nav>
 
       <p className="nf-eyebrow">{dict.notFound.eyebrow}</p>

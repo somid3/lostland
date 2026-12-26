@@ -81,7 +81,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         {/* this page's language, ready for every client component below */}
         <DictionaryProvider locale={code} dictionary={getDictionary(code)}>
           {children}
-          {/* the one footer: the six sections, install buttons, About and code */}
+          {/* the one footer: the sections (the top bar's four, then Music and Themes), install buttons, About and code */}
           <SiteFooter locale={code} />
         </DictionaryProvider>
         <OfflineSupport />

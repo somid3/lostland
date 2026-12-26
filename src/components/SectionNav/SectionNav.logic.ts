@@ -4,9 +4,9 @@
  * component never needs 'use client' itself — only the LanguageSwitcher
  * child is a client island).
  *
- * v4 FR-41.2: the two section links (Feast Cards / Transcendental) with the
- * current one marked active, built from the central route helpers so the
- * nav can never drift from the real route tree (FR-40.2).
+ * The section links, with the current one marked active, built from the
+ * central route helpers so the nav can never drift from the real route
+ * tree (FR-40.2): the four of the top bar, and the two only the footer has.
  */
 import { dailyHref, feastCardsHref, meditationHref, musicHref, savedHref, worldHref } from '@/lib/routes';
 import type { Locale } from '@/i18n/config';
@@ -14,9 +14,9 @@ import type { Dictionary } from '@/i18n/types';
 import type { SectionId, SectionLink } from './SectionNav.types';
 
 /**
- * The section links in display order. The hub itself is not listed here —
- * the wordmark is the hub affordance (design-spec-v4 §1.2); on the hub
- * neither pill is active (mockup hub-v4).
+ * The top bar's section links in display order: Daily, Meditation, Feast
+ * Cards, Saved (the owner's choice, December 2026). The hub itself is not
+ * listed here — the wordmark is the hub affordance (design-spec-v4 §1.2).
  */
 export function sectionLinks(
   locale: Locale,
@@ -31,10 +31,10 @@ export function sectionLinks(
       isActive: active === 'daily',
     },
     {
-      id: 'world',
-      label: dict.world.nav,
-      href: worldHref(locale),
-      isActive: active === 'world',
+      id: 'meditation',
+      label: dict.hub.trTitle,
+      href: meditationHref(locale),
+      isActive: active === 'meditation',
     },
     {
       id: 'feast-cards',
@@ -43,11 +43,25 @@ export function sectionLinks(
       isActive: active === 'feast-cards',
     },
     {
-      id: 'meditation',
-      label: dict.hub.trTitle,
-      href: meditationHref(locale),
-      isActive: active === 'meditation',
+      id: 'saved',
+      label: dict.daily.saved,
+      href: savedHref(locale),
+      isActive: active === 'saved',
     },
+  ];
+}
+
+/**
+ * The sections that are not in the top bar: Music and Themes. Only the
+ * footer links to them, on a line of their own under the four above
+ * (SiteFooter). On their own pages no pill of the top bar is lit.
+ */
+export function moreSectionLinks(
+  locale: Locale,
+  active: SectionId,
+  dict: Dictionary,
+): SectionLink[] {
+  return [
     {
       id: 'music',
       label: dict.music.title,
@@ -55,10 +69,10 @@ export function sectionLinks(
       isActive: active === 'music',
     },
     {
-      id: 'saved',
-      label: dict.daily.saved,
-      href: savedHref(locale),
-      isActive: active === 'saved',
+      id: 'world',
+      label: dict.world.nav,
+      href: worldHref(locale),
+      isActive: active === 'world',
     },
   ];
 }

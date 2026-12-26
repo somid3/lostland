@@ -88,14 +88,18 @@ export const LOCALE_PICK_HEADER = 'x-lostland-pick';
 /**
  * Cookie holding the main language (lowercase BCP 47, e.g. "de", "sw",
  * "zh-hant") of the country the visitor first came from. Readable by page
- * scripts: Daily uses it as the reading language until the reader picks
- * one. Set once and not refreshed, so a trip abroad doesn't change it.
+ * scripts: Daily reads its texts in it, until the reader picks a language,
+ * when the site doesn't have that language and Daily does
+ * (src/lib/daily-reading.ts). Its value is set on the first visit and never
+ * changed, so a trip abroad doesn't change it; the proxy writes the same
+ * value again on each page load, so it doesn't run out.
  */
 export const GEO_LANG_COOKIE = 'lostland-geo-lang';
 
 /**
  * Cookie holding that country (ISO 3166-1 code), so the site's language
- * guess stays the same when the visitor travels. Set once; httpOnly.
+ * guess stays the same when the visitor travels. Its value is set on the
+ * first visit and renewed like the one above; httpOnly.
  */
 export const GEO_COUNTRY_COOKIE = 'lostland-geo-country';
 

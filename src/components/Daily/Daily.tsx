@@ -11,17 +11,15 @@
  */
 import Link from 'next/link';
 import { useRef } from 'react';
-import { DAILY_LANGUAGES } from '@/data/daily-languages';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
 import { FeastPrep } from '@/components/FeastPrep';
+import { LanguageMenu } from '@/components/LanguageMenu';
 import { PassageCard } from '@/components/PassageCard';
 import { ShareSheet } from '@/components/ShareSheet';
 import { formatInDays, formatNumber, intlLocale } from '@/i18n/format';
 import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { defaultReadingLanguage } from '@/lib/daily-reading';
-import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
 import type { SongPart } from '@/lib/daily-texts';
 import { musicSongHref } from '@/lib/routes';
 import { sizeScale, useDailyLogic } from './Daily.logic';
@@ -32,12 +30,6 @@ import './Daily.styles.css';
 import { INFO_ICON, SectionInfo } from '@/components/SectionInfo';
 
 /* small line icons (16px grid, currentColor) */
-/** One entry of the "Read in" menu, named in its own language. */
-const languageOption = (l: (typeof DAILY_LANGUAGES)[number]) => (
-  <option key={l.code} value={l.code} lang={l.code}>
-    {l.name}
-  </option>
-);
 
 const Icon = ({ d, filled }: { d: string; filled?: boolean }) => (
   <svg viewBox="0 0 16 16" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -283,7 +275,6 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
 export const Daily = (props: DailyProps) => {
   const full = getDictionary(props.locale);
   const dict = full.daily;
-  const readIn = splitByRecent(DAILY_LANGUAGES, (l) => l.code, useRecentLanguages('reading'));
   const logic = useDailyLogic(props);
   const { state } = logic;
 
@@ -388,21 +379,25 @@ export const Daily = (props: DailyProps) => {
         )}
         {/* the language the texts are read in, apart from the site's */}
         <div className="daily-readin">
-          <label htmlFor="daily-readin">{dict.readIn}</label>
-          <span className="daily-readin-pick">
-            <select id="daily-readin" className="daily-chip" value={logic.readLang ?? defaultReadingLanguage(props.locale)} onChange={(e) => logic.setReadLang(e.target.value)}>
-              {/* languages read in before come first, as their own group */}
-              {readIn.recent.length ? (
-                <>
-                  <optgroup label={full.gallery.langRecent}>{readIn.recent.map(languageOption)}</optgroup>
-                  <optgroup label={full.gallery.langAll}>{readIn.rest.map(languageOption)}</optgroup>
-                </>
-              ) : (
-                readIn.rest.map(languageOption)
-              )}
-            </select>
-            <Icon d={ICON.down} />
-          </span>
+          <span className="daily-readin-label">{dict.readIn}</span>
+          {/* the same dropdown as the site's languages in the header, behind a chip */}
+          <LanguageMenu
+            summaryClassName="daily-chip"
+            summary={
+              <>
+                <span className="daily-readin-name" lang={logic.readLang ?? undefined}>
+                  {logic.readIn.name}
+                </span>
+                <Icon d={ICON.down} />
+              </>
+            }
+            summaryLabel={`${dict.readIn}: ${logic.readIn.name}`}
+            recent={logic.readIn.recent}
+            rest={logic.readIn.rest}
+            recentLabel={full.gallery.langRecent}
+            allLabel={full.gallery.langAll}
+            removeLabel={full.music.removeFilter}
+          />
         </div>
         <div className="daily-size" role="group">
           <button type="button" className="daily-chip daily-chip--a" aria-label={dict.smallerText} disabled={logic.size === 0} onClick={logic.smaller}>

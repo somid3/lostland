@@ -72,8 +72,8 @@
   padding: 26px 20px 26px;
   position: relative;
   overflow: hidden;
-  /* the scene's own sky and water, until its picture has loaded (dark mode: see the end of the file) */
-  background: linear-gradient(180deg, #e2e8fb 0%, #fbe5e6 46%, #ffe6d6 64%, #e6e8fa 100%);
+  /* the scene's own ground, until its picture has loaded (dark mode: see the end of the file) */
+  background: linear-gradient(180deg, #e6e9fb 0%, #f8eaf0 50%, #eeeafa 100%);
   border: 1px solid var(--line-200);
   border-radius: var(--radius-panel);
 }
@@ -484,9 +484,9 @@ html[data-theme='dark'] .counter-scene-art--night {
 
 /* the night scene's colours in dark mode */
 html[data-theme='dark'] .counter-table {
-  background: linear-gradient(180deg, #1a2054 0%, #302e76 46%, #554e96 64%, #23286a 100%);
+  background: linear-gradient(180deg, #10143c 0%, #1b1f56 50%, #141846 100%);
 }
-/* the instruction stands on the night water: a step lighter, so it reads */
+/* the instruction stands on the night scene's colours: a step lighter, so it reads */
 html[data-theme='dark'] .counter-table .instr {
   color: var(--ink-700);
 }

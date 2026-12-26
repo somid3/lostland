@@ -25,7 +25,9 @@ import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
 import type { NewBookmark } from '@/lib/bookmarks';
-import { dailyFileUrl, defaultReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
+import { dailyFileUrl, defaultReadingLanguage, forgetReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
+import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
+import type { LanguageMenuEntry } from '@/components/LanguageMenu';
 import { songsFor } from '@/lib/daily-texts';
 import { musicSongIds } from '@/lib/music-match';
 import type { SongMatch } from '@/lib/daily-texts';
@@ -83,7 +85,13 @@ export interface DailyLogic {
   goToday: () => void;
   /** The language the texts are read in, once known, and the menu's choice. */
   readLang: string | null;
-  setReadLang: (code: string) => void;
+  /**
+   * The "Read in" menu, for the shared dropdown (components/LanguageMenu):
+   * the languages chosen before on top, each with the × that forgets it,
+   * then the rest. Forgetting the language being read sends Daily back to
+   * the language it would start a new visitor in.
+   */
+  readIn: { name: string; recent: LanguageMenuEntry[]; rest: LanguageMenuEntry[] };
   /** Where the card's text comes from: its library and notice, shown when its (i) is open. */
   creditFor: (kind: Kind) => DailyCredit | null;
   /** The link the reading language's terms ask to show under the texts, if any. */
@@ -232,6 +240,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     startRecentReadingLanguages();
     setReadLang(readingLanguage(locale));
   }, [locale]);
+  const recentReading = useRecentLanguages('reading');
   const [size, setSize] = useState(1);
   const [selection, setSelection] = useState<SelectionBar | null>(null);
   const [sharing, setSharing] = useState<ShareContent | null>(null);
@@ -514,6 +523,41 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     setSelection(null);
   };
 
+  /* ---- the "Read in" menu ---- */
+  /** The texts in another language arrive at rest, with nothing lit or open. */
+  const showIn = useCallback((code: string) => {
+    setReadLang(code);
+    setSongOpen(null);
+    setSongLit(null);
+    setSongHeld(null);
+  }, []);
+  const shownLang = readLang ?? defaultReadingLanguage(locale);
+  const readIn = useMemo(() => {
+    const entries = DAILY_LANGUAGES.map((l): LanguageMenuEntry => ({
+      code: l.code,
+      label: l.name,
+      dir: l.dir,
+      isCurrent: l.code === shownLang,
+      onPick: () => {
+        saveReadingLanguage(l.code);
+        showIn(l.code);
+      },
+    }));
+    const { recent, rest } = splitByRecent(entries, (entry) => entry.code, recentReading);
+    return {
+      name: dailyLanguage(shownLang)?.name ?? shownLang,
+      recent: recent.map((entry) => ({
+        ...entry,
+        onForget: () => {
+          forgetReadingLanguage(entry.code);
+          // the language being read is no longer the visitor's choice: back to where a new visitor starts
+          if (entry.code === shownLang) showIn(readingLanguage(locale));
+        },
+      })),
+      rest,
+    };
+  }, [shownLang, recentReading, locale, showIn]);
+
   return {
     state,
     bahaiLabel,
@@ -530,14 +574,7 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     goNextMonth: () => skipMonth(1),
     goToday: () => browse(() => 0),
     readLang,
-    setReadLang: (code) => {
-      saveReadingLanguage(code);
-      setReadLang(code);
-      // the texts in another language arrive at rest, with nothing lit or open
-      setSongOpen(null);
-      setSongLit(null);
-      setSongHeld(null);
-    },
+    readIn,
     creditFor: (kind) => (ready ? creditOf(ready.pair[kind], ready.lang) : null),
     siteLink: (ready && dailyLanguage(ready.lang)?.siteLink) || null,
     langFor: (kind) => (ready ? langOf(ready.pair[kind], ready.lang) : { lang: yearLang, dir: dirOf(yearLang) }),
