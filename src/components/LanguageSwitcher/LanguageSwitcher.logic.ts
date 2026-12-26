@@ -1,19 +1,19 @@
 'use client';
 
 /**
- * LanguageSwitcher logic — same-page locale hrefs + persistence + popover
- * hygiene (FR-17.2/17.3), for every site language (FR-21.8).
+ * LanguageSwitcher logic — same-page locale hrefs + persistence (FR-17.2/
+ * 17.3), for every site language (FR-21.8).
  *
  * Switching stays on the CURRENT page (same deck) by swapping only the
  * locale segment of the path, and never resets play state — the session
  * lives in sessionStorage under locale-invariant cardIds (FR-14.5).
  *
- * v2: the hook returns fully-derived menu ITEMS (href, lang, dir, current
- * flag, pre-bound pick handler) so the TSX is a pure map with no inline
- * arrows (cleaner R-2). The list has a height cap; when it holds more
- * languages than fit, `overflows` turns on the "more" bar under it.
+ * The hook returns fully-derived menu ITEMS (href, lang, dir, current flag,
+ * pre-bound pick handler). The popover itself (open and close, the height
+ * cap, the × of a saved language) is LanguageMenu's, shared with Daily's
+ * "Read in".
  */
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useMemo } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   LOCALE_COOKIE,
@@ -34,62 +34,21 @@ export interface LanguageMenuItem {
   /** Current page's path under this locale (same deck, same screen). */
   href: string;
   isCurrent: boolean;
-  /** Persist cookie + close popover; pre-bound per item (R-2). Keeps
+  /** Persist the cookie; pre-bound per item (R-2). Keeps
    *  the page's query string (the flag form's subject, Music's filters). */
   onPick: (e?: React.MouseEvent) => void;
+  /** Only on a language picked before: forget it (LanguageSwitcher.recent.ts). */
+  onForget?: () => void;
 }
 
 export interface LanguageSwitcherLogic {
   /** All locales in display order, ready to render. */
   items: LanguageMenuItem[];
-  /** True when the list is taller than its height cap, so it scrolls. */
-  overflows: boolean;
-  /** True once the list is scrolled to its last language. */
-  atEnd: boolean;
-  /** The scrolling list of languages. */
-  listRef: React.RefObject<HTMLDivElement | null>;
-  /** Re-measure the list (on scroll, and when the menu opens). */
-  onMeasure: () => void;
-  /** The "more" bar: scroll down by most of one screenful of the list. */
-  onMore: () => void;
-  /** <details> ref — closed on outside click / Escape. */
-  detailsRef: React.RefObject<HTMLDetailsElement | null>;
 }
 
 export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitcherLogic {
   const pathname = usePathname() ?? '/';
   const router = useRouter();
-  const detailsRef = useRef<HTMLDetailsElement>(null);
-  const listRef = useRef<HTMLDivElement>(null);
-  const [overflows, setOverflows] = useState(false);
-  const [atEnd, setAtEnd] = useState(false);
-
-  const onMeasure = useCallback(() => {
-    const list = listRef.current;
-    if (!list || !list.clientHeight) return;
-    setOverflows(list.scrollHeight > list.clientHeight + 1);
-    setAtEnd(list.scrollTop + list.clientHeight >= list.scrollHeight - 2);
-  }, []);
-
-  const onMore = useCallback(() => {
-    const list = listRef.current;
-    if (!list) return;
-    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // one row short of a full screenful, so the last row seen stays in view
-    list.scrollBy({ top: list.clientHeight - 34, behavior: calm ? 'auto' : 'smooth' });
-  }, []);
-
-  // the list can only be measured while the menu is open
-  useEffect(() => {
-    const details = detailsRef.current;
-    if (!details) return;
-    details.addEventListener('toggle', onMeasure);
-    window.addEventListener('resize', onMeasure);
-    return () => {
-      details.removeEventListener('toggle', onMeasure);
-      window.removeEventListener('resize', onMeasure);
-    };
-  }, [onMeasure]);
 
   /** Current page's path with only the locale segment swapped. */
   const hrefFor = useCallback(
@@ -104,9 +63,11 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
   );
 
   /**
-   * Save the pick + close the popover before navigation (FR-17.2). This is
+   * Save the pick before navigation (FR-17.2). This is
    * the only place a language is saved: opening a page in another language
-   * never changes it. The proxy sends bare "/" here on later visits.
+   * never changes it. From then on the proxy sends every page the visitor
+   * opens to this language; it lets this link through because the cookie is
+   * written before the page is asked for.
    */
   const onPick = useCallback((code: Locale, href: string, e?: React.MouseEvent) => {
     document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${LOCALE_COOKIE_MAX_AGE};samesite=lax`;
@@ -119,7 +80,6 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
       cache: 'no-store',
       keepalive: true,
     }).catch(() => {});
-    if (detailsRef.current) detailsRef.current.open = false;
     // the same page in the other language, with its query string (read
     // now: Music rewrites it as filters change). A modified click (new
     // tab) is left to the browser.
@@ -147,34 +107,5 @@ export function useLanguageSwitcherLogic(currentLocale: Locale): LanguageSwitche
     [currentLocale, hrefFor, onPick],
   );
 
-  // Close the popover on outside pointerdown or Escape (popover etiquette).
-  useEffect(() => {
-    const onPointerDown = (event: PointerEvent) => {
-      const details = detailsRef.current;
-      if (details?.open && !details.contains(event.target as Node)) {
-        details.open = false;
-      }
-    };
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && detailsRef.current?.open) {
-        detailsRef.current.open = false;
-      }
-    };
-    document.addEventListener('pointerdown', onPointerDown);
-    document.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown);
-      document.removeEventListener('keydown', onKeyDown);
-    };
-  }, []);
-
-  return {
-    items,
-    overflows,
-    atEnd,
-    listRef,
-    onMeasure,
-    onMore,
-    detailsRef,
-  };
+  return { items };
 }

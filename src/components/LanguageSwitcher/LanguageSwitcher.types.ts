@@ -10,4 +10,6 @@ export interface LanguageSwitcherProps {
   recentLabel: string;
   /** Screen-reader name of the group of the other languages ("All languages"). */
   allLabel: string;
+  /** Name of the × beside a language picked before; {name} is the language ("Remove {name}"). */
+  removeLabel: string;
 }

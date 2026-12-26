@@ -11,7 +11,7 @@ export type SectionId = 'hub' | 'feast-cards' | 'meditation' | 'daily' | 'world'
  *   'full' — the slim bar: wordmark → hub | section links | switcher (hub).
  *   'min'  — the most restrained bar: wordmark → hub + switcher only
  *            (the counter — nothing competes with the circle, FR-41.3).
- *   'fold' — ONLY the two section links, no bar: composed INSIDE the
+ *   'fold' — ONLY the section links, no bar: composed INSIDE the
  *            gallery's existing shelf header (never a second bar there).
  */
 export type SectionNavVariant = 'full' | 'min' | 'fold';

@@ -1,18 +1,25 @@
 /* ============================================================
-   FooterSections — the six sections in one centred row at the
-   top of the footer (two or more rows on phones), under a
-   hairline. Prefix: footer-sections. Set like the top bar's
-   links (.snav-link): the current section is the ink-filled pill.
+   FooterSections — the sections in two centred lines at the top
+   of the footer, under a hairline: the top bar's four, then
+   Music and Themes on a line of their own. Prefix:
+   footer-sections. Set like the top bar's links (.snav-link):
+   the current section is the ink-filled pill.
    ============================================================ */
 .footer-sections {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px 6px;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
   max-width: 1180px;
   margin: 0 auto;
   padding: 28px 16px 0;
   border-top: 1px solid var(--line-200, rgba(0, 0, 0, 0.12));
+}
+.footer-sections-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 6px;
 }
 .footer-sections-link {
   padding: 7px 14px;
@@ -46,7 +53,8 @@
 }
 
 @media (max-width: 479px) {
-  .footer-sections {
+  .footer-sections,
+  .footer-sections-line {
     gap: 2px;
   }
   .footer-sections-link {

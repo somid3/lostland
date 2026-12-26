@@ -1,7 +1,9 @@
 /* ============================================================
-   LanguageSwitcher — grayscale locale popover (FR-17.3, chrome
-   §5.1 / tokens §6). Positioned by its host: absolute at the
-   gallery header's end corner; inline inside the playbar.
+   LanguageMenu — grayscale language popover (FR-17.3, chrome
+   §5.1 / tokens §6), for the site's languages (LanguageSwitcher)
+   and Daily's "Read in". Positioned by its host: absolute at the
+   gallery header's end corner; inline inside the playbar, the
+   section bar and Daily's tool row.
    Logical properties mirror it automatically in RTL (FR-17.7).
    ============================================================ */
 
@@ -42,23 +44,69 @@
   box-shadow: var(--shadow-2);
   padding: 6px;
 }
-.lang-switch .lang-menu a {
+/* a row is a link (the site's languages) or a button (Daily's): one look */
+.lang-switch .lang-item {
+  appearance: none;
   display: flex;
   justify-content: space-between;
   gap: 12px;
+  width: 100%;
   padding: 7px 10px;
+  border: 0;
   border-radius: 6px;
+  background: none;
   text-decoration: none;
+  font: inherit;
   font-size: 13px;
+  font-weight: 400;
   color: var(--ink-500);
+  white-space: nowrap;
+  cursor: pointer;
 }
-.lang-switch .lang-menu a:hover {
+.lang-switch .lang-item:hover {
   background: var(--paper-100);
   color: var(--ink-900);
 }
-.lang-switch .lang-menu a[aria-current='true'] {
+.lang-switch .lang-item[aria-current='true'] {
   color: var(--ink-900);
   font-weight: 600;
+}
+/* a language picked before: a small × stands before its name and forgets it */
+.lang-switch .lang-row {
+  display: flex;
+  align-items: center;
+}
+.lang-switch .lang-row .lang-item {
+  flex: 1;
+  width: auto;
+}
+.lang-switch .lang-forget {
+  order: -1;
+  appearance: none;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-inline-start: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-500);
+  opacity: 0.75;
+  cursor: pointer;
+}
+.lang-switch .lang-forget:hover,
+.lang-switch .lang-forget:focus-visible {
+  background: var(--paper-100);
+  color: var(--ink-900);
+  opacity: 1;
+}
+/* the other languages' names line up with those. The room is the group's,
+   not each link's: a link has its own language's direction, the group the page's */
+.lang-switch .lang-rest {
+  padding-inline-start: 24px;
 }
 /* the thin rule between the languages picked before and the rest */
 .lang-switch .lang-divider {

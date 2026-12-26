@@ -112,9 +112,10 @@ export const TranscendentalCounter = ({ locale }: TranscendentalCounterProps) =>
       {/* the framing line names the counter for screen readers; seen, it
           only repeated the page's tagline, so it is no longer shown */}
       <section className="counter-table" aria-label={dict.counter.frame}>
-      {/* the scene behind the dial, in the family of Daily's month scenes: the
-          light comes from behind the dial, over still water (by day in light
-          mode, by night in dark mode; CSS shows the one for <html data-theme>,
+      {/* the scene behind the dial, painted with the kit of Daily's month
+          scenes but abstract: soft fields of colour turn slowly round the
+          dial and the light behind it breathes (by day in light mode, by
+          night in dark mode; CSS shows the one for <html data-theme>,
           and a hidden lazy image is not fetched). The canvas carries its
           moving layer (lib/scene-motion.ts). */}
       <div className="counter-scene" aria-hidden="true">

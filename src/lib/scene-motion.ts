@@ -173,13 +173,11 @@ const EFFECTS: Effect[] = [
 /**
  * Scenes that are not a month's: [by day, by night].
  * Meditation (scripts/build-meditation-scene.mjs): motes lift through the light
- * behind the dial; by night a few stars twinkle slowly and the motes are silver.
+ * behind the dial, golden by day and silver by night. Its scene is abstract,
+ * so nothing here names a sky: no stars.
  */
 const SECTION_EFFECTS: Record<string, [Effect, Effect]> = {
-  meditation: [
-    motes(14, '255,236,170'),
-    both((c, w, h, p, u) => twinkles(c, w, h, p * 0.5, u * 0.55, 8, () => '250,248,234', 0.4), motes(10, '226,228,255')),
-  ],
+  meditation: [motes(14, '255,236,170'), motes(10, '226,228,255')],
 };
 
 /**

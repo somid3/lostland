@@ -22,9 +22,8 @@ export function isSectionActive(section: FooterSection, pathname: string): boole
   return path === href || path.startsWith(`${href}/`);
 }
 
-export function useFooterSectionsLogic(sections: FooterSection[]) {
+export function useFooterSectionsLogic(sections: FooterSection[], more: FooterSection[]) {
   const pathname = usePathname() ?? '';
-  return {
-    links: sections.map((section) => ({ ...section, isActive: isSectionActive(section, pathname) })),
-  };
+  const marked = (list: FooterSection[]) => list.map((section) => ({ ...section, isActive: isSectionActive(section, pathname) }));
+  return { links: marked(sections), moreLinks: marked(more) };
 }

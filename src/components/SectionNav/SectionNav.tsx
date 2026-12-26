@@ -3,15 +3,17 @@
  * The v4 cross-section chrome (FR-41.2/41.3/41.4), one component, three
  * placements (design-spec-v4 §1.2):
  *
- *   'full' — the slim grayscale bar on the HUB: wordmark → hub, the two
- *            section links (active = ink-fill pill, the v3 collection-
- *            switch language), and the seven-locale switcher at the end.
+ *   'full' — the slim grayscale bar: wordmark → hub, the four section
+ *            links — Daily, Meditation, Feast Cards, Saved (active =
+ *            ink-fill pill, the v3 collection-switch language) — and the
+ *            language switcher at the end. Music and Themes are not here:
+ *            only the footer links to them (FooterSections).
  *   'min'  — the COUNTER's especially quiet bar: wordmark → hub is the
  *            single home affordance + the switcher; no section pills
  *            compete with the circle (FR-41.3). The dark-field inversion
  *            is applied contextually by TranscendentalCounter.styles.css
  *            (documented seam there).
- *   'fold' — GALLERY: ONLY the two section links (never a second bar);
+ *   'fold' — GALLERY: ONLY the section links (never a second bar);
  *            GalleryView composes this row under its existing tagline.
  *
  * Server component: the active section arrives as a prop (each page knows
@@ -72,7 +74,7 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
 
       <div className="snav-end">
         <ThemeToggle label={dict.nav.themeToggle} />
-        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} />
+        <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} removeLabel={dict.music.removeFilter} />
       </div>
     </header>
   );
