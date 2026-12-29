@@ -129,6 +129,7 @@ export const en: Dictionary = {
   feastPrep: {
     label: "Ideas to consult at the next:",
     feastOf: "Feast of {name}",
+    whenOn: "{when}, on {date}",
     openCards: "Open its Feast Cards",
     notesPlaceholder: "Ideas for the community, topics for consultation, ways we could improve…",
     startLabel: "Ideas can be things you start",
@@ -157,7 +158,6 @@ export const en: Dictionary = {
     whatsappOpen: "Choose a person or a group there",
     textOpen: "Choose who in your messages app",
     requestHost: "Request to host Feast",
-    needNotes: "Write some notes above, or add an email or phone number, to send them.",
     privateNote: "Your notes and this contact stay on this device. The buttons open a draft in your own mail, WhatsApp or messages app; nothing is sent until you send it.",
     ideasSubject: "Ideas for the Feast of {name}",
     ideasIntro: "Dear friends,\n\nHere are some ideas and consultation topics for the Feast of {name} ({date}):",

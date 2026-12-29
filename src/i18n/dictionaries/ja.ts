@@ -124,6 +124,7 @@ export const ja: Dictionary = {
   feastPrep: {
     label: '次の集まりで協議したいこと：',
     feastOf: '{name}のフィースト',
+    whenOn: "{when}, {date}",
     openCards: 'このフィーストのカードを開く',
     notesPlaceholder: 'コミュニティーのためのアイデア、協議したい話題、改善できそうなこと…',
     startLabel: '自分で始めることもアイデアです',
@@ -152,7 +153,6 @@ export const ja: Dictionary = {
     whatsappOpen: '相手やグループはアプリで選びます',
     textOpen: '相手はメッセージアプリで選びます',
     requestHost: 'フィーストの主催を申し出る',
-    needNotes: '送るには、上にメモを書くか、メールアドレスか電話番号を追加してください。',
     privateNote: 'メモと連絡先はこの端末にだけ保存されます。ボタンを押すと、お使いのメール、WhatsApp、またはメッセージアプリで下書きが開きます。あなたが送信するまで、何も送られません。',
     ideasSubject: '{name}のフィーストに向けたアイデア',
     ideasIntro: '親愛なる皆様\n\n{name}のフィースト（{date}）に向けて、アイデアと協議の話題をお送りします：',

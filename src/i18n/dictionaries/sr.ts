@@ -130,6 +130,7 @@ export const sr: Dictionary = {
     // native review: new wording, leads into the Feast's name below it
     label: "Ideje za savetovanje na sledećoj Gozbi:",
     feastOf: "Gozba {name}",
+    whenOn: "{when}, {date}",
     openCards: "Otvori karte za ovu Gozbu",
     notesPlaceholder: "Ideje za zajednicu, teme za savetovanje, šta bismo mogli da unapredimo…",
     // native review: the info note, the contact and the send rows
@@ -159,7 +160,6 @@ export const sr: Dictionary = {
     whatsappOpen: "Tamo izaberite osobu ili grupu",
     textOpen: "Izaberite primaoca u svojoj aplikaciji za poruke",
     requestHost: "Ponudi se za domaćina Gozbe",
-    needNotes: "Napišite beleške iznad ili dodajte imejl ili broj telefona da biste ih poslali.",
     privateNote: "Vaše beleške i ovaj kontakt ostaju na ovom uređaju. Dugmad otvaraju nacrt u vašoj aplikaciji za poštu, WhatsApp ili poruke; ništa se ne šalje dok sami ne pošaljete.",
     ideasSubject: "Ideje za Gozbu {name}",
     ideasIntro: "Dragi prijatelji,\n\nEvo nekoliko ideja i tema za savetovanje za Gozbu {name} ({date}):",

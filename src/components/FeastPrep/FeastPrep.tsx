@@ -112,21 +112,8 @@ export const FeastPrep = (props: FeastPrepProps) => {
           <span className="fprep-label">{dict.label}</span>{' '}
           <span className="fprep-name">{fillTemplate(props.locale, dict.feastOf, { name: feast.name })}</span>
         </h2>
-        <p className="fprep-date">
-          {/* the pill says it whole: "in 3 days" (or "tomorrow" / "today") */}
-          <span className="fprep-days">
-            {feast.count ? (
-              <>
-                {feast.count.before && <span>{feast.count.before}</span>}
-                <span className="fprep-days-num">{feast.count.number}</span>
-                {feast.count.after && <span>{feast.count.after}</span>}
-              </>
-            ) : (
-              feast.relative
-            )}
-          </span>
-          <span>{feast.dateLabel}</span>
-        </p>
+        {/* one plain line: "In 5 days, on Thursday, December 31" */}
+        <p className="fprep-date">{fillTemplate(props.locale, dict.whenOn, { when: feast.relative, date: feast.dateLabel })}</p>
         <p className="fprep-cards">
           <Link href={deckHref(props.locale, feast.deckId)}>{dict.openCards}</Link>
         </p>
@@ -139,10 +126,10 @@ export const FeastPrep = (props: FeastPrepProps) => {
           aria-controls="fprep-info-note"
           onClick={logic.toggleNote}
         >
+          {dict.startLabel}
           <span className="fprep-info-i" aria-hidden="true">
             i
           </span>
-          {dict.startLabel}
         </button>
         <p className="fprep-info-note" id="fprep-info-note" hidden={!logic.noteOpen}>
           {dict.startNote}
@@ -281,19 +268,12 @@ export const FeastPrep = (props: FeastPrepProps) => {
                 {inside}
               </a>
             ) : (
-              <button key={way} type="button" className="fprep-row" disabled aria-describedby="fprep-need">
+              <button key={way} type="button" className="fprep-row" disabled>
                 {inside}
               </button>
             );
           })}
         </div>
-        {/* why a row waits: it needs notes, or someone to send to */}
-        {(!logic.emailHref || !logic.whatsappHref) && (
-          <p className="fprep-need" id="fprep-need">
-            {dict.needNotes}
-          </p>
-        )}
-
         {logic.hostHref && (
           <a className="fprep-btn fprep-btn--host" href={logic.hostHref} {...(logic.mailInTab ? NEW_TAB : {})}>
             {dict.requestHost}

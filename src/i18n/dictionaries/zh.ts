@@ -123,6 +123,7 @@ export const zh: Dictionary = {
   feastPrep: {
     label: '下次灵宴会可磋商的想法：',
     feastOf: '{name}灵宴会',
+    whenOn: "{when}, {date}",
     openCards: '打开本次灵宴会的卡片',
     notesPlaceholder: '对社区的想法、磋商的话题、可以改进的地方…',
     startLabel: '想法也可以是你自己发起的事',
@@ -151,7 +152,6 @@ export const zh: Dictionary = {
     whatsappOpen: '在 WhatsApp 中选择联系人或群组',
     textOpen: '在短信应用中选择收件人',
     requestHost: '申请主办灵宴会',
-    needNotes: '请先在上方写些想法，或添加电子邮箱或手机号码，然后再发送。',
     privateNote: '你的笔记和这个联系方式只保存在本设备上。按钮只会在你自己的邮件、WhatsApp 或短信应用中打开一份草稿；在你点发送之前，什么都不会发出。',
     ideasSubject: '关于{name}灵宴会的想法',
     ideasIntro: '亲爱的朋友们：\n\n以下是关于{name}灵宴会（{date}）的一些想法和磋商话题：',

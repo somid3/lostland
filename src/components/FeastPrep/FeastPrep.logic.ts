@@ -90,20 +90,13 @@ function resolve(locale: FeastPrepProps['locale'], now: Date): UpcomingFeast | n
   const start = startOf(target.startsOn);
   const days = start.n - today;
   const parts = new Intl.RelativeTimeFormat(intlLocale(locale), { numeric: 'auto' }).formatToParts(days, 'day');
-  const at = parts.findIndex((part) => part.type === 'integer');
+  // "in 5 days" opens the line under the Feast's name, so it takes a capital
+  const said = parts.map((part) => part.value).join('');
   return {
     name: deck.name,
     deckId: deck.deckId,
     days,
-    relative: parts.map((part) => part.value).join(''),
-    count:
-      at < 0
-        ? null
-        : {
-            before: parts.slice(0, at).map((part) => part.value).join('').trim(),
-            number: parts[at].value,
-            after: parts.slice(at + 1).map((part) => part.value).join('').trim(),
-          },
+    relative: said.charAt(0).toLocaleUpperCase(intlLocale(locale)) + said.slice(1),
     dateLabel: new Intl.DateTimeFormat(intlLocale(locale), { weekday: 'long', month: 'long', day: 'numeric' }).format(
       new Date(start.y, start.m - 1, start.d),
     ),

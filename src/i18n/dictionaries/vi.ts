@@ -124,6 +124,7 @@ export const vi: Dictionary = {
   feastPrep: {
     label: "Ý kiến để tham vấn vào kỳ tới:",
     feastOf: "Lễ {name}",
+    whenOn: "{when}, {date}",
     openCards: "Mở Thẻ Lễ của kỳ này",
     notesPlaceholder: "Ý tưởng cho cộng đồng, đề tài tham vấn, những cách chúng ta có thể làm tốt hơn…",
     startLabel: "Ý kiến có thể là việc chính bạn khởi xướng",
@@ -152,7 +153,6 @@ export const vi: Dictionary = {
     whatsappOpen: "Chọn một người hoặc một nhóm tại đó",
     textOpen: "Chọn người nhận trong ứng dụng tin nhắn",
     requestHost: "Xin đăng cai ngày Lễ",
-    needNotes: "Hãy viết vài ghi chú ở trên, hoặc thêm email hay số điện thoại, để gửi đi.",
     privateNote: "Ghi chú và thông tin liên lạc này chỉ nằm trên thiết bị của bạn. Các nút sẽ mở một bản nháp trong ứng dụng thư, WhatsApp hoặc tin nhắn của bạn; chưa có gì được gửi cho đến khi bạn bấm gửi.",
     ideasSubject: "Ý kiến cho Lễ {name}",
     ideasIntro: "Các bạn thân mến,\n\nDưới đây là một số ý kiến và đề tài tham vấn cho Lễ {name} ({date}):",

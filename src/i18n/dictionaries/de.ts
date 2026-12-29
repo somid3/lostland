@@ -124,6 +124,7 @@ export const de: Dictionary = {
   feastPrep: {
     label: "Ideen zur Beratung beim nächsten:",
     feastOf: "Fest {name}",
+    whenOn: "{when}, am {date}",
     openCards: "Festkarten dazu öffnen",
     notesPlaceholder: "Ideen für die Gemeinde, Themen zur Beratung, was wir besser machen könnten …",
     startLabel: "Ideen dürfen auch eigene Vorhaben sein",
@@ -152,7 +153,6 @@ export const de: Dictionary = {
     whatsappOpen: "Dort eine Person oder Gruppe wählen",
     textOpen: "Empfänger in der Nachrichten-App wählen",
     requestHost: "Anbieten, das Fest auszurichten",
-    needNotes: "Schreiben Sie oben Notizen oder fügen Sie eine E-Mail-Adresse oder Telefonnummer hinzu, um sie zu senden.",
     privateNote: "Ihre Notizen und dieser Kontakt bleiben auf diesem Gerät. Die Schaltflächen öffnen einen Entwurf in Ihrer eigenen Mail-, WhatsApp- oder Nachrichten-App; nichts wird verschickt, bis Sie es selbst senden.",
     ideasSubject: "Ideen für das Fest {name}",
     ideasIntro: "Liebe Freunde,\n\nhier sind einige Ideen und Themen zur Beratung für das Fest {name} ({date}):",

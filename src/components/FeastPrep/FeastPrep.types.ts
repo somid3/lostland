@@ -20,11 +20,6 @@ export interface UpcomingFeast {
   days: number;
   /** "in 3 days" / "tomorrow" / "today", in the site's language. */
   relative: string;
-  /**
-   * The same phrase split around its number for the badge — "in" / "3" /
-   * "days" — or null when the language says it in a word ("tomorrow").
-   */
-  count: { before: string; number: string; after: string } | null;
   /** The first day of the month, written out in the site's language. */
   dateLabel: string;
 }

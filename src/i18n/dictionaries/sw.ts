@@ -124,6 +124,7 @@ export const sw: Dictionary = {
   feastPrep: {
     label: "Mawazo ya kushauriana kwenye:",
     feastOf: "Sikukuu ya {name}",
+    whenOn: "{when}, {date}",
     openCards: "Fungua Kadi zake za Sikukuu",
     notesPlaceholder: "Mawazo kwa ajili ya jumuiya, mada za mashauriano, njia za kujiboresha…",
     startLabel: "Mawazo yanaweza kuwa mambo utakayoyaanzisha mwenyewe",
@@ -152,7 +153,6 @@ export const sw: Dictionary = {
     whatsappOpen: "Chagua mtu au kikundi huko",
     textOpen: "Chagua mpokeaji kwenye programu yako ya ujumbe",
     requestHost: "Omba kuwa mwenyeji wa Sikukuu",
-    needNotes: "Andika madokezo hapo juu, au ongeza barua pepe au namba ya simu, ili uyatume.",
     privateNote: "Madokezo yako na mawasiliano haya yanabaki kwenye kifaa hiki. Vitufe hufungua rasimu kwenye barua pepe, WhatsApp au programu yako ya ujumbe; hakuna kinachotumwa hadi ukitume wewe.",
     ideasSubject: "Mawazo kwa ajili ya Sikukuu ya {name}",
     ideasIntro: "Wapendwa marafiki,\n\nHaya ni baadhi ya mawazo na mada za mashauriano kwa ajili ya Sikukuu ya {name} ({date}):",

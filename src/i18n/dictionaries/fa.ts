@@ -131,6 +131,7 @@ export const fa: Dictionary = {
     // native review: new wording, leads into the Feast's name below it
     label: "ایده‌هایی برای مشورت در ضیافت بعدی:",
     feastOf: "ضیافت {name}",
+    whenOn: "{when}, {date}",
     openCards: "باز کردن کارت‌های این ضیافت",
     notesPlaceholder: "ایده‌هایی برای جامعه، موضوع‌هایی برای مشورت، راه‌هایی برای بهتر شدن…",
     // native review: the info note, the contact and the send rows
@@ -160,7 +161,6 @@ export const fa: Dictionary = {
     whatsappOpen: "آنجا یک فرد یا گروه را انتخاب کنید",
     textOpen: "گیرنده را در برنامهٔ پیامک خود انتخاب کنید",
     requestHost: "درخواست میزبانی ضیافت",
-    needNotes: "برای ارسال، چند یادداشت در بالا بنویسید یا ایمیل یا شمارهٔ تلفنی بیفزایید.",
     privateNote: "یادداشت‌های شما و این مخاطب فقط روی همین دستگاه می‌مانند. دکمه‌ها پیش‌نویسی را در برنامهٔ ایمیل، واتس‌اپ یا پیامک خودتان باز می‌کنند؛ تا خودتان نفرستید چیزی ارسال نمی‌شود.",
     ideasSubject: "ایده‌هایی برای ضیافت {name}",
     ideasIntro: "دوستان عزیز،\n\nچند ایده و موضوع مشورت برای ضیافت {name} ({date}):",

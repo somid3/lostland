@@ -124,6 +124,7 @@ export const fil: Dictionary = {
   feastPrep: {
     label: "Mga ideyang pagsanggunian sa susunod na:",
     feastOf: "Kapistahan ng {name}",
+    whenOn: "{when}, {date}",
     openCards: "Buksan ang mga Kard ng Kapistahan nito",
     notesPlaceholder: "Mga ideya para sa komunidad, mga paksang pagsasanggunian, mga paraan para lalo tayong humusay…",
     startLabel: "Puwedeng ang mga ideya ay mga bagay na ikaw ang magsisimula",
@@ -152,7 +153,6 @@ export const fil: Dictionary = {
     whatsappOpen: "Doon pumili ng tao o group",
     textOpen: "Pumili kung kanino sa iyong messages app",
     requestHost: "Humiling na mag-host ng Kapistahan",
-    needNotes: "Sumulat ng tala sa itaas, o magdagdag ng email o numero ng telepono, para maipadala ito.",
     privateNote: "Nananatili sa device na ito ang iyong mga tala at contact. Nagbubukas lang ang mga button ng draft sa sarili mong mail, WhatsApp o messages app; walang maipapadala hangga't hindi mo ipinapadala.",
     ideasSubject: "Mga ideya para sa Kapistahan ng {name}",
     ideasIntro: "Mga minamahal na kaibigan,\n\nNarito ang ilang ideya at paksang pagsasanggunian para sa Kapistahan ng {name} ({date}):",
