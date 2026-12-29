@@ -124,6 +124,7 @@ export const id: Dictionary = {
   feastPrep: {
     label: "Gagasan untuk dimusyawarahkan pada Perayaan berikutnya:",
     feastOf: "Perayaan {name}",
+    whenOn: "{when}, pada {date}",
     openCards: "Buka Kartu Perayaannya",
     notesPlaceholder: "Gagasan untuk komunitas, topik musyawarah, cara kita bisa lebih baik…",
     startLabel: "Gagasan bisa berupa hal yang Anda mulai sendiri",
@@ -152,7 +153,6 @@ export const id: Dictionary = {
     whatsappOpen: "Pilih orang atau grup di sana",
     textOpen: "Pilih penerima di aplikasi pesan Anda",
     requestHost: "Ajukan diri menjadi tuan rumah Perayaan",
-    needNotes: "Tulis catatan di atas, atau tambahkan alamat email atau nomor telepon, untuk mengirimnya.",
     privateNote: "Catatan dan kontak ini tetap tersimpan di perangkat ini. Tombol-tombol ini membuka draf di aplikasi email, WhatsApp, atau pesan milik Anda; tidak ada yang terkirim sebelum Anda mengirimnya.",
     ideasSubject: "Gagasan untuk Perayaan {name}",
     ideasIntro: "Sahabat-sahabat yang terkasih,\n\nBerikut beberapa gagasan dan topik musyawarah untuk Perayaan {name} ({date}):",

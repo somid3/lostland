@@ -124,6 +124,7 @@ export const tr: Dictionary = {
   feastPrep: {
     label: "Bir sonraki Ziyafette istişare edilecek fikirler:",
     feastOf: "{name} Ziyafeti",
+    whenOn: "{when}, {date}",
     openCards: "Ziyafet Kartlarını aç",
     notesPlaceholder: "Toplum için fikirler, istişare konuları, daha iyi yapabileceklerimiz…",
     startLabel: "Fikirler sizin başlatacağınız işler de olabilir",
@@ -152,7 +153,6 @@ export const tr: Dictionary = {
     whatsappOpen: "Kişiyi veya grubu orada seçin",
     textOpen: "Alıcıyı mesaj uygulamanızda seçin",
     requestHost: "Ziyafete ev sahipliği teklifi",
-    needNotes: "Göndermek için yukarıya birkaç not yazın ya da bir e-posta adresi veya telefon numarası ekleyin.",
     privateNote: "Notlarınız ve bu kişi bilgisi bu cihazda kalır. Düğmeler kendi e-posta, WhatsApp veya mesaj uygulamanızda bir taslak açar; siz göndermeden hiçbir şey gönderilmez.",
     ideasSubject: "{name} Ziyafeti için fikirler",
     ideasIntro: "Sevgili dostlar,\n\n{name} Ziyafeti ({date}) için bazı fikirler ve istişare konuları şunlar:",

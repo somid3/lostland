@@ -133,6 +133,7 @@ export const ar: Dictionary = {
     // native review: new wording, leads into the Feast's name below it
     label: "أفكار للمشورة في الضيافة القادمة:",
     feastOf: "ضيافة {name}",
+    whenOn: "{when}, {date}",
     openCards: "افتح بطاقات هذه الضيافة",
     notesPlaceholder: "أفكار للجامعة، مواضيع للمشورة، سبل للتحسين…",
     // native review: the info note, the contact and the send rows
@@ -162,7 +163,6 @@ export const ar: Dictionary = {
     whatsappOpen: "اختر شخصًا أو مجموعة هناك",
     textOpen: "اختر المستلم في تطبيق الرسائل لديك",
     requestHost: "طلب استضافة الضيافة",
-    needNotes: "اكتب بعض الملاحظات في الأعلى، أو أضف بريدًا إلكترونيًا أو رقم هاتف، لإرسالها.",
     privateNote: "تبقى ملاحظاتك وجهة الاتصال هذه على هذا الجهاز فقط. تفتح الأزرار مسودة في تطبيق البريد أو واتساب أو الرسائل الخاص بك؛ لا يُرسل شيء حتى ترسله أنت.",
     ideasSubject: "أفكار لضيافة {name}",
     ideasIntro: "الأحباء الأعزاء،\n\nهذه بعض الأفكار ومواضيع المشورة لضيافة {name} ({date}):",

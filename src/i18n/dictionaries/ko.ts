@@ -123,6 +123,7 @@ export const ko: Dictionary = {
   feastPrep: {
     label: "다음 모임에서 협의할 제안:",
     feastOf: "{name} 축제",
+    whenOn: "{when}, {date}",
     openCards: "이 축제의 카드 열기",
     notesPlaceholder: "공동체를 위한 아이디어, 협의할 주제, 더 나아질 방법…",
     startLabel: "내가 직접 시작할 일도 좋은 제안이에요",
@@ -151,7 +152,6 @@ export const ko: Dictionary = {
     whatsappOpen: "WhatsApp에서 사람이나 그룹 선택",
     textOpen: "메시지 앱에서 받는 사람 선택",
     requestHost: "축제를 열겠다고 신청하기",
-    needNotes: "위에 내용을 적거나, 이메일이나 전화번호를 추가하면 보낼 수 있어요.",
     privateNote: "메모와 연락처는 이 기기에만 저장돼요. 버튼을 누르면 내 메일, WhatsApp 또는 메시지 앱에 초안이 열리며, 직접 보내기 전에는 아무것도 전송되지 않아요.",
     ideasSubject: "{name} 축제를 위한 제안",
     ideasIntro: "사랑하는 벗들에게,\n\n{name} 축제({date})를 위한 제안과 협의 주제를 나눕니다.",

@@ -200,6 +200,8 @@ export interface Dictionary {
     label: string;
     /** "Feast of {name}" — the month name is never translated. */
     feastOf: string;
+    /** The line under the Feast's name: "In 5 days, on Thursday, December 31". */
+    whenOn: string;
     openCards: string;
     notesPlaceholder: string;
     /** The (i) above the notepad and the note it opens: ideas can be things
@@ -239,7 +241,6 @@ export interface Dictionary {
     textOpen: string;
     requestHost: string;
     /** Under the send buttons while they wait: notes, or someone to send to. */
-    needNotes: string;
     /** Says the notes and contact stay on this device and the buttons open a draft. */
     privateNote: string;
     /** Email drafts; {name} = month name, {date} = its first day. */

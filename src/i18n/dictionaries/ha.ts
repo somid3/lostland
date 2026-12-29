@@ -124,6 +124,7 @@ export const ha: Dictionary = {
   feastPrep: {
     label: "Ra’ayoyin da za a yi shawara a kai a gaba:",
     feastOf: "Liyafar {name}",
+    whenOn: "{when}, {date}",
     openCards: "Buɗe Katunan Liyafarta",
     notesPlaceholder: "Ra’ayoyi ga al’umma, batutuwan shawara, hanyoyin da za mu inganta…",
     startLabel: "Ra’ayoyi za su iya zama abubuwan da za ku fara",
@@ -152,7 +153,6 @@ export const ha: Dictionary = {
     whatsappOpen: "Zaɓi mutum ko rukuni a can",
     textOpen: "Zaɓi wanda za a tura wa a app ɗin saƙonninku",
     requestHost: "Nemi karɓar baƙuncin Liyafa",
-    needNotes: "Rubuta wani abu a sama, ko ku ƙara imel ko lambar waya, don tura shi.",
     privateNote: "Rubutunku da wannan bayanin tuntuɓa suna nan a wannan na’ura. Maɓallan suna buɗe daftarin saƙo ne a imel, WhatsApp ko app ɗin saƙonninku; ba abin da za a tura sai kun tura shi.",
     ideasSubject: "Ra’ayoyi don Liyafar {name}",
     ideasIntro: "Abokai masu daraja,\n\nGa wasu ra’ayoyi da batutuwan shawara don Liyafar {name} ({date}):",

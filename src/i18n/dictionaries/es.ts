@@ -128,6 +128,7 @@ export const es: Dictionary = {
     // native review: new wording, leads into the Feast's name below it
     label: "Ideas para consultar en la próxima:",
     feastOf: "Fiesta de {name}",
+    whenOn: "{when}, el {date}",
     openCards: "Abrir sus Cartas de la Fiesta",
     notesPlaceholder: "Ideas para la comunidad, temas de consulta, cosas que podríamos mejorar…",
     // native review: the info note, the contact and the send rows
@@ -157,7 +158,6 @@ export const es: Dictionary = {
     whatsappOpen: "Elige allí a una persona o un grupo",
     textOpen: "Elige el destinatario en tu aplicación de mensajes",
     requestHost: "Ofrecerme como anfitrión de la Fiesta",
-    needNotes: "Escribe algunas notas arriba, o añade un correo o un teléfono, para enviarlas.",
     privateNote: "Tus notas y este contacto se quedan en este dispositivo. Los botones abren un borrador en tu propia aplicación de correo, WhatsApp o mensajes; nada se envía hasta que tú lo envíes.",
     ideasSubject: "Ideas para la Fiesta de {name}",
     ideasIntro: "Queridos amigos:\n\nAquí tienen algunas ideas y temas de consulta para la Fiesta de {name} ({date}):",
