@@ -51,14 +51,31 @@ export const ICON = {
 
 type DailyDict = ReturnType<typeof getDictionary>['daily'];
 
-/** "Naw-Rúz", or "In 4 days: Naw-Rúz", or "In 4 days: …, and soon after …". */
-function holyLine(note: HolyNote, dict: DailyDict, locale: Locale): string {
-  const name = dict.holyDays[note.key];
-  if (!note.days) return name;
-  const when = formatInDays(locale, note.days);
-  if (!note.then) return dict.holySoon.replace('{when}', when).replace('{name}', name);
-  return dict.holySoonPair.replace('{when}', when).replace('{first}', name).replace('{second}', dict.holyDays[note.then]);
-}
+/** "In 4 days: Naw-Rúz" — a Holy Day still to come, on one line. */
+const holySoon = (key: HolyNote['key'], days: number, dict: DailyDict, locale: Locale): string =>
+  dict.holySoon.replace('{when}', formatInDays(locale, days)).replace('{name}', dict.holyDays[key]);
+
+/**
+ * The Holy Day reminder between the date and the day's texts: a gold diamond
+ * between two rules, when it is ("Today", "In 4 days"), its name, and under
+ * it the Holy Day that follows closely, if one does. During the Fast the name
+ * is the day of the Fast, and the line under it counts the days to Naw-Rúz.
+ */
+const HolyReminder = ({ note, fastDay, dict, locale }: { note: HolyNote | null; fastDay: number | null; dict: DailyDict; locale: Locale }) => {
+  if (!note && !fastDay) return null;
+  const when = fastDay || !note ? null : note.days ? formatInDays(locale, note.days) : dict.today;
+  const name = fastDay ? dict.fastDay.replace('{nth}', dict.ordinals[fastDay - 1]) : dict.holyDays[note!.key];
+  const after = !note ? null : fastDay ? holySoon(note.key, note.days, dict, locale) : note.then ? holySoon(note.then.key, note.then.days, dict, locale) : null;
+  return (
+    <div className={`daily-holy${note && !note.days && !fastDay ? ' is-today' : ''}`} role="note">
+      <span className="daily-holy-rule" aria-hidden="true" />
+      {when && <p className="daily-holy-when">{when}</p>}
+      <p className="daily-holy-name">{name}</p>
+      {after && <p className="daily-holy-after">{after}</p>}
+      <span className="daily-holy-rule daily-holy-rule--end" aria-hidden="true" />
+    </div>
+  );
+};
 
 /** "Paragraphs 3–4" — which part of the shown text a song sings, in the site's language. */
 function partLabel(part: SongPart, dict: DailyDict, locale: Locale): string {
@@ -284,7 +301,7 @@ export const Daily = (props: DailyProps) => {
         {/* the menu already names the section: the heading is for screen readers */}
         <h1 className="visually-hidden">{full.hub.dyTitle}</h1>
         <SectionInfo
-          className="daily-tagline is-above-scene"
+          className="daily-tagline"
           tagline={full.hub.dyDesc}
           label={dict.tips}
           title={dict.tipsTitle}
@@ -302,40 +319,8 @@ export const Daily = (props: DailyProps) => {
         />
       </header>
 
-      {/* the hero: this Bahá'í month's animated scene (the same art as its
-          Feast Cards deck — no figures, symbols or text), with no frame: it
-          melts into the page, the date stands beneath it and a day-browsing
-          arrow on either side. */}
+      {/* the date, with a day-browsing arrow on either side */}
       <div className="daily-hero">
-        <div className="daily-hero-scene">
-          {/* the day scene in light mode, the night scene in dark mode; when the
-              mode flips the other one fades in over it (Daily.styles.css) */}
-          {logic.scenes.map((scene) => (
-            // eslint-disable-next-line @next/next/no-img-element -- animated SVG
-            <img
-              key={scene.src}
-              className={`daily-hero-art${scene.on ? ' is-on' : ''}${scene.loaded ? ' is-loaded' : ''}`}
-              src={scene.src}
-              alt=""
-              aria-hidden="true"
-              data-mode={scene.mode}
-              onLoad={() => logic.sceneLoaded(scene.src)}
-            />
-          ))}
-          <canvas ref={logic.motionRef} className="daily-hero-fx" aria-hidden="true" />
-        </div>
-        {/* on a Holy Day, its name across the top of the scene */}
-        {logic.fastDay ? (
-          // during the Fast: which day of it, with Naw-Rúz's countdown beneath
-          <p className="daily-holyday daily-holyday--fast">
-            {dict.fastDay.replace('{nth}', dict.ordinals[logic.fastDay - 1])}
-            {logic.holyDay && <span className="daily-holyday-sub">{holyLine(logic.holyDay, dict, props.locale)}</span>}
-          </p>
-        ) : (
-          logic.holyDay && (
-            <p className={`daily-holyday${logic.holyDay.days ? ' is-coming' : ''}`}>{holyLine(logic.holyDay, dict, props.locale)}</p>
-          )
-        )}
         <div className="daily-dateline">
           <span className="daily-navs">
             <button type="button" className="daily-nav daily-nav--month" aria-label={dict.prevMonth} title={dict.prevMonth} onClick={logic.goPrevMonth}>
@@ -408,6 +393,9 @@ export const Daily = (props: DailyProps) => {
           </button>
         </div>
       </div>
+
+      {/* a Holy Day today or within ten days, and the days of the Fast */}
+      <HolyReminder note={logic.holyDay} fastDay={logic.fastDay} dict={dict} locale={props.locale} />
 
       {logic.pair ? (
         <>
