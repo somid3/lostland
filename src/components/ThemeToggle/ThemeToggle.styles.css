@@ -1,8 +1,19 @@
 /* ============================================================
-   ThemeToggle — the light / dark mode button. Quiet grayscale
-   chrome in the nav bar and the playbar; the icon shown follows
-   <html data-theme> (moon = "go dark", sun = "go light").
+   ThemeToggle — the light / dark mode switch in the nav bar.
+   The icon shows the mode on screen, from <html data-theme>:
+   a sun in light mode, a moon in dark mode.
+
+   <html data-theme-choice> is set only while the visitor's own
+   choice holds. Then the icon is filled (a little yellow in the
+   sun, a whiter moon) and the X beside it is shown; the X hands
+   the mode back to the time of day. With no choice the icon is
+   an outline and the X is gone.
    ============================================================ */
+.theme-switch {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+}
 .theme-toggle {
   appearance: none;
   cursor: pointer;
@@ -31,12 +42,76 @@
   width: 16px;
   height: 16px;
 }
-.theme-toggle .tt-sun {
-  display: none;
+.theme-toggle .tt-disc {
+  transition: fill var(--t-fast);
 }
-html[data-theme='dark'] .theme-toggle .tt-sun {
-  display: block;
+
+/* the icon is the mode on screen */
+.theme-toggle .tt-moon {
+  display: none;
 }
 html[data-theme='dark'] .theme-toggle .tt-moon {
+  display: block;
+}
+html[data-theme='dark'] .theme-toggle .tt-sun {
   display: none;
+}
+
+/* light mode, chosen: the sun's disc takes a little yellow */
+html[data-theme-choice='light'] .theme-toggle {
+  color: var(--ink-700);
+}
+html[data-theme-choice='light'] .theme-toggle .tt-disc {
+  fill: #ffd24a;
+}
+
+/* dark mode, chosen: the moon turns white against the bar */
+html[data-theme-choice='dark'] .theme-toggle {
+  color: var(--ink-900);
+}
+html[data-theme-choice='dark'] .theme-toggle .tt-disc {
+  fill: currentColor;
+}
+
+/* the X: back to the automatic mode. Only there while a choice holds; its
+   place is kept when it is hidden, so the switch never moves under a finger. */
+.theme-auto {
+  appearance: none;
+  cursor: pointer;
+  flex: none;
+  visibility: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 32px;
+  margin-inline-start: -3px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--ink-500);
+  transition: color var(--t-fast);
+}
+html[data-theme-choice] .theme-auto {
+  visibility: visible;
+}
+.theme-auto .ta-icon {
+  width: 9px;
+  height: 9px;
+  padding: 3.5px;
+  box-sizing: content-box;
+  border-radius: 50%;
+  transition: background var(--t-fast);
+}
+.theme-auto:hover {
+  color: var(--ink-900);
+}
+.theme-auto:hover .ta-icon {
+  background: var(--paper-100);
+}
+.theme-toggle:focus-visible,
+.theme-auto:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 1px;
+  border-radius: 50%;
 }

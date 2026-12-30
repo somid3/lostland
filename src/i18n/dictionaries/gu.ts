@@ -198,6 +198,7 @@ export const gu: Dictionary = {
     homeAria: 'હોમ — Lostland',
     sectionsAria: 'વિભાગો',
     themeToggle: 'લાઇટ અને ડાર્ક મોડ વચ્ચે બદલો',
+    themeAuto: 'ઑટોમેટિક મોડ પર પાછા જાઓ: તમારા ટાઇમ ઝોન મુજબ દિવસે લાઇટ, રાત્રે ડાર્ક',
   },
 
   /* The Meditation counter. */

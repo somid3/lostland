@@ -192,6 +192,7 @@ export const zh: Dictionary = {
     homeAria: '首页 — Lostland',
     sectionsAria: '栏目',
     themeToggle: '切换浅色与深色模式',
+    themeAuto: '恢复自动模式：按您所在时区，白天浅色，夜间深色',
   },
 
   counter: {

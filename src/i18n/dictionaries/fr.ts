@@ -193,6 +193,7 @@ export const fr: Dictionary = {
     homeAria: 'Accueil — Lostland',
     sectionsAria: 'Rubriques',
     themeToggle: 'Passer du mode clair au mode sombre, et inversement',
+    themeAuto: 'Revenir au mode automatique : clair le jour, sombre la nuit, selon votre fuseau horaire',
   },
 
   counter: {

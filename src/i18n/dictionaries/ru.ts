@@ -193,6 +193,7 @@ export const ru: Dictionary = {
     homeAria: 'Главная — Lostland',
     sectionsAria: 'Разделы',
     themeToggle: 'Переключить светлую и тёмную тему',
+    themeAuto: 'Вернуть автоматический режим: днём светлая тема, ночью тёмная, по вашему часовому поясу',
   },
 
   counter: {

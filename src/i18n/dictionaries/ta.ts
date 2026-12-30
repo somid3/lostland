@@ -198,6 +198,7 @@ export const ta: Dictionary = {
     homeAria: 'முகப்பு — Lostland',
     sectionsAria: 'பகுதிகள்',
     themeToggle: 'ஒளி, இருள் பயன்முறைகளுக்கு இடையே மாற்று',
+    themeAuto: 'தானியங்கு பயன்முறைக்குத் திரும்பு: உங்கள் நேர மண்டலத்தின்படி பகலில் ஒளி, இரவில் இருள்',
   },
 
   /* v4 FR-42..46 — the Transcendental counter. */

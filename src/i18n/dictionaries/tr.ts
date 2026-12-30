@@ -193,6 +193,7 @@ export const tr: Dictionary = {
     homeAria: 'Ana sayfa — Lostland',
     sectionsAria: 'Bölümler',
     themeToggle: 'Açık ve koyu görünüm arasında geçiş yap',
+    themeAuto: 'Otomatiğe dön: saat diliminize göre gündüz açık, gece koyu görünüm',
   },
 
   counter: {

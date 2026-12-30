@@ -202,6 +202,7 @@ export const sr: Dictionary = {
     homeAria: 'Početna — Lostland',
     sectionsAria: 'Odeljci',
     themeToggle: 'Prebaci između svetlog i tamnog režima',
+    themeAuto: 'Nazad na automatski režim: svetao danju, taman noću, prema vašoj vremenskoj zoni',
   },
 
   /* v4 FR-42..46 — brojač Transcendental (s poštovanjem). */

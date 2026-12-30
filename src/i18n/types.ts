@@ -307,6 +307,8 @@ export interface Dictionary {
     sectionsAria: string;
     /** aria-label of the light / dark mode button. */
     themeToggle: string;
+    /** Name and hover text of the X beside it: back to the automatic mode (light by day, dark at night, by the visitor's time zone). */
+    themeAuto: string;
   };
 
   /**

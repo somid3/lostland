@@ -73,7 +73,7 @@ export const SectionNav = ({ locale, active, variant }: SectionNavProps) => {
       {variant === 'full' ? linksRow : <span className="snav-mid snav-mid--min" />}
 
       <div className="snav-end">
-        <ThemeToggle label={dict.nav.themeToggle} />
+        <ThemeToggle label={dict.nav.themeToggle} autoLabel={dict.nav.themeAuto} />
         <LanguageSwitcher locale={locale} label={dict.gallery.langLabel} recentLabel={dict.gallery.langRecent} allLabel={dict.gallery.langAll} removeLabel={dict.music.removeFilter} />
       </div>
     </header>

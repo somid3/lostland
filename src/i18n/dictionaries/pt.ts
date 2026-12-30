@@ -202,6 +202,7 @@ export const pt: Dictionary = {
     homeAria: 'Início — Lostland',
     sectionsAria: 'Seções',
     themeToggle: 'Alternar entre modo claro e escuro',
+    themeAuto: 'Voltar ao modo automático: claro de dia e escuro à noite, conforme o seu fuso horário',
   },
 
   /* v4 FR-42..46 — o contador Transcendental (reverente). */

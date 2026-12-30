@@ -198,6 +198,7 @@ export const pa: Dictionary = {
     homeAria: 'ਮੁੱਖ ਪੰਨਾ — Lostland',
     sectionsAria: 'ਭਾਗ',
     themeToggle: 'ਲਾਈਟ ਅਤੇ ਡਾਰਕ ਮੋਡ ਵਿਚਕਾਰ ਬਦਲੋ',
+    themeAuto: 'ਆਟੋਮੈਟਿਕ ਮੋਡ ਤੇ ਵਾਪਸ ਜਾਓ: ਤੁਹਾਡੇ ਟਾਈਮ ਜ਼ੋਨ ਮੁਤਾਬਕ ਦਿਨੇ ਲਾਈਟ, ਰਾਤ ਨੂੰ ਡਾਰਕ',
   },
 
   /* ਧਿਆਨ ਦੀ ਗਿਣਤੀ। */

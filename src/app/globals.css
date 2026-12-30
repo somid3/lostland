@@ -104,7 +104,7 @@
 /* ---------------- dark mode ----------------
    The SAME grayscale system with paper and ink swapped: deep neutral
    papers, light inks. Set on <html data-theme> before first paint by the
-   inline script in the root layout (stored choice, else the OS setting)
+   inline script in the root layout (stored choice, else dark by night)
    and flipped by ThemeToggle. Deck art keeps its own colors; the
    reading-mode scrim stays dark in both themes. */
 html[data-theme='dark'] {

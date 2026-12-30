@@ -193,6 +193,7 @@ export const vi: Dictionary = {
     homeAria: 'Trang chủ — Lostland',
     sectionsAria: 'Các mục',
     themeToggle: 'Chuyển giữa chế độ sáng và tối',
+    themeAuto: 'Trở về chế độ tự động: sáng vào ban ngày, tối vào ban đêm, theo múi giờ của bạn',
   },
 
   counter: {

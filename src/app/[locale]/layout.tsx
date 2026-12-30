@@ -24,6 +24,7 @@ import { DictionaryProvider } from '@/components/DictionaryProvider';
 import { OfflineSupport } from '@/components/OfflineSupport';
 import { SiteFooter } from '@/components/SiteFooter';
 import { HIDDEN_TAGLINES_INIT } from '@/lib/hidden-taglines';
+import { THEME_INIT } from '@/lib/theme-auto';
 import '../globals.css';
 
 interface LocaleLayoutProps {
@@ -56,20 +57,14 @@ export const viewport: Viewport = {
   themeColor: '#0b0b0f',
 };
 
-/**
- * Light / dark mode, decided BEFORE first paint so the page never flashes
- * the wrong theme: the visitor's stored choice (ThemeToggle), else the OS
- * preference. Sets <html data-theme>; globals.css swaps the tokens.
- * Key must match THEME_STORAGE_KEY in ThemeToggle.logic.ts.
- */
-const THEME_INIT = `(function(){try{var t=localStorage.getItem('lostland:theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})()`;
-
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { code, dir } = getLocaleInfo((await params).locale);
   return (
     /* lang: the site's Chinese is in simplified characters, and saying so
        lets the browser pick a Chinese font over a Japanese one.
-       suppressHydrationWarning: data-theme is written by THEME_INIT, and
+       suppressHydrationWarning: data-theme and data-theme-choice are written by THEME_INIT
+       (lib/theme-auto: the visitor's choice, else light by day and dark by
+       night), and
        data-hidden-taglines by HIDDEN_TAGLINES_INIT */
     <html lang={code === ('zh' as string) ? 'zh-Hans' : code} dir={dir} suppressHydrationWarning>
       <head>

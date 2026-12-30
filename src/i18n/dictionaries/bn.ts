@@ -199,6 +199,7 @@ export const bn: Dictionary = {
     homeAria: 'হোম — Lostland',
     sectionsAria: 'বিভাগসমূহ',
     themeToggle: 'লাইট ও ডার্ক মোডের মধ্যে বদলান',
+    themeAuto: 'স্বয়ংক্রিয় মোডে ফিরুন: আপনার সময় অঞ্চল অনুযায়ী দিনে লাইট, রাতে ডার্ক',
   },
 
   /* v4 FR-42..46 — the Transcendental counter. */

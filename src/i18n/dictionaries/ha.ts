@@ -193,6 +193,7 @@ export const ha: Dictionary = {
     homeAria: 'Gida — Lostland',
     sectionsAria: 'Sassa',
     themeToggle: 'Sauya tsakanin yanayin haske da na duhu',
+    themeAuto: 'Koma zuwa na atomatik: haske da rana, duhu da dare, bisa yankin lokacinka',
   },
 
   counter: {
