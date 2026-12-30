@@ -46,6 +46,10 @@ A full build (no languages named) also writes `src/data/daily-languages.json`
 - Downloads go through `cached(file, url)` / `cachedText` (lib.mjs) into
   `.cache/daily-src/<code>/`, one request at a time.
 
+## Holding a language back
+
+When a publisher asks that its texts not be shown for now, add `paused: '<date and reason>'` to the reader's `language`. Readers skip it (`languages.mjs`), so it leaves the "Read in" menu and the data check, and a full build removes its year, index and sources. To take it down without a full build, also delete `public/data/daily/<code>/`, `scripts/daily/index/<code>.json`, `scripts/daily/sources/<code>.json` and its entries in `src/data/daily-languages.json` and `src/data/daily-alignment.json`. A visitor who had chosen it reads in the language a new visitor would. To bring it back, delete the `paused` line and run `npm run daily`.
+
 ## What a reader exports
 
 ```js

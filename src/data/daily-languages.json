@@ -309,49 +309,6 @@
   }
  },
  {
-  "code": "ro",
-  "name": "Română",
-  "dir": "ltr",
-  "credit": "rugaciuni-bahai",
-  "credits": {
-   "cuvintele-tainice": {
-    "name": "Cuvintele Tainice",
-    "publisher": "Editura Bahá’í",
-    "url": "https://bahai.org.ro/wp-content/uploads/2020/08/Cuvintele-Tainice.pdf",
-    "label": "bahai.org.ro",
-    "notice": "© Editura Bahá’í, 2000"
-   },
-   "rugaciuni-bahai": {
-    "name": "Rugăciuni Bahá’í",
-    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
-    "url": "https://bahai.org.ro/wp-content/uploads/2018/06/Rugaciuni_Bah%C3%A1%E2%80%99%C3%AD_Ebook.pdf",
-    "label": "bahai.org.ro",
-    "notice": "© 2011 Adunarea Spirituală Naţională a Bahá'ílor din România"
-   },
-   "rugaciuni-abdul-baha": {
-    "name": "Rugăciuni de ‘Abdu’l‑Bahá",
-    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
-    "url": "https://bahai.org.ro/wp-content/uploads/2021/11/Rugaciuni-de-%E2%80%98Abdu%E2%80%99l%E2%80%91Baha%CC%81_online.pdf",
-    "label": "bahai.org.ro",
-    "notice": "Copyright © Bahá’í International Community; © 2021 Adunarea Spirituală Naţională a Bahá’ílor din România"
-   },
-   "tabletele-lui-bahaullah": {
-    "name": "Tabletele lui Bahá’u’lláh",
-    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
-    "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele%E2%80%82lui%E2%80%82Baha%CC%81%E2%80%99u%E2%80%99lla%CC%81h.pdf",
-    "label": "bahai.org.ro",
-    "notice": "COPYRIGHT © ADUNAREA SPIRITUALĂ NAŢIONALĂ A BAHÁ’ÍLOR DIN ROMÂNIA, 2017"
-   },
-   "tabletele-planului-divin": {
-    "name": "Tabletele Planului Divin",
-    "publisher": "Adunarea Spirituală Naţională a Bahá’ílor din România",
-    "url": "https://bahai.org.ro/wp-content/uploads/2019/01/Tabletele-Planului-Divin.pdf",
-    "label": "bahai.org.ro",
-    "notice": "COPYRIGHT © ADUNAREA SPIRITUALĂ NAŢIONALĂ A BAHÁ’ÍLOR DIN ROMÂNIA, 2016"
-   }
-  }
- },
- {
   "code": "sk",
   "name": "Slovenčina",
   "dir": "ltr",
@@ -513,21 +470,6 @@
     "url": "https://www.bahai.bg/library",
     "label": "bahai.bg",
     "notice": "© 2008-2026 Национален духовен съвет на бахаите в България"
-   }
-  }
- },
- {
-  "code": "ru",
-  "name": "Русский",
-  "dir": "ltr",
-  "credit": "bahai-ru",
-  "credits": {
-   "bahai-ru": {
-    "name": "Библиотека Бахаи",
-    "publisher": "Община последователей веры Бахаи в России",
-    "url": "https://bahai.ru/library/",
-    "label": "bahai.ru",
-    "notice": "© 2026 Священные Писания Бахаи. Все права защищены."
    }
   }
  },

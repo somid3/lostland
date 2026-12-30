@@ -34,6 +34,7 @@ const ASN = 'Adunarea Spirituală Naţională a Bahá’ílor din România';
 
 export const language = {
   code: 'ro',
+  paused: '29 Dec 2026: the National Spiritual Assembly of the Bahá’ís of Romania asked that the Romanian texts not be shown, shared or kept in the public repository while it considers the request for permission',
   name: 'Română',
   dir: 'ltr',
   credit: 'rugaciuni-bahai',
