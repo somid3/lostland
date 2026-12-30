@@ -205,6 +205,7 @@ export const ar: Dictionary = {
     homeAria: 'الرئيسية — Lostland',
     sectionsAria: 'الأقسام',
     themeToggle: 'التبديل بين الوضع الفاتح والداكن',
+    themeAuto: 'العودة إلى الوضع التلقائي: فاتح نهارًا وداكن ليلًا حسب منطقتك الزمنية',
   },
 
   /* v4 FR-42..46 — عدّاد Transcendental (بكل توقير؛ counter-spec §5). */

@@ -5,8 +5,9 @@
  *
  * The mode is whatever <html data-theme> says at that moment. The root
  * layout's inline script writes it before first paint (the visitor's choice
- * from ThemeToggle, else the OS setting) and ThemeToggle keeps it current,
- * so it covers an explicit choice and the system setting alike. The colours
+ * from ThemeToggle, else light by day and dark by night, lib/theme-auto) and
+ * ThemeToggle keeps it current, so it covers an explicit choice and the
+ * automatic mode alike. The colours
  * are the site's own tokens (globals.css), read live from the page, so a
  * shared card is drawn in exactly the paper and ink the visitor sees.
  *

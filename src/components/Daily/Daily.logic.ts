@@ -33,8 +33,6 @@ import { musicSongIds } from '@/lib/music-match';
 import type { SongMatch } from '@/lib/daily-texts';
 import { INITIAL_STYLE, initialStyleFrom, tintFor } from '@/lib/initials';
 import type { InitialStyle } from '@/lib/initials';
-import { playSceneMotion } from '@/lib/scene-motion';
-import { currentSceneMode, sceneArt, useSceneMode, type SceneMode } from '@/lib/scene-mode';
 import type { ShareContent } from '@/lib/share-card';
 import type { BahaiDay, DailyDay, DailyFile, DailyPair, DailyProps, DailyText, PrayerLength } from './Daily.types';
 
@@ -58,23 +56,14 @@ export interface DailyLogic {
   state: DailyState;
   /** "7 Qawl 183 B.E." / "Ayyám-i-Há 2 · 183 B.E." — names never translate. */
   bahaiLabel: string | null;
-  /** The Holy Day the shown day is, or the next one within ten days
-      (with a second that follows it closely). */
+  /** The Holy Day the shown day is, or the next one within ten days,
+      and a second one when it follows within ten days more. */
   holyDay: HolyNote | null;
   /** During the Fast ('Alá, month 19): which day of it, 1–19. */
   fastDay: number | null;
-  /** The current month's animated cover scene (Feast Cards art), once known. */
+  /** The current month's cover scene (Feast Cards art), once known: the
+      picture behind a shared quote or prayer. The page itself shows none. */
   art: string | null;
-  /** The canvas over the scene that carries the month's moving layer. */
-  motionRef: React.RefObject<HTMLCanvasElement | null>;
-  /**
-   * The hero's pictures: the scene for the mode on screen (day in light
-   * mode, night in dark mode) and, once the page has settled or the mode
-   * has flipped, the other one beneath it, so a switch can cross-fade.
-   */
-  scenes: { mode: SceneMode; src: string; on: boolean; loaded: boolean }[];
-  /** A hero picture has finished loading. */
-  sceneLoaded: (src: string) => void;
   /** Day browsing: 0 = today, −1 = yesterday … */
   offset: number;
   goPrev: () => void;
@@ -178,8 +167,9 @@ function artFor(date: BahaiDay): string | null {
 
 /** How many days ahead a coming Holy Day is announced. */
 const HOLY_AHEAD = 10;
-/** A Holy Day today (days 0) or in `days` days, and maybe one soon after it. */
-export type HolyNote = { key: HolyDayKey; days: number; then?: HolyDayKey };
+/** A Holy Day today (days 0) or in `days` days, and maybe the one after it,
+    with its own count of days from the shown day. */
+export type HolyNote = { key: HolyDayKey; days: number; then?: { key: HolyDayKey; days: number } };
 
 function labelFor(date: BahaiDay): string {
   // Non-breaking spaces keep each half whole: a narrow screen breaks the line
@@ -355,22 +345,21 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   const bahaiLabel = ready ? labelFor(ready.date) : null;
   const holyDay = useMemo<HolyNote | null>(() => {
     if (!ready) return null;
-    const now = holyDayFor(ready.date);
-    if (now) return { key: now, days: 0 };
     const base = new Date();
     base.setDate(base.getDate() + offset);
     const holyIn = (n: number) => {
+      if (!n) return holyDayFor(ready.date);
       const when = new Date(base);
       when.setDate(when.getDate() + n);
       const date = bahaiDayForDate(when);
       return date ? holyDayFor(date) : null;
     };
-    for (let n = 1; n <= HOLY_AHEAD; n++) {
+    for (let n = 0; n <= HOLY_AHEAD; n++) {
       const key = holyIn(n);
       if (!key) continue;
       for (let m = n + 1; m <= n + HOLY_AHEAD; m++) {
         const then = holyIn(m);
-        if (then) return { key, days: n, then };
+        if (then) return { key, days: n, then: { key: then, days: m } };
       }
       return { key, days: n };
     }
@@ -378,41 +367,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   }, [ready, offset]);
   const fastDay = ready?.date.month === 19 ? ready.date.day : null;
   const art = ready ? artFor(ready.date) : null;
-
-  /* ---- the scene by day or by night, following light / dark mode (lib/scene-mode.ts) ---- */
-  const sceneMode = useSceneMode();
-  // the other mode's picture waits until this one is shown and the page is idle,
-  // or until the visitor flips the mode (then it is needed at once)
-  const [bothModes, setBothModes] = useState(false);
-  const [modeSeen, setModeSeen] = useState(sceneMode);
-  if (modeSeen !== sceneMode) {
-    setModeSeen(sceneMode);
-    setBothModes(true);
-  }
-  const [loadedScenes, setLoadedScenes] = useState<string[]>([]);
-  const sceneLoaded = useCallback((src: string) => {
-    setLoadedScenes((list) => (list.includes(src) ? list : [...list, src]));
-    const later = window.requestIdleCallback ?? ((fn: () => void) => window.setTimeout(fn, 1500));
-    later(() => setBothModes(true));
-  }, []);
-  // the half-speed copy of the scene (scripts/build-slow-scenes.mjs)
-  const slowArt = art ? art.replace('/decks/', '/decks/slow/') : null;
-  const scenes = slowArt
-    ? (['day', 'night'] as const)
-        .filter((mode) => mode === sceneMode || bothModes)
-        .map((mode) => {
-          const src = sceneArt(slowArt, mode);
-          return { mode, src, on: mode === sceneMode, loaded: loadedScenes.includes(src) };
-        })
-    : [];
-
-  /* ---- the month's moving layer over the scene (lib/scene-motion.ts) ---- */
-  const motionRef = useRef<HTMLCanvasElement | null>(null);
-  useEffect(() => {
-    if (!art || !motionRef.current) return;
-    // the day and night layers cross-fade with the pictures when the mode flips
-    return playSceneMotion(motionRef.current, art, undefined, () => currentSceneMode() === 'night');
-  }, [art]);
 
   /* ---- text size (remembered on this device) ---- */
   useEffect(() => {
@@ -564,9 +518,6 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     holyDay,
     fastDay,
     art,
-    motionRef,
-    scenes,
-    sceneLoaded,
     offset,
     goPrev: () => browse((o) => o - 1),
     goNext: () => browse((o) => o + 1),

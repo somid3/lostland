@@ -193,6 +193,7 @@ export const fil: Dictionary = {
     homeAria: 'Home — Lostland',
     sectionsAria: 'Mga seksyon',
     themeToggle: 'Magpalit sa light o dark mode',
+    themeAuto: 'Bumalik sa awtomatiko: light sa araw, dark sa gabi, ayon sa time zone mo',
   },
 
   counter: {

@@ -198,6 +198,7 @@ export const it: Dictionary = {
     homeAria: 'Home — Lostland',
     sectionsAria: 'Sezioni',
     themeToggle: 'Passa dal tema chiaro a quello scuro',
+    themeAuto: 'Torna al tema automatico: chiaro di giorno, scuro di notte, secondo il tuo fuso orario',
   },
 
   /* v4 FR-42..46 — the Meditation counter. */

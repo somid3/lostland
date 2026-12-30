@@ -203,6 +203,7 @@ export const fa: Dictionary = {
     homeAria: 'خانه — Lostland',
     sectionsAria: 'بخش‌ها',
     themeToggle: 'جابه‌جایی بین حالت روشن و تیره',
+    themeAuto: 'بازگشت به حالت خودکار: روشن در روز و تیره در شب، بر اساس منطقهٔ زمانی شما',
   },
 
   /* v4 FR-42..46 — شمارگر Transcendental (با احترام؛ counter-spec §5). */

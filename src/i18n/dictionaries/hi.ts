@@ -202,6 +202,7 @@ export const hi: Dictionary = {
     homeAria: 'होम — Lostland',
     sectionsAria: 'खंड',
     themeToggle: 'लाइट और डार्क मोड के बीच बदलें',
+    themeAuto: 'स्वचालित मोड पर लौटें: आपके समय क्षेत्र के अनुसार दिन में लाइट, रात में डार्क',
   },
 
   /* v4 FR-42..46 — Transcendental गणक (श्रद्धापूर्ण; counter-spec §5)। */

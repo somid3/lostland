@@ -15,8 +15,12 @@
   position: relative;
   z-index: 60;
   display: flex;
+  /* wraps instead of ever running wider than the page; which part moves to
+     the second row, and when, is set under "one row or two" below */
+  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: center;
-  gap: 18px;
+  gap: 4px 18px;
   max-width: 1180px;
   margin: 0 auto;
   padding: 14px 24px;
@@ -98,11 +102,12 @@
   inset-inline-end: auto;
 }
 
-/* --min: the counter's especially quiet nav (FR-41.3). The wordmark is
-   the single home affordance; the empty middle keeps the switcher at the
-   end; the hairline vanishes so the bar melts into the sanctuary field. */
+/* --min: the especially quiet nav (FR-41.3). The wordmark is the single
+   home affordance; the bar's own space-between keeps the switcher at the
+   end, so the empty middle takes no room; the hairline vanishes so the bar
+   melts into the page. */
 .snav-mid--min {
-  flex: 1;
+  display: none;
 }
 .section-nav--min {
   border-bottom-color: transparent;
@@ -119,7 +124,7 @@
 
 @media (max-width: 639px) {
   .section-nav {
-    gap: 10px;
+    gap: 4px 10px;
     padding: 12px 16px;
   }
   .snav-mark {
@@ -138,7 +143,7 @@
    section links + the switcher share one uncrowded, unclipped bar. */
 @media (max-width: 479px) {
   .section-nav {
-    gap: 6px;
+    gap: 4px 6px;
     padding: 10px 12px;
   }
   .snav-mark {
@@ -153,24 +158,79 @@
   }
 }
 
-/* below 600px the four section links no longer fit beside the wordmark
-   and switcher (the bar needs up to ~570px, with "Português"): the links
-   take their own centred second row */
-@media (max-width: 599px) {
-  .section-nav {
-    flex-wrap: wrap;
-  }
-  .section-nav .snav-end {
-    margin-inline-start: auto;
-  }
+/* In the bar, a row of links wider than the bar scrolls by itself instead
+   of widening the page (Russian on a phone). The 4px of padding keeps the
+   links' focus rings from being cut by that scrolling box, and the negative
+   margin gives the room back, so nothing moves. The bar's space-between
+   centres the row between wordmark and switcher; on a row of its own, the
+   auto margins on the first and last link centre the links, and give way
+   when the row scrolls (a centred flex row would lose its start). */
+.section-nav > .snav-mid {
+  max-width: calc(100% + 8px);
+  padding: 4px;
+  margin: -4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.section-nav > .snav-mid::-webkit-scrollbar {
+  display: none;
+}
+.section-nav > .snav-mid > .snav-link:first-child {
+  margin-inline-start: auto;
+}
+.section-nav > .snav-mid > .snav-link:last-child {
+  margin-inline-end: auto;
+}
+
+/* ---------------- one row or two ----------------
+   Where the wordmark, the four section links, the light / dark switch
+   (with its X) and the language menu don't fit on one row, the links take
+   their own centred second row and the rest stays on the first.
+
+   How wide one row is depends on the language. Measured at the bar's full
+   spacing (macOS system fonts, the X counted), it needs:
+
+     534–594px  ko zh ur hi gu ar fa bn pa mr
+     634–645px  en ja vi
+     666–688px  te ta de sr
+     713–732px  pt tr es it sw
+     742–786px  id fr ha fil
+     868px      ru
+
+   Each group moves to two rows about 7% before that, because the system
+   font differs from one device to the next. A new language or a longer
+   label belongs in the group that fits its width (measure .section-nav:
+   wordmark + links + end + two gaps + padding). If one is ever missed, the
+   bar still wraps by itself (flex-wrap above): the switch and the language
+   menu drop to a second row, and the page never scrolls sideways. */
+@media (max-width: 699px) {
   .section-nav > .snav-mid {
     order: 3;
-    flex-basis: 100%;
-    justify-content: center;
-    margin-top: 4px;
+    flex-basis: calc(100% + 8px);
   }
-  .section-nav > .snav-mid--min {
-    display: none;
+}
+@media (max-width: 749px) {
+  .section-nav:is(:lang(te), :lang(ta), :lang(de), :lang(sr)) > .snav-mid {
+    order: 3;
+    flex-basis: calc(100% + 8px);
+  }
+}
+@media (max-width: 789px) {
+  .section-nav:is(:lang(pt), :lang(tr), :lang(es), :lang(it), :lang(sw)) > .snav-mid {
+    order: 3;
+    flex-basis: calc(100% + 8px);
+  }
+}
+@media (max-width: 849px) {
+  .section-nav:is(:lang(id), :lang(fr), :lang(ha), :lang(fil)) > .snav-mid {
+    order: 3;
+    flex-basis: calc(100% + 8px);
+  }
+}
+@media (max-width: 939px) {
+  .section-nav:lang(ru) > .snav-mid {
+    order: 3;
+    flex-basis: calc(100% + 8px);
   }
 }
 
@@ -181,18 +241,11 @@
   }
 }
 
-/* five section links on the narrowest phones: slimmer pills, and if a long
-   translation still doesn't fit, the row scrolls on its own instead of
-   widening the page */
+/* the narrowest phones: slimmer pills still, with no gap between them (a
+   row that still doesn't fit scrolls: see .section-nav > .snav-mid above) */
 @media (max-width: 399px) {
   .section-nav > .snav-mid {
     gap: 0;
-    max-width: 100%;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .section-nav > .snav-mid::-webkit-scrollbar {
-    display: none;
   }
   .snav-link {
     padding-inline: 7px;

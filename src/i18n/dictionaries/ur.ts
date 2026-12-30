@@ -193,6 +193,7 @@ export const ur: Dictionary = {
     homeAria: 'سرورق — Lostland',
     sectionsAria: 'حصے',
     themeToggle: 'روشن اور تاریک انداز کے درمیان بدلیں',
+    themeAuto: 'خودکار انداز پر واپس جائیں: آپ کے ٹائم زون کے مطابق دن میں روشن، رات میں تاریک',
   },
 
   counter: {

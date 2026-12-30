@@ -193,6 +193,7 @@ export const id: Dictionary = {
     homeAria: 'Beranda — Lostland',
     sectionsAria: 'Bagian',
     themeToggle: 'Beralih antara mode terang dan gelap',
+    themeAuto: 'Kembali ke mode otomatis: terang di siang hari, gelap di malam hari, sesuai zona waktu Anda',
   },
 
   counter: {

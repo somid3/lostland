@@ -192,6 +192,7 @@ export const ko: Dictionary = {
     homeAria: '홈 — Lostland',
     sectionsAria: '섹션',
     themeToggle: '밝은 화면과 어두운 화면 전환',
+    themeAuto: '자동으로 돌아가기: 사용자의 시간대에 맞춰 낮에는 밝은 화면, 밤에는 어두운 화면',
   },
 
   counter: {

@@ -193,6 +193,7 @@ export const ja: Dictionary = {
     homeAria: 'ホーム — Lostland',
     sectionsAria: 'コーナー',
     themeToggle: 'ライトモードとダークモードを切り替える',
+    themeAuto: '自動に戻す：お使いのタイムゾーンに合わせて、昼はライト、夜はダーク',
   },
 
   counter: {

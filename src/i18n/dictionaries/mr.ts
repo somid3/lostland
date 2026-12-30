@@ -199,6 +199,7 @@ export const mr: Dictionary = {
     homeAria: 'मुख्यपृष्ठ — Lostland',
     sectionsAria: 'विभाग',
     themeToggle: 'लाइट आणि डार्क मोड बदला',
+    themeAuto: 'स्वयंचलित मोडवर परत जा: तुमच्या टाइम झोननुसार दिवसा लाइट, रात्री डार्क',
   },
 
   /* v4 FR-42..46 — ध्यान गणक. */

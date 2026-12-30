@@ -200,6 +200,7 @@ export const en: Dictionary = {
     homeAria: 'Home — Lostland',
     sectionsAria: 'Sections',
     themeToggle: 'Switch between light and dark mode',
+    themeAuto: 'Back to automatic: light by day, dark at night in your time zone',
   },
 
   /* v4 FR-42..46 — the Transcendental counter (reverent; see counter-spec). */

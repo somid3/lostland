@@ -193,6 +193,7 @@ export const sw: Dictionary = {
     homeAria: 'Mwanzo — Lostland',
     sectionsAria: 'Sehemu',
     themeToggle: 'Badili kati ya hali ya mwanga na ya giza',
+    themeAuto: 'Rudi kwenye hali ya kiotomatiki: mwanga mchana, giza usiku, kulingana na saa za eneo lako',
   },
 
   counter: {

@@ -193,6 +193,7 @@ export const de: Dictionary = {
     homeAria: 'Startseite — Lostland',
     sectionsAria: 'Bereiche',
     themeToggle: 'Zwischen hellem und dunklem Modus wechseln',
+    themeAuto: 'Zurück zur Automatik: tagsüber hell, nachts dunkel, nach Ihrer Zeitzone',
   },
 
   counter: {
