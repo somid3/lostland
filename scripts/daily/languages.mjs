@@ -5,6 +5,11 @@
  * language is adding its reader: no list to edit. A full build writes the
  * list the page uses, src/data/daily-languages.json.
  *
+ * A reader whose `language` has `paused` (the reason, with its date) is
+ * left out everywhere: its publisher has asked that its texts not be shown
+ * or kept in the repository for now. Its reader stays, so the language
+ * comes back by deleting that line and running a full build.
+ *
  * Menu order: English first (the fallback), then by each language's own
  * name, as a neutral collation sorts them (Latin, Greek, Cyrillic,
  * Armenian, Arabic, Indic, Thai, Ethiopic, Hangul, Han…).
@@ -33,6 +38,8 @@ export async function readers({ only = [] } = {}) {
     if (only.length && code !== 'en' && !only.includes(code)) continue;
     const mod = await import(pathToFileURL(path.join(DIR, file)).href);
     if (!mod.language) continue; // a helper named like a language (lib, …)
+    // a publisher has asked for its texts to be held back: no year is built, and a full build removes the one there was
+    if (mod.language.paused) continue;
     if (mod.language.code !== code) throw new Error(`${file}: its language says code "${mod.language.code}"`);
     out.push({ ...mod.language, load: mod.load });
   }

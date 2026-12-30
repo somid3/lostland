@@ -17,6 +17,7 @@ import { sameAsNumbered } from './shared.mjs';
 
 export const language = {
   code: 'ru',
+  paused: '30 Dec 2026: the National Spiritual Assembly of the Bahá’ís of Russia asked that the Russian texts not be shared until it has replied to the request for permission',
   name: 'Русский',
   dir: 'ltr',
   credit: 'bahai-ru',
