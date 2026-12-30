@@ -274,14 +274,26 @@ const TextCard = ({ kind, label, text, logic, dict, locale }: CardProps) => {
         },
         ...(credit
           ? [
-              {
-                key: 'notice',
-                note: (
-                  <bdi lang={lang} dir={dir}>
-                    {credit.notice}
-                  </bdi>
-                ),
-              },
+              // a source that asks for its address with the copyright line
+              // (Ukrainian) gets it there, linked and written out
+              credit.noticeUrl
+                ? {
+                    key: 'notice',
+                    lead: (
+                      <bdi lang={lang} dir={dir}>
+                        {credit.notice}
+                      </bdi>
+                    ),
+                    url: credit.noticeUrl,
+                  }
+                : {
+                    key: 'notice',
+                    note: (
+                      <bdi lang={lang} dir={dir}>
+                        {credit.notice}
+                      </bdi>
+                    ),
+                  },
             ]
           : []),
       ]}

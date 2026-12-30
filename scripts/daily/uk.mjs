@@ -30,6 +30,8 @@ export const language = {
       url: 'https://bahai.ua/writings-ua/',
       label: 'bahai.ua',
       notice: '2026 © Національні Духовні Збори Бахаї України',
+      // the address goes with the copyright line itself, in a text's (i)
+      noticeUrl: 'https://bahai.ua/writings-ua/',
     },
   },
 };

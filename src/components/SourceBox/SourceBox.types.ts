@@ -5,6 +5,8 @@ export interface SourceRow {
   key: string;
   /** What this source gives (Music: "Plays"), or the work itself (Daily, Themes). */
   uses?: ReactNode;
+  /** Quiet words before the link (Daily: a copyright line that carries an address). */
+  lead?: ReactNode;
   url?: string;
   /** The link's text; the address, shortened, when not given. */
   shown?: ReactNode;

@@ -31,6 +31,8 @@ export interface DailyCredit {
   label: string;
   /** The copyright line, as the source gives it. */
   notice: string;
+  /** An address shown, linked, beside the copyright line in a text's (i) (Ukrainian: bahai.ua/writings-ua/). */
+  noticeUrl?: string;
 }
 
 export interface DailyLanguage {
