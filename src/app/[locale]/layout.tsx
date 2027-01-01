@@ -18,6 +18,7 @@
  */
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
+import { Analytics } from '@vercel/analytics/next';
 import { LOCALES, getLocaleInfo, isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/server-dictionary';
 import { DictionaryProvider } from '@/components/DictionaryProvider';
@@ -80,6 +81,9 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
           <SiteFooter locale={code} />
         </DictionaryProvider>
         <OfflineSupport />
+        {/* counts visits without cookies (Vercel Web Analytics); only in
+            builds made on Vercel, so a copy hosted elsewhere loads nothing */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   );
