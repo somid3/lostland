@@ -52,6 +52,7 @@ Lostland needs a host that runs Next.js as a Node.js server: a small proxy (`src
 1. Fork https://github.com/somid3/lostland on GitHub, or push your copy to a repository of your own.
 2. In Vercel, choose **Add New → Project** and import that repository. Vercel recognises Next.js; keep the default settings.
 3. Deploy. Each push to the main branch deploys again.
+4. Optional: to count visits, enable **Analytics** for the project in Vercel, then deploy again. It uses no cookies, and builds made anywhere else leave it out.
 
 **Any other server**
 
