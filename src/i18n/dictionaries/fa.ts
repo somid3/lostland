@@ -77,6 +77,8 @@ export const fa: Dictionary = {
     stopListening: "توقف",
     smallerText: "متن کوچک‌تر",
     largerText: "متن بزرگ‌تر",
+    hideFriends: "پنهان کردن حیوانات",
+    showFriends: "نمایش حیوانات",
     saved: "ذخیره‌ها",
     savedEmpty: "هنوز چیزی ذخیره نشده است. بخشی از یک بیان یا مناجات را انتخاب کنید، یا نشانک روی کارت را لمس کنید.",
     remove: "حذف",

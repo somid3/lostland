@@ -72,6 +72,8 @@ export const ur: Dictionary = {
     stopListening: "روکیں",
     smallerText: "چھوٹا متن",
     largerText: "بڑا متن",
+    hideFriends: "جانور چھپائیں",
+    showFriends: "جانور دکھائیں",
     saved: "محفوظ شدہ",
     savedEmpty: "ابھی کچھ محفوظ نہیں کیا گیا۔ کسی بیان یا مناجات کے چند الفاظ منتخب کیجیے، یا کارڈ پر بک مارک دبائیے۔",
     remove: "ہٹائیں",

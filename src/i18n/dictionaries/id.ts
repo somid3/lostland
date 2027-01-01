@@ -72,6 +72,8 @@ export const id: Dictionary = {
     stopListening: "Berhenti",
     smallerText: "Perkecil teks",
     largerText: "Perbesar teks",
+    hideFriends: "Sembunyikan hewan",
+    showFriends: "Tampilkan hewan",
     saved: "Tersimpan",
     savedEmpty: "Belum ada yang tersimpan. Pilih beberapa kata dalam kutipan atau doa, atau ketuk penanda pada sebuah kartu.",
     remove: "Hapus",

@@ -74,6 +74,8 @@ export const it: Dictionary = {
     stopListening: "Ferma",
     smallerText: "Testo più piccolo",
     largerText: "Testo più grande",
+    hideFriends: "Nascondi gli animali",
+    showFriends: "Mostra gli animali",
     saved: "Salvati",
     savedEmpty: "Non hai ancora salvato nulla. Seleziona alcune parole di una citazione o di una preghiera, oppure tocca il segnalibro su un riquadro.",
     remove: "Rimuovi",

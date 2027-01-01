@@ -26,8 +26,9 @@ All pages live under `src/app/[locale]/`, and paths are built in `src/lib/routes
   service worker (`public/sw.js`) only runs in production.
 - Checks to run before committing: `npx tsc --noEmit`, `npm run lint`,
   `npm run validate:i18n`, `npm run test:calendar`. Run `npm run validate:daily` when
-  Daily data or `src/data/daily-*` changes, and `npm run validate:world` when
-  `src/data/world/` changes. There is no unit-test framework.
+  Daily data or `src/data/daily-*` changes, `npm run daily:friends -- --check` when
+  Daily's animals change, and `npm run validate:world` when `src/data/world/` changes.
+  There is no unit-test framework.
 
 ## Conventions
 
@@ -63,9 +64,16 @@ All pages live under `src/app/[locale]/`, and paths are built in `src/lib/routes
   ones with stale prefixes: `ff-locale`, `ff-transcendental-settings`,
   `ff-transcendental-count`, `feast-fury:practice-history`, `feast-fury:enlarge-seen`,
   `lostland:theme`, `lostland:bookmarks`, `lostland:daily-lang`,
-  `lostland:world-program`, `lostland:hidden-taglines`, and the IndexedDB database
+  `lostland:world-program`, `lostland:hidden-taglines`, `lostland:daily-friends`, and the IndexedDB database
   `lostland-journal`. To change a
   key's format, migrate from the old key, as `world-program.ts` does.
+- **Daily's animals** (`src/components/DailyFriends/`, drawings in `src/lib/daily-friends/`):
+  one or two small animals stand on the quote, in a different scene every day of the
+  Bahá'í year. `npm run daily:friends` deals the days into `src/data/daily-friends.json`;
+  Holy Days, the Fast and Ayyám-i-Há are set by hand in `scripts/deal-daily-friends.mjs`.
+  No scene shows the Báb or Bahá'u'lláh, the three days of mourning stay quiet, and
+  nobody eats or drinks in the Fast. They are decoration: no text, hidden from screen
+  readers, at rest for people who ask for less motion, and the paw puts them away.
 - **Old names**: the Meditation counter's component is still `TranscendentalCounter`,
   and the package is still named `feast-fury`.
 - **Generated art**: deck covers and month scenes come from `npm run covers:svg`, then

@@ -22,11 +22,14 @@ import type { DailyCredit, DailyLanguage } from '@/data/daily-languages';
 import { FEAST_DECKS } from '@/data/feast-decks';
 import { intlLocale } from '@/i18n/format';
 import { bahaiDayForDate, feastStartDate } from '@/lib/bahai-calendar.mjs';
+import { friendsFor } from '@/lib/daily-friends/year.mjs';
+import { showFriends, useFriendsShown } from '@/lib/friends-shown';
 import { holyDayFor } from '@/lib/holy-days.mjs';
 import type { HolyDayKey } from '@/lib/holy-days.mjs';
 import type { NewBookmark } from '@/lib/bookmarks';
 import { dailyFileUrl, defaultReadingLanguage, forgetReadingLanguage, readingLanguage, saveReadingLanguage, startRecentReadingLanguages } from '@/lib/daily-reading';
 import { splitByRecent, useRecentLanguages } from '@/lib/recent-languages';
+import type { DayFriends } from '@/components/DailyFriends/DailyFriends.types';
 import type { LanguageMenuEntry } from '@/components/LanguageMenu';
 import { songsFor } from '@/lib/daily-texts';
 import { musicSongIds } from '@/lib/music-match';
@@ -91,6 +94,11 @@ export interface DailyLogic {
   size: number;
   smaller: () => void;
   larger: () => void;
+  /** The animals standing on the day's quote, whether the visitor wants
+      them, and the paw that changes it. */
+  friends: DayFriends | null;
+  friendsShown: boolean;
+  toggleFriends: () => void;
   /** The songs of the card's text (its own language first), if any. */
   songFor: (kind: Kind) => SongMatch[] | null;
   /** Paragraphs of the card's text a song sings (0-based): the ♪ lights them. */
@@ -367,6 +375,10 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
   }, [ready, offset]);
   const fastDay = ready?.date.month === 19 ? ready.date.day : null;
   const art = ready ? artFor(ready.date) : null;
+  // by the date's parts, so another reading language does not start the scene again
+  const { bahaiYear, month = null, day: dayNo } = ready?.date ?? {};
+  const friends = useMemo(() => (bahaiYear && dayNo ? friendsFor({ bahaiYear, month, day: dayNo }) : null), [bahaiYear, month, dayNo]);
+  const friendsShown = useFriendsShown();
 
   /* ---- text size (remembered on this device) ---- */
   useEffect(() => {
@@ -532,6 +544,9 @@ export function useDailyLogic({ locale }: DailyProps): DailyLogic {
     size,
     smaller: () => resize(-1),
     larger: () => resize(1),
+    friends,
+    friendsShown,
+    toggleFriends: () => showFriends(!friendsShown),
     pair: ready?.pair ?? null,
     prayerLength: hasLengths ? prayerLength : null,
     setPrayerLength: (length) => {

@@ -74,6 +74,8 @@ export const gu: Dictionary = {
     stopListening: "બંધ કરો",
     smallerText: "નાનું લખાણ",
     largerText: "મોટું લખાણ",
+    hideFriends: "પ્રાણીઓ છુપાવો",
+    showFriends: "પ્રાણીઓ બતાવો",
     saved: "સાચવેલું",
     savedEmpty: "હજી કંઈ સાચવ્યું નથી. કોઈ અવતરણ કે પ્રાર્થનામાંથી થોડા શબ્દો પસંદ કરો, અથવા કાર્ડ પરના બુકમાર્ક પર ટૅપ કરો.",
     remove: "દૂર કરો",

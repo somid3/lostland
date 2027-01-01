@@ -75,6 +75,8 @@ export const mr: Dictionary = {
     stopListening: "थांबवा",
     smallerText: "अक्षरे लहान करा",
     largerText: "अक्षरे मोठी करा",
+    hideFriends: "प्राणी लपवा",
+    showFriends: "प्राणी दाखवा",
     saved: "जतन केलेले",
     savedEmpty: "अजून काहीही जतन केलेले नाही. एखाद्या वचनातील किंवा प्रार्थनेतील काही शब्द निवडा, किंवा कार्डावरील बुकमार्कवर टॅप करा.",
     remove: "काढून टाका",

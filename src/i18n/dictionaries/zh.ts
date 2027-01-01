@@ -71,6 +71,8 @@ export const zh: Dictionary = {
     stopListening: '停止',
     smallerText: '缩小字号',
     largerText: '放大字号',
+    hideFriends: '隐藏小动物',
+    showFriends: '显示小动物',
     saved: '收藏',
     savedEmpty: '还没有收藏任何内容。请在引文或祷文中选取一些文字，或点按卡片上的书签。',
     remove: '移除',

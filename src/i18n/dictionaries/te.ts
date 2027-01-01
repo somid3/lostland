@@ -74,6 +74,8 @@ export const te: Dictionary = {
     stopListening: "ఆపండి",
     smallerText: "చిన్న అక్షరాలు",
     largerText: "పెద్ద అక్షరాలు",
+    hideFriends: "జంతువులను దాచు",
+    showFriends: "జంతువులను చూపించు",
     saved: "భద్రపరచినవి",
     savedEmpty: "ఇంకా ఏమీ భద్రపరచలేదు. సూక్తి లేదా ప్రార్థనలో కొన్ని పదాలను ఎంచుకోండి, లేదా కార్డుపై ఉన్న బుక్‌మార్క్‌ను నొక్కండి.",
     remove: "తీసేయండి",

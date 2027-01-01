@@ -1,0 +1,107 @@
+/* The day's animals, standing on the top edge of the quote card.
+   Prefix: daily-friends (and daily-paw for the button that puts them away). */
+
+.daily-friends {
+  position: relative;
+  z-index: 3;
+  pointer-events: none;
+}
+/* only when the paw is tapped: the quote never slides by itself */
+.daily-friends.is-sliding {
+  transition:
+    height 0.3s ease,
+    margin-top 0.3s ease,
+    opacity 0.3s ease;
+}
+.daily-friends svg {
+  display: block;
+  overflow: visible;
+}
+
+/* one animal, in the corner beside the buttons: takes no room at all.
+   Every foot stands one pixel into the card's border */
+.daily-friends--corner {
+  height: 0;
+}
+.daily-friends--corner svg {
+  position: absolute;
+  bottom: -1px;
+  inset-inline-start: 34px;
+}
+
+/* in a strip of their own, in the middle */
+.daily-friends--middle {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 62px;
+  margin-top: -6px;
+}
+.daily-friends--middle svg {
+  flex: none;
+  margin-bottom: -1px;
+}
+/* under a Holy Day's name there is room already */
+.daily-holy + .daily-friends--middle {
+  margin-top: -18px;
+}
+
+.daily-friends.is-away {
+  opacity: 0;
+}
+.daily-friends--middle.is-away,
+.daily-holy + .daily-friends--middle.is-away {
+  height: 0;
+  margin-top: 0;
+}
+
+/* the paw hangs on the end of the row: the other buttons stay where they were */
+.daily-paw {
+  margin-inline-end: -40px;
+}
+.daily-paw.is-off .daily-paw-print {
+  opacity: 0.45;
+}
+
+@media (max-width: 640px) {
+  .daily-friends--corner svg {
+    inset-inline-start: -3px;
+  }
+  /* the row stays centred as long as both its ends have room: for the paw,
+     and with .has-friend for the animal in the corner. Then it gives way.
+     (The margins take back the row's gap beside the two empty ends.) */
+  .daily-bar::before,
+  .daily-bar::after {
+    content: '';
+    flex: 1 1 0;
+  }
+  .daily-bar::before {
+    margin-inline-end: -8px;
+  }
+  .daily-bar.has-friend::before {
+    min-width: 87px;
+  }
+  .daily-bar::after {
+    min-width: 40px;
+    margin-inline-start: -8px;
+  }
+  /* too little room: a long language name ends in dots, and no button
+     slides under its neighbour */
+  .daily-readin .lang-switch,
+  .daily-readin .lang-switch summary {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+@media (max-width: 345px) {
+  .daily-bar > .daily-chip,
+  .daily-readin .lang-switch summary {
+    padding-inline: 10px;
+  }
+}
+
+@media print {
+  .daily-friends {
+    display: none;
+  }
+}

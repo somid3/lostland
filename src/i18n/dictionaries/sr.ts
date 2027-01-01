@@ -76,6 +76,8 @@ export const sr: Dictionary = {
     stopListening: "Zaustavi",
     smallerText: "Manji tekst",
     largerText: "Veći tekst",
+    hideFriends: "Sakrij životinje",
+    showFriends: "Prikaži životinje",
     saved: "Sačuvano",
     savedEmpty: "Još ništa nije sačuvano. Izaberi nekoliko reči iz citata ili molitve, ili dodirni obeleživač na kartici.",
     remove: "Ukloni",

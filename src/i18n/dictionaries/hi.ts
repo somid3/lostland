@@ -76,6 +76,8 @@ export const hi: Dictionary = {
     stopListening: "रोकें",
     smallerText: "छोटा पाठ",
     largerText: "बड़ा पाठ",
+    hideFriends: "जानवर छिपाएँ",
+    showFriends: "जानवर दिखाएँ",
     saved: "सहेजे गए",
     savedEmpty: "अभी कुछ सहेजा नहीं गया है। किसी उद्धरण या प्रार्थना के कुछ शब्द चुनें, या कार्ड पर बुकमार्क दबाएँ।",
     remove: "हटाएँ",
