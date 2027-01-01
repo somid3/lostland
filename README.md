@@ -78,6 +78,7 @@ The site's data is already in the repository; these scripts rebuild it.
 | Command | What it does |
 |---|---|
 | `npm run daily` | Rebuilds Daily's texts (`public/data/daily/*.json`) from the Bahá'í Reference Library. The first run downloads the eight source pages into `.cache/daily-src/` (ignored by git); delete that folder to fetch fresh copies. `node scripts/build-daily.mjs --report` also prints statistics. |
+| `npm run daily:friends` | Deals the small animals on Daily over the Bahá'í year (`src/data/daily-friends.json`), one scene a day. Add `-- --check` to only test the file. |
 | `npm run covers:svg` | Redraws the animated deck covers and Bahá'í month scenes (`public/images/decks/*.svg`) and their list in `src/data/cover-manifest.ts`. |
 | `node scripts/build-slow-scenes.mjs` | Makes the copies of the month scenes that Daily shows (`public/images/decks/slow/`): half speed, and with a clear upper sky so the scene melts into the page. Run it after `npm run covers:svg`. |
 | `python3 scripts/build-initials.py <font file>` | Redraws the illuminated first letters (`public/images/initials/`) from a Great Vibes font file. Needs Python with `fonttools` (and `brotli` for a `.woff2` file). |

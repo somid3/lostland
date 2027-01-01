@@ -72,6 +72,8 @@ export const sw: Dictionary = {
     stopListening: "Simamisha",
     smallerText: "Maandishi madogo",
     largerText: "Maandishi makubwa",
+    hideFriends: "Ficha wanyama",
+    showFriends: "Onyesha wanyama",
     saved: "Zilizohifadhiwa",
     savedEmpty: "Bado hujahifadhi chochote. Chagua maneno fulani kwenye nukuu au sala, au gusa alamisho kwenye kadi.",
     remove: "Ondoa",

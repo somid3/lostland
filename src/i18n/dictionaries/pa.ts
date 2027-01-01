@@ -74,6 +74,8 @@ export const pa: Dictionary = {
     stopListening: "ਰੋਕੋ",
     smallerText: "ਛੋਟੇ ਅੱਖਰ",
     largerText: "ਵੱਡੇ ਅੱਖਰ",
+    hideFriends: "ਜਾਨਵਰ ਲੁਕਾਓ",
+    showFriends: "ਜਾਨਵਰ ਦਿਖਾਓ",
     saved: "ਸਾਂਭੇ ਹੋਏ",
     savedEmpty: "ਹਾਲੇ ਕੁਝ ਨਹੀਂ ਸਾਂਭਿਆ। ਕਿਸੇ ਕਥਨ ਜਾਂ ਪ੍ਰਾਰਥਨਾ ਵਿੱਚੋਂ ਕੁਝ ਸ਼ਬਦ ਚੁਣੋ, ਜਾਂ ਕਿਸੇ ਕਾਰਡ ’ਤੇ ਬੁੱਕਮਾਰਕ ਦਬਾਓ।",
     remove: "ਹਟਾਓ",

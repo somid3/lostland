@@ -74,6 +74,8 @@ export const es: Dictionary = {
     stopListening: "Detener",
     smallerText: "Texto más pequeño",
     largerText: "Texto más grande",
+    hideFriends: "Ocultar los animales",
+    showFriends: "Mostrar los animales",
     saved: "Guardados",
     savedEmpty: "Aún no has guardado nada. Selecciona unas palabras de una cita u oración, o toca el marcador de una tarjeta.",
     remove: "Quitar",

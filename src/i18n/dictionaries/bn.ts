@@ -75,6 +75,8 @@ export const bn: Dictionary = {
     stopListening: "থামান",
     smallerText: "লেখা ছোট করুন",
     largerText: "লেখা বড় করুন",
+    hideFriends: "প্রাণীদের লুকান",
+    showFriends: "প্রাণীদের দেখান",
     saved: "সংরক্ষিত",
     savedEmpty: "এখনও কিছু সংরক্ষণ করা হয়নি। কোনো উদ্ধৃতি বা প্রার্থনার কিছু শব্দ নির্বাচন করুন, অথবা কোনো কার্ডের বুকমার্কে ট্যাপ করুন।",
     remove: "সরান",

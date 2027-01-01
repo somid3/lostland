@@ -72,6 +72,8 @@ export const ha: Dictionary = {
     stopListening: "Tsayar",
     smallerText: "Ƙaramin rubutu",
     largerText: "Babban rubutu",
+    hideFriends: "Ɓoye dabbobi",
+    showFriends: "Nuna dabbobi",
     saved: "Waɗanda aka ajiye",
     savedEmpty: "Ba a ajiye komai ba tukuna. Zaɓi wasu kalmomi a cikin ambato ko addu’a, ko ku matsa alamar ajiyewa a kan kati.",
     remove: "Cire",

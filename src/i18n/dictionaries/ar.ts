@@ -79,6 +79,8 @@ export const ar: Dictionary = {
     stopListening: "إيقاف",
     smallerText: "نص أصغر",
     largerText: "نص أكبر",
+    hideFriends: "إخفاء الحيوانات",
+    showFriends: "إظهار الحيوانات",
     saved: "المحفوظات",
     savedEmpty: "لا يوجد شيء محفوظ بعد. حدِّد بعض الكلمات من اقتباس أو دعاء، أو اضغط على الإشارة المرجعية في البطاقة.",
     remove: "إزالة",

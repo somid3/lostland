@@ -13,6 +13,7 @@ import Link from 'next/link';
 import { useRef } from 'react';
 import { PLAYERS, PLAYER_NAMES } from '@/data/daily-songs';
 import { genreName } from '@/data/song-genres';
+import { DailyFriends, PawButton } from '@/components/DailyFriends';
 import { FeastPrep } from '@/components/FeastPrep';
 import { LanguageMenu } from '@/components/LanguageMenu';
 import { PassageCard } from '@/components/PassageCard';
@@ -306,6 +307,7 @@ export const Daily = (props: DailyProps) => {
   const dict = full.daily;
   const logic = useDailyLogic(props);
   const { state } = logic;
+  const bar = useRef<HTMLDivElement>(null);
 
   return (
     <main className="daily-body" style={{ '--daily-scale': sizeScale(logic.size) } as React.CSSProperties}>
@@ -367,8 +369,8 @@ export const Daily = (props: DailyProps) => {
       </div>
 
       {/* one centred row: back to today (on another day), the reading
-          language, then the text size */}
-      <div className="daily-bar">
+          language, then the text size and the paw that hides the animals */}
+      <div className="daily-bar" ref={bar}>
         {logic.offset !== 0 && (
           <button type="button" className="daily-chip" onClick={logic.goToday}>
             {dict.today}
@@ -403,6 +405,7 @@ export const Daily = (props: DailyProps) => {
           <button type="button" className="daily-chip daily-chip--A" aria-label={dict.largerText} disabled={logic.size === 3} onClick={logic.larger}>
             A
           </button>
+          <PawButton shown={logic.friendsShown} onToggle={logic.toggleFriends} label={logic.friendsShown ? dict.hideFriends : dict.showFriends} />
         </div>
       </div>
 
@@ -411,6 +414,8 @@ export const Daily = (props: DailyProps) => {
 
       {logic.pair ? (
         <>
+          {/* the day's animals, standing on the quote */}
+          {logic.friends && <DailyFriends friends={logic.friends} locale={props.locale} shown={logic.friendsShown} bar={bar} />}
           <TextCard kind="quote" label={dict.quoteLabel} text={logic.pair.quote} logic={logic} dict={dict} locale={props.locale} />
           <TextCard kind="prayer" label={dict.prayerLabel} text={logic.pair.prayer} logic={logic} dict={dict} locale={props.locale} />
         </>

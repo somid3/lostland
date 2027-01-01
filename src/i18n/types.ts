@@ -122,6 +122,9 @@ export interface Dictionary {
     stopListening: string;
     smallerText: string;
     largerText: string;
+    /** The paw beside them: puts the small animals on the quote away, and brings them back. */
+    hideFriends: string;
+    showFriends: string;
     /** The Saved page: link/title (also the default list's name), empty
         state, delete. */
     saved: string;

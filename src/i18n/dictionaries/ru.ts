@@ -72,6 +72,8 @@ export const ru: Dictionary = {
     stopListening: "Стоп",
     smallerText: "Уменьшить текст",
     largerText: "Увеличить текст",
+    hideFriends: "Скрыть зверят",
+    showFriends: "Показать зверят",
     saved: "Сохранённое",
     savedEmpty: "Пока ничего не сохранено. Выделите несколько слов в цитате или молитве или нажмите на закладку на карточке.",
     remove: "Удалить",

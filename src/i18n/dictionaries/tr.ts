@@ -72,6 +72,8 @@ export const tr: Dictionary = {
     stopListening: "Durdur",
     smallerText: "Yazıyı küçült",
     largerText: "Yazıyı büyüt",
+    hideFriends: "Hayvanları gizle",
+    showFriends: "Hayvanları göster",
     saved: "Kaydedilenler",
     savedEmpty: "Henüz bir şey kaydetmediniz. Bir alıntıdan veya duadan birkaç kelime seçin ya da bir karttaki yer imine dokunun.",
     remove: "Kaldır",

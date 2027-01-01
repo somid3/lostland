@@ -72,6 +72,8 @@ export const vi: Dictionary = {
     stopListening: "Dừng",
     smallerText: "Chữ nhỏ hơn",
     largerText: "Chữ lớn hơn",
+    hideFriends: "Ẩn các con vật",
+    showFriends: "Hiện các con vật",
     saved: "Đã lưu",
     savedEmpty: "Chưa có gì được lưu. Hãy chọn vài chữ trong đoạn trích hoặc lời cầu nguyện, hoặc chạm vào dấu trang trên một thẻ.",
     remove: "Xóa",

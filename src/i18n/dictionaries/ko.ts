@@ -71,6 +71,8 @@ export const ko: Dictionary = {
     stopListening: "정지",
     smallerText: "글자 작게",
     largerText: "글자 크게",
+    hideFriends: "동물 숨기기",
+    showFriends: "동물 보이기",
     saved: "저장함",
     savedEmpty: "아직 저장한 것이 없어요. 말씀이나 기도문의 구절을 선택하거나, 카드의 책갈피를 눌러 보세요.",
     remove: "삭제",

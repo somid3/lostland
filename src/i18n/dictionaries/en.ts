@@ -76,6 +76,8 @@ export const en: Dictionary = {
     stopListening: "Stop",
     smallerText: "Smaller text",
     largerText: "Larger text",
+    hideFriends: "Hide the animals",
+    showFriends: "Show the animals",
     saved: "Saved",
     savedEmpty: "Nothing saved yet. Select some words in a quote or prayer, or tap the bookmark on a card.",
     remove: "Remove",

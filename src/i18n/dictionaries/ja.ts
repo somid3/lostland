@@ -72,6 +72,8 @@ export const ja: Dictionary = {
     stopListening: '停止',
     smallerText: '文字を小さく',
     largerText: '文字を大きく',
+    hideFriends: '動物を隠す',
+    showFriends: '動物を表示',
     saved: '保存済み',
     savedEmpty: 'まだ何も保存されていません。言葉や祈りの一部を選択するか、カードのしおりマークをタップしてください。',
     remove: '削除',

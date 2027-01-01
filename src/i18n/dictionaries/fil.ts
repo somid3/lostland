@@ -72,6 +72,8 @@ export const fil: Dictionary = {
     stopListening: "Ihinto",
     smallerText: "Liitan ang teksto",
     largerText: "Lakihan ang teksto",
+    hideFriends: "Itago ang mga hayop",
+    showFriends: "Ipakita ang mga hayop",
     saved: "Naka-save",
     savedEmpty: "Wala pang naka-save. Pumili ng ilang salita sa sipi o panalangin, o i-tap ang bookmark sa isang kard.",
     remove: "Alisin",
